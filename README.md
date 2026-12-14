@@ -29,6 +29,8 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 - **Photos** — 10 places have a real photo, shown as the card thumbnail and the detail hero. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.
 - **Link previews** — favicon, Apple touch icon and a 1200x630 social card, so links unfurl properly in iMessage, Slack, Facebook and X.
 - **Park guides** — a Guides tab in the top bar leads to per-park dog guides for California's national and state parks. See [Park guides](#park-guides).
+- **Near me** — on arrival the page asks for the visitor's location. If they allow it and are within 60 miles of a listed place, the map frames them and their nearest places, and distances are measured from them. If they decline or are further away, the page stays on the all-California view (with a short note when they're out of range). The locate button above the zoom control asks again.
+- **Newsletter** — a signup popup appears once per visitor, after 35 seconds or after they've opened two places, and never on top of another panel. Closing it snoozes it for 30 days; subscribing hides it for good. A link at the bottom of the list opens it any time. Signups go to **Netlify Forms** (form name `newsletter`: email, optional city/ZIP, and where they signed up). Form detection must be switched on under Forms in the Netlify dashboard for submissions to be accepted.
 - **Accessibility** — labelled map pins, ARIA states on every control, focus trapping in modals, Escape-to-dismiss, and `prefers-reduced-motion` support.
 
 ## Park guides

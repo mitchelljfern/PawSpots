@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Parks",
   "region": "Lake Tahoe",
+  "states": ["California"],
   "nearestTowns": [
     "South Lake Tahoe",
     "Tahoe City",

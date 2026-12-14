@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Park",
   "region": "Far North",
+  "states": ["California"],
   "nearestTowns": ["Mineral", "Chester", "Old Station", "Red Bluff"],
   "tagline": "Wherever a car can go, a dog can go. Trails and lakes are out.",
   "summary": "Lassen uses the simplest version of the national park rule: a dog can go anywhere a car can go. That means the 30-mile park highway and its pullouts, every campground, every picnic area and every parking lot. It also means no trails, no lake swimming, no hydrothermal areas and no cabins. The Lassen National Forest next door fills the gap with leashed-dog trails like the Spattercone loop near Old Station.",

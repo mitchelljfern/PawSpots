@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Southern California",
+  "states": ["California"],
   "nearestTowns": ["Oxnard", "Camarillo", "Malibu"],
   "tagline": "Dog-friendly beaches and beach camping. Canyon trails are off-limits.",
   "summary": "Point Mugu is one of the few Southern California state parks where a dog can be on the sand. Leashed dogs are welcome on the park's beaches, at Sycamore Cove day-use area and in both campgrounds, one of which sits right on the beach. What they cannot do is go up Big Sycamore Canyon, La Jolla Canyon or any of the 70 miles of backcountry trail behind the beach. For hiking with a dog, the National Park Service's Rancho Sierra Vista and Satwiwa trails at the top of the canyon fill the gap.",

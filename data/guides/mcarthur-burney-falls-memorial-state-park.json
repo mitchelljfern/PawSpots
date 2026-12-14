@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Far North",
+  "states": ["California"],
   "nearestTowns": [
     "Burney",
     "Fall River Mills",

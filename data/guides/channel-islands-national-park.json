@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Park",
   "region": "Southern California",
+  "states": ["California"],
   "nearestTowns": [
     "Ventura",
     "Oxnard",

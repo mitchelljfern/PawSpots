@@ -90,6 +90,26 @@ GLANCE = {
 }
 STATUS_WORD = {"yes": "Yes", "some": "Some", "no": "No", "rule": "Rule", "info": "Info"}
 STATUS_ICON = {"yes": "check", "some": "minus", "no": "ban"}
+STATE_ABBR = {
+    "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Colorado": "CO",
+    "Connecticut": "CT", "Delaware": "DE", "Florida": "FL", "Georgia": "GA", "Hawaii": "HI", "Idaho": "ID",
+    "Illinois": "IL", "Indiana": "IN", "Iowa": "IA", "Kansas": "KS", "Kentucky": "KY", "Louisiana": "LA",
+    "Maine": "ME", "Maryland": "MD", "Massachusetts": "MA", "Michigan": "MI", "Minnesota": "MN",
+    "Mississippi": "MS", "Missouri": "MO", "Montana": "MT", "Nebraska": "NE", "Nevada": "NV",
+    "New Hampshire": "NH", "New Jersey": "NJ", "New Mexico": "NM", "New York": "NY", "North Carolina": "NC",
+    "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK", "Oregon": "OR", "Pennsylvania": "PA",
+    "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX",
+    "Utah": "UT", "Vermont": "VT", "Virginia": "VA", "Washington": "WA", "West Virginia": "WV",
+    "Wisconsin": "WI", "Wyoming": "WY",
+}
+
+def visits_text(v):
+    n = int(v["count"])
+    num = f"{n/1e6:.1f} million" if n >= 1e6 else f"{n:,}"
+    about = "About " if v.get("approx") else ""
+    rank = f" (No. {v['rank']} among {v['rankAmong']})" if v.get("rank") and v.get("rankAmong") else ""
+    return f"{about}{num} visits in {v['year']}{rank}"
+
 SCORE_WORD = {1: "Very limited", 2: "Limited", 3: "Moderate", 4: "Good", 5: "Excellent"}
 
 def paws(score):
@@ -106,7 +126,7 @@ def score_html(g, with_of=True):
             f'<span class="sr-only">Dog-friendliness {s} out of 5, {esc(label)}</span></span>')
 
 # ----------------------------------------------------------------- validation
-REQUIRED = ["slug", "name", "shortName", "type", "designation", "region", "nearestTowns", "tagline",
+REQUIRED = ["slug", "name", "shortName", "type", "designation", "region", "states", "nearestTowns", "tagline",
             "summary", "score", "verdict", "photo", "glance", "allowed", "notAllowed", "hikes",
             "hangouts", "rules", "stay", "seasons", "wildlife", "checklist", "vets", "sources",
             "official", "verified"]
@@ -128,6 +148,33 @@ def validate(g, path):
     for k in ("raw", "author", "authorUrl", "link", "alt"):
         if not g["photo"].get(k):
             sys.exit(f"{path}: photo.{k} missing")
+    if not isinstance(g["states"], list) or not g["states"] or any(s not in STATE_ABBR for s in g["states"]):
+        sys.exit(f"{path}: states must be a list of full US state names")
+    if len(g["tagline"]) > 70:
+        sys.exit(f"{path}: tagline is {len(g['tagline'])} chars, max 70")
+    for key, fields in (("allowed", ("name", "detail")), ("notAllowed", ("name", "detail")),
+                        ("hikes", ("name", "why")), ("hangouts", ("name", "why")),
+                        ("alternatives", ("name", "why")), ("sources", ("label", "url")),
+                        ("vets", ("name", "town")), ("seasons", ("title", "detail"))):
+        for item in g.get(key, []):
+            for f in fields:
+                if not isinstance(item, dict) or not item.get(f):
+                    sys.exit(f"{path}: every {key} entry needs {f}")
+    for key in ("rules", "wildlife", "checklist", "tips"):
+        if not all(isinstance(x, str) and x for x in g.get(key, [])):
+            sys.exit(f"{path}: {key} must be a list of strings")
+    for se in g["seasons"]:
+        if se.get("level", "info") not in ("info", "warn", "danger"):
+            sys.exit(f"{path}: bad season level")
+    for src in g["sources"] + [a for a in g.get("alternatives", []) if a.get("url")]:
+        if not str(src["url"]).startswith(("https://", "http://")):
+            sys.exit(f"{path}: source and alternative urls must be http(s) links")
+    b = g.get("barkRanger")
+    if b is not None and (b.get("status") not in ("yes", "no", "unknown") or not b.get("detail")):
+        sys.exit(f"{path}: barkRanger needs status yes|no|unknown and detail")
+    v = g.get("visits")
+    if v is not None and not all(v.get(k) for k in ("count", "year", "source", "url")):
+        sys.exit(f"{path}: visits needs count, year, source and url")
     if not re.fullmatch(r"[a-z0-9-]+", g["slug"]) or g["slug"] != os.path.basename(path)[:-5]:
         sys.exit(f"{path}: slug must match the file name")
 
@@ -225,6 +272,9 @@ def guide_page(g):
         ]})
     extra = f'<script type="application/ld+json">{ld}</script>\n<script type="application/ld+json">{crumbs}</script>\n'
 
+    v = g.get("visits")
+    visits_line = (f'\n    <p class="towns">{ic("flag", 15)} <span>{esc(visits_text(v))}. '
+                   f'<a href="{attr(v["url"])}" target="_blank" rel="noopener">{esc(v["source"])}</a></span></p>') if v else ""
     h = [head(title + " | PawSpots Guides", desc, url, og, p["alt"], rel, extra), topbar(rel, "guides")]
     h.append(f"""<main id="main">
 <div class="hero">
@@ -242,7 +292,7 @@ def guide_page(g):
     <h2 id="verdict-h" class="sr-only">Dog-friendliness</h2>
     {score_html(g)}
     <p>{esc(g['verdict'])}</p>
-    <p class="towns">{ic('pin', 15)} Nearest towns: {esc(towns)}</p>
+    <p class="towns">{ic('pin', 15)} {esc(" / ".join(g["states"]))}. Nearest towns: {esc(towns)}</p>{visits_line}
   </section>
 
   <section class="glance" aria-labelledby="glance-h">
@@ -262,10 +312,18 @@ def guide_page(g):
 """)
     # jump nav
     jumps = [("go", "Where dogs can go"), ("no", "Not allowed"), ("walks", "Walks"), ("hangout", "Hang out"),
-             ("rules", "Rules"), ("stay", "Camping & stay"), ("seasons", "Seasons"), ("wildlife", "Wildlife"),
-             ("pack", "Packing list"), ("vets", "Vets"), ("sources", "Sources")]
+             ("rules", "Rules")]
+    if g.get("barkRanger"):
+        jumps.append(("bark", "BARK Ranger"))
+    jumps.append(("stay", "Camping & stay"))
+    if g.get("alternatives"):
+        jumps.append(("nearby", "Nearby alternatives"))
+    jumps += [("seasons", "Seasons"), ("wildlife", "Wildlife")]
+    if g.get("tips"):
+        jumps.append(("tips", "Tips"))
+    jumps += [("pack", "Packing list"), ("vets", "Vets"), ("sources", "Sources")]
     h.append('<nav class="jump" aria-label="Sections"><ul>' + "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in jumps) + "</ul></nav>\n")
-    h.append('<div class="wrap">\n')
+    h.append('<div class="wrap cols">\n')
 
     # summary + allowed
     h.append(section("go", "Where dogs can go", "check"))
@@ -308,6 +366,19 @@ def guide_page(g):
     h.append(section("rules", "The rules, in plain words", "list"))
     h.append('<ol class="rules">' + "".join(f"<li>{esc(r)}</li>" for r in g["rules"]) + "</ol></section>\n")
 
+    # BARK Ranger
+    b = g.get("barkRanger")
+    if b:
+        word = {"yes": "This park has a BARK Ranger program", "no": "No BARK Ranger program here",
+                "unknown": "BARK Ranger program not confirmed"}[b["status"]]
+        h.append(section("bark", "BARK Ranger", "flag"))
+        h.append(f'<div class="card bark {b["status"]}"><b>{esc(word)}</b><p>{esc(b["detail"])}</p>')
+        if b["status"] == "yes":
+            h.append('<p class="note">BARK stands for: Bag your pet\'s waste, Always leash your pet, Respect wildlife, Know where you can go.</p>')
+        if b.get("url"):
+            h.append(f'<a class="btn small" href="{attr(b["url"])}" target="_blank" rel="noopener">Program details {ic("ext", 14)}</a>')
+        h.append("</div></section>\n")
+
     # stay
     st = g["stay"]
     h.append(section("stay", "Camping and places to stay", "tent"))
@@ -330,6 +401,18 @@ def guide_page(g):
         h.append("</ul></div>")
     h.append("</div></section>\n")
 
+    # nearby alternatives
+    if g.get("alternatives"):
+        h.append(section("nearby", "Nearby dog-friendly alternatives", "pin"))
+        h.append('<p class="lede">Places close by where the dog rules are looser than in the park.</p><ul class="hikes">')
+        for a in g["alternatives"]:
+            dist = f'<div class="stats"><span class="stat">{ic("pin", 14)}{esc(a["distance"])}</span></div>' if a.get("distance") else ""
+            link = (f'<a class="btn small" href="{attr(a["url"])}" target="_blank" rel="noopener">Official page {ic("ext", 14)}</a>'
+                    if a.get("url") else
+                    f'<a class="btn small" href="{attr(maps_url(a.get("maps") or a["name"]))}" target="_blank" rel="noopener">{ic("pin", 16)}Open in Maps</a>')
+            h.append(f'<li class="card hike"><h3>{esc(a["name"])}</h3>{dist}<p>{esc(a["why"])}</p>{link}</li>')
+        h.append("</ul></section>\n")
+
     # seasons
     h.append(section("seasons", "When to go", "clock", "amber"))
     h.append('<ul class="seasons">')
@@ -342,6 +425,11 @@ def guide_page(g):
     # wildlife
     h.append(section("wildlife", "Wildlife and hazards", "bear", "amber"))
     h.append('<ul class="plain">' + "".join(f'<li>{ic("warn", 16)}<span>{esc(w)}</span></li>' for w in g["wildlife"]) + "</ul></section>\n")
+
+    # tips
+    if g.get("tips"):
+        h.append(section("tips", "Practical tips", "info"))
+        h.append('<ul class="plain tips">' + "".join(f'<li>{ic("check", 16, 2.6)}<span>{esc(t)}</span></li>' for t in g["tips"]) + "</ul></section>\n")
 
     # checklist
     h.append(section("pack", "Packing list", "bag", "blue"))
@@ -357,7 +445,7 @@ def guide_page(g):
         q = f"{v['name']} {v['town']}"
         h.append(f'<li><div><b>{esc(v["name"])}</b><span>{esc(v["town"])}</span></div><a class="btn small" href="{attr(maps_url(q))}" target="_blank" rel="noopener">{ic("pin", 15)}Map</a></li>')
     h.append("</ul>")
-    h.append(f'<a class="btn vetcta" href="{attr(maps_url("emergency vet near " + g["nearestTowns"][0] + " CA"))}" target="_blank" rel="noopener">{ic("search", 18)}Find an emergency vet near {esc(g["nearestTowns"][0])}</a>')
+    h.append(f'<a class="btn vetcta" href="{attr(maps_url("emergency vet near " + g["nearestTowns"][0] + " " + STATE_ABBR[g["states"][0]]))}" target="_blank" rel="noopener">{ic("search", 18)}Find an emergency vet near {esc(g["nearestTowns"][0])}</a>')
     h.append("</section>\n")
 
     # sources
@@ -389,9 +477,10 @@ def hub_page(guides):
     url = f"{SITE}/guides/"
     n_nat = sum(1 for g in guides if g["type"] == "national")
     n_st = len(guides) - n_nat
-    title = "Dog-friendly park guides for California | PawSpots"
-    desc = (f"Where dogs can and cannot go in {n_nat} national parks and {n_st} state parks in California: "
-            "trails, beaches, campgrounds, lodging and the rules, in plain words.")
+    all_states = sorted({s for g in guides for s in g["states"]})
+    title = "Dog-friendly guides to US national and state parks | PawSpots"
+    desc = (f"Where dogs can and cannot go in {n_nat} national parks and {n_st} state parks across {len(all_states)} states, "
+            "including the most visited parks in the country: trails, beaches, campgrounds, lodging and the rules, in plain words.")
     hp = HUB_PHOTO
     og = img(hp["raw"], 1200, 630) if hp else f"{SITE}/og.png"
     og_alt = hp["alt"] if hp else "PawSpots park guides"
@@ -403,8 +492,8 @@ def hub_page(guides):
     <p>Every park has its own rules, and most of them are confusing. These guides say where your dog can go, where they cannot, and what to do about it. One park per page, written for a phone.</p>
     <form class="searchbox" role="search" onsubmit="return false">
       {ic('search', 20)}
-      <label class="sr-only" for="q">Search parks by name, region or town</label>
-      <input id="q" type="search" placeholder="Search a park, region or town" autocomplete="off" autocorrect="off" spellcheck="false">
+      <label class="sr-only" for="q">Search parks by name, state, region or town</label>
+      <input id="q" type="search" placeholder="Search a park, state or town" autocomplete="off" autocorrect="off" spellcheck="false">
       <button class="clear" id="qclear" type="button" aria-label="Clear search" hidden>{ic('x', 18)}</button>
     </form>
   </div>
@@ -414,7 +503,8 @@ def hub_page(guides):
     <button class="chip" type="button" data-type="all" aria-pressed="true">All <span class="n">{len(guides)}</span></button>
     <button class="chip" type="button" data-type="national" aria-pressed="false">National parks <span class="n">{n_nat}</span></button>
     <button class="chip" type="button" data-type="state" aria-pressed="false">State parks <span class="n">{n_st}</span></button>
-    <div class="sortwrap"><label for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option></select></div>
+    <div class="sortwrap"><label for="state">State</label><select id="state"><option value="">All states</option>{"".join(f'<option value="{attr(s)}">{esc(s)}</option>' for s in all_states)}</select>
+    <label for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option><option value="visits">Most visited</option></select></div>
   </div>
 </div>
 <div class="wrap">
@@ -422,8 +512,9 @@ def hub_page(guides):
     <h2 id="explain-h">The short version of park rules</h2>
     <ul>
       <li>{ic('check', 18, 2.6)}<span><b>National parks:</b> dogs stay on paved roads, in campgrounds and picnic areas. Trails are almost always off limits.</span></li>
-      <li>{ic('check', 18, 2.6)}<span><b>California state parks:</b> the same by default, but each park sets its own exceptions. Some open beaches and fire roads; some ban dogs entirely.</span></li>
+      <li>{ic('check', 18, 2.6)}<span><b>State parks:</b> every state writes its own rules, and they are usually friendlier. Many allow leashed dogs on most trails; swimming beaches and buildings are the common exceptions. California is the strict one and treats its state parks much like national parks.</span></li>
       <li>{ic('check', 18, 2.6)}<span><b>Everywhere:</b> a leash of 6 feet or less, never leave the dog alone, and pick up after them.</span></li>
+      <li>{ic('check', 18, 2.6)}<span><b>BARK Ranger:</b> many national parks run this program. Your dog learns four rules (Bag waste, Always leash, Respect wildlife, Know where to go) and can earn a tag. Each guide says if the park has one.</span></li>
       <li>{ic('check', 18, 2.6)}<span><b>The paw score</b> on each card rates how much of the park your dog can actually enjoy, from 1 (banned) to 5 (most trails and beaches).</span></li>
     </ul>
   </section>
@@ -431,18 +522,22 @@ def hub_page(guides):
   <ul class="grid" id="grid">""")
     for g in sorted(guides, key=lambda x: x["name"]):
         p = g["photo"]
-        hay = " ".join([g["name"], g["shortName"], g["designation"], g["region"], g["tagline"]] + g["nearestTowns"])
+        hay = " ".join([g["name"], g["shortName"], g["designation"], g["region"], g["tagline"]] + g["nearestTowns"]
+                       + g["states"] + [STATE_ABBR[s] for s in g["states"]])
+        place = g["region"] if g["states"] == ["California"] and g["region"] != "California" else g["region"]
+        abbr = "/".join(STATE_ABBR[s] for s in g["states"])
+        vcount = int(g["visits"]["count"]) if g.get("visits") else 0
         src = img(p["raw"], 800, 500)
         srcset = f"{img(p['raw'], 480, 300)} 480w, {img(p['raw'], 800, 500)} 800w, {img(p['raw'], 1200, 750)} 1200w"
         h.append(f"""
-    <li><a class="gcard" href="{g['slug']}/" data-type="{g['type']}" data-score="{int(g['score'])}" data-name="{attr(g['name'])}" data-hay="{attr(hay)}">
+    <li><a class="gcard" href="{g['slug']}/" data-type="{g['type']}" data-score="{int(g['score'])}" data-name="{attr(g['name'])}" data-states="{attr("|".join(g["states"]))}" data-visits="{vcount}" data-hay="{attr(hay)}">
       <div class="img"><img src="{attr(src)}" srcset="{attr(srcset)}" sizes="(min-width:1100px) 33vw, (min-width:720px) 50vw, 100vw" alt="{attr(p['alt'])}" loading="lazy" decoding="async"><span class="badge {g['type']}">{esc(g['designation'])}</span></div>
       <div class="body"><h2>{esc(g['name'])}</h2><p class="tag">{esc(g['tagline'])}</p>
-      <div class="foot">{score_html(g, with_of=False)}<span class="region">{esc(g['region'])}</span></div></div>
+      <div class="foot">{score_html(g, with_of=False)}<span class="region">{esc(place)}, {esc(abbr)}</span></div></div>
     </a></li>""")
     h.append("""
   </ul>
-  <div class="empty" id="empty" hidden><b>No parks match</b>Try a park name, a region like "Sierra Nevada", or a town.</div>
+  <div class="empty" id="empty" hidden><b>No parks match</b>Try a park name, a state like "Utah", or a town.</div>
 </div>
 </main>
 """)
@@ -461,6 +556,13 @@ def sitemap(guides):
 # ----------------------------------------------------------------- main
 def main():
     global HUB_PHOTO
+    if len(sys.argv) > 2 and sys.argv[1] == "--check":
+        # validate named files only, write nothing:  build-guides.py --check data/guides/x.json
+        for f in sys.argv[2:]:
+            with open(f, encoding="utf-8") as fh:
+                validate(json.load(fh), f)
+        print(f"{len(sys.argv) - 2} file(s) OK")
+        return
     files = sorted(glob.glob(os.path.join(DATA, "*.json")))
     guides = []
     for f in files:

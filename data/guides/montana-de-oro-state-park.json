@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Central Coast",
+  "states": ["California"],
   "nearestTowns": ["Los Osos", "Morro Bay", "San Luis Obispo"],
   "tagline": "One beach, the campground and the roads. No trails at all.",
   "summary": "Montaña de Oro has 8,000 acres of bluffs, coves and peaks, and your dog can see almost none of it. The park allows dogs only in Islay Creek Campground, on park roads and on Spooner's Cove Beach. Not the Bluff Trail, not Valencia Peak, not the other beaches. The upside is that Spooner's Cove is a lovely sheltered beach with tide pools, and the campground sits right across the road from it.",

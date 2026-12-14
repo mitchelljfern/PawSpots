@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Sierra Nevada",
+  "states": ["California"],
   "nearestTowns": ["Arnold", "Murphys", "Angels Camp"],
   "tagline": "Camp under the pines, but the giant sequoias are off limits to dogs.",
   "summary": "Calaveras Big Trees is here for two groves of giant sequoias, and dogs cannot walk either one. The park allows leashed dogs in the campgrounds, picnic areas, on paved roads and on its dirt fire roads, and nowhere else. The fire roads give you a real walk in the forest, but you will not see a sequoia from them. The good news is that Arnold, 4 miles away, is the start of the Arnold Rim Trail in Stanislaus National Forest, where dogs are welcome on miles of trail.",

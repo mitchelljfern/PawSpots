@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Parks",
   "region": "Sierra Nevada",
+  "states": ["California"],
   "nearestTowns": ["Three Rivers", "Visalia", "Fresno"],
   "tagline": "No trails, not even paved ones. But the forest next door says yes.",
   "summary": "Inside the parks, dogs are limited to campgrounds, picnic areas, parking lots and paved roads. Every trail is closed to them, including the paved paths to the General Sherman Tree, Big Trees and the General Grant Tree. The good news is twofold: the in-park lodges now take dogs, and the Sequoia National Forest that wraps around the parks allows leashed dogs on its trails, including giant sequoia groves of its own.",

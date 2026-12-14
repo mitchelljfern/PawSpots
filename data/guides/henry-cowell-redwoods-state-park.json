@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Bay Area",
+  "states": ["California"],
   "nearestTowns": ["Felton", "Scotts Valley", "Santa Cruz", "Ben Lomond"],
   "tagline": "Four real trails for dogs under the redwoods. Rare for a state park.",
   "summary": "Henry Cowell is the exception to the no-dogs-on-trails rule. Leashed dogs can walk the paved Pipeline Road, the Meadow Trail, the Graham Hill Trail and the Powder Mill Fire Road, plus the picnic areas and the campground. That adds up to a full morning in the redwoods with your dog. You still cannot take them on the famous Redwood Grove Loop or into the Fall Creek unit, and the river is off limits.",

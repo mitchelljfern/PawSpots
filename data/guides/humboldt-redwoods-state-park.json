@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "North Coast",
+  "states": ["California"],
   "nearestTowns": ["Weott", "Myers Flat", "Garberville", "Fortuna"],
   "tagline": "Drive the Avenue of the Giants with your dog. Hike without them.",
   "summary": "Humboldt Redwoods follows the standard California State Parks rule: dogs are welcome in campgrounds, picnic areas, parking lots and on park roads, but not on any trail. The good news is that the park's main attraction, the 32-mile Avenue of the Giants, is a road, so you can stop at pullouts and walk the shoulder under the biggest trees in the world. The Eel River day-use areas give you shade, picnic tables and river access too. What you cannot do is walk Founders Grove, Rockefeller Loop or any other grove trail with your dog.",

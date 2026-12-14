@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Park",
   "region": "Sierra Nevada",
+  "states": ["California"],
   "nearestTowns": ["Mariposa", "Oakhurst", "Groveland", "El Portal"],
   "tagline": "Big granite views from paved paths. Almost no trails.",
   "summary": "Yosemite follows the standard national park rule: dogs stay on pavement and in campgrounds. That still gets you Yosemite Falls, El Capitan Meadow, Glacier Point and a lot of riverbank. What it does not get you is any real hiking, and no lodge or tent cabin in the park takes pets.",

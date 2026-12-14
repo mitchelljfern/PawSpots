@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Seashore",
   "region": "Bay Area",
+  "states": ["California"],
   "nearestTowns": [
     "Point Reyes Station",
     "Inverness",

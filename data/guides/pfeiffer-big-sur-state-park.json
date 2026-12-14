@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Central Coast",
+  "states": ["California"],
   "nearestTowns": ["Big Sur", "Carmel-by-the-Sea", "Monterey"],
   "tagline": "Redwoods and river by the campground. Trails are off limits.",
   "summary": "Pfeiffer Big Sur is the classic Big Sur campground under the redwoods, and dogs are welcome in it, in the day-use areas and on one short loop along the Big Sur River. They cannot go on any other trail, so Pfeiffer Falls, Valley View and Buzzards Roost are out. The saving grace is Pfeiffer Beach, 15 minutes away on Forest Service land, where leashed dogs are allowed on the sand.",

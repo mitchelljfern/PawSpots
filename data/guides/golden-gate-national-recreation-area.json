@@ -5,6 +5,7 @@
   "type": "national",
   "designation": "National Recreation Area",
   "region": "Bay Area",
+  "states": ["California"],
   "nearestTowns": ["San Francisco", "Sausalito", "Mill Valley", "Pacifica"],
   "tagline": "The only national park with off-leash beaches. Learn the zones.",
   "summary": "Golden Gate is the most dog-friendly unit in the whole national park system, and the only one with official off-leash areas. Fort Funston, the central stretch of Crissy Field, Ocean Beach north of Stairwell 21, Rodeo Beach and Muir Beach all allow dogs under voice control, and dozens of miles of Marin Headlands, Presidio and Lands End trails take dogs on leash. The catch is that the rules change from one beach section to the next, and the famous side trips, Muir Woods and Alcatraz, take no dogs at all.",

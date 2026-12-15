@@ -453,6 +453,7 @@ def hub_page(guides):
 def sitemap(guides):
     today = date.today().isoformat()
     rows = [f"<url><loc>{SITE}/</loc><changefreq>weekly</changefreq></url>",
+            f"<url><loc>{SITE}/community/</loc><changefreq>weekly</changefreq></url>",
             f"<url><loc>{SITE}/guides/</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq></url>"]
     for g in sorted(guides, key=lambda x: x["slug"]):
         rows.append(f"<url><loc>{SITE}/guides/{g['slug']}/</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq></url>")

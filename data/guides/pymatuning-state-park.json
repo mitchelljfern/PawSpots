@@ -20,12 +20,12 @@
   "scoreLabel": "Good",
   "verdict": "Bring the dog for a relaxed camping or cabin trip with flat walks and lake views. Do not plan on beach days together.",
   "photo": {
-    "id": "",
-    "raw": "TODO",
-    "alt": "TODO",
-    "author": "TODO",
-    "authorUrl": "TODO",
-    "link": "TODO"
+    "id": "pC2UxQUKHQs",
+    "raw": "https://images.unsplash.com/photo-1698918156129-6436a6317d4d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8UGVubnN5bHZhbmlhJTIwbGFrZXxlbnwwfDB8fHwxNzk3MzAwMDE0fDI&ixlib=rb-4.1.0",
+    "alt": "A calm Pennsylvania lake on an autumn morning, with fall trees reflected in the still water",
+    "author": "Stephen Crane",
+    "authorUrl": "https://unsplash.com/@cranesp",
+    "link": "https://unsplash.com/photos/a-body-of-water-surrounded-by-trees-in-the-fall-pC2UxQUKHQs"
   },
   "glance": [
     {"key": "trails",  "status": "yes",  "note": "Seven easy trails; leashed pets welcome in day-use areas"},

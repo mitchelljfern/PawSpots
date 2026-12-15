@@ -1,0 +1,172 @@
+{
+  "slug": "devils-lake-state-park",
+  "name": "Devil's Lake State Park",
+  "shortName": "Devil's Lake",
+  "type": "state",
+  "designation": "State Park",
+  "region": "South Central Wisconsin",
+  "states": ["Wisconsin"],
+  "visits": {
+    "count": 2384606, "year": 2024,
+    "approx": false,
+    "source": "Wisconsin DNR, via Milwaukee Journal Sentinel",
+    "url": "https://www.yahoo.com/news/most-popular-wisconsin-state-park-110700370.html"
+  },
+  "nearestTowns": ["Baraboo", "Lake Delton", "Wisconsin Dells"],
+  "tagline": "Bluff trails, lake swims and an off-leash dog beach.",
+  "summary": "Wisconsin's busiest state park is a good one for dogs. Leashed pets can use most trails, roads and campgrounds, and the lake has two pet swim areas, one of them off leash. The limits are simple: no dogs on the two main beaches, in the regular picnic areas or in buildings, and none at all in Parfrey's Glen.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring your dog. You get real hiking and a legal swim, as long as you skip the main beaches and come early on summer weekends.",
+  "photo": {
+    "id": "BVbIFNPYbR0",
+    "raw": "https://images.unsplash.com/photo-1608671509237-ff7eb54fd1c4?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8RGV2aWwlMjdzJTIwTGFrZSUyMFN0YXRlJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk5OTg3fDI&ixlib=rb-4.1.0",
+    "alt": "Devil's Lake seen from the rocky bluff top, ringed by forest in autumn color",
+    "author": "MISSY STROH",
+    "authorUrl": "https://unsplash.com/@missystroh",
+    "link": "https://unsplash.com/photos/body-of-water-near-mountain-during-daytime-BVbIFNPYbR0"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Most trails, on leash. Not Parfrey's Glen"},
+    {"key": "camping", "status": "yes",  "note": "DNR allows pets in most campgrounds; reservations required"},
+    {"key": "lodging", "status": "no",   "note": "No lodge or cabins in the park. Motels in Baraboo and Lake Delton"},
+    {"key": "water",   "status": "some", "note": "Two pet swim areas, one off leash. Main beaches closed to pets"},
+    {"key": "leash",   "status": "rule", "note": "8 ft or shorter, except in the water at the off-leash swim area"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Daily sticker about $13 (WI plates) or $16"}
+  ],
+  "allowed": [
+    {"name": "Most hiking trails", "detail": "The Wisconsin DNR says pets are permitted on most trails, roads and outlying areas of its parks. Devil's Lake has nearly 30 miles of trail. A trail is closed to pets only where it is marked that way."},
+    {"name": "Off-leash pet swim area, south shore", "detail": "The DNR lists an off-leash pet swim area near the south shore boat launch. Dogs can be off leash in the water. Leash up again as soon as they come out."},
+    {"name": "On-leash pet swim area, north shore", "detail": "A second pet swim area sits near the north shore boat launch. The DNR lists this one as on leash."},
+    {"name": "Pet picnic area, north shore", "detail": "The one picnic area where dogs are welcome. The DNR places it on the north shore near the East Bluff trailhead, next to the back parking lots."},
+    {"name": "Campgrounds", "detail": "The DNR says pets are permitted in most campgrounds. The park's camping page lists no pet-free loops for Quartzite, Northern Lights or Ice Age. Check the site details when you book."},
+    {"name": "Park roads and parking areas", "detail": "Fine on leash. Use the paved roads and walkways to pass through busy areas on the way to a trail."}
+  ],
+  "notAllowed": [
+    {"name": "North Shore and South Shore beaches", "detail": "Pets are not allowed on beaches, except at the designated pet swim areas. That covers both of the park's main swimming beaches."},
+    {"name": "Regular picnic areas and shelters", "detail": "Pets are not allowed in picnic areas or picnic shelters, except the designated pet picnic area on the north shore."},
+    {"name": "Parfrey's Glen", "detail": "This State Natural Area next to the park is closed to pets. The DNR rule for the glen is short: no food, drink or pets."},
+    {"name": "Buildings", "detail": "Includes the visitor center, the Chateau, the nature center and the concession buildings."},
+    {"name": "Playgrounds", "detail": "Closed to pets unless a sign says the playground is open to them."},
+    {"name": "Groomed ski trails and marked pet-free areas", "detail": "Statewide, pets are not allowed on cross-country ski trails that are groomed or being prepared for grooming, on observation towers, or in any area signed pet-free. The park's winter page says Devil's Lake has no groomed ski trails."}
+  ],
+  "hikes": [
+    {"name": "Tumbled Rocks Trail", "distance": "1 mi", "difficulty": "Easy", "surface": "Roughly paved on the north half, then boulder field path", "why": "Flat and right on the west shore, under the boulder fields. The DNR calls it the park's most popular trail, so go early or late with a dog.", "maps": "Tumbled Rocks Trail, Devil's Lake State Park"},
+    {"name": "Steinke Basin Loop", "distance": "2.4 mi loop", "difficulty": "Easy", "surface": "Grass and dirt", "why": "A level loop through meadow and woods with small stream crossings, away from the lake crowds. It has its own parking lot.", "maps": "Steinke Basin parking lot, Devil's Lake State Park"},
+    {"name": "Johnson Moraine Trail", "distance": "2.8 mi", "difficulty": "Easy", "surface": "Natural surface", "why": "Mostly flat, past glacial kettles and marsh. A quiet choice on a busy weekend. It crosses County Highway DL, so keep the leash short there.", "maps": "Johnson Moraine Trail, Devil's Lake State Park"},
+    {"name": "Grottos Trail", "distance": "0.7 mi", "difficulty": "Easy", "surface": "Gravel", "why": "A level gravel path along the foot of the East Bluff. Good for older dogs and short legs.", "maps": "Grottos Trail, Devil's Lake State Park"},
+    {"name": "East Bluff Woods Trail", "distance": "1.3 mi", "difficulty": "Moderate", "surface": "Natural surface", "why": "Steady climbs through shady woods with no cliff edge and no lake view. A calmer way up the bluff than the stone stairs.", "maps": "East Bluff Woods Trail, Devil's Lake State Park"},
+    {"name": "West Bluff Trail", "distance": "1.4 mi", "difficulty": "Hard", "surface": "Rock and stone steps", "why": "The big lake views. Expect stone steps at the north end and a steep climb at the south end. Only for fit, sure-footed dogs, and keep them close near the edge.", "maps": "West Bluff Trail, Devil's Lake State Park"}
+  ],
+  "hangouts": [
+    {"name": "Off-leash pet swim area", "why": "Near the south shore boat launch. The only place in the park where a dog can legally be off leash, and only while in the water."},
+    {"name": "North shore pet swim area", "why": "Near the north shore boat launch, close to the Chateau. On leash."},
+    {"name": "Pet picnic area", "why": "On the north shore by the East Bluff trailhead and the back parking lots. Bring lunch here instead of the main picnic lawns."},
+    {"name": "Roznos Meadow", "why": "An outlying lot and a grassy prairie walk of 1.8 miles. The park itself suggests it when the lake lots are full."}
+  ],
+  "rules": [
+    "Keep your dog on a physical leash no longer than 8 feet at all times.",
+    "The one exception is the off-leash pet swim area near the south shore boat launch. Dogs must be leashed whenever they are out of the water.",
+    "No pets on the main beaches, in picnic areas or shelters, in buildings or on playgrounds.",
+    "No pets in Parfrey's Glen State Natural Area.",
+    "Pets must be under control at all times. Owners who do not control a pet can be asked to leave or be cited.",
+    "Pick up waste and put it in a dumpster or trash can. Leaving it can bring a citation.",
+    "Do not leave a pet unattended. Loose pets may be seized and the owner ticketed.",
+    "Service animals helping people with disabilities are exempt from the area closures.",
+    "The park is open 6 a.m. to 11 p.m. A vehicle admission sticker is required."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. The Wisconsin DNR pages for this park show no pet program of their own."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Quartzite Campground", "note": "Sites 1 to 100, open all year, 75 electric sites. Reserve at wisconsin.goingtocamp.com or 1-888-947-2757."},
+      {"name": "Northern Lights Campground", "note": "Sites 104 to 246, 71 electric. Usually closes in October and reopens around April."},
+      {"name": "Ice Age Campground", "note": "Sites 301 to 390 and 401 to 535, no electric. Usually closes in October and reopens around April."},
+      {"name": "Booking", "note": "Reservations are required, from the same day up to 11 months ahead. The DNR says pets are allowed in most campgrounds. The park page does not list pet rules by loop, so confirm when you book."}
+    ],
+    "lodging": [
+      {"name": "Motel 6 Baraboo / Lake Delton", "note": "BringFido lists two pets up to 75 pounds with no extra fee. Confirm with the motel before booking."},
+      {"name": "Other Baraboo and Wisconsin Dells hotels", "note": "Several take pets, but fees and size limits vary and change. Call the front desk first."}
+    ],
+    "boarding": [
+      {"name": "The Dog House Pet Resort, Baraboo", "note": "Listed for boarding, daycare and grooming. We could not confirm current hours or rates, so call before you plan a day around it."}
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "Mirror Lake State Park",
+      "distance": "About 20 minutes north, near Lake Delton",
+      "why": "A quieter state park with the same 8-foot leash rule. Pets are allowed on the trails when they are not snow-covered. Pet-friendly spots include the grass at the boat landing and a designated pet area near the upper beach parking lot. No pets on the beach or in picnic areas.",
+      "url": "https://dnr.wisconsin.gov/topic/parks/mirrorlake/recreation/pets",
+      "maps": "Mirror Lake State Park, Baraboo"
+    },
+    {
+      "name": "Baraboo Riverwalk",
+      "distance": "In Baraboo, just north of the park",
+      "why": "A 3-mile paved path along the Baraboo River, from near Ochsner Park to the Maxwell-Potter Conservancy. The city has dog waste stations and benches along it. An easy, flat walk when the bluff trails are too hot, icy or crowded.",
+      "url": "https://baraboowi.gov/riverwalk",
+      "maps": "Baraboo Riverwalk, Baraboo WI"
+    },
+    {
+      "name": "Pat Liston Dog Park",
+      "distance": "In Baraboo, at 700 Hill Street",
+      "why": "BringFido calls it Baraboo's only off-leash dog park, with separate sections for small and large dogs, agility equipment and a water fountain. It says a permit is required. The city lists the hours as sunrise to sunset. Ask the city parks office about the permit before you go.",
+      "url": "https://baraboowi.gov/baraboocityparks",
+      "maps": "Pat Liston Dog Park, Baraboo WI"
+    }
+  ],
+  "seasons": [
+    {"title": "Summer and fall crowds", "level": "warn", "detail": "The DNR says parking lots often fill before 9 a.m. and that access may be restricted until traffic eases. Weekends and holidays from summer through fall are the worst. Come Monday to Thursday, or early morning or late afternoon."},
+    {"title": "Blue-green algae", "level": "danger", "detail": "Blue-green algae has been reported in Devil's Lake and can harm pets. Look at the water before your dog wades or swims. Stay out if it looks like pea soup or has a scum layer. Rinse your dog after a swim and call a vet if they seem sick."},
+    {"title": "Bluff edges and stone steps", "level": "danger", "detail": "The bluff trails climb about 500 feet on rough, uneven stone staircases, and many cliff-edge overlooks have no fences or railings. Keep the leash short on top. Balanced Rock, Potholes and the CCC trail are steep step climbs that many dogs struggle with."},
+    {"title": "Hunting and trapping seasons", "level": "warn", "detail": "Hunting and trapping are allowed in the open areas of the park from November 15 to December 15, with archery through the Sunday nearest January 6, and again from April 1 through the Tuesday nearest May 3. Check the park hunting map and stay on the trails in those weeks."},
+    {"title": "Winter", "level": "warn", "detail": "Trails stay open but are not maintained in winter. Expect snow, ice and mud, worst on the stone steps. The lake freezes for about three months, and park staff do not measure the ice. Picnic area water may be shut off from October through April."}
+  ],
+  "wildlife": [
+    "Timber rattlesnakes live in the park and are protected. Meetings are rare. They like sunny rock on the East Bluff and upland areas. A local guide records a dog bitten on the Steinke Basin Trail in 2000.",
+    "Northern water snakes are the snake you are most likely to see near the lake. They are not venomous but they can bite.",
+    "Coyotes and bobcats live in the park. Keep small dogs close at dawn and dusk.",
+    "Rock climbers work the East Bluff. Keep dogs away from ropes and gear at the base of the cliffs, and watch for falling rock."
+  ],
+  "tips": [
+    "Buy your vehicle sticker online before the trip. The DNR says it lets you skip the line at the entrance station.",
+    "If the lake lots are full, do not wait or park on the road. Use the Steinke Basin or Roznos Meadow lots. Their trails are quieter and better for dogs anyway.",
+    "Plan the day around the pet areas: hike first, then cool off at the south shore off-leash swim area, then eat at the north shore pet picnic area.",
+    "Local guides describe an extra on-leash swim spot along the south shore. The DNR pet page lists only two swim areas, so follow the signs on the ground.",
+    "Camping here? The DNR suggests leaving your car at your campsite and walking to the lake.",
+    "Carry your own water and waste bags. Picnic area taps are seasonal and a local guide says the park does not hand out bags."
+  ],
+  "checklist": [
+    "A leash 8 feet or shorter, not a long line",
+    "Water and a bowl, more than you think for the bluff climbs",
+    "Waste bags, and a way to carry them to a trash can",
+    "A towel and fresh water to rinse your dog after a lake swim",
+    "Rabies tag and an ID tag with your mobile number",
+    "Booties or paw balm for hot rock in summer and ice in winter",
+    "Something bright for you and your dog in hunting season"
+  ],
+  "vets": [
+    {"name": "Hill-Dale Veterinary Hospital", "town": "Baraboo"},
+    {"name": "Baraboo Valley Veterinary Clinic", "town": "Baraboo"}
+  ],
+  "sources": [
+    {"label": "Wisconsin DNR: Enjoying the parks with your pet", "url": "https://dnr.wisconsin.gov/topic/parks/rules/pets"},
+    {"label": "Wisconsin DNR: Devil's Lake State Park", "url": "https://dnr.wisconsin.gov/topic/parks/devilslake"},
+    {"label": "Wisconsin DNR: Devil's Lake hiking", "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/recreation/hiking"},
+    {"label": "Wisconsin DNR: Devil's Lake camping", "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/recreation/camping"},
+    {"label": "Wisconsin DNR: Devil's Lake crowds and parking", "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/crowds"},
+    {"label": "Wisconsin DNR: Devil's Lake winter activities", "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/recreation/winter"},
+    {"label": "Wisconsin DNR: Vehicle admission stickers", "url": "https://dnr.wisconsin.gov/topic/parks/admission"},
+    {"label": "Wisconsin DNR: Hunting and trapping in state parks", "url": "https://dnr.wisconsin.gov/topic/parks/hunt"},
+    {"label": "Wisconsin DNR: Pets at Mirror Lake State Park", "url": "https://dnr.wisconsin.gov/topic/parks/mirrorlake/recreation/pets"},
+    {"label": "DevilsLakeWisconsin.com: blue-green algae caution", "url": "https://devilslakewisconsin.com/2023/05/16/caution-blue-green-algae/"},
+    {"label": "DevilsLakeWisconsin.com: rattlesnakes at Devil's Lake", "url": "https://www.devilslakewisconsin.com/learning-center/rattlesnakes-at-devils-lake/"},
+    {"label": "Devil's Lake Climbing Guides: dogs at Devil's Lake", "url": "https://www.devilslakeclimbingguides.com/blog/dogs-at-devils-lake"},
+    {"label": "City of Baraboo: Riverwalk", "url": "https://baraboowi.gov/riverwalk"},
+    {"label": "BringFido: Baraboo", "url": "https://www.bringfido.com/destination/city/baraboo_wi_us/"}
+  ],
+  "official": "https://dnr.wisconsin.gov/topic/parks/rules/pets",
+  "verified": "December 2026"
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "deception-pass-state-park",
+  "name": "Deception Pass State Park",
+  "shortName": "Deception Pass",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Whidbey and Fidalgo Islands",
+  "states": ["Washington"],
+  "visits": {
+    "count": 3400000, "year": 2023,
+    "approx": true,
+    "source": "Washington State Parks data, via Seattle Times and AllSides",
+    "url": "https://www.allsides.com/news/2024-06-12-0715/culture-wa-s-10-most-popular-state-parks-2023-plus-some-hidden-gems"
+  },
+  "nearestTowns": ["Oak Harbor", "Anacortes"],
+  "tagline": "Forest trails, saltwater beaches and camping, all on leash.",
+  "summary": "Deception Pass straddles two islands under a famous high bridge. Washington State Parks lists it as dogs allowed on leash, and the park brochure says that covers trails and campsites. You get forest loops, rocky headlands, long saltwater beaches and three campgrounds. The limits are few: the swim beach, the Rosario tide pools, park buildings and the Kukutali Preserve.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. It is one of the easiest big parks in Washington to hike and camp with a leashed dog.",
+  "photo": {
+    "id": "MNjy_2TU-z0",
+    "raw": "https://images.unsplash.com/photo-1660236266028-2734ed8f8459?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8RGVjZXB0aW9uJTIwUGFzcyUyMFN0YXRlJTIwUGFya3xlbnwwfDB8fHwxNzk3MzAwMTU5fDI&ixlib=rb-4.1.0",
+    "alt": "The Deception Pass Bridge crossing the water between forested shores in Washington State",
+    "author": "Jake Warren",
+    "authorUrl": "https://unsplash.com/@jakewarrenphotography",
+    "link": "https://unsplash.com/photos/a-bridge-over-water-MNjy_2TU-z0"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Leashed dogs on park trails. Not at Kukutali Preserve"},
+    {"key": "camping", "status": "yes",  "note": "Cranberry Lake, Quarry Pond and Bowman Bay"},
+    {"key": "lodging", "status": "some", "note": "Cabin C2 takes pets, about $15 a night extra"},
+    {"key": "water",   "status": "some", "note": "Saltwater beaches yes. Swim beach and tide pools no"},
+    {"key": "leash",   "status": "rule", "note": "8 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No day-use pet fee. Discover Pass: $10 a day, $45 a year"}
+  ],
+  "allowed": [
+    {"name": "Trails", "detail": "The park brochure says pets must be on leash and under physical control at all times, and that this includes trail areas. The park's page lists it as dogs allowed on leash."},
+    {"name": "Campgrounds", "detail": "Leashed pets are welcome at campsites. The state camping page lists no pet fee and no pet limit for campsites."},
+    {"name": "West Beach and North Beach", "detail": "The big saltwater beaches on the Whidbey side. State rules only bar pets from designated swim beaches, so the open shoreline is fine on leash. North Beach has beach access at low tides."},
+    {"name": "Bowman Bay and Rosario, outside the tide pools", "detail": "Lawns, picnic areas and the trails to Lighthouse Point and Rosario Head on the Fidalgo side."},
+    {"name": "Pet-friendly cabin", "detail": "The cabins page says pets are allowed in standard cabin C2 at Quarry Pond, up to two pets, for an added fee."},
+    {"name": "Designated roofed shelters", "detail": "State rules allow pets in designated roofed shelters, such as picnic shelters marked for it."}
+  ],
+  "notAllowed": [
+    {"name": "Designated swim beaches", "detail": "State rules say pets are not permitted on designated swim beaches. Here that means the roped swimming area with the sandy beach at Cranberry Lake."},
+    {"name": "Rosario tide pools", "detail": "The park page says no pets are allowed in the tide pool areas. Keep your dog up on the trail and the lawn."},
+    {"name": "Kukutali Preserve (Kiket Island)", "detail": "Pets are not allowed in any area of the preserve. It is a separate unit of the park on Kiket Island."},
+    {"name": "Most cabins and all vacation houses", "detail": "Deluxe cabins C7 and C8 do not allow pets. Pets are allowed only in rooms marked pet-friendly."},
+    {"name": "Buildings", "detail": "State code keeps pets out of public buildings unless a sign says otherwise. That covers restrooms, the store and the CCC Interpretive Center at Bowman Bay."},
+    {"name": "Off leash anywhere", "detail": "The park has no off-leash area. Fenced dog parks are in Oak Harbor and Anacortes."}
+  ],
+  "hikes": [
+    {"name": "Goose Rock Perimeter and Summit", "distance": "1.9 mi loop, plus 0.3 to 0.5 mi to the top", "difficulty": "Moderate", "surface": "Dirt and rock", "why": "Forest walking under the bridge, then a short, steep climb to an open rock summit with wide views. The summit plants are fragile, so stay on the worn path.", "maps": "Goose Rock Trailhead, Deception Pass State Park"},
+    {"name": "Lighthouse Point Loop", "distance": "1.5 mi round trip", "difficulty": "Easy to moderate", "surface": "Dirt", "why": "Starts at Bowman Bay and loops a rocky point with views of the pass. Cliff edges are unfenced, so keep the leash short.", "maps": "Bowman Bay, Deception Pass State Park"},
+    {"name": "Sand Dune Interpretive Trail", "distance": "1.2 mi loop", "difficulty": "Easy", "surface": "Paved", "why": "A flat paved loop behind West Beach, between the saltwater and Cranberry Lake. Good for older dogs. Part of the West Beach ADA trail washed out in late 2026, so check the park alerts.", "maps": "West Beach, Deception Pass State Park"},
+    {"name": "North Beach Trail", "distance": "0.9 mi one way", "difficulty": "Easy", "surface": "Dirt", "why": "Runs through big trees from West Beach toward the bridge, with paths down to the beach and bridge views.", "maps": "North Beach, Deception Pass State Park"},
+    {"name": "Pass Lake Loop", "distance": "2.2 mi round trip", "difficulty": "Moderate", "surface": "Dirt", "why": "A quieter forest loop on the Fidalgo side. Keep your dog out of the lake if algae warnings are posted.", "maps": "Pass Lake Trailhead, Deception Pass State Park"},
+    {"name": "Lottie Point Loop", "distance": "1.5 mi round trip", "difficulty": "Easy to moderate", "surface": "Dirt", "why": "The less busy neighbor of Lighthouse Point, also from Bowman Bay.", "maps": "Lottie Point Trail, Deception Pass State Park"}
+  ],
+  "hangouts": [
+    {"name": "West Beach", "why": "A long cobble and sand beach facing the Strait, with sunsets and plenty of parking. Stay well back from the surf."},
+    {"name": "Bowman Bay", "why": "A sheltered bay with lawn and picnic tables. The pier is closed, and winter tides push big driftwood around the beach."},
+    {"name": "North Beach", "why": "Pebble coves under the bridge. Best at low tide."},
+    {"name": "Rosario Head", "why": "A 0.25-mile loop on a grassy headland above the water. High cliffs, so no long leash. Tide pools below are off limits to pets."},
+    {"name": "Cranberry Lake shore, away from the swim area", "why": "Calm fresh water and a 1-mile lakeside trail. Beavers work the marsh end."},
+    {"name": "Bridge viewpoints", "why": "Parking lots at each end of the bridge give the classic view. Highway traffic is close, so keep the leash short."}
+  ],
+  "rules": [
+    "Keep your dog under physical control on a leash no longer than 8 feet, at all times.",
+    "The leash rule covers trails and campsites too.",
+    "No pets on designated swim beaches.",
+    "No pets in the Rosario tide pool areas.",
+    "No pets anywhere in the Kukutali Preserve on Kiket Island.",
+    "Bag your dog's waste and put the bag in a trash can.",
+    "Do not let your dog dig, or bother wildlife or other visitors. Barking that disturbs the peace is a violation.",
+    "Pets stay out of public buildings unless a sign says otherwise. Service animals are exempt.",
+    "You need a Discover Pass to park: $10 for a day or $45 for a year. The fine for not showing one is $99."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Washington State Parks version at Deception Pass."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Cranberry Lake Campground", "note": "The big one, on the Whidbey side near West Beach. Seasonal. 147 standard and 83 partial-hookup sites, with showers."},
+      {"name": "Quarry Pond Campground", "note": "Open all year. 7 standard and 49 partial-hookup sites. Site water is shut off in winter, but restrooms and showers keep running."},
+      {"name": "Bowman Bay Campground", "note": "Small and seasonal, on the Fidalgo side. 18 standard and 2 partial-hookup sites. Rigs over 25 feet are restricted here."},
+      {"name": "How to book", "note": "Reserve at washington.goingtocamp.com. You may stay no more than 10 nights in one park in any 30 days."}
+    ],
+    "lodging": [
+      {"name": "Deception Pass Cabin C2, Quarry Pond", "note": "The pet-friendly cabin. Up to two pets, about $15 a night extra. Book early: it is the only one named as pet-friendly."},
+      {"name": "Best Western Plus Oak Harbor", "note": "Listed by PetsWelcome: up to 2 dogs, 80 pounds, about $15 a day. Pet rooms are limited."},
+      {"name": "Candlewood Suites Oak Harbor", "note": "Takes up to 2 dogs. Listings disagree on the fee (about $15 on one, $75 per pet per stay on another), so ask the hotel."},
+      {"name": "North Whidbey RV Park, Oak Harbor", "note": "BringFido lists it as dog-friendly. Dogs must be leashed outside your rig."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Dog Park at Clover Valley Park, Oak Harbor",
+      "distance": "In Oak Harbor, the first town south of the park",
+      "why": "A fully fenced off-leash park with water, waste bags, picnic tables and shade. This is the nearest place on Whidbey to let a dog run after a day on leash.",
+      "url": "https://www.bringfido.com/attraction/city/oak_harbor_wa_us/",
+      "maps": "Clover Valley Dog Park, Oak Harbor, WA"
+    },
+    {
+      "name": "Dog Park at Ace of Hearts Rotary Park, Anacortes",
+      "distance": "In Anacortes, the first town north of the park",
+      "why": "A 1.5-acre fenced off-leash park with a separate space for small dogs. Handy if you are staying on the Fidalgo side.",
+      "url": "https://www.bringfido.com/attraction/city/anacortes_wa_us/",
+      "maps": "Ace of Hearts Rotary Park, Anacortes, WA"
+    },
+    {
+      "name": "Patmore Pit Dog Park, Coupeville",
+      "distance": "Central Whidbey, just south of Coupeville",
+      "why": "A fenced 15-acre off-leash meadow with a fenced agility area and a small-dog area. Worth the drive for a dog that needs a real sprint.",
+      "url": "https://whidbeycamanoislands.com/dog-friendly-locations",
+      "maps": "Patmore Pit Dog Park, Coupeville, WA"
+    },
+    {
+      "name": "Double Bluff Beach",
+      "distance": "South Whidbey, a long drive down the island",
+      "why": "The island tourism office says nearly all of this two-mile beach is off leash. It is the one place on Whidbey where a dog can run free on saltwater sand.",
+      "url": "https://whidbeycamanoislands.com/dog-friendly-locations",
+      "maps": "Double Bluff Beach, Freeland, WA"
+    },
+    {
+      "name": "Joseph Whidbey State Park",
+      "distance": "On the west shore of Whidbey, near Oak Harbor",
+      "why": "Same leash rule, far fewer people. A small trail system through forest and fields, plus a beach with views across the Strait. Day use only, and closed from November 1 to March 31.",
+      "url": "https://parks.wa.gov/526/Joseph-Whidbey",
+      "maps": "Joseph Whidbey State Park, 1755 Crosby Road, Oak Harbor, WA"
+    }
+  ],
+  "seasons": [
+    {"title": "Currents and waves, all year", "level": "danger", "detail": "The park brochure calls the saltwater areas extremely dangerous because of strong currents, winds and waves from the Strait. Do not throw sticks into the pass or let a dog swim off West Beach, North Beach or the rocks near the bridge."},
+    {"title": "Summer toxic algae in the lakes", "level": "danger", "detail": "Both park lakes have been closed for toxic blue-green algae. Cranberry Lake closed in August 2015. Pass Lake closed in August 2021 after tests found a nerve toxin, and signs told people to keep pets out. Look for Danger signs at the lakes, and check nwtoxicalgae.org in warm weather."},
+    {"title": "Cliffs", "level": "warn", "detail": "Rosario Head, Lighthouse Point and Goose Rock have high, unfenced drops. The brochure says to stay on the trails. Use a short leash near any edge."},
+    {"title": "Summer crowds and burn bans", "level": "info", "detail": "This is often called Washington's most visited state park. Arrive early on sunny weekends. A burn ban was in place in fall 2026 and limited campfires, so check the alerts. Summer hours are 6:30 am to dusk."},
+    {"title": "Winter storms", "level": "warn", "detail": "Winter hours are 8 am to dusk. Storms have damaged trails and the Bowman Bay walking bridge, and high tides move large driftwood on the beaches. Cranberry Lake and Bowman Bay campgrounds are seasonal. Check the park alerts before you drive."}
+  ],
+  "wildlife": [
+    "Raccoons and crows raid campsites. The brochure says to keep food sealed, and that includes dog food and bowls.",
+    "Seals, porpoises and sometimes whales pass close to shore, and bald eagles hunt overhead. Keep your dog leashed and well back from any animal on the beach.",
+    "Tide pool animals at Rosario are easy to crush. That is why pets are kept out of the tide pool areas.",
+    "Beavers live at the Cranberry Lake marsh. Keep dogs out of the marsh.",
+    "The dunes at West Beach and the mossy balds on Goose Rock have fragile plants. Stay on the trail."
+  ],
+  "tips": [
+    "The park is split by the bridge. Cranberry Lake, West Beach and North Beach are on the Whidbey side. Bowman Bay, Rosario and Pass Lake are on the Fidalgo side. Pick a side for the day to skip the bridge traffic.",
+    "Read the alerts on the park's page before you go. In December 2026 they list parking closed at Lower Bowman Bay for construction, the Bowman Bay pier closed, and part of the West Beach paved trail washed out.",
+    "Buy the Discover Pass ahead of time or at the park. The $45 annual pass pays for itself on the fifth visit.",
+    "Go for North Beach at low tide. That is when the brochure says the beach is reachable.",
+    "Carry your own drinking water for the dog on every walk. Do not rely on the lakes in summer.",
+    "After a day on leash, the fenced dog park at Clover Valley in Oak Harbor is the closest spot for a proper run."
+  ],
+  "checklist": [
+    "A leash of 8 feet or less, and a spare",
+    "Discover Pass on the dashboard",
+    "Fresh water and a bowl",
+    "Waste bags",
+    "A towel for wet, sandy or muddy paws",
+    "A sealed bin for dog food at the campsite",
+    "A warm layer or dog coat: the beaches are windy even in summer",
+    "A tide table for North Beach and Bowman Bay"
+  ],
+  "vets": [
+    {"name": "Oak Harbor Animal Hospital", "town": "Oak Harbor"},
+    {"name": "Fidalgo Animal Medical Center", "town": "Anacortes"}
+  ],
+  "sources": [
+    {"label": "Washington State Parks: Deception Pass State Park", "url": "https://parks.wa.gov/find-parks/state-parks/deception-pass-state-park"},
+    {"label": "Washington State Parks: park rules (pets)", "url": "https://parks.wa.gov/rules"},
+    {"label": "Washington Administrative Code 352-32-060: Pets", "url": "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20352%20%20TITLE/WAC%20352%20-%2032%20%20CHAPTER/WAC%20352%20-%2032%20-060.htm"},
+    {"label": "Washington State Parks: Deception Pass brochure and trail map (PDF)", "url": "https://parks.wa.gov/sites/default/files/2024-05/Deception%20Pass%20Park%20Brochure.pdf"},
+    {"label": "Washington State Parks: Deception Pass cabins", "url": "https://parks.wa.gov/find-parks/state-parks/deception-pass-state-park/deception-pass-cabins"},
+    {"label": "Washington State Parks: camping", "url": "https://parks.wa.gov/find-activity/camping"},
+    {"label": "Washington State Parks: Joseph Whidbey State Park", "url": "https://parks.wa.gov/526/Joseph-Whidbey"},
+    {"label": "FOX 13 Seattle: Pass Lake closed for toxic algae (2021)", "url": "https://www.fox13seattle.com/news/warning-of-toxic-blue-green-algae-exposure-at-pass-lake-deception-pass-state-park"},
+    {"label": "Whidbey News-Times: toxic algae closes Cranberry Lake (2015)", "url": "https://www.whidbeynewstimes.com/?p=53576"},
+    {"label": "Whidbey and Camano Islands tourism: dog-friendly locations", "url": "https://whidbeycamanoislands.com/dog-friendly-locations"}
+  ],
+  "official": "https://parks.wa.gov/find-parks/state-parks/deception-pass-state-park",
+  "verified": "December 2026"
+}

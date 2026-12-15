@@ -1,0 +1,127 @@
+{
+  "slug": "liberty-state-park",
+  "name": "Liberty State Park",
+  "shortName": "Liberty State Park",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Jersey City, New York Harbor",
+  "states": ["New Jersey"],
+  "visits": {
+    "count": 4431625,
+    "year": 2025,
+    "approx": true,
+    "source": "NJDEP data, reported by NorthJersey.com (via AOL)",
+    "url": "https://www.aol.com/time-head-outside-jersey-most-082026471.html"
+  },
+  "nearestTowns": ["Jersey City"],
+  "tagline": "Leashed harbor walks with Statue of Liberty and skyline views.",
+  "summary": "Liberty State Park is about 1,200 acres of lawns and waterfront on New York Harbor, across from Lower Manhattan. Leashed dogs are welcome outdoors under New Jersey state park rules, and the paved Liberty Walk is the main event. Pets cannot go in any building, and there is no camping or lodging here. The middle of the park is fenced off for cleanup work.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog for an easy, flat harbor walk and a picnic on the grass. It is a day trip, not a hiking or camping park.",
+  "photo": {
+    "id": "z02wlrl3PhM",
+    "raw": "https://images.unsplash.com/photo-1613753298916-8f057bfb9173?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8TGliZXJ0eSUyMFN0YXRlJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk5NDg3fDI&ixlib=rb-4.1.0",
+    "alt": "A city skyline across the water in daytime",
+    "author": "Joey Pedras",
+    "authorUrl": "https://unsplash.com/@joeypedras",
+    "link": "https://unsplash.com/photos/city-skyline-near-body-of-water-during-daytime-z02wlrl3PhM"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Paved waterfront promenade and park paths, on leash"},
+    {"key": "camping", "status": "no",   "note": "No camping in the park"},
+    {"key": "lodging", "status": "no",   "note": "No lodging in the park"},
+    {"key": "water",   "status": "no",   "note": "Harbor views only; no dog swimming area"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, in hand, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Entry is reported as free; parking rules vary by lot"}
+  ],
+  "allowed": [
+    {"name": "Outdoor areas, on a leash", "detail": "The New Jersey State Park Service says pets must be on a leash 6 feet or shorter and under the physical control of their handler at all times. With that, dogs can use the park's outdoor paths and lawns unless a sign says otherwise."},
+    {"name": "Liberty Walk", "detail": "The waterfront promenade runs from the old Central Railroad of New Jersey Terminal south toward the Statue of Liberty overlook. It is flat and paved the whole way."},
+    {"name": "Lawns and open fields", "detail": "Big open grass areas sit behind the promenade. Good for a slow sniff walk away from the bikes and joggers."},
+    {"name": "Outside the memorials and the terminal", "detail": "You can walk a leashed dog past the Empty Sky 9/11 memorial, the Liberation monument and the outside of the terminal building. Keep the dog calm and close at the memorials."}
+  ],
+  "notAllowed": [
+    {"name": "All buildings", "detail": "State rules ban pets from every park building. That covers the terminal building, the Nature Center and restrooms. Liberty Science Center is a separate indoor museum, so plan on it being people-only too."},
+    {"name": "Swimming waters and beaches", "detail": "New Jersey state park rules ban pets from swimming beaches and swimming waters. Treat the harbor here as a view, not a place for a dog to swim."},
+    {"name": "The fenced interior", "detail": "A large area in the middle of the park is fenced off for contamination cleanup and construction. The natural area west of the Nature Center is closed to the public. Stay out, with or without a dog."},
+    {"name": "Posted natural areas", "detail": "Caven Point is a small sandy beach area used by migratory birds. Check the signs there and at the Richard J. Sullivan Natural Area before you walk in with a dog."},
+    {"name": "Picnic areas and playgrounds (sources conflict)", "detail": "One third-party guide says dogs are not allowed in picnic areas or playgrounds. The state rules we read do not list those. Follow the signs on site, or call the park at 201-915-3400."},
+    {"name": "Statue of Liberty ferries (unconfirmed)", "detail": "Ferries to Liberty and Ellis Islands leave from the terminal. We could not confirm their pet policy. Ask the ferry company before you plan a trip with a dog."}
+  ],
+  "hikes": [
+    {"name": "Liberty Walk", "distance": "About 2 mi one way (sources range from 1.3 to 2 mi)", "difficulty": "Easy", "surface": "Paved", "why": "The classic walk here. Open harbor the whole way, with Lower Manhattan, Ellis Island and the Statue of Liberty in view. It is part of the longer Hudson River Waterfront Walkway.", "maps": "Liberty Walk, Liberty State Park, Jersey City"}
+  ],
+  "hangouts": [
+    {"name": "Statue of Liberty overlook", "why": "The south end of Liberty Walk. One of the closest views of the statue you can get from land."},
+    {"name": "Outside the CRRNJ Terminal", "why": "The historic rail terminal at the north end, with the Manhattan skyline behind it. Dogs stay outside."},
+    {"name": "Empty Sky memorial", "why": "New Jersey's 9/11 memorial, facing the World Trade Center site. A quiet stop. Keep the leash short."},
+    {"name": "The big lawns", "why": "Room to spread a blanket with a view. Barbecuing is allowed in the park, according to Visit Hudson. Use the marked picnic areas and check for pet signs."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, and in your hand, at all times.",
+    "No pets in any building.",
+    "No pets on swimming beaches or in swimming waters.",
+    "Pick up after your dog right away.",
+    "Carry it in, carry it out. New Jersey state parks have no trash cans, so take waste bags home with you.",
+    "You are responsible for your dog's behavior, noise and any damage.",
+    "Service animals are exempt from the pet bans.",
+    "The park is open daily from 6 am to 10 pm."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no New Jersey State Park Service equivalent for this park."
+  },
+  "stay": {
+    "camping": [
+      {"name": "None in the park", "note": "Liberty State Park is day use only."},
+      {"name": "Cheesequake State Park", "note": "A New Jersey state park with pet-friendly campsites (sites 23 to 27 and 37 to 40). About $5 extra per night. Proof of rabies shots at check-in, two pets max."}
+    ],
+    "lodging": [],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Morristown National Historical Park", "distance": "In Morristown, New Jersey, a drive west of Jersey City", "why": "A national park site with real wooded ground to walk. The Park Service says pets must be on a 6-foot leash in any area of the park, and only buildings are off limits.", "url": "https://www.nps.gov/morr/planyourvisit/pets.htm", "maps": "Morristown National Historical Park"},
+    {"name": "Gateway National Recreation Area: Sandy Hook bay beaches", "distance": "On the New Jersey shore, a longer drive south", "why": "Leashed dogs are allowed all year on the bay-side beaches at Plum Island and Horseshoe Cove. Ocean beaches are closed to pets from March 15 to September 15.", "url": "https://www.nps.gov/gate/planyourvisit/pets.htm", "maps": "Horseshoe Cove, Sandy Hook"},
+    {"name": "Cheesequake State Park", "distance": "Central New Jersey, a drive south", "why": "The nearest idea on our list for camping with a dog. It has state pet-friendly campsites, which Liberty State Park does not.", "url": "https://www.nj.gov/dep/parksandforests/getinvolved/petfriendlycamping.html", "maps": "Cheesequake State Park"}
+  ],
+  "seasons": [
+    {"title": "Summer sun", "level": "warn", "detail": "Liberty Walk is open pavement beside the water, with very little shade. Go early or near sunset, and carry water for the dog."},
+    {"title": "Construction and closed areas", "level": "info", "detail": "Cleanup of the fenced interior began in 2023, and more building work started in January 2026. Expect fences, detours and changing access. Check the park page or call before you go."},
+    {"title": "Busy weekends", "level": "info", "detail": "This is one of the most visited state parks in New Jersey. The promenade gets crowded with walkers, bikes and ferry passengers. Keep the leash short."},
+    {"title": "Bird season at Caven Point", "level": "info", "detail": "Caven Point is home to migratory birds. Access rules there can change with the season. We could not confirm the dates, so read the signs."}
+  ],
+  "wildlife": [
+    "Migratory and shore birds use Caven Point and the natural areas. Keep the dog on the path and away from birds.",
+    "State rules make you responsible for anything your dog does, so do not let it chase or bother any wildlife."
+  ],
+  "tips": [
+    "Bring your own trash bag. There are no trash cans, so used waste bags go home with you.",
+    "The Hudson-Bergen Light Rail has a Liberty State Park station. Check NJ Transit's pet rules before you ride with a dog.",
+    "Parking is in several lots, and reports differ on which ones charge. Call the park office at 201-915-3400 if it matters.",
+    "Start at the terminal end for skyline views, or the south end for the Statue of Liberty.",
+    "One person can wait outside with the dog while the other visits the terminal museum or the Nature Center."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Waste bags, plus a sealed bag to carry them home",
+    "Water and a bowl",
+    "Paw protection for hot pavement in summer",
+    "A blanket for the lawn",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [],
+  "sources": [
+    {"label": "NJ State Park Service: Liberty State Park", "url": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html"},
+    {"label": "NJ State Park Service: Know before you go (pets, carry in carry out)", "url": "https://nj.gov/dep/parksandforests/getinvolved/about.html"},
+    {"label": "N.J.A.C. 7:2-2.8: Pets in state parks", "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/new-jersey-administrative-code/title-7-environmental-protection/chapter-2-state-park-service-code/subchapter-2-general-use/section-72-28-pets"},
+    {"label": "NJ State Park Service: Pet-friendly camping", "url": "https://www.nj.gov/dep/parksandforests/getinvolved/petfriendlycamping.html"},
+    {"label": "Visit Hudson: Liberty State Park", "url": "https://www.visithudson.org/things-to-do/attractions/liberty-state-park/"},
+    {"label": "Wikipedia: Liberty State Park", "url": "https://en.wikipedia.org/wiki/Caven_Point"},
+    {"label": "AllStateParks: Liberty State Park (third party)", "url": "https://www.allstateparks.com/new-jersey/liberty-state-park"},
+    {"label": "NPS: Pets at Morristown", "url": "https://www.nps.gov/morr/planyourvisit/pets.htm"},
+    {"label": "NPS: Pets at Gateway", "url": "https://www.nps.gov/gate/planyourvisit/pets.htm"}
+  ],
+  "official": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html",
+  "verified": "December 2026"
+}

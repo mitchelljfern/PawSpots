@@ -6,6 +6,13 @@
   "designation": "National Park",
   "region": "Desert",
   "states": ["California"],
+  "visits": {
+    "count": 2932644, "year": 2025,
+    "approx": false,
+    "rank": 12, "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
   "nearestTowns": ["Twentynine Palms", "Joshua Tree", "Yucca Valley"],
   "tagline": "Boulders and Joshua trees from the road. Trails are off limits.",
   "summary": "Joshua Tree lets dogs go wherever a car can go: paved roads, dirt roads, picnic areas and all 8 campgrounds, as long as you stay within 100 feet of the road. Two short paved loops, Oasis of Mara and Keys View, are the only trails that allow dogs. Everything else, from Hidden Valley to Barker Dam to Ryan Mountain, is closed to pets. The upside is that the famous boulder piles sit right beside the road, and camping with a dog here is easy from October to April.",
@@ -41,7 +48,7 @@
     {"name": "More than 100 feet from a road", "detail": "Even on open desert with no trail, pets must stay within 100 feet of the road, parking area or campground."},
     {"name": "Backcountry and wilderness", "detail": "No dogs on backpacking routes or at backcountry campsites."},
     {"name": "Buildings", "detail": "Visitor centers at Oasis, Joshua Tree, Cottonwood and Black Rock."},
-    {"name": "Left alone, anywhere", "detail": "Not at the campsite, not tied to a post, and not in the car. Rangers treat a dog in a hot car as an emergency and can fine you."}
+    {"name": "Left alone, anywhere", "detail": "Not at the campsite, not tied to a post, and not in the car. The park warns that leaving a pet in a vehicle can be lethal, and rule breakers can be fined."}
   ],
   "hikes": [
     {"name": "Oasis of Mara Loop", "distance": "0.5 mi loop", "difficulty": "Easy", "surface": "Paved", "why": "Flat, partly shaded and right by the Twentynine Palms visitor center. Good first or last stop, and the only shade walk in the park.", "maps": "Oasis of Mara Trail, Twentynine Palms"},
@@ -66,6 +73,11 @@
     "Rangers can issue fines for off-trail dogs and for dogs left in cars. Pet rules are enforced.",
     "Service dogs are allowed everywhere; emotional support animals follow the pet rules."
   ],
+  "barkRanger": {
+    "status": "unknown",
+    "detail": "The park's pet page asks visitors to follow the B.A.R.K. Ranger rules (Bag waste, Always leash, Respect wildlife, Know where you can go) and has a video with Bark Ranger Winston. But it also says the visitor centers no longer sell B.A.R.K. Ranger tags, and it does not describe a pledge or certificate. Ask at a visitor center if anything is on offer when you visit.",
+    "url": "https://www.nps.gov/jotr/planyourvisit/pets.htm"
+  },
   "stay": {
     "camping": [
       {"name": "Jumbo Rocks Campground", "note": "124 sites among boulders, the most popular in the park. Reserve on Recreation.gov; no water, so bring it."},
@@ -86,17 +98,48 @@
       {"name": "Gln-Be's Pet Motel, Twentynine Palms", "note": "Boarding near the North Entrance. Lets you hike Ryan Mountain or Barker Dam dog-free."}
     ]
   },
+  "alternatives": [
+    {
+      "name": "Pioneertown Mountains Preserve",
+      "distance": "Northwest of Yucca Valley, off Pioneertown Road from Highway 62",
+      "why": "Real desert trails where leashed dogs are allowed, which the national park cannot offer. Run by The Wildlands Conservancy, free, and open daily from dawn to dusk. There are six marked trails. The Indian Loop is a moderate 6.5 miles, and the walk to the Olsen Ruins is just under 3.5 miles out and back.",
+      "url": "https://wildlandsconservancy.org/preserves/pioneertownmountains",
+      "maps": "Pioneertown Mountains Preserve"
+    },
+    {
+      "name": "Mission Creek Preserve",
+      "distance": "Near Desert Hot Springs, off Highway 62 on Mission Creek Road",
+      "why": "Leashed dogs are welcome on the canyon trails here, with no fee to park or hike. Open daily from sunrise to sunset. The trail reaches the Pacific Crest Trail about 4 miles in. It is rocky with little shade, and bighorn sheep, bears and mountain lions live here, so the leash stays on.",
+      "url": "https://wildlandsconservancy.org/preserves/missioncreek",
+      "maps": "Mission Creek Preserve, Desert Hot Springs"
+    },
+    {
+      "name": "Whitewater Preserve",
+      "distance": "Northwest of Palm Springs, 5 miles up Whitewater Canyon Road from Interstate 10",
+      "why": "A canyon with a year-round river and dogs allowed on leash. Free, open 8 am to 5 pm. The Canyon View Loop is a moderate 3.6 miles. Summer weekend visits need a reservation, so check the preserve website first. A handy stop if you drive in from Los Angeles.",
+      "url": "https://wildlandsconservancy.org/preserve/whitewater-preserve/",
+      "maps": "Whitewater Preserve"
+    }
+  ],
   "seasons": [
-    {"title": "Summer heat (May to September)", "level": "danger", "detail": "Daytime highs top 100 F and pavement burns paws by mid-morning. The park advises against bringing pets in summer. If you must, walk at dawn only."},
+    {"title": "Summer heat (May to September)", "level": "danger", "detail": "Daytime highs top 100 F and pavement burns paws by mid-morning. The park says hot pavement will burn paws and tells visitors to walk only in the cooler parts of the day. If you must come, walk at dawn only."},
     {"title": "Fall and spring (October to April)", "level": "info", "detail": "The sweet spot. Mild days, cold nights, and the campgrounds fill every weekend. Reserve Jumbo Rocks and Black Rock months ahead."},
     {"title": "Spring wildflowers and crowds", "level": "warn", "detail": "March and April bring blooms and the biggest crowds of the year. Expect lines at the West Entrance by 9 am."},
     {"title": "Flash floods and road damage", "level": "warn", "detail": "Summer storms can close dirt roads and wash out Pinto Basin Road. Check current conditions on the park website before you go."}
   ],
   "wildlife": [
-    "Coyotes are bold around campgrounds and will take a small dog. Keep the leash short at dusk and never leave food out.",
+    "Coyotes are bold around campgrounds and will take a small dog. The park warns that coyotes and mountain lions can kill pets, even in daylight. Keep the leash short and never leave food out.",
     "Rattlesnakes are active from spring to fall, often on warm roads at night. Walk dogs on the pavement with a light after dark.",
     "Cholla and other cactus spines hook into paws and noses. Carry a comb or pliers to remove them.",
     "Desert tortoises are protected. Keep dogs well away and never let them dig at burrows."
+  ],
+  "tips": [
+    "No 4-wheel drive? The park lists these dirt roads as fine for any vehicle: Queen Valley Road, Desert Queen Mine Road, Bighorn Pass Road, Odell Road, Stirrup Tank Road and Geology Tour Road as far as mile 5.4. Past that point Geology Tour Road needs 4-wheel drive.",
+    "Do not rely on a pet tracker. The park says trackers sold as working without cell service have failed here.",
+    "Want to hike Ryan Mountain or Barker Dam? The park itself suggests boarding your dog in Twentynine Palms, Joshua Tree or Yucca Valley for the day.",
+    "Climbing or bouldering with a dog? A few spots sit within 100 feet of a road or campground, such as Hidden Valley Campground, the Trash Can boulders at Quail Springs and Short Wall at Indian Cove. Someone still has to hold the leash. Dogs cannot be tied up and left.",
+    "The visitor centers no longer sell B.A.R.K. Ranger tags, so do not promise the kids one.",
+    "Save your dog's real hike for Pioneertown Mountains Preserve, where leashed dogs can use the trails."
   ],
   "checklist": [
     "At least 1 gallon of water per day for the dog, plus a bowl",
@@ -114,8 +157,12 @@
   "sources": [
     {"label": "NPS: Pets in Joshua Tree", "url": "https://www.nps.gov/jotr/planyourvisit/pets.htm"},
     {"label": "NPS: Joshua Tree backcountry roads", "url": "https://www.nps.gov/jotr/planyourvisit/backcountry-roads.htm"},
-    {"label": "Recreation.gov: Jumbo Rocks Campground", "url": "https://www.recreation.gov/camping/campgrounds/272300"}
+    {"label": "Recreation.gov: Jumbo Rocks Campground", "url": "https://www.recreation.gov/camping/campgrounds/272300"},
+    {"label": "The Wildlands Conservancy: Pioneertown Mountains Preserve", "url": "https://wildlandsconservancy.org/preserves/pioneertownmountains"},
+    {"label": "Coachella Valley Independent: hiking Pioneertown Mountains Preserve (2025)", "url": "https://cvindependent.com/2025/11/hiking-with-t-discovering-the-pioneertown-mountains-preserve-is-like-finding-gold/"},
+    {"label": "DogTrekker: Mission Creek Preserve", "url": "https://dogtrekker.com/directories/mission-creek-preserve/"},
+    {"label": "DogTrekker: Whitewater Preserve with dogs", "url": "https://dogtrekker.com/whitewater-preserve-dogs/"}
   ],
   "official": "https://www.nps.gov/jotr/planyourvisit/pets.htm",
-  "verified": "October 2026"
+  "verified": "December 2026"
 }

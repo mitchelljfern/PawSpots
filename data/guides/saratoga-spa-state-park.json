@@ -1,0 +1,149 @@
+{
+  "slug": "saratoga-spa-state-park",
+  "name": "Saratoga Spa State Park",
+  "shortName": "Saratoga Spa",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Capital Region",
+  "states": ["New York"],
+  "visits": {
+    "count": 3723579,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via the State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": ["Saratoga Springs", "Ballston Spa", "Malta"],
+  "tagline": "Leashed dogs on shady creek trails past mineral springs.",
+  "summary": "Saratoga Spa is a big, tree-filled park on the south edge of Saratoga Springs, known for mineral springs, pools, golf and concerts. New York State Parks lets leashed dogs into day-use areas here, which covers the roughly 12 miles of forested trails, the paved Avenue of the Pines and the picnic grounds. Dogs stay out of the pools, golf courses, playgrounds and buildings. A fenced dog park sits just across Crescent Street.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. It is an easy, shady day of walking, and the hotel inside the park takes pets too.",
+  "photo": {
+    "id": "TODO",
+    "raw": "TODO",
+    "alt": "Saratoga Spa State Park",
+    "author": "TODO",
+    "authorUrl": "TODO",
+    "link": "TODO"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "About 12 miles of forest trails, on leash"},
+    {"key": "camping", "status": "no",   "note": "No campground here. Moreau Lake State Park has one"},
+    {"key": "lodging", "status": "yes",  "note": "Gideon Putnam hotel in the park takes pets for a fee"},
+    {"key": "water",   "status": "some", "note": "Geyser Creek runs along the trail. No pools"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max, or crated. Two pets per person"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $10 per car in season"}
+  ],
+  "allowed": [
+    {"name": "Day-use areas, on leash", "detail": "The park page says a maximum of two pets are allowed in day-use areas unless a sign or directive prohibits them. Pets must be supervised and crated or on a leash of 6 feet or less."},
+    {"name": "Forest trails", "detail": "The park has about twelve miles of forested trails, including shady streamside paths. The pet rules do not close any of them to leashed dogs. Obey any sign that says otherwise."},
+    {"name": "Avenue of the Pines", "detail": "A paved 1.8-mile route under tall pines in the north part of the park. Good in any season and easy for old dogs."},
+    {"name": "Picnic areas", "detail": "There is a large main picnic area plus picnic areas at the Route 9 and Route 50 entrances. Leashed dogs are fine outside the pavilion buildings."},
+    {"name": "Dog park across Crescent Street", "detail": "Local guides describe a free fenced dog park off Crescent Street with a main area and a separate fenced area for small dogs. A 2009 State Parks plan maps a designated off-leash area there. The current park page does not describe it, so read the posted rules at the gate."},
+    {"name": "Gideon Putnam hotel", "detail": "The historic hotel inside the park accepts pets for a daily fee and allows dogs on its patio."}
+  ],
+  "notAllowed": [
+    {"name": "Pools", "detail": "No pets at Victoria Pool or the Peerless Pool complex, or at any spray-ground."},
+    {"name": "Golf courses", "detail": "The 18-hole and 9-hole courses are closed to pets. Trails pass close to the fairways, so keep the leash short there."},
+    {"name": "Buildings", "detail": "No pets in park buildings. That includes the Creekside Classroom and the Roosevelt Baths and Spa."},
+    {"name": "Playgrounds and boardwalks", "detail": "Both are on the statewide no-pets list."},
+    {"name": "Off leash anywhere in the park itself", "detail": "The 6-foot leash rule applies on every trail, lawn and road inside the park. Off-leash play is only for the fenced dog park."},
+    {"name": "More than two pets", "detail": "The limit is two pets per visitor in day-use areas."}
+  ],
+  "hikes": [
+    {"name": "Geyser Trail", "distance": "2.9 mi", "difficulty": "Easy", "surface": "Dirt and gravel", "why": "The park's longest marked trail. It starts east of the SPAC parking lot and follows Geyser Creek past the Island Spouter and the Hayes mineral spring. Shady and cool in summer.", "maps": "Geyser Creek Trail, Saratoga Spa State Park"},
+    {"name": "Avenue of the Pines Trail", "distance": "1.8 mi", "difficulty": "Easy", "surface": "Paved", "why": "A paved loop through the northern section under towering pines, passing the Lincoln Baths building. Clean paws, even after rain.", "maps": "Avenue of the Pines, Saratoga Springs"},
+    {"name": "Wetland Trail", "distance": "1.13 mi", "difficulty": "Easy", "surface": "Natural", "why": "A quiet walk in the southwest corner of the park, away from the pools and concert crowds. Park at the Coesa Pavilion near the trailhead.", "maps": "Coesa Pavilion, Saratoga Spa State Park"},
+    {"name": "Peerless Loop", "distance": "0.93 mi loop", "difficulty": "Easy", "surface": "Mixed", "why": "A short loop around the outside of the Peerless Pool complex and Polaris Pavilion. Handy for a quick leg stretch. Dogs cannot enter the pool area.", "maps": "Peerless Pool, Saratoga Spa State Park"},
+    {"name": "Ferndell Trail", "distance": "0.23 mi", "difficulty": "Easy", "surface": "Natural", "why": "A tiny nature trail from North Side Road down to the Ferndell mineral spring. Easy to add to another walk.", "maps": "Ferndell Spring, Saratoga Spa State Park"}
+  ],
+  "hangouts": [
+    {"name": "Island Spouter on Geyser Creek", "why": "The park's famous spouting mineral spring, seen from the Geyser Trail. Keep the dog on the trail side of the creek."},
+    {"name": "Main picnic area", "why": "Large shaded picnic grounds with room to spread out. Keep the leash at 6 feet or less."},
+    {"name": "Avenue of the Pines", "why": "The classic Saratoga photo: a straight road under very tall pines, with a paved path beside it."},
+    {"name": "Putnam's Patio at the Gideon Putnam", "why": "The hotel lists dog-friendly dining on its patio, in the middle of the park."},
+    {"name": "Crescent Street dog park", "why": "Fenced off-leash play just outside the park, with a separate small-dog area."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, or keep the pet crated, at all times.",
+    "Supervise your pet at all times.",
+    "No more than two pets per person in day-use areas.",
+    "Carry proof of rabies vaccination. Staff may ask for it.",
+    "No pets in playgrounds, buildings, golf courses, boardwalks, pools or spray-grounds.",
+    "Signs and staff directions can close other areas to pets. Follow them.",
+    "Pick up after your dog and bin the bag.",
+    "Service animals are exempt from the area bans."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program and New York State Parks lists no equivalent here. Nearby Saratoga National Historical Park (the battlefield) has its own NPS BARK Ranger activity."
+  },
+  "stay": {
+    "camping": [
+      {"name": "No campground in this park", "note": "The park page describes no campsites of its own."},
+      {"name": "Moreau Lake State Park, Gansevoort", "note": "State campground north of Saratoga Springs. Up to two pets per campsite, leashed or crated. 2026 season ran May 18 to November 1. Reserve through ReserveAmerica."}
+    ],
+    "lodging": [
+      {"name": "The Gideon Putnam", "note": "Inside the park. Its pet page lists a non-refundable fee of about $60 per day. Pets cannot be left alone in rooms and must be leashed on the grounds. The park lists the hotel as seasonal, so check dates."}
+    ],
+    "boarding": [
+      {"name": "Country Acres Farm & Pet Center, Burnt Hills", "note": "Listed by Saratoga.com as offering doggie daycare and grooming. Call ahead for space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Saratoga State Park Dog Park", "distance": "Across Crescent Street from the park", "why": "The one place to let the dog run off leash. Free, fenced, with a separate area for small dogs, according to Saratoga.com.", "url": "https://saratoga.com/itineraries/dog-day", "maps": "Saratoga Dog Park, Crescent Street, Saratoga Springs"},
+    {"name": "Moreau Lake State Park", "distance": "In Gansevoort, a short drive north of Saratoga Springs", "why": "Over 40 miles of trails and a campground that takes pets, under the same leash rules. Much wilder than Saratoga Spa. Dogs stay off the guarded beach.", "url": "https://parks.ny.gov/visit/state-parks/moreau-lake-state-park", "maps": "Moreau Lake State Park"},
+    {"name": "Saratoga National Historical Park (the battlefield)", "distance": "A short drive from Saratoga Springs", "why": "Leashed dogs can walk the trails and fields, including the 4.25-mile Wilkinson Trail. Waste bags are provided at the trailheads. There is no drinking water at the trailhead, so carry your own.", "url": "https://www.nps.gov/sara/planyourvisit/pets.htm", "maps": "Saratoga National Historical Park Visitor Center"},
+    {"name": "Kelley Park, Ballston Spa", "distance": "The next town south", "why": "A village park that Saratoga.com lists with an enclosed dog run.", "url": "https://saratoga.com/itineraries/dog-day", "maps": "Kelley Park, Ballston Spa"}
+  ],
+  "seasons": [
+    {"title": "Archery deer season", "level": "warn", "detail": "The park allows archery-only deer hunting in a limited area. For 2026 it ran October 13 to January 1, except December 23 to 25. Hunters must stay 250 feet from roads, buildings and parking lots. Stay on marked trails and put something bright on your dog."},
+    {"title": "Summer crowds and fees", "level": "info", "detail": "The $10 vehicle fee is collected daily from late May to early September, and on weekends and holidays in May, September and early October. Concert days at SPAC fill the lots. Walk in the morning."},
+    {"title": "Summer heat", "level": "info", "detail": "Most trails are shaded and the Geyser Trail follows a creek, so this park stays cooler than most. The paved Avenue of the Pines path is the one to test with your hand on hot afternoons."},
+    {"title": "Winter", "level": "info", "detail": "The park is open all year and has no vehicle fee from mid October to the start of May. About 12 miles of trails are used for cross-country skiing. Keep dogs off set ski tracks and watch for ice."},
+    {"title": "Bird flu notice", "level": "info", "detail": "State Parks has posted that avian influenza has been found in New York waterfowl. Keep your dog away from sick or dead birds."}
+  ],
+  "wildlife": [
+    "White-tailed deer live in the park, which is why a bow hunt is held each fall. A leashed dog cannot chase them.",
+    "Ducks and geese gather near water. Keep dogs away from sick or dead birds because of the state's bird flu notice.",
+    "The park pages do not mention ticks, but these are wooded and grassy trails. Check your dog and yourself after every walk.",
+    "Golfers and stray golf balls are the hazard where trails pass the fairways. Dogs are not allowed on the courses."
+  ],
+  "tips": [
+    "Start the Geyser Trail from the lot east of SPAC. It is the best single walk in the park with a dog.",
+    "The toll booths run 8:30 am to 4:30 pm on fee days, and no fee is charged from October 13 to May 1.",
+    "The mineral springs are drinking fountains for people. Let the dog drink from your own bowl, not the spring basins.",
+    "The hotel's pet page says dogs swim in Geyser Creek. State Parks gives no rule either way, so keep the leash on and skip it when the water is high.",
+    "For rule questions call the park office at (518) 584-2000.",
+    "Snowshoes rent for about $10 a day at the Park Office if you want a winter walk together."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Proof of rabies vaccination",
+    "Water and a bowl, even though the creek is close",
+    "Waste bags",
+    "Tick remover and a quick coat check after the walk",
+    "A bright vest or bandana for the dog in fall",
+    "A towel for creek mud",
+    "Cash or card for the $10 vehicle fee in season"
+  ],
+  "vets": [
+    {"name": "Saratoga Springs Veterinary Hospital", "town": "Saratoga Springs"},
+    {"name": "Hearthstone Veterinary Hospital", "town": "Saratoga Springs"},
+    {"name": "Springs Family Veterinary Hospital", "town": "Saratoga Springs"}
+  ],
+  "sources": [
+    {"label": "NY State Parks: Saratoga Spa State Park", "url": "https://parks.ny.gov/visit/state-parks/saratoga-spa-state-park"},
+    {"label": "NY State Parks: Saratoga Spa trail map (PDF)", "url": "https://www.parks.ny.gov/documents/parks/SaratogaSpaSaratogaSpaTrailMap2022.pdf"},
+    {"label": "NY State Parks: Off-leash area master plan figure, 2009 (PDF)", "url": "https://parks.ny.gov/documents/inside-our-agency/MasterPlans/SaratogaSpaStatePark/SaratogaSpaFigure13OffLeashArea.pdf"},
+    {"label": "Saratoga.com: Saratoga Spa State Park trails", "url": "https://saratoga.com/hotspots/saratoga-spa-state-park/trails"},
+    {"label": "Saratoga.com: A dog day in Saratoga", "url": "https://saratoga.com/itineraries/dog-day"},
+    {"label": "The Gideon Putnam: pet friendly lodging", "url": "https://www.gideonputnam.com/stay/pet-friendly-lodging/"},
+    {"label": "NY State Parks: Moreau Lake State Park", "url": "https://parks.ny.gov/visit/state-parks/moreau-lake-state-park"},
+    {"label": "NPS: Pets at Saratoga National Historical Park", "url": "https://www.nps.gov/sara/planyourvisit/pets.htm"},
+    {"label": "NY State Comptroller: State parks visitation", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"}
+  ],
+  "official": "https://parks.ny.gov/visit/state-parks/saratoga-spa-state-park",
+  "verified": "December 2026"
+}

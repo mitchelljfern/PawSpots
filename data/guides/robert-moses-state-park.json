@@ -1,0 +1,251 @@
+{
+  "slug": "robert-moses-state-park",
+  "name": "Robert Moses State Park",
+  "shortName": "Robert Moses",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Long Island",
+  "states": [
+    "New York"
+  ],
+  "visits": {
+    "count": 3635161,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via the State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": [
+    "Babylon",
+    "West Islip",
+    "Bay Shore"
+  ],
+  "tagline": "Five miles of ocean beach, and no pets anywhere.",
+  "summary": "Robert Moses sits on the west end of Fire Island, with nearly five miles of ocean shoreline, four beach fields and a boardwalk walk toward the Fire Island Lighthouse. For dog owners the answer is short: the state's page for this park says \"No pets allowed.\" That covers the sand, the boardwalk, the picnic areas and the parking fields, in every season.",
+  "score": 1,
+  "scoreLabel": "Very limited",
+  "verdict": "Leave the dog at home for this one, or pick a nearby park with a dog trail and save Robert Moses for a people-only beach day.",
+  "photo": {
+    "id": "",
+    "raw": "TODO",
+    "alt": "TODO",
+    "author": "TODO",
+    "authorUrl": "TODO",
+    "link": "TODO"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "no",
+      "note": "No pets on the lighthouse walk or anywhere else"
+    },
+    {
+      "key": "camping",
+      "status": "no",
+      "note": "Day-use park. No campground"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park"
+    },
+    {
+      "key": "water",
+      "status": "no",
+      "note": "No pets on the ocean beach, piers or boat basin"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "Does not apply: pets are not allowed"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "About $10 per car in summer, $8 spring and fall weekends"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "Service animals",
+      "detail": "New York State Parks says service animals are generally allowed regardless of a park's pet policy. Pets and emotional support animals are not covered by that."
+    },
+    {
+      "name": "Nothing else inside the park",
+      "detail": "The official pet policy for Robert Moses State Park on Long Island is three words: \"No pets allowed.\" The state lists no dog area, no off-season window and no leashed-dog trail here."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "All four beach fields",
+      "detail": "Fields 2, 3, 4 and 5 and the ocean beach in front of them are closed to pets."
+    },
+    {
+      "name": "The Field 5 boardwalk and lighthouse walk",
+      "detail": "The 3/4-mile nature walk from the east end of Field 5 toward the Fire Island Lighthouse starts inside the state park, so the no-pets rule applies there."
+    },
+    {
+      "name": "Picnic areas, playground and pitch and putt",
+      "detail": "The picnic area by the water tower at Field 3, the Field 5 playground and the 18-hole Pitch & Putt course at Field 2 are all inside the no-pets park."
+    },
+    {
+      "name": "Fishing piers and boat basin",
+      "detail": "The piers in front of the Park Office and the day-use boat basin are part of the park too."
+    },
+    {
+      "name": "Parking fields in the off season",
+      "detail": "From November to early April there is no entry fee and only Fields 2 and 5 are open for parking. The pet policy does not change. The state does not list any winter exception."
+    }
+  ],
+  "hikes": [],
+  "hangouts": [
+    {
+      "name": "None inside the park",
+      "why": "There is no spot at Robert Moses where a pet may wait or walk. For a sit by the water with your dog, use the bayside areas of Fire Island National Seashore or Gardiner County Park on the mainland."
+    }
+  ],
+  "rules": [
+    "No pets are allowed in Robert Moses State Park on Long Island. This is the state's own wording for this park.",
+    "The rule has no season. The park page lists no off-season dog access.",
+    "Service animals are generally allowed in New York state parks regardless of the pet policy.",
+    "Do not plan to walk a dog through Field 5 to reach the Fire Island Lighthouse. The National Park Service says pet rules differ at Robert Moses and tells visitors to contact the state park directly.",
+    "Next door in Fire Island National Seashore, pets need a leash of 6 feet or shorter and are banned from ocean beaches from March 15 through Labor Day.",
+    "The park is open sunrise to sunset. Call the park office at (631) 669-0449 with any question about the rules."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "New York State Parks has no BARK Ranger style program here, and pets are not allowed in this park at all."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "None in the park",
+        "note": "Robert Moses is a day-use beach park. Watch Hill Campground in Fire Island National Seashore takes leashed pets, but it is reached by ferry from Patchogue, not from this park."
+      }
+    ],
+    "lodging": [
+      {
+        "name": "None in the park",
+        "note": "There are no cabins or hotels inside the park. Look on the mainland in Bay Shore, Babylon or West Islip and confirm the pet policy with the hotel directly."
+      }
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Fire Island National Seashore (by ferry)",
+      "distance": "Next door on Fire Island; ferries leave from Bay Shore, Sayville and Patchogue",
+      "why": "Leashed pets can ride the ferries to places like Sailors Haven and Watch Hill, walk the park boardwalks and use bayside beaches. Ocean beaches are closed to pets from March 15 through Labor Day and open again after that.",
+      "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm"
+    },
+    {
+      "name": "Heckscher State Park dog walk",
+      "distance": "On the mainland in East Islip",
+      "why": "The state allows leashed dogs on the undeveloped trails west of the toll booths. Leash of 6 feet or less, and stay out of picnic and bathing areas.",
+      "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf",
+      "maps": "Heckscher State Park, East Islip"
+    },
+    {
+      "name": "Belmont Lake State Park dog walk",
+      "distance": "On the mainland in North Babylon",
+      "why": "Leashed dogs may use the undeveloped trail that starts at the northeast corner of the parking lot.",
+      "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf",
+      "maps": "Belmont Lake State Park, North Babylon"
+    },
+    {
+      "name": "Gardiner County Park",
+      "distance": "On the mainland in Bay Shore",
+      "why": "A Suffolk County park where leashed dogs can use the hiking trails and the walk down to the Great South Bay. County rules: leash no longer than 6 feet, and no pets in picnic or swimming areas.",
+      "url": "https://suffolkcountyny.gov/Departments/Parks/Doing-Business/Rules-and-Regulations",
+      "maps": "Gardiner County Park, Bay Shore"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Summer (late May to mid September)",
+      "level": "danger",
+      "detail": "Do not bring a dog along and leave it in the car. The parking fields are open asphalt next to a hot beach, and a parked car heats up fast. There is nowhere in the park a pet may legally wait."
+    },
+    {
+      "title": "Plover season next door (March 15 to Labor Day)",
+      "level": "info",
+      "detail": "In the neighboring national seashore, ocean beaches are closed to pets so piping plovers and least terns can nest on the sand. It is a good picture of why beach rules on Fire Island are strict."
+    },
+    {
+      "title": "Off season (November to early April)",
+      "level": "info",
+      "detail": "No entry fee and far fewer people, with parking at Fields 2 and 5 only. The no-pets policy is still listed with no exception, so call the park before assuming anything."
+    }
+  ],
+  "wildlife": [
+    "Piping plovers and least terns nest on Fire Island beaches. The National Park Service says pets can look like predators to them and cause adults to abandon nests.",
+    "Ticks that may carry Lyme disease live in the grass and brush on Fire Island, according to the National Park Service. Check your dog after any visit to the island's pet-legal areas.",
+    "Poison ivy grows behind the dunes on Fire Island. The oil rides on dog fur and can rub off on your skin."
+  ],
+  "tips": [
+    "Plan the day in two parts: a dog walk at Heckscher, Belmont Lake or Gardiner on the mainland, then the beach without the dog.",
+    "If the lighthouse is the goal and the dog must come, skip Field 5 and ask Fire Island National Seashore about pet-legal access, or take a ferry to another part of the seashore.",
+    "Entry is about $10 per car in summer (daily) and $8 on spring and fall weekends. November to early April is free.",
+    "After Labor Day the national seashore's ocean beaches reopen to leashed pets. That is the best time for a Fire Island beach walk with a dog.",
+    "Rules here are simple but strict. When in doubt, call the park office at (631) 669-0449 before you drive over the causeway."
+  ],
+  "checklist": [
+    "A plan for the dog at home or with a sitter",
+    "The phone number of the park office: (631) 669-0449",
+    "A 6-foot leash for the mainland dog-walk stop",
+    "Water and a bowl for that stop",
+    "Waste bags",
+    "A tick check after any walk in grass or brush",
+    "Ferry schedule and pet fare if you switch to the national seashore"
+  ],
+  "vets": [
+    {
+      "name": "Veterinary Medical Center of Long Island",
+      "town": "West Islip"
+    },
+    {
+      "name": "VCA Sunrise Veterinary Group",
+      "town": "West Islip"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NY State Parks: Robert Moses State Park, Long Island",
+      "url": "https://parks.ny.gov/parks/robertmoses/"
+    },
+    {
+      "label": "NY State Parks: Robert Moses details and pet policy",
+      "url": "https://staffportal.parks.ny.gov/parks/7/details.aspx"
+    },
+    {
+      "label": "NY State Parks FAQ: pet policies and service animals",
+      "url": "https://parks.ny.gov/about/contact-us/FAQ"
+    },
+    {
+      "label": "NY State Parks Long Island: Walking Your Dog",
+      "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf"
+    },
+    {
+      "label": "NPS: Pets at Fire Island National Seashore",
+      "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm"
+    },
+    {
+      "label": "NPS: Fire Island FAQ (lighthouse access from Field 5)",
+      "url": "https://home.nps.gov/fiis/faqs.htm"
+    },
+    {
+      "label": "Suffolk County Parks rules",
+      "url": "https://suffolkcountyny.gov/Departments/Parks/Doing-Business/Rules-and-Regulations"
+    },
+    {
+      "label": "LongIsland.com: pet friendly beaches",
+      "url": "https://longisland.com/pet-friendly-beaches.html"
+    },
+    {
+      "label": "NY State Comptroller: state park attendance",
+      "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+    }
+  ],
+  "official": "https://parks.ny.gov/parks/robertmoses/",
+  "verified": "December 2026"
+}

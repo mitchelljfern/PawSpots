@@ -202,7 +202,7 @@ def parks_and_stores():
                     if "-" in v and yes(v):
                         blurb.append(sentence(v.split("-", 1)[1].strip()))
             for note in r["Notes"].split(";"):
-                note = note.strip()
+                note = re.sub(r"^leash:\s*", "", note.strip(), flags=re.I)
                 if note and not NOISE.match(note):
                     blurb.append(sentence(note))
 

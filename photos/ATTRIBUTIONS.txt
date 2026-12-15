@@ -82,3 +82,18 @@ oasis-of-mara.jpg
   Oasis of Mara, Joshua Tree National Park, Twentynine Palms
   Author: Robb Hannawacker, National Park Service | License: CC BY 2.0
   https://commons.wikimedia.org/wiki/File:Oasis_of_Mara;_Twentynine_Palms,_CA_-_03.jpg
+
+balboa-inn.jpg
+  The Balboa Inn, Balboa Peninsula, Newport Beach
+  Author: Epolk | License: Public domain
+  https://commons.wikimedia.org/wiki/File:Balboa_Inn.JPG
+
+balboa-bay-resort.jpg
+  Balboa Bay Resort from the water, Newport Beach
+  Author: Don Ramey Logan | License: CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Balboa_Bay_Resort_by_Don_Ramey_Logan.jpg
+
+upper-newport-bay.jpg
+  Shorebirds at Upper Newport Bay, Newport Beach
+  Author: Nandaro | License: CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Upper_Newport_Bay_Ecological_Reserve_02.jpg

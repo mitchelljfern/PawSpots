@@ -1,0 +1,152 @@
+{
+  "slug": "hot-springs-national-park",
+  "name": "Hot Springs National Park",
+  "shortName": "Hot Springs",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Central Arkansas",
+  "states": ["Arkansas"],
+  "visits": {
+    "count": 2494611,
+    "year": 2025,
+    "approx": false,
+    "rank": 14,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Hot Springs"],
+  "tagline": "Dogs on all 26 miles of trail, right in the middle of town.",
+  "summary": "Hot Springs is one of the easiest national parks to visit with a dog. The park says dogs are welcome on all 26 miles of its trails, and the brick Grand Promenade behind Bathhouse Row is open to them too. The main limit is indoors: pets wait outside the visitor center and the other park buildings.",
+  "score": 5,
+  "scoreLabel": "Excellent",
+  "verdict": "Bring your dog. You can hike every trail together, camp by a creek and even eat inside one bathhouse brewery.",
+  "photo": {
+    "id": "oMa8kt0WJdw",
+    "raw": "https://images.unsplash.com/photo-1695151009254-5cf8684a9243?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8SG90JTIwU3ByaW5ncyUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk4OTc4fDI&ixlib=rb-4.1.0",
+    "alt": "The white Lamar Bathhouse with a flag on top, under big clouds on Bathhouse Row in Hot Springs National Park",
+    "author": "Yash Mannepalli",
+    "authorUrl": "https://unsplash.com/@rollingshots",
+    "link": "https://unsplash.com/photos/a-large-white-building-with-a-flag-on-top-of-it-oMa8kt0WJdw"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "All 26 miles of park trails"},
+    {"key": "camping", "status": "yes",  "note": "Gulpha Gorge Campground, with a pet waste station"},
+    {"key": "lodging", "status": "some", "note": "No park lodge. Pet rooms in town hotels"},
+    {"key": "water",   "status": "some", "note": "Leashed dogs may cool off in Gulpha Gorge Creek"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee and no park entry fee"}
+  ],
+  "allowed": [
+    {"name": "Every trail in the park", "detail": "The park's pet page says dogs are welcome on all 26 miles of trails. That covers Hot Springs Mountain, North Mountain, West Mountain and the long Sunset Trail."},
+    {"name": "Grand Promenade", "detail": "A half-mile paved brick path that runs behind Bathhouse Row. Leashed pets are allowed. It is open 5 am to 10 pm and links to several mountain trails."},
+    {"name": "Bathhouse Row sidewalks", "detail": "Walk the row of historic bathhouses from the outside. There are pet waste stations at both ends."},
+    {"name": "Fordyce Bathhouse front porch", "detail": "Pets cannot go inside the visitor center, but all dogs may use the front porch, where the park sets out water."},
+    {"name": "Superior Bathhouse Brewery", "detail": "The one park building that takes pets. The park lists it as the exception to the no-buildings rule."},
+    {"name": "Gulpha Gorge Campground and creek", "detail": "Dogs can camp here, and the park says they may cool off in Gulpha Gorge Creek by the campground if they stay on the leash."}
+  ],
+  "notAllowed": [
+    {"name": "Park buildings", "detail": "Pets must wait outside the Fordyce Bathhouse Visitor Center and Museum and the other federal buildings. Only service animals may go in."},
+    {"name": "Closed thermal spring areas", "detail": "Spring areas that are closed to visitors are closed to pets too. Do not let a dog step into or drink from hot spring water."},
+    {"name": "Left alone", "detail": "Pets should not be left unattended, and never alone in a car. The park warns that summer heat in vehicles is a threat to pets."},
+    {"name": "Long or extended leashes", "detail": "Retractable leashes that run out past 6 feet are prohibited."}
+  ],
+  "hikes": [
+    {"name": "Grand Promenade", "distance": "0.5 mi one way", "difficulty": "Easy", "surface": "Paved brick, 8 ft wide", "why": "A gentle stroll behind Bathhouse Row. The best first walk, and the way up to the mountain trails from downtown.", "maps": "Grand Promenade, Hot Springs National Park"},
+    {"name": "Hot Springs Mountain Trail", "distance": "1.7 mi loop", "difficulty": "Easy", "surface": "Unpaved", "why": "The park calls this an easy loop around the mountain top with scenic overlooks. It is nearly flat.", "maps": "Hot Springs Mountain Trail, Hot Springs National Park"},
+    {"name": "Goat Rock Trail", "distance": "1.1 mi one way", "difficulty": "Easy to moderate", "surface": "Unpaved", "why": "A favorite view walk on North Mountain. It starts south of the North Mountain overlook parking, which has only a few spaces.", "maps": "Goat Rock Trail, Hot Springs National Park"},
+    {"name": "Peak Trail", "distance": "0.6 mi one way", "difficulty": "Moderate, steep", "surface": "Paved start, then gravel", "why": "A short, steep climb from the Grand Promenade area to the Hot Springs Mountain Tower.", "maps": "Peak Trail, Hot Springs National Park"},
+    {"name": "Gulpha Gorge Trail", "distance": "0.6 mi one way", "difficulty": "Moderate, steep", "surface": "Unpaved", "why": "Links the campground to the rest of the trail network. The west end is steep, so take it slowly on hot days.", "maps": "Gulpha Gorge Trail, Hot Springs National Park"},
+    {"name": "Sunset Trail", "distance": "About 10 mi one way, or pick a section", "difficulty": "Strenuous as a full loop", "surface": "Unpaved, all types of terrain", "why": "The longest trail, through the quietest parts of the park. Try the 2.8-mile West Mountain section for a shorter day.", "maps": "Sunset Trail, Hot Springs National Park"}
+  ],
+  "hangouts": [
+    {"name": "Fordyce Bathhouse front porch", "why": "Water for dogs and a good spot to people-watch while one person goes inside the museum."},
+    {"name": "Gulpha Gorge Creek", "why": "The creek next to the campground. The park says leashed dogs may cool off here."},
+    {"name": "Tufa Terrace Trail and Arlington Lawn", "why": "A short paved path near the Hot Water Cascade. Look, but keep paws out of the hot water."},
+    {"name": "Superior Bathhouse Brewery", "why": "Pets are welcome inside and in the beer garden, according to the park and Visit Hot Springs."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, at all times.",
+    "Retractable leashes that reach past 6 feet are not allowed.",
+    "Pets may not go inside park buildings. The Superior Bathhouse Brewery is the one exception.",
+    "Bag all dog waste and put it in a trash can. Bins are found throughout the park.",
+    "Never leave a pet unattended or alone in a car.",
+    "Stay out of thermal spring areas that are closed to visitors.",
+    "Keep your dog a respectful distance from wildlife.",
+    "Service animals are allowed in all federal buildings."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Ask a ranger at the Fordyce Bathhouse Visitor Center for the BARK Ranger activity card. Pick two of the activities on the card, do them in the park, and your dog is sworn in and gets a certificate. The park's page does not mention a fee or a tag, so ask at the desk if you want one.",
+    "url": "https://www.nps.gov/articles/000/be-a-hot-springs-bark-ranger.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Gulpha Gorge Campground", "note": "The only campground in the park. 40 sites with full hookups, about $34 a night. Every site must be reserved ahead on Recreation.gov."}
+    ],
+    "lodging": [
+      {"name": "Arlington Resort Hotel and Spa, Hot Springs", "note": "Historic hotel downtown. A recent BringFido listing says two pets, up to 65 lb combined, in set rooms for about $60 per pet per night. Call to confirm."},
+      {"name": "Best Western Winner's Circle, Hot Springs", "note": "Listed as pet-friendly by Visit Hot Springs, with a dog park on site. Ask about the pet fee when you book."},
+      {"name": "Dame Fortune's Cottage Court, Hot Springs", "note": "Listed as pet-friendly by Visit Hot Springs, steps from downtown. Confirm the pet policy when you book."}
+    ],
+    "boarding": [
+      {"name": "Camp Barkansas, Hot Springs", "note": "Daycare, boarding and grooming on Malvern Avenue, per Visit Hot Springs. Call ahead for vaccine rules."},
+      {"name": "Camp Diggity Dogs, Hot Springs", "note": "Daycare, overnight boarding and grooming on Higdon Ferry Road, per Visit Hot Springs."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Hot Springs Bark Park", "distance": "In town, at 410 Hollywood Avenue", "why": "The one place nearby where your dog can run off the leash. It has separate fenced areas for small and large dogs.", "url": "https://hotsprings.org/places/activities/hot-springs-bark-park/", "maps": "Hot Springs Bark Park"},
+    {"name": "Hot Springs Creek Greenway Trail", "distance": "In town, next to the Bark Park", "why": "A flat asphalt path of about 2.7 miles along the creek. Good for old dogs, strollers and hot days when the mountain trails feel too steep.", "url": "https://www.traillink.com/trail/hot-springs-creek-greenway-trail", "maps": "Hot Springs Creek Greenway Trail"},
+    {"name": "Lake Catherine State Park: Falls Branch Trail", "distance": "A short drive from town, on Lake Catherine", "why": "A 2-mile moderate loop through pine and hardwood forest to a seasonal waterfall. The state tourism site says dogs must be on a leash, and the park has pet-friendly cabins.", "url": "https://www.arkansas.com/state-parks/explore/trails/falls-branch-trail-national-recreation-trail", "maps": "Lake Catherine State Park"},
+    {"name": "Garvan Woodland Gardens", "distance": "In town, on Lake Hamilton", "why": "A 210-acre garden that lets leashed pets in for an entry fee. No pets during the Holiday Lights display in November and December.", "url": "https://www.arkansas.com/articles/pet-friendly-hot-springs", "maps": "Garvan Woodland Gardens"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "danger", "detail": "The park says summer days are usually in the 80s and 90s and can reach triple digits. Walk early, carry water for both of you, and never leave a dog in the car."},
+    {"title": "Hot pavement and brick", "level": "warn", "detail": "The park tells owners to check that the pavement is not too hot for paws. Bathhouse Row and the Grand Promenade are all brick and concrete."},
+    {"title": "Ticks and mosquitoes", "level": "warn", "detail": "The park calls them a nuisance most of the year, and worst in the hot, humid months. Use a tick preventive and check your dog after every hike."},
+    {"title": "Storms", "level": "warn", "detail": "Severe weather can hit at any time of year. Get off the ridges if you hear thunder."},
+    {"title": "Winter", "level": "info", "detail": "Temperatures run from the 20s to the 40s, with some ice or snow. Trails stay open and are quiet."}
+  ],
+  "wildlife": [
+    "Venomous snakes live here. The park lists copperheads, three kinds of rattlesnake, cottonmouths and coral snakes. A short leash keeps noses out of rock piles.",
+    "Ticks are active most of the year. Check ears, armpits and between the toes.",
+    "Black bears are seen rarely. If one comes close, stand tall, make noise and back away slowly. Do not run.",
+    "Keep your dog well back from all wildlife. Pets can harass or harm the animals."
+  ],
+  "tips": [
+    "Stop at the Fordyce Bathhouse porch first. There is water for dogs, and a ranger can hand you the BARK Ranger card.",
+    "Take turns going inside. One person tours the Fordyce museum while the other waits on the porch with the dog.",
+    "Staying at Gulpha Gorge? The Gulpha Gorge Trail climbs straight from the campground to the mountain trails, so you can leave the car parked.",
+    "Parking at the North Mountain overlook for Goat Rock is very limited. Go early or walk up from town.",
+    "Pet waste stations are at both ends of Bathhouse Row and in the campground. Carry your own bags on the mountain trails.",
+    "For lunch, the Superior Bathhouse Brewery lets dogs inside. Visit Hot Springs says it even has a dog menu."
+  ],
+  "checklist": [
+    "Water for two and a collapsible bowl",
+    "A fixed 6-foot leash, not a long retractable one",
+    "Waste bags",
+    "Tick preventive and a tick remover",
+    "Paw balm or booties for hot brick and pavement",
+    "A towel for after the creek",
+    "Bug spray that is safe around dogs"
+  ],
+  "vets": [
+    {"name": "Hot Springs Animal Hospital", "town": "Hot Springs"},
+    {"name": "Countryside Animal Hospital", "town": "Hot Springs"},
+    {"name": "Temperance Hill Animal Hospital", "town": "Hot Springs"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Hot Springs", "url": "https://www.nps.gov/hosp/planyourvisit/pets.htm"},
+    {"label": "NPS: Be a Hot Springs BARK Ranger", "url": "https://www.nps.gov/articles/000/be-a-hot-springs-bark-ranger.htm"},
+    {"label": "NPS: Hot Springs and North Mountain Trails", "url": "https://www.nps.gov/hosp/planyourvisit/hot-springs-and-north-mountain-trails.htm"},
+    {"label": "NPS: Trails of Hot Springs National Park", "url": "https://www.nps.gov/hosp/planyourvisit/trails.htm"},
+    {"label": "NPS: Grand Promenade", "url": "https://www.nps.gov/thingstodo/grand-promenade-national-recreation-trail.htm"},
+    {"label": "NPS: Gulpha Gorge Campground", "url": "https://www.nps.gov/hosp/planyourvisit/campground.htm"},
+    {"label": "NPS: Fees and Passes", "url": "https://www.nps.gov/hosp/planyourvisit/fees.htm"},
+    {"label": "NPS: Safety at Hot Springs", "url": "https://home.nps.gov/hosp/planyourvisit/safety.htm"},
+    {"label": "Visit Hot Springs: pet-friendly guide", "url": "https://hotsprings.org/blog/pet-friendly-guide-to-hot-springs-national-park-arkansas/"},
+    {"label": "BringFido: Arlington Resort Hotel pet policy", "url": "https://www.bringfido.ca/lodging/472053"}
+  ],
+  "official": "https://www.nps.gov/hosp/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

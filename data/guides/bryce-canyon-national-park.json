@@ -1,0 +1,144 @@
+{
+  "slug": "bryce-canyon-national-park",
+  "name": "Bryce Canyon National Park",
+  "shortName": "Bryce Canyon",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Southern Utah",
+  "states": ["Utah"],
+  "visits": {
+    "count": 1967367,
+    "year": 2025,
+    "approx": false,
+    "rank": 16,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Bryce Canyon City", "Tropic", "Panguitch"],
+  "tagline": "Hoodoo views from paved paths. No dogs below the rim.",
+  "summary": "Bryce Canyon keeps pets on pavement. That still gets you the famous rim walk between Sunset and Sunrise Points, a long paved bike path and almost every roadside viewpoint. It does not get you down among the hoodoos: every dirt trail is closed to dogs, even if you carry them.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a day of rim views and a campground night, then do your real hiking together at Red Canyon just up the road.",
+  "photo": {
+    "id": "ntTWkCHiylI",
+    "raw": "https://images.unsplash.com/photo-1513997759259-48cbd481c69c?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8QnJ5Y2UlMjBDYW55b24lMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5ODk3OHwy&ixlib=rb-4.1.0",
+    "alt": "Rows of orange rock spires called hoodoos glowing at sunrise in Bryce Canyon",
+    "author": "Tim Golder",
+    "authorUrl": "https://unsplash.com/@tgolder213",
+    "link": "https://unsplash.com/photos/brown-canyon-ntTWkCHiylI"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "Paved rim section and paved bike path only"},
+    {"key": "camping", "status": "yes",  "note": "North and Sunset Campgrounds"},
+    {"key": "lodging", "status": "some", "note": "Not in park buildings. Pet rooms in Bryce Canyon City"},
+    {"key": "water",   "status": "no",   "note": "No dog swimming or wading spots. Carry water"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. $35 park entry per car"}
+  ],
+  "allowed": [
+    {"name": "Rim Trail from Sunset Point to Sunrise Point", "detail": "The one stretch of the Rim Trail open to pets. It is paved, half a mile each way, and looks straight down into the main amphitheater."},
+    {"name": "Paved Shared Use Path", "detail": "A paved bike and walking path that runs from the park entrance past the Visitor Center to the main viewpoints. Leashed pets are welcome."},
+    {"name": "Paved viewpoints", "detail": "The park allows pets at all paved viewpoints except Piracy Point. Drive the park road and hop out at each one."},
+    {"name": "Campgrounds", "detail": "Pets are allowed in the park campgrounds. They cannot be left tied up and alone."},
+    {"name": "Parking lots and paved roads", "detail": "Fine for a leg stretch. Watch for cars and hot pavement."}
+  ],
+  "notAllowed": [
+    {"name": "Every unpaved trail", "detail": "No pets below the rim or on any dirt trail. The rule also applies to pets that are carried."},
+    {"name": "The rest of the Rim Trail", "detail": "Only the paved part between Sunset and Sunrise Points is open to pets."},
+    {"name": "Piracy Point", "detail": "The one viewpoint closed to pets, because it is unpaved."},
+    {"name": "Shuttle buses", "detail": "Pets cannot ride the park shuttle, so you need to drive to each stop."},
+    {"name": "Public buildings", "detail": "No pets in the Visitor Center or other public buildings."}
+  ],
+  "hikes": [
+    {"name": "Rim Trail: Sunset Point to Sunrise Point", "distance": "1 mi round trip", "difficulty": "Easy", "surface": "Paved", "why": "The best dog walk in the park. Flat, with only about 40 feet of climb, and hoodoo views the whole way.", "maps": "Sunset Point, Bryce Canyon National Park"},
+    {"name": "Shared Use Path: Visitor Center to Inspiration Point", "distance": "Up to about 5 mi one way, pick any part", "difficulty": "Easy to moderate", "surface": "Paved", "why": "The most used section runs from the shuttle station in Bryce Canyon City past the Visitor Center, Sunrise Point and Sunset Point to Inspiration Point. It climbs steadily toward the rim.", "maps": "Bryce Canyon Shared Use Path"}
+  ],
+  "hangouts": [
+    {"name": "Sunset Point", "why": "Paved overlook above the densest hoodoos. Go at sunrise or late in the day for cool pavement and soft light."},
+    {"name": "Sunrise Point", "why": "The other end of the paved rim walk, with wide views to the east."},
+    {"name": "Inspiration Point", "why": "A paved viewpoint on the Shared Use Path. Stay on the pavement with your dog."},
+    {"name": "Viewpoints along the park road", "why": "Paved pull-offs you can visit one by one from the car. All are open to pets except Piracy Point."}
+  ],
+  "rules": [
+    "Pets must be on a leash no longer than 6 feet, at all times.",
+    "Pets are allowed only on paved surfaces: campgrounds, parking lots, paved roads, paved viewpoints, the Sunset to Sunrise rim section and the Shared Use Path.",
+    "No pets on unpaved trails or at Piracy Point. Carrying your pet does not change this.",
+    "No pets in public buildings or on shuttle buses.",
+    "Do not leave a pet tied to an object and unattended.",
+    "Pick up after your pet.",
+    "Pets may not make unreasonable noise.",
+    "Rangers can cite you. The park says the minimum fine is $75.",
+    "Only trained service dogs may go off pavement. Emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Ask at the Visitor Center front desk for the Bark Ranger card. Agree to the rules on the card and your dog gets a treat. Tags and patches are sold at the Bryce Canyon Association bookstore. The park's page does not list the price.",
+    "url": "https://www.nps.gov/brca/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "North Campground", "note": "Open all year. About $30 a night. Reserve on Recreation.gov up to 6 months ahead."},
+      {"name": "Sunset Campground", "note": "Closed in winter, roughly mid-October to mid-April. About $30 a night. Reservations open only 14 days ahead."}
+    ],
+    "lodging": [
+      {"name": "Best Western Plus Ruby's Inn, Bryce Canyon City", "note": "Just outside the park. Its own pet policy says pet rooms are in the outer motel-style buildings, up to two dogs of 80 lb each, about $40 a night. Pets cannot be left alone in the room."}
+    ],
+    "boarding": [
+      {"name": "Kennels listed by the park", "note": "There is no kennel in the park. The park's pet page lists kennels in Panguitch (30 miles), Kanab (74 miles), Cedar City (85 miles) and Richfield (100 miles). See that page for names and call ahead."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Dixie National Forest: Red Canyon", "distance": "About 13 miles west on Highway 12", "why": "The same red hoodoos, on national forest land. The local tourism office says leashed dogs are permitted on most Red Canyon trails, such as Birdseye (0.8 mi), Arches (0.7 mi) and Buckhorn (2 mi round trip). A 5-mile paved path also runs beside the highway. Check with the Forest Service visitor center for current rules.", "url": "https://fs.usda.gov/r04/dixie/recreation/red-canyon-visitor-center", "maps": "Red Canyon Visitor Center"},
+    {"name": "Kodachrome Basin State Park", "distance": "About 16 miles by road, through Tropic and Cannonville", "why": "Utah state parks allow dogs on a leash, so you can hike among the rock spires here. Visit Utah suggests the 1.5-mile Angels' Palace Trail.", "url": "https://stateparks.utah.gov/parks/kodachrome-basin/directions/", "maps": "Kodachrome Basin State Park"}
+  ],
+  "seasons": [
+    {"title": "Winter cold and snow", "level": "warn", "detail": "From October to May it falls below freezing nearly every night. December to February is the coldest and snowiest time, with average lows around 15 degrees. Paved paths can be icy, so bring a coat and booties for short-haired dogs."},
+    {"title": "Summer thunderstorms", "level": "danger", "detail": "July and August bring frequent afternoon storms with heavy rain and lots of lightning. The rim is exposed. Walk in the morning and get back to the car when clouds build."},
+    {"title": "Heat in parked cars", "level": "danger", "detail": "Summer highs are only in the high 70s to low 80s, but the park warns that heat is a serious threat to pets in vehicles. Idling and generators are not allowed in park lots, so you cannot leave the air conditioning running."},
+    {"title": "Spring and fall", "level": "info", "detail": "Cool, quiet and good for walking. March and April storms can still drop heavy snow."}
+  ],
+  "wildlife": [
+    "Utah prairie dogs live in colonies near the Visitor Center. The park says they can carry fleas infected with plague and can bite hard. Keep your dog well away from their burrows.",
+    "Mule deer often feed near the rim, and pronghorn are around in the warmer months. A lunging dog can scare them, so keep the leash short.",
+    "Mountain lions and black bears live here but are seldom seen. Do not leave a dog alone at a campsite.",
+    "The park calls this venomous snake territory. Stay on the pavement, where you can see what is ahead."
+  ],
+  "tips": [
+    "Dogs cannot ride the shuttle, so plan to drive to Sunset Point or Sunrise Point, the two ends of the dog-legal rim walk. Go early.",
+    "Want to hike below the rim? Take turns. One person does the trail while the other walks the dog on the paved rim.",
+    "The park's pet page and its Shared Use Path page disagree on where the path ends (Bryce Point or Inspiration Point). Follow the signs on the ground and stay on pavement.",
+    "The nearest kennel on the park's list is in Panguitch, 30 miles away. Book it before your trip, not on the day.",
+    "Campgrounds can fill by noon on weekends from May through October. Reserve ahead.",
+    "The park's rules allow leaving a pet in the car while you hike, but its own BARK pledge says not to. In warm weather, do not do it."
+  ],
+  "checklist": [
+    "Water and a bowl, as there is nowhere for a dog to drink on the rim",
+    "A 6-foot leash",
+    "Waste bags",
+    "A dog coat or blanket for freezing nights",
+    "Booties for ice in winter and hot pavement in summer",
+    "Flea and tick preventive (prairie dog fleas can carry plague)",
+    "A towel for wet paws after summer storms"
+  ],
+  "vets": [
+    {"name": "Kanab Veterinary Hospital", "town": "Kanab"},
+    {"name": "Color Country Animal Hospital", "town": "Cedar City"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Bryce Canyon", "url": "https://www.nps.gov/brca/planyourvisit/pets.htm"},
+    {"label": "NPS: Sunset Point to Sunrise Point", "url": "https://www.nps.gov/thingstodo/sunset-point-to-sunrise-point-hike.htm"},
+    {"label": "NPS: Bryce Canyon Shared Use Path", "url": "https://www.nps.gov/places/000/bryce-canyon-shared-use-path.htm"},
+    {"label": "NPS: Camping in Bryce Canyon", "url": "https://www.nps.gov/brca/planyourvisit/campgrounds.htm"},
+    {"label": "NPS: Fees and Passes", "url": "https://www.nps.gov/brca/planyourvisit/fees.htm"},
+    {"label": "NPS: Bryce Canyon weather", "url": "https://www.nps.gov/brca/planyourvisit/weather.htm"},
+    {"label": "NPS: View wildlife at Bryce Canyon", "url": "https://www.nps.gov/thingstodo/view-wildlife.htm"},
+    {"label": "US Forest Service: Red Canyon Visitor Center", "url": "https://fs.usda.gov/r04/dixie/recreation/red-canyon-visitor-center"},
+    {"label": "Bryce Canyon Country: Red Canyon", "url": "https://www.brycecanyoncountry.com/red-canyon-on-scenic-byway-12/"},
+    {"label": "Visit Utah: Dog-friendly Utah", "url": "https://www.visitutah.com/Articles/dog-friendly-utah-the-road-to-mighty"},
+    {"label": "Ruby's Inn pet policy", "url": "https://www.rubysinn.com/pet-policy"}
+  ],
+  "official": "https://www.nps.gov/brca/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

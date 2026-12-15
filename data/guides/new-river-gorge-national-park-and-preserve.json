@@ -1,0 +1,148 @@
+{
+  "slug": "new-river-gorge-national-park-and-preserve",
+  "name": "New River Gorge National Park and Preserve",
+  "shortName": "New River Gorge",
+  "type": "national",
+  "designation": "National Park & Preserve",
+  "region": "Southern West Virginia",
+  "states": ["West Virginia"],
+  "visits": {
+    "count": 1958440,
+    "year": 2025,
+    "approx": false,
+    "rank": 17,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Fayetteville", "Oak Hill"],
+  "tagline": "Dogs on every trail. Rare for a national park.",
+  "summary": "New River Gorge is one of the easiest national parks to visit with a dog. The park says pets are allowed on all trails, as long as they stay on a 6-foot leash. That means cliff-top overlooks, waterfalls, old mining towns and free riverside camping are all open to you both. The only places dogs cannot go are park buildings and ranger-led programs.",
+  "score": 5,
+  "scoreLabel": "Excellent",
+  "verdict": "Bring the dog. This is a real hiking trip you can do together, as long as you both respect the cliff edges.",
+  "photo": {
+    "id": "kGs5zngARSk",
+    "raw": "https://images.unsplash.com/photo-1687118842044-93502df36618?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8TmV3JTIwUml2ZXIlMjBHb3JnZSUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk4OTc4fDI&ixlib=rb-4.1.0",
+    "alt": "The steel arch of the New River Gorge Bridge rising above thick green forest, seen from Fayette Station Road",
+    "author": "Ian Pearthree",
+    "authorUrl": "https://unsplash.com/@ipear3",
+    "link": "https://unsplash.com/photos/a-large-bridge-over-a-lush-green-forest-kGs5zngARSk"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Pets allowed on all park trails"},
+    {"key": "camping", "status": "yes",  "note": "Free primitive campgrounds, up to 4 pets per site"},
+    {"key": "lodging", "status": "no",   "note": "No lodging in the park. Pet rooms and cabins nearby"},
+    {"key": "water",   "status": "some", "note": "River and creeks, but carry drinking water"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Park campgrounds are free"}
+  ],
+  "allowed": [
+    {"name": "Every trail in the park", "detail": "The official pet page says it plainly: pets are allowed on all trails at New River Gorge. That includes the famous rim hikes like Endless Wall, Long Point and Grandview Rim."},
+    {"name": "Campgrounds", "detail": "All of the park's primitive campgrounds take leashed pets. The limit is 8 people and 4 pets per campsite."},
+    {"name": "Overlooks and boardwalks", "detail": "The Sandstone Falls boardwalk is a quarter mile of accessible boardwalk over two bridges to islands and viewing decks. The park lists no pet closure for it."},
+    {"name": "Riverbanks and creeks", "detail": "Leashed dogs can reach the water along many trails. The park warns that streams may carry bacteria or parasites such as Giardia, so do not let your dog drink from them."}
+  ],
+  "notAllowed": [
+    {"name": "Park buildings and visitor centers", "detail": "No pets inside any park building or visitor center. Canyon Rim, Sandstone, Grandview and Thurmond visitor centers are all included."},
+    {"name": "Ranger-led programs", "detail": "Pets cannot join ranger-led programs. The park says this avoids conflicts with wildlife and other visitors."},
+    {"name": "Off leash, anywhere", "detail": "There is no off-leash area in the park. A physical leash of 6 feet or less is required at all times, on trails and in camp."}
+  ],
+  "hikes": [
+    {"name": "Endless Wall Trail to Diamond Point", "distance": "About 2 mi out and back from Fern Creek Trailhead (2.4 mi one way for the full trail)", "difficulty": "Easy to moderate", "surface": "Forest trail", "why": "Rich forest, a creek crossing and cliff-edge views of the river almost 1,000 feet below. Keep the leash short near the edges.", "maps": "Endless Wall Trail Fern Creek Trailhead"},
+    {"name": "Long Point Trail", "distance": "3.2 mi", "difficulty": "Check with a ranger", "surface": "Forest trail", "why": "The park lists it as an overlook hike. The rock point at the end has drop-offs on the sides, so hold your dog close.", "maps": "Long Point Trailhead, Fayetteville WV"},
+    {"name": "Grandview Rim Trail", "distance": "3.2 mi", "difficulty": "Check with a ranger", "surface": "Forest trail", "why": "Overlooks and views along the rim. Grandview is also closed to hunting, which makes it a calmer pick in fall.", "maps": "Grandview Rim Trail, New River Gorge"},
+    {"name": "Burnwood Trail", "distance": "1.2 mi", "difficulty": "Easy", "surface": "Forest trail", "why": "A short, easy walk through old growth forest that stays away from the gorge edge. Good for older dogs and puppies.", "maps": "Burnwood Trail, New River Gorge"},
+    {"name": "Sandstone Falls Boardwalk", "distance": "0.25 mi one way", "difficulty": "Easy", "surface": "Boardwalk", "why": "Flat and accessible, with bridges to islands and decks facing the falls.", "maps": "Sandstone Falls Boardwalk"},
+    {"name": "Glade Creek Trail to the waterfall", "distance": "About 2 mi to the falls", "difficulty": "Check with a ranger", "surface": "Forest trail", "why": "A creekside walk to a waterfall, with the short Kates Falls Trail (0.4 mi) as a side trip.", "maps": "Glade Creek Trailhead, New River Gorge"}
+  ],
+  "hangouts": [
+    {"name": "Fayette Station", "why": "Down in the gorge under the big bridge. The Fayetteville visitor bureau calls it a favorite watering hole for dogs, with bridge views."},
+    {"name": "Fayetteville Town Park", "why": "Picnic shelters and the Town Park Loop Trail, which the town suggests for dogs because it avoids the overlooks."},
+    {"name": "Wolf Creek", "why": "The town's dog guide points to Wolf Creek Trail for a creek where dogs can splash."},
+    {"name": "Dog-friendly patios in Fayetteville", "why": "Cathedral Cafe, Burrito Bar and the Arrowhead Bike Farm beer garden all welcome leashed dogs outside, says the town's visitor bureau."}
+  ],
+  "rules": [
+    "Pets must always be on a physical leash no longer than 6 feet.",
+    "Pets are allowed on all park trails.",
+    "No pets in any park building or visitor center.",
+    "No pets on ranger-led programs.",
+    "Pick up your pet's waste and put it in the trash.",
+    "Never leave your dog unattended. It is part of the park's B.A.R.K. pledge.",
+    "No more than 8 people and 4 pets per campsite.",
+    "Service animals may go everywhere, but must follow the leash and waste rules. Emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "New River Gorge runs a B.A.R.K. Ranger program. Visit any visitor center and ask to be a B.A.R.K. Ranger. A ranger goes over the rules, helps you take the pledge, and your dog gets a signed certificate. Tags are sold in the bookstores at the park visitor centers. The park page does not list a price.",
+    "url": "https://www.nps.gov/neri/planyourvisit/bark-ranger.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Stone Cliff Beach, Army Camp, Grandview Sandbar and Glade Creek", "note": "Free, primitive, first-come first-served. No reservations, no drinking water, no hookups."},
+      {"name": "War Ridge/Backus Mountain, Brooklyn, Thayer and Meadow Creek", "note": "Also free and primitive. Limited restrooms. Bring all your own water."},
+      {"name": "Stay limit", "note": "14 days total in any 28-day period across park campgrounds."},
+      {"name": "State park and private campgrounds", "note": "The park has no developed campgrounds and points visitors to state parks and private campgrounds nearby. West Virginia State Parks says pets are welcome at its campgrounds."}
+    ],
+    "lodging": [
+      {"name": "Quality Inn New River Gorge, Fayetteville", "note": "The Fayetteville visitor bureau lists up to three pets of any size for about $15 per pet, per night. Confirm when booking."},
+      {"name": "New River Gorge Preserve cabins, Fayetteville", "note": "Pet-friendly cabins, but you must ask for one up front."},
+      {"name": "Babcock, Hawks Nest, Bluestone and Pipestem state parks", "note": "West Virginia State Parks lists these among parks with designated pet-friendly cabins, cottages or lodge rooms. Book a pet unit by name."}
+    ],
+    "boarding": [
+      {"name": "Hide & Seek Dog Retreat", "note": "Listed by the Fayetteville visitor bureau as a retreat for pets while you vacation. Call ahead for rates and space."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Babcock State Park", "distance": "Nearby state park. Check your map for the drive", "why": "Pets are welcome in the campground, and the park has designated pet-friendly cabins. A good base if you want running water and a roof.", "url": "https://wvstateparks.com/pet-friendly-vacation/", "maps": "Babcock State Park, West Virginia"},
+    {"name": "Hawks Nest State Park", "distance": "Nearby state park. Check your map for the drive", "why": "Listed by West Virginia State Parks among parks with designated pet-friendly rooms or cabins. Pets must be leashed and restrained.", "url": "https://wvstateparks.com/pet-friendly-vacation/", "maps": "Hawks Nest State Park, West Virginia"},
+    {"name": "Fayetteville Town Park", "distance": "In Fayetteville, by the north end of the park", "why": "An easy loop trail with no cliff edges, plus picnic shelters. A low-stress walk for dogs that pull or spook.", "url": "https://visitfayettevillewv.com/fayetteville-loves-dogs/", "maps": "Fayetteville Town Park, Fayetteville WV"}
+  ],
+  "seasons": [
+    {"title": "Cliff edges, all year", "level": "danger", "detail": "Many of the best trails run along unfenced cliffs hundreds of feet high. The park says to stay on trails and use extra caution near cliffs and overlooks. Keep the leash short and never use a long line at an overlook."},
+    {"title": "Hunting season", "level": "warn", "detail": "Hunting is permitted in the park, and the park recommends blaze orange during hunting season. A past park notice also suggested an orange vest for pets. Grandview, the Burnwood area and some other spots have been closed to hunting. Ask a ranger for current maps."},
+    {"title": "Spring and summer ticks", "level": "warn", "detail": "The park says to check for ticks in spring and summer. Check your dog's ears, armpits and toes after every hike."},
+    {"title": "Summer heat and water", "level": "warn", "detail": "There is no drinking water at trailheads or campgrounds. Fountains and bottle fillers are at the visitor centers. Fill up there and carry extra for your dog."},
+    {"title": "Seasonal visitor centers", "level": "info", "detail": "Canyon Rim and Sandstone visitor centers are open all year. Grandview and Thurmond are generally open Memorial Day through Labor Day."}
+  ],
+  "wildlife": [
+    "Copperheads and timber rattlesnakes both live in the park. Keep your dog on the trail and out of rock piles and brush.",
+    "Black bears: the park asks campers to camp safely in bear habitat. Keep dog food and bowls packed away, not left out at camp.",
+    "Poison ivy grows along trails. The oil can ride on your dog's coat and get onto your skin.",
+    "Stream water may carry Giardia and other parasites. Pour your dog clean water instead."
+  ],
+  "tips": [
+    "The Fern Creek lot for Endless Wall is small and often fills. Do not park on the road, as cars on Lansing Edmond Road may be towed. Try the Nuttall Trailhead about half a mile farther on.",
+    "Parking lots for popular trails fill quickly. Go early in the day or on a weekday.",
+    "Fill every bottle at a visitor center before you head to a trailhead or campground. There is no water at either.",
+    "For a nervous or pulling dog, pick trails away from the rim, like Burnwood Trail or the Town Park loop in Fayetteville.",
+    "Campgrounds are free and cannot be reserved. Arrive early on weekends and have a backup at a state park or private campground.",
+    "Stop at a visitor center first to take the B.A.R.K. Ranger pledge and ask which trails are busy that day."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Plenty of drinking water and a bowl, since trailheads and camps have none",
+    "Blaze orange vest or bandana for your dog in hunting season",
+    "Tick remover and current tick prevention",
+    "Waste bags",
+    "A harness for better control near cliff edges",
+    "Towel for a wet, muddy dog after creek stops"
+  ],
+  "vets": [
+    {"name": "Fayetteville Veterinary Hospital", "town": "Fayetteville"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at New River Gorge", "url": "https://www.nps.gov/neri/planyourvisit/pets.htm"},
+    {"label": "NPS: New River Gorge B.A.R.K. Ranger", "url": "https://www.nps.gov/neri/planyourvisit/bark-ranger.htm"},
+    {"label": "NPS: Camping at New River Gorge", "url": "https://www.nps.gov/neri/planyourvisit/camping.htm"},
+    {"label": "NPS: Hiking at New River Gorge", "url": "https://www.nps.gov/neri/planyourvisit/hiking.htm"},
+    {"label": "NPS: Hiking safety", "url": "https://www.nps.gov/neri/planyourvisit/hiking-safety.htm"},
+    {"label": "NPS: Endless Wall Trail", "url": "https://www.nps.gov/places/endless-wall-trail.htm"},
+    {"label": "NPS: Sandstone Falls Boardwalk", "url": "https://www.nps.gov/places/sandstone-falls-boardwalk.htm"},
+    {"label": "NPS: Hunting regulations news release (2021)", "url": "https://www.nps.gov/neri/learn/news/new-river-gorge-np-p-hunting-regulations.htm"},
+    {"label": "Visit Fayetteville WV: Fayetteville Loves Dogs", "url": "https://visitfayettevillewv.com/fayetteville-loves-dogs/"},
+    {"label": "West Virginia State Parks: pet-friendly vacations", "url": "https://wvstateparks.com/pet-friendly-vacation/"}
+  ],
+  "official": "https://www.nps.gov/neri/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

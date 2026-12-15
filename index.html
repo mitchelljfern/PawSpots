@@ -152,6 +152,15 @@ svg{flex:none;vertical-align:-2px}
 .am-wash    {--am-fg:oklch(0.53 0.11 215);--am-bg:oklch(0.955 0.03 215);--am-br:oklch(0.88 0.05 215)}
 .am-raw     {--am-fg:oklch(0.52 0.12 45); --am-bg:oklch(0.95 0.035 45); --am-br:oklch(0.88 0.055 45)}
 /* ---------- preview card (mobile map tap) ---------- */
+/* ---------- "Search this area" (appears after the visitor moves the map) ---------- */
+.areabtn{position:absolute;left:50%;top:12px;z-index:960;display:flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;background:var(--card);color:var(--green-dark);font-size:14px;font-weight:650;box-shadow:0 4px 16px rgba(20,40,25,.22), 0 1px 2px rgba(20,40,25,.10);transform:translate(-50%,-8px);opacity:0;visibility:hidden;transition:opacity .2s, transform .2s var(--ease), visibility 0s .2s;white-space:nowrap}
+.areabtn.show{transform:translate(-50%,0);opacity:1;visibility:visible;transition:opacity .2s, transform .2s var(--ease), visibility 0s}
+.areabtn:hover{background:var(--green-soft)}
+.areabtn:focus-visible{outline-offset:2px;border-radius:999px}
+.areabar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 2px 8px;padding:8px 12px;border-radius:10px;background:var(--green-soft);color:var(--green-dark);font-size:13px;font-weight:600}
+.areabar[hidden]{display:none}
+.areabar button{font-weight:650;text-decoration:underline;text-underline-offset:2px;color:var(--green-dark);padding:2px 0}
+.areabar button:hover{color:var(--ink)}
 .preview{position:absolute;left:12px;right:12px;bottom:68px;z-index:950;transform:translateY(140%);transition:transform .25s var(--ease), visibility 0s .25s;visibility:hidden}
 .preview.show{transform:none;visibility:visible;transition:transform .25s var(--ease), visibility 0s}
 .preview .card{box-shadow:0 6px 24px rgba(20,40,25,.22)}
@@ -353,6 +362,7 @@ svg{flex:none;vertical-align:-2px}
   <div class="main">
     <div id="map" role="region" aria-label="Map of dog-friendly places"></div>
     <div class="preview" id="preview"></div>
+    <button type="button" class="areabtn" id="areabtn" tabindex="-1" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search this area</button>
   </div>
 
   <aside class="sheet" id="sheet" aria-label="Places list">
@@ -362,6 +372,7 @@ svg{flex:none;vertical-align:-2px}
     </div>
     <div class="sheet-body" id="sheetbody">
       <div class="deskonly desk-chips" id="deskchips" role="group" aria-label="Place type filters"></div>
+      <div class="areabar" id="areabar" hidden><span>Showing this map area only</span><button type="button" id="areaclear">Show all places</button></div>
       <div id="featwrap"></div>
       <div class="list-h" id="allhead">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -1114,7 +1125,10 @@ const FEAT_CAP = 5;
 const state = {
   types:new Set(), friendly:'any', amen:new Set(), minRating:0, maxDist:0, allFeat:false,
   // Default view spans the whole dataset — SoCal up through the Eastern Sierra.
-  center:{lat:35.20,lng:-117.90}, centerLabel:null, selected:null
+  center:{lat:35.20,lng:-117.90}, centerLabel:null, selected:null,
+  // {s,w,n,e} once the visitor presses "Search this area"; the list is then
+  // limited to that box. Map pins stay everywhere so other areas stay findable.
+  area:null
 };
 const draft = {friendly:'any', amen:new Set(), minRating:0, maxDist:0};
 
@@ -1180,8 +1194,10 @@ const dist = p => {
   return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));
 };
 const fmtDist = d => d<10 ? d.toFixed(1)+' mi' : Math.round(d)+' mi';
-function filtered(){
+const inArea = p => { const a = state.area; return !a || (p.lat>=a.s && p.lat<=a.n && p.lng>=a.w && p.lng<=a.e); };
+function filtered(ignoreArea){
   return PLACES.filter(p=>
+    (ignoreArea || inArea(p)) &&
     (!state.types.size || state.types.has(p.type)) &&
     (state.friendly==='any' || p.friendly===state.friendly) &&
     [...state.amen].every(a=>p.amen.includes(a)) &&
@@ -1235,6 +1251,7 @@ function cardHtml(p){
 }
 function renderList(){
   const list = filtered();
+  const pins = state.area ? filtered(true) : list;
   const feats = list.filter(p=>p.featured);
   const rest = list.filter(p=>!p.featured);
 
@@ -1246,17 +1263,21 @@ function renderList(){
     ${feats.length>FEAT_CAP ? `<button class="feat-more" id="featmore" aria-expanded="${state.allFeat}">${state.allFeat?'Show fewer':`Show all ${feats.length}`}</button>` : ''}` : '';
   $('allhead').style.display = rest.length ? 'flex' : 'none';
   $('cards').innerHTML = rest.length ? rest.map(cardHtml).join('') :
-    (list.length?'':'<div class="empty"><b>No places match</b>Try widening your filters or searching a different area.</div>');
+    (list.length?'':state.area
+      ? '<div class="empty"><b>No places in this map area</b>Zoom out or move the map, then search this area again.</div>'
+      : '<div class="empty"><b>No places match</b>Try widening your filters or searching a different area.</div>');
+  $('areabar').hidden = !state.area;
 
-  const countText = `${list.length} place${list.length===1?'':'s'}${state.centerLabel?` near ${state.centerLabel}`:' across California'}`;
+  const countText = `${list.length} place${list.length===1?'':'s'}${state.area?' in this map area':state.centerLabel?` near ${state.centerLabel}`:' across California'}`;
   $('listcount').textContent = countText;
   $('live').textContent = countText;
 
   // Drop a selection that just got filtered out; otherwise keep the preview
   // card in sync (distances change when the search area moves).
-  if(state.selected!==null && !list.some(p=>p.id===state.selected)) clearSelection();
+  // Pins outside a searched area stay tappable, so check against the pins.
+  if(state.selected!==null && !pins.some(p=>p.id===state.selected)) clearSelection();
   else if(state.selected!==null) $('preview').innerHTML = cardHtml(byId.get(state.selected));
-  renderMarkers(list);
+  renderMarkers(pins);
   document.dispatchEvent(new CustomEvent('pawspots:list'));
 }
 /* One delegated handler covers featured, main list and the mobile preview card. */
@@ -1291,6 +1312,63 @@ function selectPlace(id){
   if(DESKTOP.matches) openDetail(id);
 }
 map.on('click',clearSelection);
+
+/* ============ search this area ============
+   The button shows up only after the visitor pans or zooms the map themselves
+   (not when we fly to a searched city or to their location). Pressing it
+   limits the list to what's on screen and hides it until the map moves again. */
+const areaBtn = $('areabtn');
+let movingOnOurOwn = false, movedByVisitor = false, autoMoveTimer = 0;
+function autoMove(){
+  movingOnOurOwn = true; movedByVisitor = false;
+  clearTimeout(autoMoveTimer);
+  // flyTo to where we already are may never fire moveend; don't stay stuck.
+  autoMoveTimer = setTimeout(()=>{ movingOnOurOwn = false; }, 2500);
+  hideAreaBtn();
+}
+function showAreaBtn(){
+  areaBtn.classList.add('show');
+  areaBtn.removeAttribute('aria-hidden');
+  areaBtn.removeAttribute('tabindex');
+}
+function hideAreaBtn(){
+  if(areaBtn.contains(document.activeElement)) areaBtn.blur();
+  areaBtn.classList.remove('show');
+  areaBtn.setAttribute('aria-hidden','true');
+  areaBtn.setAttribute('tabindex','-1');
+}
+function visitorMoved(){ if(!movingOnOurOwn) movedByVisitor = true; }
+if(hasLeaflet){
+  map.on('dragstart', visitorMoved);
+  map.on('zoomstart', visitorMoved);
+  // Arrow keys / +/- on the focused map pan and zoom without a drag.
+  map.getContainer().addEventListener('keydown', e=>{
+    if(/^(Arrow|\+|-|=)/.test(e.key)) visitorMoved();
+  });
+  map.on('moveend', ()=>{
+    if(movingOnOurOwn){ movingOnOurOwn = false; clearTimeout(autoMoveTimer); return; }
+    if(movedByVisitor){ movedByVisitor = false; showAreaBtn(); }
+  });
+}
+function searchThisArea(){
+  const b = map.getBounds(), c = map.getCenter();
+  state.area = {s:b.getSouth(), w:b.getWest(), n:b.getNorth(), e:b.getEast()};
+  state.center = {lat:c.lat, lng:c.lng};
+  state.centerLabel = null;
+  searchEl.value = '';
+  locBtn && locBtn.classList.remove('on');
+  hideAreaBtn();
+  renderList();
+  $('sheetbody').scrollTop = 0;
+  if(!DESKTOP.matches && !filtered().length) toast('No places in this map area yet. Try zooming out.');
+}
+function clearArea(){
+  state.area = null;
+  renderList();
+  if(hasLeaflet) showAreaBtn();
+}
+areaBtn.addEventListener('click', searchThisArea);
+$('areaclear').addEventListener('click', clearArea);
 
 /* ============ detail ============ */
 let lastFocus = null;
@@ -1464,7 +1542,7 @@ function renderFilterPanel(){
   // group rather than offering filters that can only return nothing.
   $('f-rating').closest('.fgroup').style.display = PLACES.some(p=>p.rating!=null) ? '' : 'none';
   optRow('f-dist',[[0,'Any'],[5,'5 mi'],[10,'10 mi'],[25,'25 mi'],[50,'50 mi'],[100,'100 mi']],()=>draft.maxDist,v=>draft.maxDist=v,false);
-  $('distnote').textContent = state.centerLabel ? `Measured from ${state.centerLabel==='you'?'your location':state.centerLabel}` : 'Measured from the middle of the map — search an area to refine';
+  $('distnote').textContent = state.area ? 'Measured from the middle of the map area you searched' : state.centerLabel ? `Measured from ${state.centerLabel==='you'?'your location':state.centerLabel}` : 'Measured from the middle of the map — search an area to refine';
 }
 let filterOpener = null;
 function filtersOpen(){ return $('fpanel').classList.contains('show'); }
@@ -1523,9 +1601,10 @@ function setActive(i){
 }
 function goArea(a){
   areaPicked = true;
-  state.center={lat:a.lat,lng:a.lng}; state.centerLabel=a.q;
+  state.center={lat:a.lat,lng:a.lng}; state.centerLabel=a.q; state.area=null;
   searchEl.value=`${a.q}, CA`;
   closeSuggest();
+  autoMove();
   if(REDUCED.matches) map.setView([a.lat,a.lng],a.z);
   else map.flyTo([a.lat,a.lng],a.z,{duration:.8});
   renderList();
@@ -1697,12 +1776,14 @@ function zoomToVisitor(here, fromButton){
   }
   state.center = {lat:here.lat, lng:here.lng};
   state.centerLabel = 'you';
+  state.area = null;
   searchEl.value = '';
   showYou(here);
   locBtn && locBtn.classList.add('on');
   if(hasLeaflet){
     const pts = [[here.lat,here.lng], ...near.filter(n=>n.d<=NEAR_MILES).slice(0,6).map(n=>[n.p.lat,n.p.lng])];
     const opts = {padding:[48,48], maxZoom:13, animate:!REDUCED.matches, duration:.8};
+    autoMove();
     if(REDUCED.matches) map.fitBounds(pts,opts); else map.flyToBounds(pts,opts);
   }
   renderList();

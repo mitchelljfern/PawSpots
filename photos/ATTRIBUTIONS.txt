@@ -67,3 +67,18 @@ ocean-beach-dog-beach.jpg
   The jetty at Ocean Beach Dog Beach, San Diego
   Author: hakkun | License: CC BY-SA 3.0
   https://commons.wikimedia.org/wiki/File:Dog_Beach_Jetty_-_panoramio.jpg
+
+heart-rock-trail.jpg
+  Heart Rock waterfall, San Bernardino National Forest near Crestline
+  Author: Tania C. Parra, U.S. Forest Service | License: Public domain
+  https://commons.wikimedia.org/wiki/File:Heart_Rock_Trail_(47280667481).jpg
+
+pioneertown-motel.jpg
+  The Pioneertown Motel courtyard, Pioneertown
+  Author: Don Graham | License: CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Motel,_Pioneertown,_CA_4-13-13a_(8698474293).jpg
+
+oasis-of-mara.jpg
+  Oasis of Mara, Joshua Tree National Park, Twentynine Palms
+  Author: Robb Hannawacker, National Park Service | License: CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Oasis_of_Mara;_Twentynine_Palms,_CA_-_03.jpg

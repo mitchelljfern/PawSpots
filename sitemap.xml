@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://pawspots.netlify.app/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/community/</loc><changefreq>weekly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/acadia-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/anza-borrego-desert-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/arches-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/badlands-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/bear-mountain-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/belle-isle-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/big-basin-redwoods-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/bryce-canyon-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/calaveras-big-trees-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/capitol-reef-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/cardiff-state-beach/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/channel-islands-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/chatfield-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/crystal-cove-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/cuyahoga-valley-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/death-valley-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/deception-pass-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/devils-lake-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/folsom-lake-state-recreation-area/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/gantry-plaza-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/gateway-arch-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/glacier-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
@@ -42,6 +47,7 @@
 <url><loc>https://pawspots.netlify.app/guides/montana-de-oro-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/mount-diablo-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/mount-rainier-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/mount-san-jacinto-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/mount-tamalpais-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/new-river-gorge-national-park-and-preserve/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/niagara-falls-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
@@ -62,6 +68,7 @@
 <url><loc>https://pawspots.netlify.app/guides/sequoia-kings-canyon-national-parks/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/shenandoah-national-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/sonoma-coast-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/guides/south-carlsbad-state-beach/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/starved-rock-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/sunken-meadow-state-park/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/torrey-pines-state-natural-reserve/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq></url>

@@ -26,7 +26,7 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 - **Most dog-friendly** — the amber-paw list of featured places, pinned above the main results. It shows the five nearest, with a "Show all" toggle for the rest; the map always shows every featured pin.
 - **Amenity icons** — each amenity has its own colour and icon: water bowls blue, dog menu green, shade red, treats orange, off-leash teal, dog beds violet, fencing indigo, small-dog area pink, self-serve wash cyan, raw food amber. Each `.am-*` class sets three custom properties (`--am-fg`, `--am-bg`, `--am-br`) and every surface reads them, so a new amenity needs one CSS rule and one icon.
 - **Detail view** — amenities grid, photo gallery, pet fee and limits for hotels, and a banner spelling out the dog policy. The wording follows the place type: patio-only for restaurants, off-leash for parks, dogs-welcome-inside for shops.
-- **Photos** — 10 places have a real photo, shown as the card thumbnail and the detail hero. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.
+- **Photos** — 13 places have a real photo, shown as the card thumbnail and the detail hero. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.
 - **Link previews** — favicon, Apple touch icon and a 1200x630 social card, so links unfurl properly in iMessage, Slack, Facebook and X.
 - **Park guides** — a Guides tab in the top bar leads to per-park dog guides for California's national and state parks. See [Park guides](#park-guides).
 - **Near me** — on arrival the page asks for the visitor's location. If they allow it and are within 60 miles of a listed place, the map frames them and their nearest places, and distances are measured from them. If they decline or are further away, the page stays on the all-California view (with a short note when they're out of range). The locate button above the zoom control asks again.
@@ -71,12 +71,12 @@ To make it real, replace the `db` and `Auth` objects at the top of `account/acco
 
 ## Data
 
-All 117 places are real, imported from two CSVs in `data/`:
+All 179 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 48 restaurants and bars, 23 hotels
-- `petstores-dogparks.csv` — 32 dog parks, 6 beaches, 8 pet stores
+- `dogfriendly-california.csv` — 51 restaurants and bars, 23 hotels
+- `petstores-dogparks.csv` — 89 dog parks, 8 beaches, 8 pet stores
 
-The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County first) have no Google rating and show "Not rated yet"; each was geocoded with OpenStreetMap Nominatim.
+The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, then San Diego) have no Google rating and show "Not rated yet"; each was geocoded with OpenStreetMap Nominatim.
 
 Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`.
 
@@ -98,7 +98,7 @@ The importer holds every mapping decision from CSV column to app field, so the r
 
 ### Photos
 
-Ten places have a photo. Sources, credits and licences live in `tools/photos.json`, keyed by a slug whose `place` must match a Name in the CSVs exactly — the importer fails loudly if it doesn't, so a renamed place can't silently lose its picture.
+Thirteen places have a photo. Sources, credits and licences live in `tools/photos.json`, keyed by a slug whose `place` must match a Name in the CSVs exactly — the importer fails loudly if it doesn't, so a renamed place can't silently lose its picture.
 
 **The credits are load-bearing.** Most of these images are CC BY or CC BY-SA, which permit publication only with the author credited, so the credit travels with the photo into the page and renders under every hero. Don't strip it. `photos/ATTRIBUTIONS.txt` keeps the original notice as delivered.
 

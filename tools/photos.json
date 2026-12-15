@@ -81,5 +81,29 @@
     "author": "Taro the Shiba Inu (Flickr)",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_at_Shorebreaks_Patio_Pet-a-Potty.jpg"
+  },
+  "nates-point-dog-park": {
+    "file": "nates-point-dog-park.jpg",
+    "place": "Nate's Point Dog Park",
+    "alt": "The fenced, tree-shaded grounds of Nate's Point Dog Park in Balboa Park",
+    "author": "RightCowLeftCoast",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nate's_Point_Dog_Park.jpg"
+  },
+  "del-mar-north-beach": {
+    "file": "del-mar-north-beach.jpg",
+    "place": "Del Mar North Beach",
+    "alt": "Del Mar's dog beach where the San Dieguito River meets the ocean, seen from the bluffs",
+    "author": "Z3lvs",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_View_from_James_Scripps_Bluff_Preserve.jpg"
+  },
+  "ocean-beach-dog-beach": {
+    "file": "ocean-beach-dog-beach.jpg",
+    "place": "Ocean Beach Dog Beach",
+    "alt": "Sand and the rock jetty at Ocean Beach Dog Beach in San Diego",
+    "author": "hakkun",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_Beach_Jetty_-_panoramio.jpg"
   }
 }

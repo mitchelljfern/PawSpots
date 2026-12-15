@@ -20,7 +20,7 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 
 ## What's in it
 
-- **Map** — pannable Leaflet map of California. Pins are colour- and icon-coded: green fill for fully dog-friendly, white with a green outline for patio-only, and a larger amber paw for featured places. Each type has its own glyph (fork & knife, beer mug, coffee cup, hotel bed, storefront, fire hydrant for dog parks) on pins, filter chips, list cards and the detail view.
+- **Map** — pannable Leaflet map of California. Pins are colour- and icon-coded: green fill for fully dog-friendly, white with a green outline for patio-only, and a larger amber paw for featured places. Each type has its own glyph (fork & knife, beer mug, coffee cup, hotel bed, storefront, fire hydrant for dog parks, waves for beaches, a mountain for trails) on pins, filter chips, list cards and the detail view.
 - **Search** — autosuggest over 30 California cities and ZIP codes. Selecting an area flies the map there and recalculates every distance. Keyboard-navigable (arrow keys, Enter, Escape).
 - **Filters** — business type chips plus a panel for friendliness level, amenities, minimum rating and distance. The options are derived from the data, so a type or amenity nothing has is not offered, and the rating group stays hidden while nothing is rated. The active-filter count shows on the Filters button.
 - **Most dog-friendly** — the amber-paw list of featured places, pinned above the main results. It shows the five nearest, with a "Show all" toggle for the rest; the map always shows every featured pin.
@@ -59,12 +59,14 @@ Rules were researched in October 2026 from the official NPS and California State
 
 ## Data
 
-All 79 places are real, imported from two CSVs in `data/`:
+All 117 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 32 restaurants and bars, 23 hotels
-- `petstores-dogparks.csv` — 16 dog parks, 8 pet stores
+- `dogfriendly-california.csv` — 48 restaurants and bars, 23 hotels
+- `petstores-dogparks.csv` — 32 dog parks, 6 beaches, 8 pet stores
 
-77 of the 79 carry a real Google rating and review count; the two exceptions (Mammoth Lakes Community Dog Park, Woofpak Pet Kitchen) are not yet rated on Google and show "Not rated yet".
+The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County first) have no Google rating and show "Not rated yet"; each was geocoded with OpenStreetMap Nominatim.
+
+Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`.
 
 ### Rebuilding the data
 

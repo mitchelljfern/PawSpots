@@ -449,11 +449,16 @@ const TICON = (t,c='currentColor',s=14)=>({
  hotel:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M3 19v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 19h18M3 19v2M21 19v2M7 10V7h4v3"/><circle cx="7" cy="13.5" r="0.5" fill="${c}"/></svg>`,
  store:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l1.5-4h13L20 8M4 8v12h16V8M4 8h16M9 20v-6h6v6"/></svg>`,
  // A fire hydrant for dog parks — unmistakable at pin size.
- park:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 21h11M9 21v-8h6v8M9 13V9.5a3 3 0 0 1 6 0V13M6.5 14.5h2.5M15 14.5h2.5M10 6.5h4"/></svg>`
+ park:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 21h11M9 21v-8h6v8M9 13V9.5a3 3 0 0 1 6 0V13M6.5 14.5h2.5M15 14.5h2.5M10 6.5h4"/></svg>`,
+ // Two rolling waves for beaches.
+ beach:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5 2.4 1.5 4 1.5 2.4-1.5 3-1.5M2.5 16c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5 2.4 1.5 4 1.5 2.4-1.5 3-1.5"/></svg>`,
+ // A mountain with a summit path for trails.
+ trail:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 20.5 9.5 8l4 7 2.5-4 5.5 9.5z"/><path d="M8 13.5l1.5 1 1.5-1"/></svg>`
 }[t]);
 const AMEN = {water:'Water bowls', menu:'Dog menu', treats:'Free treats', offleash:'Off-leash area', shade:'Shade', beds:'Dog beds',
               fenced:'Fully fenced', smalldog:'Small-dog area', wash:'Self-serve wash', raw:'Raw & fresh food'};
-const TYPES = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee', hotel:'Hotel', store:'Pet store', park:'Dog park'};
+const TYPES = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee', hotel:'Hotel', store:'Pet store', park:'Dog park',
+               beach:'Beach', trail:'Trail'};
 
 /* ============ sample data — Orange County ============ */
 /* PLACES:START */
@@ -464,8 +469,8 @@ const PLACES = [
   blurb:"Dog menu. Inside + outside, large patio. Southern food in a 19th-century house."},
  {id:3,name:"Park Bench Cafe",type:"restaurant",city:"Huntington Beach",addr:"17732 Goldenwest St, Huntington Beach, CA 92647",lat:33.7015,lng:-118.006,rating:4.6,reviews:1226,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
   blurb:"Dog menu: full canine menu (Rover Easy, Hot Diggity Dog, Peanut Butter Bone). Outdoor-focused, dedicated doggie dining area. Best full dog-date spot in OC."},
- {id:4,name:"Zimzala",type:"restaurant",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.657,lng:-117.999,rating:4.3,reviews:18,friendly:"patio",amen:["water", "menu"],featured:true,
-  blurb:"Dog menu: beef, chicken, or fish plates. Inside + outside, dogs patio only. Pairs with Kimpton Shorebreak stay."},
+ {id:4,name:"Pacific Hideaway",type:"restaurant",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.6583,lng:-118.0028,friendly:"patio",amen:["water", "menu"],featured:true,
+  blurb:"Dog menu: chicken and rice, fish and sweet potato, or beef and veg. Inside + outside, dogs patio only. Pairs with Kimpton Shorebreak stay."},
  {id:5,name:"Sandy's Beach Shack",type:"restaurant",city:"Huntington Beach",addr:"315 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.6555,lng:-118.0,rating:4.5,reviews:2323,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: grilled chicken or ground beef with kibble. Inside + outside, beachfront patio. $1 per dog order donated to HB Dog Beach."},
  {id:6,name:"Slater's 50/50",type:"restaurant",city:"Huntington Beach",addr:"17071 Beach Blvd, Huntington Beach, CA 92647",lat:33.716,lng:-117.9885,rating:4.2,reviews:1588,friendly:"patio",amen:["water", "menu"],featured:true,
@@ -525,7 +530,7 @@ const PLACES = [
  {id:33,name:"Montage Laguna Beach",type:"hotel",city:"Laguna Beach",addr:"30801 Coast Hwy, Laguna Beach, CA 92651",lat:33.5065,lng:-117.752,rating:4.7,reviews:5983,friendly:"full",amen:["water", "menu", "treats", "shade"],featured:true,fee:"Fee applies",photo:"montage-laguna-beach",alt:"The pool at Montage Laguna Beach overlooking the ocean",credit:{"a": "Seasonscreep", "l": "CC BY 4.0", "u": "https://commons.wikimedia.org/wiki/File:Montage_Laguna_Beach_pool_2026.jpg"},
   blurb:"Dog menu: Furry Friend Menu (beef tenderloin or seared salmon with quinoa). Rooms + outdoor areas. Salmon plate safe for beef allergy."},
  {id:34,name:"Kimpton Shorebreak",type:"hotel",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.6573,lng:-117.9993,rating:4.6,reviews:1859,friendly:"full",amen:["water", "menu", "treats"],featured:true,fee:"No fee, no size/number limits",photo:"kimpton-shorebreak",alt:"A dog on the patio at the Shorebreak Hotel in Huntington Beach",credit:{"a": "Taro the Shiba Inu (Flickr)", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_at_Shorebreaks_Patio_Pet-a-Potty.jpg"},
-  blurb:"Dog menu: via Zimzala. Rooms, lobby, Zimzala patio."},
+  blurb:"Dog menu: via Pacific Hideaway. Rooms, lobby, Pacific Hideaway patio."},
  {id:35,name:"Kimpton Everly",type:"hotel",city:"Los Angeles",addr:"1800 Argyle Ave, Los Angeles, CA 90028",lat:34.102,lng:-118.326,rating:4.3,reviews:1372,friendly:"full",amen:["water", "treats", "beds"],featured:false,fee:"No fee, no limits",
   blurb:"Rooms, lobby, wine hour."},
  {id:36,name:"Kimpton Hotel Palomar",type:"hotel",city:"Los Angeles",addr:"10740 Wilshire Blvd, Los Angeles, CA 90024",lat:34.057,lng:-118.443,rating:4.2,reviews:1550,friendly:"full",amen:["water", "treats", "beds"],featured:false,fee:"No fee, no limits",
@@ -568,54 +573,130 @@ const PLACES = [
   blurb:"Rooms."},
  {id:55,name:"Best Western Bishop Lodge",type:"hotel",city:"Bishop",addr:"1025 N Main St, Bishop, CA 93514",lat:37.3755,lng:-118.3948,rating:3.8,reviews:765,friendly:"full",amen:["water"],featured:false,fee:"$35/night",
   blurb:"Rooms (crate required if left alone)."},
- {id:56,name:"Costa Mesa Bark Park",type:"park",city:"Costa Mesa",addr:"890 Arlington Dr, Costa Mesa, CA 92626",lat:33.6693,lng:-117.9089,rating:4.5,reviews:718,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:56,name:"Kathy May's Lakeview Cafe",type:"restaurant",city:"Huntington Beach",addr:"6611 Lakeview Dr, Huntington Beach, CA 92648",lat:33.6993,lng:-118.0106,friendly:"patio",amen:["water"],featured:false,
+  blurb:"Outdoor patio only. In Huntington Central Park."},
+ {id:57,name:"Fred's Mexican Cafe",type:"restaurant",city:"Huntington Beach",addr:"300 Pacific Coast Hwy Suite 201, Huntington Beach, CA 92648",lat:33.6572,lng:-118.0011,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Upstairs at Pier Plaza."},
+ {id:58,name:"Las Brisas",type:"restaurant",city:"Laguna Beach",addr:"361 Cliff Dr, Laguna Beach, CA 92651",lat:33.5433,lng:-117.7884,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Ocean-view open-air patio."},
+ {id:59,name:"Zinc Cafe & Market",type:"restaurant",city:"Laguna Beach",addr:"350 Ocean Ave, Laguna Beach, CA 92651",lat:33.5448,lng:-117.7827,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Small patio. Leashed dogs."},
+ {id:60,name:"Urth Caffe Laguna Beach",type:"restaurant",city:"Laguna Beach",addr:"308 N Pacific Coast Hwy, Laguna Beach, CA 92651",lat:33.5442,lng:-117.7885,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. About 20 patio tables."},
+ {id:61,name:"Maro Wood Grill",type:"restaurant",city:"Laguna Beach",addr:"1915 S Coast Hwy, Laguna Beach, CA 92651",lat:33.5279,lng:-117.7706,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Turf-covered patio."},
+ {id:62,name:"Ristorante Rumari",type:"restaurant",city:"Laguna Beach",addr:"1826 S Coast Hwy, Laguna Beach, CA 92651",lat:33.5287,lng:-117.7709,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only, dogs under 30 lb."},
+ {id:63,name:"What a Dish Cafe",type:"restaurant",city:"Dana Point",addr:"24921 Dana Point Harbor Dr Suite B100, Dana Point, CA 92629",lat:33.4634,lng:-117.695,friendly:"patio",amen:["menu"],featured:true,
+  blurb:"Dog menu: pup cup. Outdoor patio only."},
+ {id:64,name:"Proud Mary's",type:"restaurant",city:"Dana Point",addr:"34689 Golden Lantern St, Dana Point, CA 92629",lat:33.4593,lng:-117.6925,friendly:"patio",amen:["water", "shade"],featured:false,
+  blurb:"Outdoor patio only. Covered harbor-view patio."},
+ {id:65,name:"Craft House",type:"restaurant",city:"Dana Point",addr:"34094 Pacific Coast Hwy, Dana Point, CA 92629",lat:33.4659,lng:-117.7061,friendly:"patio",amen:["menu", "shade"],featured:true,
+  blurb:"Dog menu: burger patty. Outdoor patio only. Covered patio."},
+ {id:66,name:"The Shwack Beach Grill",type:"restaurant",city:"Dana Point",addr:"24502 Del Prado Ave, Dana Point, CA 92629",lat:33.4653,lng:-117.702,friendly:"patio",amen:["water", "treats"],featured:false,
+  blurb:"Outdoor patio only."},
+ {id:67,name:"Green Cheek Beer Co.",type:"bar",city:"Costa Mesa",addr:"2957 Randolph Ave Unit B, Costa Mesa, CA 92626",lat:33.6788,lng:-117.8883,friendly:"patio",amen:["water", "shade"],featured:false,
+  blurb:"Outdoor patio only. Large covered patio."},
+ {id:68,name:"Riip Beer Co.",type:"bar",city:"Huntington Beach",addr:"17236 Pacific Coast Hwy, Huntington Beach, CA 92649",lat:33.713,lng:-118.0644,friendly:"patio",amen:["water"],featured:false,
+  blurb:"Outdoor patio only. Across from Bolsa Chica State Beach. Leashed, calm dogs."},
+ {id:69,name:"Docent Brewing",type:"bar",city:"San Clemente",addr:"123 Avenida Del Mar, San Clemente, CA 92672",lat:33.4268,lng:-117.6136,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Downtown San Clemente tasting room."},
+ {id:70,name:"OC Local Taproom",type:"bar",city:"Laguna Niguel",addr:"30100 Town Center Dr Suite A, Laguna Niguel, CA 92677",lat:33.5255,lng:-117.7135,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Large patio."},
+ {id:71,name:"Laguna Beach Beer Company",type:"bar",city:"Laguna Beach",addr:"859 Laguna Canyon Rd, Laguna Beach, CA 92651",lat:33.5501,lng:-117.7797,friendly:"patio",amen:[],featured:false,
+  blurb:"Outdoor patio only. Taproom and kitchen."},
+ {id:72,name:"Costa Mesa Bark Park",type:"park",city:"Costa Mesa",addr:"890 Arlington Dr, Costa Mesa, CA 92626",lat:33.6693,lng:-117.9089,rating:4.5,reviews:718,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Grass/dirt. 2 acres, closed Wednesdays for maintenance, 7am-9pm."},
- {id:57,name:"Bellis Park Dog Area",type:"park",city:"Buena Park",addr:"7171 8th St, Buena Park, CA 90621",lat:33.864,lng:-117.995,rating:4.3,reviews:743,friendly:"full",amen:["offleash", "fenced"],featured:false,
+ {id:73,name:"Bellis Park Dog Area",type:"park",city:"Buena Park",addr:"7171 8th St, Buena Park, CA 90621",lat:33.864,lng:-117.995,rating:4.3,reviews:743,friendly:"full",amen:["offleash", "fenced"],featured:false,
   blurb:"Surface: Grass. Bring your own water. Closed Wednesdays."},
- {id:58,name:"Best Friend Dog Park",type:"park",city:"Huntington Beach",addr:"Edwards St, Huntington Beach, CA 92647",lat:33.706,lng:-118.014,rating:4.5,reviews:710,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:74,name:"Best Friend Dog Park",type:"park",city:"Huntington Beach",addr:"Edwards St, Huntington Beach, CA 92647",lat:33.706,lng:-118.014,rating:4.5,reviews:710,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Wood chips. Plenty of seating for owners."},
- {id:59,name:"Huntington Dog Beach",type:"park",city:"Huntington Beach",addr:"20211 Huntington Bch Bike Trl (PCH between Seapoint & 21st), Huntington Beach, CA 92648",lat:33.665,lng:-118.009,rating:4.8,reviews:7036,friendly:"full",amen:["offleash"],featured:false,photo:"huntington-dog-beach",alt:"Huntington Dog Beach looking north towards Bolsa Chica",credit:{"a": "Dicklyon", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Huntington_Dog_Beach_and_Bolsa_Chica.jpg"},
-  blurb:"Surface: Sand. Bring your own water. Off-leash beach. Pairs with Park Bench Cafe or Sandy's afterward."},
- {id:60,name:"Laguna Beach Dog Park",type:"park",city:"Laguna Beach",addr:"20672 Laguna Canyon Rd, Laguna Beach, CA 92651",lat:33.579,lng:-117.766,rating:4.7,reviews:490,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:75,name:"Huntington Dog Beach",type:"beach",city:"Huntington Beach",addr:"20211 Huntington Bch Bike Trl (PCH between Seapoint & 21st), Huntington Beach, CA 92648",lat:33.665,lng:-118.009,rating:4.8,reviews:7036,friendly:"full",amen:["offleash"],featured:false,photo:"huntington-dog-beach",alt:"Huntington Dog Beach looking north towards Bolsa Chica",credit:{"a": "Dicklyon", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Huntington_Dog_Beach_and_Bolsa_Chica.jpg"},
+  blurb:"Surface: Sand. Bring your own water. Off-leash. Pairs with Park Bench Cafe or Sandy's afterward."},
+ {id:76,name:"Laguna Beach Dog Park",type:"park",city:"Laguna Beach",addr:"20672 Laguna Canyon Rd, Laguna Beach, CA 92651",lat:33.579,lng:-117.766,rating:4.7,reviews:490,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Decomposed granite with grass patches. First dog park in OC (1992), ~2 acres, sunrise to sunset, free parking."},
- {id:61,name:"Pooch Park",type:"park",city:"Laguna Niguel",addr:"31575 Golden Lantern, Laguna Niguel, CA 92677",lat:33.509,lng:-117.7,rating:4.3,reviews:155,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:77,name:"Pooch Park",type:"park",city:"Laguna Niguel",addr:"31575 Golden Lantern, Laguna Niguel, CA 92677",lat:33.509,lng:-117.7,rating:4.3,reviews:155,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Turf. ~2 acres, wash station near exit, gold standard for suburban OC parks."},
- {id:62,name:"Orange Dog Park",type:"park",city:"Orange",addr:"190 S Yorba St, Orange, CA 92869",lat:33.787,lng:-117.833,rating:4.6,reviews:899,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:78,name:"Orange Dog Park",type:"park",city:"Orange",addr:"190 S Yorba St, Orange, CA 92869",lat:33.787,lng:-117.833,rating:4.6,reviews:899,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Natural turf and dirt. Dog exercise equipment on site."},
- {id:63,name:"Irvine Central Bark",type:"park",city:"Irvine",addr:"6405 Oak Canyon, Irvine, CA 92618",lat:33.682,lng:-117.742,rating:4.5,reviews:1003,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
+ {id:79,name:"Irvine Central Bark",type:"park",city:"Irvine",addr:"6405 Oak Canyon, Irvine, CA 92618",lat:33.682,lng:-117.742,rating:4.5,reviews:1003,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Grass. ~3 acres of open field, opened 2000."},
- {id:64,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,rating:4.7,reviews:4175,friendly:"full",amen:["offleash"],featured:false,
+ {id:80,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,rating:4.7,reviews:4175,friendly:"full",amen:["offleash"],featured:false,
   blurb:"Surface: Packed dirt and grass. Bring your own water. Biggest off-leash space in the county, recall-reliable dogs only, $5-7 vehicle fee."},
- {id:65,name:"Recreation Park Dog Park",type:"park",city:"Long Beach",addr:"5201 E 7th St, Long Beach, CA 90804",lat:33.774,lng:-118.142,rating:4.5,reviews:825,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:81,name:"Recreation Park Dog Park",type:"park",city:"Long Beach",addr:"5201 E 7th St, Long Beach, CA 90804",lat:33.774,lng:-118.142,rating:4.5,reviews:825,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Grass. 2 acres, may close Monday mornings for maintenance."},
- {id:66,name:"Rosie's Dog Beach",type:"park",city:"Long Beach",addr:"5000 E Ocean Blvd, Long Beach, CA 90803",lat:33.759,lng:-118.14,rating:4.7,reviews:8466,friendly:"full",amen:["offleash"],featured:false,photo:"rosies-dog-beach",alt:"A bulldog on the sand at Rosie's Dog Beach in Long Beach",credit:{"a": "Justin Rudd", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:A_bulldog_at_Rosie%27s_Dog_Beach.jpg"},
-  blurb:"Surface: Sand. Bring your own water. LA County's main off-leash beach."},
- {id:67,name:"Coronado Dog Beach",type:"park",city:"Coronado",addr:"Ocean Blvd (north end of Coronado Beach), Coronado, CA 92118",lat:32.694,lng:-117.186,rating:4.7,reviews:13610,friendly:"full",amen:["offleash"],featured:false,photo:"coronado-dog-beach",alt:"A Saint Bernard on the sand at Coronado dog beach",credit:{"a": "Jamie Lantzy", "l": "CC BY 2.5", "u": "https://commons.wikimedia.org/wiki/File:Saint_bernard_at_coronado_beach.jpg"},
-  blurb:"Surface: Sand. Bring your own water. Pairs with Crown City Inn or Hotel del Coronado stays."},
- {id:68,name:"Arroyo Burro (Hendry's) Beach",type:"park",city:"Santa Barbara",addr:"2981 Cliff Dr, Santa Barbara, CA 93109",lat:34.403,lng:-119.742,rating:4.7,reviews:3420,friendly:"full",amen:["offleash"],featured:false,photo:"arroyo-burro-beach",alt:"Arroyo Burro Beach photographed around 1900, with a horse and buggy on the sand",credit:{"a": "Unknown", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:ArroyoBurroBeach_Buggy_c1900.jpg"},
+ {id:82,name:"Rosie's Dog Beach",type:"beach",city:"Long Beach",addr:"5000 E Ocean Blvd, Long Beach, CA 90803",lat:33.759,lng:-118.14,rating:4.7,reviews:8466,friendly:"full",amen:["offleash"],featured:false,photo:"rosies-dog-beach",alt:"A bulldog on the sand at Rosie's Dog Beach in Long Beach",credit:{"a": "Justin Rudd", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:A_bulldog_at_Rosie%27s_Dog_Beach.jpg"},
+  blurb:"Surface: Sand. Bring your own water. Off-leash. LA County's main off-leash beach."},
+ {id:83,name:"Coronado Dog Beach",type:"beach",city:"Coronado",addr:"Ocean Blvd (north end of Coronado Beach), Coronado, CA 92118",lat:32.694,lng:-117.186,rating:4.7,reviews:13610,friendly:"full",amen:["offleash"],featured:false,photo:"coronado-dog-beach",alt:"A Saint Bernard on the sand at Coronado dog beach",credit:{"a": "Jamie Lantzy", "l": "CC BY 2.5", "u": "https://commons.wikimedia.org/wiki/File:Saint_bernard_at_coronado_beach.jpg"},
+  blurb:"Surface: Sand. Bring your own water. Off-leash. Pairs with Crown City Inn or Hotel del Coronado stays."},
+ {id:84,name:"Arroyo Burro (Hendry's) Beach",type:"beach",city:"Santa Barbara",addr:"2981 Cliff Dr, Santa Barbara, CA 93109",lat:34.403,lng:-119.742,rating:4.7,reviews:3420,friendly:"full",amen:["offleash"],featured:false,photo:"arroyo-burro-beach",alt:"Arroyo Burro Beach photographed around 1900, with a horse and buggy on the sand",credit:{"a": "Unknown", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:ArroyoBurroBeach_Buggy_c1900.jpg"},
   blurb:"Surface: Sand. Bring your own water. Off-leash east of the slough mouth. Boathouse restaurant adjacent. Self-serve dog wash in the parking lot."},
- {id:69,name:"Mammoth Lakes Community Dog Park",type:"park",city:"Mammoth Lakes",addr:"190 College Pkwy, Mammoth Lakes, CA 93546",lat:37.644,lng:-118.962,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
+ {id:85,name:"Mammoth Lakes Community Dog Park",type:"park",city:"Mammoth Lakes",addr:"190 College Pkwy, Mammoth Lakes, CA 93546",lat:37.644,lng:-118.962,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Custom dog turf (465 sq m). Opened Nov 2024, ~1 acre, 4 benches, parking for ~40 cars."},
- {id:70,name:"Bishop City Park Dog Park",type:"park",city:"Bishop",addr:"Bishop City Park (off N Main St), Bishop, CA 93514",lat:37.369,lng:-118.4,rating:4.6,reviews:189,friendly:"full",amen:["offleash", "water", "shade", "fenced"],featured:false,
+ {id:86,name:"Bishop City Park Dog Park",type:"park",city:"Bishop",addr:"Bishop City Park (off N Main St), Bishop, CA 93514",lat:37.369,lng:-118.4,rating:4.6,reviews:189,friendly:"full",amen:["offleash", "water", "shade", "fenced"],featured:false,
   blurb:"Surface: Grass. Central location in a very walkable dog town."},
- {id:71,name:"Zoey's Dog Park",type:"park",city:"Lone Pine",addr:"430 N Main St, Lone Pine, CA 93545",lat:36.61,lng:-118.063,rating:4.5,reviews:75,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+ {id:87,name:"Zoey's Dog Park",type:"park",city:"Lone Pine",addr:"430 N Main St, Lone Pine, CA 93545",lat:36.61,lng:-118.063,rating:4.5,reviews:75,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Grass. Bring your own water. Best leg-stretch stop on the 395 through Lone Pine."},
- {id:72,name:"Healthy Spot",type:"store",city:"Costa Mesa",addr:"1880 Newport Blvd, Costa Mesa, CA 92627",lat:33.639,lng:-117.9195,rating:4.6,reviews:121,friendly:"full",amen:["raw"],featured:false,
+ {id:88,name:"Healthy Spot",type:"store",city:"Costa Mesa",addr:"1880 Newport Blvd, Costa Mesa, CA 92627",lat:33.639,lng:-117.9195,rating:4.6,reviews:121,friendly:"full",amen:["raw"],featured:false,
   blurb:"Strong raw selection with staff guidance plus samples and in-store treats. Closest premium raw stockist to home base."},
- {id:73,name:"Animalia",type:"store",city:"Huntington Beach",addr:"16389 Bolsa Chica St, Huntington Beach, CA 92649",lat:33.729,lng:-118.043,rating:4.5,reviews:190,friendly:"full",amen:["raw"],featured:false,
+ {id:89,name:"Animalia",type:"store",city:"Huntington Beach",addr:"16389 Bolsa Chica St, Huntington Beach, CA 92649",lat:33.729,lng:-118.043,rating:4.5,reviews:190,friendly:"full",amen:["raw"],featured:false,
   blurb:"Specializes in raw and refrigerated fresh food plus local baker treats. Leashed pets welcome inside, special orders accepted. Also has self-serve wash tubs per recent reviews."},
- {id:74,name:"Pet Evolution",type:"store",city:"Aliso Viejo",addr:"26541 Aliso Creek Rd A, Aliso Viejo, CA 92656",lat:33.576,lng:-117.725,rating:4.9,reviews:190,friendly:"full",amen:["wash", "raw"],featured:false,
+ {id:90,name:"Pet Evolution",type:"store",city:"Aliso Viejo",addr:"26541 Aliso Creek Rd A, Aliso Viejo, CA 92656",lat:33.576,lng:-117.725,rating:4.9,reviews:190,friendly:"full",amen:["wash", "raw"],featured:false,
   blurb:"Family self-serve wash with supplies included. Carries OC Raw and premium lines. Walk-ins welcome for the wash."},
- {id:75,name:"Kriser's Natural Pet",type:"store",city:"Irvine",addr:"5365 Alton Pkwy, Irvine, CA 92604",lat:33.674,lng:-117.79,rating:4.5,reviews:145,friendly:"full",amen:["wash", "raw"],featured:false,
+ {id:91,name:"Kriser's Natural Pet",type:"store",city:"Irvine",addr:"5365 Alton Pkwy, Irvine, CA 92604",lat:33.674,lng:-117.79,rating:4.5,reviews:145,friendly:"full",amen:["wash", "raw"],featured:false,
   blurb:"Bookable online. Natural and raw brands (Stella & Chewy's etc.). Grooming also available."},
- {id:76,name:"Top Dog Barkery",type:"store",city:"Huntington Beach",addr:"180 5th St #110, Huntington Beach, CA 92648",lat:33.66,lng:-117.999,rating:4.2,reviews:153,friendly:"full",amen:["raw"],featured:false,
+ {id:92,name:"Top Dog Barkery",type:"store",city:"Huntington Beach",addr:"180 5th St #110, Huntington Beach, CA 92648",lat:33.66,lng:-117.999,rating:4.2,reviews:153,friendly:"full",amen:["raw"],featured:false,
   blurb:"On-site bakery with made-to-order cakes and pastries. Good birthday-cake stop. Also offers 30-min self-wash per recent reviews."},
- {id:77,name:"Woofpak Pet Kitchen",type:"store",city:"San Diego",addr:"4545 La Jolla Village Dr E-4, San Diego, CA 92122",lat:32.871,lng:-117.211,friendly:"full",amen:["raw"],featured:false,
+ {id:93,name:"Woofpak Pet Kitchen",type:"store",city:"San Diego",addr:"4545 La Jolla Village Dr E-4, San Diego, CA 92122",lat:32.871,lng:-117.211,friendly:"full",amen:["raw"],featured:false,
   blurb:"Farm-to-bowl fresh meals and treats. A restaurant just for dogs with milk on tap. Location moved to San Diego (was OC), verify before visiting."},
- {id:78,name:"Mammoth Pet Shop",type:"store",city:"Mammoth Lakes",addr:"26 Old Mammoth Rd L-2, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.969,rating:4.6,reviews:63,friendly:"full",amen:["wash"],featured:false,
+ {id:94,name:"Mammoth Pet Shop",type:"store",city:"Mammoth Lakes",addr:"26 Old Mammoth Rd L-2, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.969,rating:4.6,reviews:63,friendly:"full",amen:["wash"],featured:false,
   blurb:"Self-serve wash station. Leashed pets welcome to browse."},
- {id:79,name:"Tailwaggers",type:"store",city:"Bishop",addr:"1351 Rocking W Dr, Bishop, CA 93514",lat:37.354,lng:-118.39,rating:4.8,reviews:40,friendly:"full",amen:["wash", "raw"],featured:false,
-  blurb:"Fully equipped bathing center. Quality foods and healthy treats. Largest pet store in the Eastern Sierra. Note the Mammoth location has been reported closed, verify before visiting that one."}
+ {id:95,name:"Tailwaggers",type:"store",city:"Bishop",addr:"1351 Rocking W Dr, Bishop, CA 93514",lat:37.354,lng:-118.39,rating:4.8,reviews:40,friendly:"full",amen:["wash", "raw"],featured:false,
+  blurb:"Fully equipped bathing center. Quality foods and healthy treats. Largest pet store in the Eastern Sierra. Note the Mammoth location has been reported closed, verify before visiting that one."},
+ {id:96,name:"AVCA Dog Park at Creekside Park",type:"park",city:"Aliso Viejo",addr:"25894 Cedarbrook, Aliso Viejo, CA 92656",lat:33.5868,lng:-117.7161,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Surface: Wood chips. Closed Wednesdays. Run by the Aliso Viejo Community Association, which sets visitor access."},
+ {id:97,name:"Jacaranda Dog Park",type:"park",city:"Anaheim",addr:"1955 S Jacaranda St, Anaheim, CA 92868",lat:33.798,lng:-117.8916,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Very little non-resident parking."},
+ {id:98,name:"La Palma Dog Park",type:"park",city:"Anaheim",addr:"1151 N La Palma Park Way, Anaheim, CA 92801",lat:33.8487,lng:-117.9227,friendly:"full",amen:["offleash", "water", "smalldog"],featured:false,
+  blurb:"In La Palma Park. Park open 5am-10:30pm, enclosure hours posted. Benches."},
+ {id:99,name:"Maxwell Dog Park",type:"park",city:"Anaheim",addr:"2655 W Orange Ave, Anaheim, CA 92804",lat:33.8262,lng:-117.9796,friendly:"full",amen:["offleash", "water", "smalldog"],featured:false,
+  blurb:"Surface: Grass and dirt. 5am-10:30pm. Closed Wednesdays 5am-noon. Hills, agility obstacles and benches."},
+ {id:100,name:"Olive Hills Dog Park",type:"park",city:"Anaheim",addr:"700 E Nohl Ranch Rd, Anaheim, CA 92807",lat:33.8365,lng:-117.8255,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Surface: Dirt and artificial turf. 6am-8:30pm. Agility equipment."},
+ {id:101,name:"Wildcatters Dog Park",type:"park",city:"Brea",addr:"3450 E Santa Fe Rd, Brea, CA 92821",lat:33.9276,lng:-117.849,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+  blurb:"Surface: Mostly artificial turf. Occasional turf closures."},
+ {id:102,name:"Creekside Park Dog Run",type:"park",city:"Dana Point",addr:"25743 Stonehill Dr, Dana Point, CA 92629",lat:33.4768,lng:-117.6794,friendly:"full",amen:["offleash"],featured:false,
+  blurb:"Park open 6am-10pm. City dog run."},
+ {id:103,name:"Sea Canyon Park Dog Run",type:"park",city:"Dana Point",addr:"33093 Santiago Dr, Dana Point, CA 92629",lat:33.4815,lng:-117.7047,friendly:"full",amen:["offleash"],featured:false,
+  blurb:"Park open 6am-10pm. At the rear of the park."},
+ {id:104,name:"Heritage Park Dog Run",type:"park",city:"Dana Point",addr:"34400 Old Golden Lantern, Dana Point, CA 92629",lat:33.4638,lng:-117.6979,friendly:"full",amen:["offleash"],featured:false,
+  blurb:"Only the dog run is off-leash."},
+ {id:105,name:"Fullerton Pooch Park",type:"park",city:"Fullerton",addr:"201 S Basque Ave, Fullerton, CA 92833",lat:33.8688,lng:-117.954,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Surface: Wood chips. 7am-9pm. Closed Wednesdays. Three areas: small, large and shared. Run with the Fullerton Dog Park Foundation."},
+ {id:106,name:"Garden Grove Dog Park",type:"park",city:"Garden Grove",addr:"13601 Deodara Dr, Garden Grove, CA 92844",lat:33.7635,lng:-117.9659,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Bring your own water. Near Bolsa Grande High School."},
+ {id:107,name:"Barker Ranch Dog Park",type:"park",city:"Lake Forest",addr:"25600 Baffin Bay Dr, Lake Forest, CA 92630",lat:33.6692,lng:-117.6819,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Surface: Artificial turf. Maintenance closures posted."},
+ {id:108,name:"Arbor Dog Park",type:"park",city:"Seal Beach",addr:"4665 Lampson Ave, Seal Beach, CA 90740",lat:33.7834,lng:-118.0481,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+  blurb:"Near Navy Golf Course, on the Los Alamitos border."},
+ {id:109,name:"La Paws Dog Park",type:"park",city:"Mission Viejo",addr:"25100 Felipe Rd, Mission Viejo, CA 92692",lat:33.5968,lng:-117.6384,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:"Weekly maintenance closure. Several play areas, including a single-owner section."},
+ {id:110,name:"Newport Beach Dog Park",type:"park",city:"Newport Beach",addr:"1521 Avocado Ave, Newport Beach, CA 92660",lat:33.6126,lng:-117.8697,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+  blurb:"7am-7pm. At Avocado Ave and San Miguel Dr."},
+ {id:111,name:"Canada Vista Dog Park",type:"park",city:"Rancho Santa Margarita",addr:"24328 Antonio Pkwy, Rancho Santa Margarita, CA 92688",lat:33.6098,lng:-117.6161,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+  blurb:"In Canada Vista Park."},
+ {id:112,name:"Mabury Park Dog Park",type:"park",city:"Santa Ana",addr:"1801 E Fruit St, Santa Ana, CA 92701",lat:33.7549,lng:-117.8436,friendly:"full",amen:["offleash", "fenced"],featured:false,
+  blurb:"Maintenance closures posted."},
+ {id:113,name:"Baron Von Willard Memorial Dog Park",type:"park",city:"San Clemente",addr:"301 Avenida La Pata, San Clemente, CA 92673",lat:33.4446,lng:-117.5832,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+  blurb:"Just past the Steed Park entrance. 6am-sunset. Closed Tuesdays until 1pm and may close after rain. Max 3 dogs per person, no puppies under 4 months, no food or glass."},
+ {id:114,name:"Dr. Joe Cortese Dog Park",type:"park",city:"San Juan Capistrano",addr:"30291 Camino Capistrano, San Juan Capistrano, CA 92675",lat:33.5273,lng:-117.6713,friendly:"full",amen:["offleash", "smalldog"],featured:false,
+  blurb:""},
+ {id:115,name:"Checkers Dog Park",type:"park",city:"Yorba Linda",addr:"5411 Eastside Cir, Yorba Linda, CA 92887",lat:33.8817,lng:-117.7481,friendly:"full",amen:["offleash", "fenced"],featured:false,
+  blurb:"At Eastside Community Park."},
+ {id:116,name:"Newport Beach city beaches",type:"beach",city:"Newport Beach",addr:"Oceanfront, Newport Beach, CA 92661",lat:33.6044,lng:-117.916,friendly:"full",amen:[],featured:false,
+  blurb:"Surface: Sand. On leash (6 ft max). No dogs on ocean or bay beaches or beachfront sidewalks 10am-4:30pm, year-round. Crystal Cove is separate (paths only)."},
+ {id:117,name:"Laguna Beach city beaches",type:"beach",city:"Laguna Beach",addr:"Main Beach, Laguna Beach, CA 92651",lat:33.5405,lng:-117.7833,friendly:"full",amen:[],featured:false,
+  blurb:"Surface: Sand. On leash at all times. Jun 15-Sep 10 dogs only before 9am and after 6pm. Any time the rest of the year. No dogs at Thousand Steps Beach."}
 ];
 /* PLACES:END */
 const AREAS = [
@@ -702,12 +783,12 @@ function renderMarkers(list){
       zIndexOffset:p.featured?500:0,
       keyboard:true,
       title:`${p.name} — ${TYPES[p.type]}`,
-      alt:`${p.name}, ${TYPES[p.type]}, ${p.friendly==='full'?'dog-friendly inside and outside':'patio only'}`
+      alt:`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`
     });
     m.on('click',()=>selectPlace(p.id));
     m.addTo(map);
     const el = m.getElement();
-    if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${p.friendly==='full'?'dog-friendly inside and outside':'patio only'}`); }
+    if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`); }
     markers.set(p.id,m);
   });
 }
@@ -738,6 +819,16 @@ const CHECK = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" strok
 function friendlyInfo(p){
   if(p.type==='park') return {cls:'full', icon:ICONS.offleash, label:'Off-leash park',
     title:'Off-leash park', body:'Dogs can run off-leash here.'};
+  // Beaches and trails: off-leash only where the data says so; the blurb carries
+  // the hours and any stretch where dogs must turn back.
+  if(p.type==='beach' || p.type==='trail'){
+    const where = p.type==='beach' ? 'beach' : 'trail';
+    return p.amen.includes('offleash')
+      ? {cls:'full', icon:ICONS.offleash, label:`Off-leash ${where}`,
+         title:`Off-leash ${where}`, body:'Dogs can run off-leash here. Check the notes for hours and limits.'}
+      : {cls:'full', icon:CHECK, label:'Leashed dogs welcome',
+         title:'Leashed dogs welcome', body:'Dogs are welcome on a leash. Check the notes for hours and limits.'};
+  }
   if(p.type==='store') return {cls:'full', icon:CHECK, label:'Dogs welcome inside',
     title:'Dogs welcome inside', body:'Leashed dogs can come in and shop with you.'};
   if(p.friendly==='full') return {cls:'full', icon:CHECK, label:'Inside + outside',
@@ -903,7 +994,7 @@ function chipSet(containerId){
   mk(null,'All');
   // Only offer a type that something in the data actually is — otherwise the
   // chip is a guaranteed empty result. Reappears on its own when data arrives.
-  Object.entries(TYPES).filter(([t])=>PLACES.some(p=>p.type===t)).forEach(([t,l])=>mk(t,l+'s'));
+  Object.entries(TYPES).filter(([t])=>PLACES.some(p=>p.type===t)).forEach(([t,l])=>mk(t,l+(l.endsWith('ch')?'es':'s')));
 }
 function syncChips(){
   document.querySelectorAll('.chip[data-type]').forEach(b=>{

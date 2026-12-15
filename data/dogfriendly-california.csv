@@ -2,7 +2,7 @@ Type,Name,Region,Location,Google Rating,Google Reviews,Seating / Dogs Allowed,Do
 Restaurant,Lazy Dog Restaurant & Bar,SoCal,"13290 Jamboree Rd, Irvine, CA 92602",4.4,2816,"Inside + outside, dogs patio only (heated)",Yes - grilled burger patty or chicken breast with brown rice,Partial,No,Yes,No,N/A,Chicken option safe for beef allergy; Rating shown is Irvine location; varies by location
 Restaurant,The Attic,SoCal,"3441 E Broadway, Long Beach, CA 90803",4.5,3536,"Inside + outside, large patio",Yes,Partial,No,Yes,No,N/A,Southern food in a 19th-century house
 Restaurant,Park Bench Cafe,SoCal,"17732 Goldenwest St, Huntington Beach, CA 92647",4.6,1226,"Outdoor-focused, dedicated doggie dining area","Yes - full canine menu (Rover Easy, Hot Diggity Dog, Peanut Butter Bone)",Yes - tree-shaded park,No (next to HB Dog Beach),Yes,No,N/A,Best full dog-date spot in OC
-Restaurant,Zimzala (Kimpton Shorebreak),SoCal,"500 Pacific Coast Hwy, Huntington Beach, CA 92648",4.3,18,"Inside + outside, dogs patio only","Yes - beef, chicken, or fish plates",Partial,No,Yes,No,N/A,Pairs with Kimpton Shorebreak stay; Low review count on Google
+Restaurant,Pacific Hideaway (Kimpton Shorebreak),SoCal,"500 Pacific Coast Hwy, Huntington Beach, CA 92648",,,"Inside + outside, dogs patio only","Yes - chicken and rice, fish and sweet potato, or beef and veg",Partial,No,Yes,No,N/A,Pairs with Kimpton Shorebreak stay
 Restaurant,Sandy's Beach Shack,SoCal,"315 Pacific Coast Hwy, Huntington Beach, CA 92648",4.5,2323,"Inside + outside, beachfront patio",Yes - grilled chicken or ground beef with kibble,Partial - umbrellas,No (Dog Beach nearby),Yes,No,N/A,$1 per dog order donated to HB Dog Beach
 Restaurant,Slater's 50/50,SoCal,"17071 Beach Blvd, Huntington Beach, CA 92647",4.2,1588,"Inside + outside, dogs patio only","Yes - beef/turkey/50-50 patties, bacon, chicken strips",Partial,No,Yes,No,N/A,Turkey/chicken options safe for beef allergy; Rating shown is HB location; varies by location
 Restaurant,Bruxie,SoCal,"292 N Glassell St, Orange, CA 92866",4.6,2286,All outdoor seating,No,Partial,No,Yes,Yes - treat container by counter,N/A,Waffle sandwiches; Rating shown is original Orange location
@@ -32,7 +32,7 @@ Restaurant,Holy Smoke Texas Style BBQ,Inyo,"772 N Main St, Bishop, CA 93514",4.4
 Restaurant,Whiskey Creek,Inyo,"524 N Main St, Bishop, CA 93514",4.3,1134,"Inside + outside, dogs patio only",No,Partial,No,Yes,No,N/A,
 Restaurant,Copper Top BBQ,Inyo,"442 N Main St, Big Pine, CA 93513",4.7,2524,"All outdoor operation, 6 pet-friendly tables",No,Partial,No,Yes,No,N/A,Classic 395 pit stop
 Hotel,Montage Laguna Beach,SoCal,"30801 Coast Hwy, Laguna Beach, CA 92651",4.7,5983,Rooms + outdoor areas,Yes - Furry Friend Menu (beef tenderloin or seared salmon with quinoa),Yes - bluff-top lawns,No,Yes,Yes - organic treats + toys,Fee applies,Salmon plate safe for beef allergy
-Hotel,Kimpton Shorebreak,SoCal,"500 Pacific Coast Hwy, Huntington Beach, CA 92648",4.6,1859,"Rooms, lobby, Zimzala patio",Yes - via Zimzala,Partial,No (HB Dog Beach ~1.6 km),Yes,Yes,"No fee, no size/number limits",
+Hotel,Kimpton Shorebreak,SoCal,"500 Pacific Coast Hwy, Huntington Beach, CA 92648",4.6,1859,"Rooms, lobby, Pacific Hideaway patio",Yes - via Pacific Hideaway,Partial,No (HB Dog Beach ~1.6 km),Yes,Yes,"No fee, no size/number limits",
 Hotel,Kimpton Everly,SoCal,"1800 Argyle Ave, Los Angeles, CA 90028",4.3,1372,"Rooms, lobby, wine hour",No,Partial - rooftop,No (Runyon Canyon nearby),"Yes - plus bed, mat, courtesy bags",Yes,"No fee, no limits",
 Hotel,Kimpton Hotel Palomar,SoCal,"10740 Wilshire Blvd, Los Angeles, CA 90024",4.2,1550,"Rooms, lobby",No,Partial,No,Yes - beds and bowls at check-in,Yes,"No fee, no limits",
 Hotel,Thompson Hollywood,SoCal,"1541 Wilcox Ave, Los Angeles, CA 90028",3.8,415,Rooms + rooftop dog-friendly zones,No,Partial,No,Yes,Yes,Fee applies,Many rooms with balconies/patios; Lowest-rated hotel on the SoCal list
@@ -54,3 +54,19 @@ Hotel,Best Western Frontier Motel,Inyo,"1008 S Main St, Lone Pine, CA 93545",4.4
 Hotel,Quality Inn Lone Pine,Inyo,"1920 S Main St, Lone Pine, CA 93545",4.1,695,6 ground-floor designated rooms,No,Partial,No,No standard kit,No,"$20/night per pet, 2 pets up to 25 kg (55 lb)",Grassy relief areas on property
 Hotel,Vagabond Inn,Inyo,"1030 N Main St, Bishop, CA 93514",3.9,809,Rooms,No,Partial,No (Bishop City Park dog park nearby),No standard kit,No,"$15/night per pet, 2 max",
 Hotel,Best Western Bishop Lodge,Inyo,"1025 N Main St, Bishop, CA 93514",3.8,765,Rooms (crate required if left alone),No,Partial,No,Yes - dog-specific amenities supplied,Varies,$35/night,
+Restaurant,Kathy May's Lakeview Cafe,SoCal,"6611 Lakeview Dr, Huntington Beach, CA 92648",,,Outdoor patio only,No,N/A,No,Yes,N/A,N/A,In Huntington Central Park
+Restaurant,Fred's Mexican Cafe,SoCal,"300 Pacific Coast Hwy Suite 201, Huntington Beach, CA 92648",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Upstairs at Pier Plaza
+Restaurant,Las Brisas,SoCal,"361 Cliff Dr, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Ocean-view open-air patio
+Restaurant,Zinc Cafe & Market,SoCal,"350 Ocean Ave, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Small patio; Leashed dogs
+Restaurant,Urth Caffe Laguna Beach,SoCal,"308 N Pacific Coast Hwy, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,About 20 patio tables
+Restaurant,Maro Wood Grill,SoCal,"1915 S Coast Hwy, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Turf-covered patio
+Restaurant,Ristorante Rumari,SoCal,"1826 S Coast Hwy, Laguna Beach, CA 92651",,,"Outdoor patio only, dogs under 30 lb",No,N/A,No,N/A,N/A,N/A,
+Restaurant,What a Dish Cafe,SoCal,"24921 Dana Point Harbor Dr Suite B100, Dana Point, CA 92629",,,Outdoor patio only,Yes - pup cup,N/A,No,N/A,N/A,N/A,
+Restaurant,Proud Mary's,SoCal,"34689 Golden Lantern St, Dana Point, CA 92629",,,Outdoor patio only,No,Yes - covered,No,Yes,N/A,N/A,Covered harbor-view patio
+Restaurant,Craft House,SoCal,"34094 Pacific Coast Hwy, Dana Point, CA 92629",,,Outdoor patio only,Yes - burger patty,Yes - covered,No,N/A,N/A,N/A,Covered patio
+Restaurant,The Shwack Beach Grill,SoCal,"24502 Del Prado Ave, Dana Point, CA 92629",,,Outdoor patio only,No,N/A,No,Yes,Yes,N/A,
+Restaurant,Green Cheek Beer Co.,SoCal,"2957 Randolph Ave Unit B, Costa Mesa, CA 92626",,,Outdoor patio only,No,Yes - covered,No,Yes,N/A,N/A,Large covered patio
+Restaurant,Riip Beer Co.,SoCal,"17236 Pacific Coast Hwy, Huntington Beach, CA 92649",,,Outdoor patio only,No,N/A,No,Yes,N/A,N/A,"Across from Bolsa Chica State Beach; Leashed, calm dogs"
+Restaurant,Docent Brewing,SoCal,"123 Avenida Del Mar, San Clemente, CA 92672",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Downtown San Clemente tasting room
+Restaurant,OC Local Taproom,SoCal,"30100 Town Center Dr Suite A, Laguna Niguel, CA 92677",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Large patio
+Restaurant,Laguna Beach Beer Company,SoCal,"859 Laguna Canyon Rd, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Taproom and kitchen

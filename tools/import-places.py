@@ -33,10 +33,25 @@ BARS = {
     "Liberty Sports Bar & Grill", "Distant Brewing", "Mammoth Brewing Co.",
     "Lakanuki", "Mountain Rambler Brewery", "T-Bar Social Club",
     "Stone Brewing World Bistro & Gardens",
+    # Orange County batch 1
+    "Green Cheek Beer Co.", "Riip Beer Co.", "Docent Brewing", "OC Local Taproom",
+    "Laguna Beach Beer Company",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",
-                 "Dog Park": "park", "Pet Store": "store"}
+                 "Dog Park": "park", "Pet Store": "store",
+                 "Beach": "beach", "Trail": "trail"}
+
+# Beaches and trails say in their Notes whether dogs may be off-leash, as a
+# first fragment "Leash: off-leash" or "Leash: on leash (6 ft)". Unlike a dog
+# park, neither is off-leash by default.
+LEASH = re.compile(r"^leash:\s*off-leash", re.I)
+
+
+def no(value):
+    """An explicit 'No ...' or 'Bring ...' — as opposed to a blank, which means
+    the source did not say."""
+    return (value or "").strip().lower().startswith(("no", "bring", "faucet"))
 
 # Note fragments that are the spreadsheet talking about itself — where a rating
 # came from, what Google calls the place, a correction to an earlier row. Useful
@@ -153,7 +168,14 @@ def parks_and_stores():
             kind = TYPE_FROM_CSV[r["Type"].strip()]
 
             amen = []
-            if kind == "park":
+            if kind in ("beach", "trail"):
+                if LEASH.match(r["Notes"].strip()):
+                    amen.append("offleash")
+                if yes(r["Water"]):
+                    amen.append("water")
+                if yes(r["Shade"]):
+                    amen.append("shade")
+            elif kind == "park":
                 # Every dog park here is an off-leash area; that is the point.
                 amen.append("offleash")
                 if yes(r["Water"]):
@@ -171,11 +193,11 @@ def parks_and_stores():
                     amen.append("raw")
 
             blurb = []
-            if kind == "park":
+            if kind in ("park", "beach", "trail"):
                 surface = r["Surface"].strip()
                 if surface and surface != "N/A":
                     blurb.append(sentence(f"Surface: {surface}"))
-                if not yes(r["Water"]):
+                if no(r["Water"]):
                     blurb.append("Bring your own water.")
             else:
                 for col in ("Self-Serve Dog Wash", "Raw Food / Fresh Treats"):
@@ -183,7 +205,7 @@ def parks_and_stores():
                     if "-" in v and yes(v):
                         blurb.append(sentence(v.split("-", 1)[1].strip()))
             for note in r["Notes"].split(";"):
-                note = note.strip()
+                note = re.sub(r"^leash:\s*", "", note.strip(), flags=re.I)
                 if note and not NOISE.match(note):
                     blurb.append(sentence(note))
 

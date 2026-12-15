@@ -33,6 +33,9 @@ BARS = {
     "Liberty Sports Bar & Grill", "Distant Brewing", "Mammoth Brewing Co.",
     "Lakanuki", "Mountain Rambler Brewery", "T-Bar Social Club",
     "Stone Brewing World Bistro & Gardens",
+    # Orange County batch 1
+    "Green Cheek Beer Co.", "Riip Beer Co.", "Docent Brewing", "OC Local Taproom",
+    "Laguna Beach Beer Company",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",

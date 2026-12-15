@@ -110,7 +110,10 @@
     "A blanket for the lawn",
     "An ID tag with your mobile number"
   ],
-  "vets": [],
+  "vets": [
+    {"name": "Downtown Veterinary Associates", "town": "Jersey City"},
+    {"name": "Bond Vet, Jersey City", "town": "Jersey City"}
+  ],
   "sources": [
     {"label": "NJ State Park Service: Liberty State Park", "url": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html"},
     {"label": "NJ State Park Service: Know before you go (pets, carry in carry out)", "url": "https://nj.gov/dep/parksandforests/getinvolved/about.html"},
@@ -120,7 +123,8 @@
     {"label": "Wikipedia: Liberty State Park", "url": "https://en.wikipedia.org/wiki/Caven_Point"},
     {"label": "AllStateParks: Liberty State Park (third party)", "url": "https://www.allstateparks.com/new-jersey/liberty-state-park"},
     {"label": "NPS: Pets at Morristown", "url": "https://www.nps.gov/morr/planyourvisit/pets.htm"},
-    {"label": "NPS: Pets at Gateway", "url": "https://www.nps.gov/gate/planyourvisit/pets.htm"}
+    {"label": "NPS: Pets at Gateway", "url": "https://www.nps.gov/gate/planyourvisit/pets.htm"},
+    {"label": "Pets Best directory: Downtown Veterinary Associates, Jersey City", "url": "https://www.petsbest.com/veterinarians/NJ/Jersey City/downtown-veterinary-associates-46002"}
   ],
   "official": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html",
   "verified": "December 2026"

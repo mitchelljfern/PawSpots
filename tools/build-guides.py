@@ -31,8 +31,16 @@ def esc(s):
 def attr(s):
     return html.escape(str(s), quote=True)
 
+COMMONS_WIDTHS = (250, 330, 500, 960, 1280, 1920)   # thumbnail widths Wikimedia serves without resizing on demand
+
 def img(raw, w, h=None, q=80):
-    """Unsplash hotlink with the imgix params we want. raw already has ixid."""
+    """Unsplash hotlink with the imgix params we want (raw already has ixid), or a
+    Wikimedia Commons thumbnail when raw is an upload.wikimedia.org original.
+    Commons thumbs keep the original aspect; the CSS crops with object-fit."""
+    if raw.startswith("https://upload.wikimedia.org/wikipedia/commons/"):
+        tw = next((x for x in COMMONS_WIDTHS if x >= w), COMMONS_WIDTHS[-1])
+        name = raw.rsplit("/", 1)[1]
+        return raw.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/", 1) + f"/{tw}px-{name}"
     p = f"&auto=format&fit=crop&w={w}&q={q}"
     if h:
         p += f"&h={h}"
@@ -209,6 +217,7 @@ def head(title, desc, url, image, image_alt, rel, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://upload.wikimedia.org">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel}guides/guides.css">
 {extra}</head>
@@ -232,7 +241,7 @@ def topbar(rel, current):
 def foot(rel):
     return f"""<footer class="sitefoot">
   <p>Park rules change. Every guide links to the official page, and the dates on each page say when it was last checked. <a href="{rel}">Back to the PawSpots map</a>.</p>
-  <p>Photos from <a href="https://unsplash.com/?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">Unsplash</a>, credited on each page.</p>
+  <p>Photos from <a href="https://unsplash.com/?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">Unsplash</a> and <a href="https://commons.wikimedia.org/" rel="noopener">Wikimedia Commons</a>, credited on each page.</p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="{rel}guides/guides.js" defer></script>
@@ -244,6 +253,15 @@ def foot(rel):
 def section(id_, title, icon, colour=""):
     cls = f' class="{colour}"' if colour else ""
     return f'<section class="sec" id="{id_}" aria-labelledby="{id_}-h"><h2 id="{id_}-h"{cls}><span class="ic">{ic(icon, 20)}</span>{esc(title)}</h2>'
+
+def photo_credit(p):
+    if p.get("license"):   # Wikimedia Commons: author, licence and file page are required for CC BY / BY-SA
+        lic = (f'<a href="{attr(p["licenseUrl"])}" rel="noopener license">{esc(p["license"])}</a>'
+               if p.get("licenseUrl") else esc(p["license"]))
+        return (f'<p class="credit">Photo by <a href="{attr(p["authorUrl"])}" rel="noopener">{esc(p["author"])}</a>, '
+                f'{lic}, via <a href="{attr(p["link"])}" rel="noopener">Wikimedia Commons</a></p>')
+    return (f'<p class="credit">Photo by <a href="{attr(p["authorUrl"])}?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">{esc(p["author"])}</a> '
+            f'on <a href="https://unsplash.com/?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">Unsplash</a></p>')
 
 def guide_page(g):
     rel = "../../"
@@ -286,7 +304,7 @@ def guide_page(g):
   </div>
 </div>
 <div class="wrap">
-  <p class="credit">Photo by <a href="{attr(p['authorUrl'])}?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">{esc(p['author'])}</a> on <a href="https://unsplash.com/?utm_source=pawspots&amp;utm_medium=referral" rel="noopener">Unsplash</a></p>
+  {photo_credit(p)}
 
   <section class="card verdict" aria-labelledby="verdict-h">
     <h2 id="verdict-h" class="sr-only">Dog-friendliness</h2>

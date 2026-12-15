@@ -104,7 +104,10 @@
     "Water and a bowl: the dog-legal areas are undeveloped paths",
     "A tide table if you pick Fire Island's bayside beaches, which are best at low tide"
   ],
-  "vets": [],
+  "vets": [
+    {"name": "Wantagh Animal Hospital", "town": "Wantagh"},
+    {"name": "South Shore Animal Hospital", "town": "Wantagh"}
+  ],
   "sources": [
     {"label": "NY State Parks: Jones Beach State Park", "url": "https://parks.ny.gov/visit/state-parks/jones-beach-state-park"},
     {"label": "NY State Parks: Jones Beach (older park page)", "url": "https://parks.ny.gov/parks/JonesBeach"},
@@ -112,7 +115,8 @@
     {"label": "NPS: Pets at Fire Island National Seashore", "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm"},
     {"label": "CBS New York: bill on dog access to state park beaches (May 2023)", "url": "https://www.cbsnews.com/amp/newyork/news/legislation-moving-through-albany-that-would-allow-dogs-to-have-state-park-beach-access"},
     {"label": "Dogster: dog-friendly beaches on Long Island (2026)", "url": "https://www.dogster.com/lifestyle/dog-friendly-beaches-in-long-island/"},
-    {"label": "NY State Comptroller: state park attendance", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"}
+    {"label": "NY State Comptroller: state park attendance", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"},
+    {"label": "Pets Best directory: Wantagh Animal Hospital", "url": "https://www.petsbest.com/veterinarians/NY/Wantagh/wantagh-animal-hospital-51490"}
   ],
   "official": "https://parks.ny.gov/visit/state-parks/jones-beach-state-park",
   "verified": "December 2026"

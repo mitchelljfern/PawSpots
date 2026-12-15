@@ -114,7 +114,10 @@
     "License tag and vaccination records",
     "A chew or toy to keep your dog settled at lunch"
   ],
-  "vets": [],
+  "vets": [
+    {"name": "Shelter Island Vet Hospital", "town": "San Diego (Midway District)"},
+    {"name": "Bay Park Veterinary Clinic", "town": "San Diego (Bay Park)"}
+  ],
   "sources": [
     {"label": "California State Parks: Old Town San Diego State Historic Park", "url": "https://www.parks.ca.gov/?page_id=663"},
     {"label": "California State Parks: Visiting State Parks With Your Dog", "url": "https://parks.ca.gov/Dogs"},
@@ -123,7 +126,8 @@
     {"label": "City of San Diego: Your Dog and City Parks", "url": "https://www.sandiego.gov/park-and-recreation/parks/dogs/index"},
     {"label": "DogTrekker: Historic Old Town San Diego", "url": "https://dogtrekker.com/directories/historic-old-town-san-diego/"},
     {"label": "TripsWithPets: Hilton Garden Inn San Diego Old Town", "url": "https://tripswithpets.com/pet-friendly-lodging-ppn/united-states/california/san-diego/hilton-garden-inn-san-diego-old-townsea-world-area/700088181"},
-    {"label": "San Diego Tourism Authority: Pet-friendly hotels", "url": "https://sandiego.org/articles/pets/pet-friendly-hotels.aspx"}
+    {"label": "San Diego Tourism Authority: Pet-friendly hotels", "url": "https://sandiego.org/articles/pets/pet-friendly-hotels.aspx"},
+    {"label": "Shelter Island Vet Hospital listing", "url": "https://local.demandforce.com/b/shelterislandvethospital"}
   ],
   "official": "https://www.parks.ca.gov/?page_id=663",
   "verified": "December 2026"

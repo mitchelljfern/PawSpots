@@ -1,0 +1,347 @@
+{
+  "slug": "folsom-lake-state-recreation-area",
+  "name": "Folsom Lake State Recreation Area",
+  "shortName": "Folsom Lake",
+  "type": "state",
+  "designation": "State Recreation Area",
+  "region": "Sacramento Valley foothills",
+  "states": [
+    "California"
+  ],
+  "visits": {
+    "count": 2030250,
+    "year": 2023,
+    "approx": false,
+    "source": "CA State Parks Statistical Report",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": [
+    "Folsom",
+    "Granite Bay",
+    "El Dorado Hills",
+    "Orangevale"
+  ],
+  "tagline": "Leashed dogs on 95 miles of trail and in the lake, not swim beaches.",
+  "summary": "Folsom Lake SRA is one of the most dog-friendly state parks in California. The state says dogs are allowed on trails and in the water here, which covers two lakes, Folsom and Natoma, and about 95 miles of trail. The catch: dogs must stay on a 6-foot leash and out of the designated swim areas at Granite Bay, Beals Point, Nimbus Flat and Black Miners Bar.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. It is a great day trip or camping base for leashed hikes and lake splashing, as long as you skip the swim beaches and watch the water quality in summer.",
+  "photo": {
+    "id": "1uO_PCc_oCg",
+    "raw": "https://images.unsplash.com/photo-1715537565306-0f713dfc5f3e?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8Rm9sc29tJTIwTGFrZXxlbnwwfDB8fHwxNzk3MzAyMjUyfDI&ixlib=rb-4.1.0",
+    "alt": "Bridges crossing calm blue water at Lake Natoma in Folsom, with trees on the banks",
+    "author": "Michael Kahn",
+    "authorUrl": "https://unsplash.com/@mklibrary",
+    "link": "https://unsplash.com/photos/a-bridge-over-a-body-of-water-with-a-train-on-it-1uO_PCc_oCg"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "yes",
+      "note": "Dogs allowed on trails. About 95 miles in the park"
+    },
+    {
+      "key": "camping",
+      "status": "yes",
+      "note": "Beals Point, Peninsula and Black Miners Bar group sites"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park. Camping only"
+    },
+    {
+      "key": "water",
+      "status": "some",
+      "note": "Dogs allowed in the water, but not in designated swim areas"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft or shorter, at all times"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee listed. About $10 to $12 per car, by area"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "Trails",
+      "detail": "The state's dog table says dogs are allowed on trails here. The park has about 95 miles of trail for hikers, bikers, runners and horse riders, including part of the Western States/Pioneer Express National Recreation Trail."
+    },
+    {
+      "name": "The lakes, outside swim areas",
+      "detail": "The same table says dogs are allowed in the water. That means shoreline coves along Folsom Lake and Lake Natoma, away from the marked swim beaches."
+    },
+    {
+      "name": "Lake Natoma bike trail",
+      "detail": "A paved, mostly accessible trail loops around Lake Natoma and links to Beals Point and the American River Bike Trail. Good for a flat walk on hot days, early or late."
+    },
+    {
+      "name": "Campgrounds",
+      "detail": "Dogs may camp at Beals Point, Peninsula and the Black Miners Bar group sites. They must be leashed, never left alone, and inside a tent or vehicle at night."
+    },
+    {
+      "name": "Picnic areas",
+      "detail": "Family picnic sites at Willow Creek, Nimbus Flat, Black Miners Bar, Beals Point, Brown's Ravine, Granite Bay, Peninsula and Folsom Point. Just stay off the swim beaches and the Nimbus Flat lawn."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "Designated swim areas",
+      "detail": "The park page lists the swim areas at Black Miners Bar, Granite Bay, Beals Point and Nimbus Flat as closed to dogs. The Peninsula campground map says pets are prohibited on all designated swimming beaches."
+    },
+    {
+      "name": "The turf area at Nimbus Flat",
+      "detail": "The grass lawn at Nimbus Flat on Lake Natoma is closed to dogs, along with the swim area there."
+    },
+    {
+      "name": "Buildings",
+      "detail": "State rules keep dogs out of park buildings, except service animals."
+    },
+    {
+      "name": "Nesting closures (January to August)",
+      "detail": "From January 1 through August 31, nobody may go within 600 feet on land or 50 feet on water of the nesting areas at Mississippi Bar on Lake Natoma and the Anderson Island Natural Preserve on Folsom Lake. That includes you and your dog."
+    },
+    {
+      "name": "Off leash anywhere",
+      "detail": "There is no off-leash area in the park. Some third-party trail sites suggest otherwise, but the state rule is a 6-foot leash at all times."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Pioneer Express Trail, Beals Point to Granite Bay",
+      "distance": "Pick any section",
+      "difficulty": "Easy to moderate",
+      "surface": "Natural trail",
+      "why": "The park's signature shoreline trail, part of the 50-mile Western States/Pioneer Express route. Open woodland, lake views and many spots to reach the water outside the swim beaches. Shared with horses, so step aside for riders.",
+      "maps": "Pioneer Express Trail, Beals Point, Folsom"
+    },
+    {
+      "name": "Lake Natoma loop",
+      "distance": "Pick any section",
+      "difficulty": "Easy",
+      "surface": "Paved",
+      "why": "A paved trail loops around Lake Natoma. Flat, easy to reach from Nimbus Flat, Willow Creek or Black Miners Bar, and fine for older dogs. Watch for fast bikes.",
+      "maps": "Lake Natoma Trail, Folsom"
+    },
+    {
+      "name": "Doton's Cove Trail",
+      "distance": "About 1 mi out and back",
+      "difficulty": "Easy",
+      "surface": "Smooth, wheelchair accessible",
+      "why": "A short self-guided nature path, about 2,738 feet each way, with two rest areas and a picnic area. Some ups and downs. Good for a quick sniff walk near Granite Bay.",
+      "maps": "Doton's Cove Trail, Granite Bay"
+    },
+    {
+      "name": "Oaks Nature Trail",
+      "distance": "Short",
+      "difficulty": "Easy",
+      "surface": "Accessible trail",
+      "why": "The park brochure lists this as an accessible nature trail. A gentle option among the blue oaks for small or senior dogs.",
+      "maps": "Oaks Nature Trail, Folsom Lake"
+    },
+    {
+      "name": "Darrington Trail",
+      "distance": "Pick any section",
+      "difficulty": "Moderate",
+      "surface": "Natural trail",
+      "why": "On the south fork near Salmon Falls. The brochure calls it a popular mountain bike trail, so go on a weekday morning and keep the leash short on blind turns.",
+      "maps": "Darrington Trailhead, Salmon Falls Road"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Beals Point",
+      "why": "Picnic tables and lake views just north of Folsom Dam. The swim beach is off limits, but the shoreline trail starts here."
+    },
+    {
+      "name": "Granite Bay",
+      "why": "The park's busiest area, with picnic sites and trail access. Keep your dog away from the marked swim area."
+    },
+    {
+      "name": "Willow Creek on Lake Natoma",
+      "why": "Quiet picnic sites. The brochure says nesting egrets, herons and cormorants can be watched from here."
+    },
+    {
+      "name": "Brown's Ravine",
+      "why": "Picnic sites near the Folsom Lake Marina, with a snack bar at the marina."
+    },
+    {
+      "name": "Folsom Point",
+      "why": "A picnic area on the lake's south side, close to the town of Folsom."
+    }
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet and under physical control at all times.",
+    "No dogs in the designated swim areas at Granite Bay, Beals Point, Nimbus Flat and Black Miners Bar, or on the Nimbus Flat lawn.",
+    "Never leave your dog unattended, including in camp.",
+    "Campers must keep dogs inside a tent or vehicle at night.",
+    "Clean up after your dog.",
+    "No dogs in park buildings, except service animals.",
+    "Stay out of the seasonal nesting closures at Mississippi Bar and Anderson Island, January 1 to August 31.",
+    "Day-use areas have posted hours, and outbound gates lock at closing time."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. California State Parks' dog page lists no version of it for Folsom Lake."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "Beals Point Campground",
+        "note": "Just north of Folsom Dam. 49 family sites and 20 RV hookup sites, rigs up to 31 feet, hot showers. Dogs on 6-foot leash, inside at night."
+      },
+      {
+        "name": "Peninsula Campground",
+        "note": "About 100 family sites at the quiet end of the Peninsula between the north and south forks. Reach it by boat or by driving about ten miles south from Pilot Hill on Highway 49."
+      },
+      {
+        "name": "Black Miners Bar group campsites",
+        "note": "Three group sites on the north shore of Lake Natoma, for 25 to 50 people."
+      },
+      {
+        "name": "Reservations",
+        "note": "Book through ReserveCalifornia or call (800) 444-7275."
+      }
+    ],
+    "lodging": [],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Auburn State Recreation Area",
+      "distance": "Upstream, reached from Auburn on Highway 49 or Auburn-Foresthill Road",
+      "why": "About 20 miles of river canyon on two forks of the American River. Dogs are allowed, except at Lake Clementine, and the park sets out waste bags at several spots. The park publishes a hunting map, so wear bright colors in season.",
+      "url": "https://www.parks.ca.gov/?page_id=502",
+      "maps": "Auburn State Recreation Area, Auburn, CA"
+    },
+    {
+      "name": "Marshall Gold Discovery State Historic Park",
+      "distance": "In Coloma, on Highway 49 between Placerville and Auburn",
+      "why": "The state allows leashed dogs on the trails and in the river here. Dogs are not allowed in the buildings.",
+      "url": "https://www.parks.ca.gov/?page_id=484",
+      "maps": "Marshall Gold Discovery State Historic Park, Coloma, CA"
+    },
+    {
+      "name": "Folsom Powerhouse State Historic Park",
+      "distance": "Next to Lake Natoma in Folsom",
+      "why": "A short history stop on the river. Dogs are welcome on the grounds but not in the buildings.",
+      "url": "https://www.parks.ca.gov/?page_id=501",
+      "maps": "Folsom Powerhouse State Historic Park, Greenback Lane, Folsom"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Toxic algae and E. coli",
+      "level": "danger",
+      "detail": "In July 2026 the park warned of high E. coli levels at Willow Creek, Nimbus Flat and the Black Miners Bar beach, and said harmful algal blooms are possible on Folsom Lake. Dogs are at special risk because they drink lake water and may eat algae clumps. Bring clean drinking water, keep dogs out of scummy water and rinse them after a swim."
+    },
+    {
+      "title": "Summer heat",
+      "level": "warn",
+      "detail": "The park brochure warns of hot summers in the Sacramento area. Open grassland and paved trails get very hot. Walk early or late, and carry water."
+    },
+    {
+      "title": "Wildfire season",
+      "level": "warn",
+      "detail": "Grass, brush and trees become tinder dry. Fires are allowed only in the stoves and fire rings provided."
+    },
+    {
+      "title": "Low water in late summer and fall",
+      "level": "info",
+      "detail": "The lake often drops from about 460 feet in spring to under 400 feet by late summer, exposing wide shoreline and hazards. In fall 2026 the park cut the boat speed limit to 5 mph because of low water. Expect long walks to reach the water."
+    },
+    {
+      "title": "Nesting closures, January to August",
+      "level": "info",
+      "detail": "Mississippi Bar and the Anderson Island Natural Preserve are closed to all visitors near the nests from January 1 through August 31."
+    },
+    {
+      "title": "Winter fog",
+      "level": "info",
+      "detail": "The brochure says winter fog brings a chill. Trails stay open, but a coat helps short-haired dogs."
+    }
+  ],
+  "wildlife": [
+    "Rattlesnakes are common in the park. Keep your dog on the trail and out of brush and rock piles.",
+    "Poison oak grows nearly everywhere here. Dogs can carry the oil on their fur to you, so wash them after a hike.",
+    "Coyotes, bobcats and mountain lions live in the park. Keep small dogs close, especially at dawn and dusk.",
+    "Herons, egrets, cormorants and bald eagles nest around the lakes. Respect the nesting closures and do not let your dog chase birds."
+  ],
+  "tips": [
+    "Day-use hours at Beals Point, Granite Bay, Folsom Point, Peninsula, Black Miners Bar and the Nimbus areas run 6 am to 9 pm in summer and 7 am to 7 pm in winter. Outbound gates lock at closing time.",
+    "Fees differ by area: about $12 per car at Beals Point, Granite Bay, Folsom Point, Brown's Ravine, Peninsula and Rattlesnake Bar, and about $10 at most other lots.",
+    "For lake play, pick a cove along the shoreline trail rather than a main beach. The main beaches are the off-limits swim areas.",
+    "Check the park's posted orders page before you go. Bike paths sometimes close for events, and the Orangevale Bluff area is under a closure order.",
+    "Beach wheelchairs can be reserved for two hours at Beals Point and Granite Bay by calling the park at (916) 988-0205."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Plenty of clean drinking water and a bowl",
+    "Waste bags",
+    "A towel and fresh water to rinse your dog after a swim",
+    "Soap and water to wash off poison oak oil",
+    "Shade or a cooling vest for summer"
+  ],
+  "vets": [
+    {
+      "name": "All Creatures Veterinary Emergency Clinic",
+      "town": "Folsom"
+    },
+    {
+      "name": "Blue Ravine Animal Hospital",
+      "town": "Folsom"
+    },
+    {
+      "name": "Granite Bay Veterinary Clinic",
+      "town": "Granite Bay"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California State Parks: Folsom Lake SRA",
+      "url": "https://www.parks.ca.gov/?page_id=500"
+    },
+    {
+      "label": "California State Parks: Visiting State Parks With Your Dog",
+      "url": "https://www.parks.ca.gov/Dogs"
+    },
+    {
+      "label": "Folsom Lake SRA Posted Orders",
+      "url": "https://www.parks.ca.gov/?page_id=31949"
+    },
+    {
+      "label": "Folsom Lake SRA park brochure (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/FolsomLake_FINALWebLayout_20220811.pdf"
+    },
+    {
+      "label": "Peninsula Campground map (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/FolsomLakeSRA_PeninsulaCampground2025.pdf"
+    },
+    {
+      "label": "Beals Point Campground map (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/FolsomLakeSRA_BealsPointCampground2018.pdf"
+    },
+    {
+      "label": "Health alert: E. coli at Folsom Lake SRA (July 2026)",
+      "url": "https://www.parks.ca.gov/post/115"
+    },
+    {
+      "label": "Order 690-007-2025: Hours of Operation (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/690-007-2025-Hours-of-Operation-Folsom.pdf"
+    },
+    {
+      "label": "Order 690-005-2025: Nesting Area Closures (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/690-005-2025-Nesting-Area-Closures-Folsom.pdf"
+    },
+    {
+      "label": "Doton's Cove Trail brochure (PDF)",
+      "url": "https://www.parks.ca.gov/pages/500/files/Doton%E2%80%99s%20Cove%20Trail%20Brochure.pdf"
+    }
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=500",
+  "verified": "December 2026"
+}

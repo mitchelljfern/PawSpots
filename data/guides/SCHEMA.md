@@ -41,6 +41,10 @@ recent source; when sources disagree, say so in the text ("check before you go")
     "authorUrl": "https://unsplash.com/@adamkool",
     "link": "https://unsplash.com/photos/el-capitan-in-yosemite-national-park-ndN00KmbJ1c"
   },
+  // No Unsplash photo of the park? Use a free-licensed Wikimedia Commons file instead:
+  // "raw" = the original upload.wikimedia.org/wikipedia/commons/... URL (pick one at least 1920 px wide),
+  // "author", "authorUrl" (the author's page, or the file page), "link" (the file page),
+  // "license" (e.g. "CC BY-SA 2.0", "Public domain") and "licenseUrl". The page credits author and licence.
 
   "glance": [                                 // exactly these six, in this order
     {"key": "trails",  "status": "no",   "note": "Paved paths and one meadow loop only"},

@@ -14,7 +14,7 @@
   },
   "nearestTowns": ["Hamilton Heights", "West Harlem", "Washington Heights"],
   "tagline": "No pets at all. Use the city dog run three blocks away.",
-  "summary": "Riverbank is a 28-acre park built on a rooftop about 69 feet above the Hudson River, with pools, a skating rink, a track and a carousel. For dog owners the answer is short: the park's own page says no pets are allowed in the park. Only service animals may enter. The good news is that New York City's Riverside Park runs right alongside, and it has a dog run at West 142nd Street.",
+  "summary": "Riverbank is a 28-acre park built on a rooftop about 69 feet above the Hudson River, with pools, a skating rink, a track and a carousel. For dog owners the answer is short: the park's own page says no pets are allowed in the park. Only service animals may enter. New York City's Riverside Park runs right alongside, and city parks have their own dog rules.",
   "score": 1,
   "scoreLabel": "Very limited",
   "verdict": "Leave your dog at home for a Riverbank visit, or skip the park and walk Riverside Park next door instead.",
@@ -29,26 +29,26 @@
   "glance": [
     {"key": "trails",  "status": "no",   "note": "No pets anywhere in the park, paths included"},
     {"key": "camping", "status": "no",   "note": "No camping. This is a day-use city park"},
-    {"key": "lodging", "status": "no",   "note": "None in the park. One pet-friendly hotel in Harlem"},
+    {"key": "lodging", "status": "no",   "note": "None in the park"},
     {"key": "water",   "status": "no",   "note": "The park sits on a rooftop above the river. No access"},
     {"key": "leash",   "status": "rule", "note": "Not relevant here. Pets are not allowed, leashed or not"},
     {"key": "fee",     "status": "info", "note": "No pet fee, as no pets. Parking is free, lower level"}
   ],
   "allowed": [
     {"name": "Service animals", "detail": "The park page says the no-pets rule does not apply to service animals. That is the only exception it lists."},
-    {"name": "Riverside Park, next door", "detail": "This is a New York City park, not part of Riverbank. Leashed dogs are welcome there, and the 142nd Street Dog Run is a few blocks from Riverbank's main entrance. See the Alternatives section."}
+    {"name": "Riverside Park, next door", "detail": "This is a New York City park, not part of Riverbank, so city rules apply there instead. See the Alternatives section and check NYC Parks rules before you go."}
   ],
   "notAllowed": [
     {"name": "The whole park", "detail": "The official page says it twice: \"No pets are allowed in the park\" and \"Pets are not permitted in the park.\" There is no leashed-dog exception for paths or plazas."},
     {"name": "Promenade and river overlooks", "detail": "The views of the Hudson are from the park's rooftop level, so they are covered by the same ban."},
     {"name": "Picnic areas", "detail": "The picnic tables on the north and south sides are inside the park. No pets, even for a reserved table."},
     {"name": "Sports areas", "detail": "The running track, athletic field, courts, skating rink and both pools are all inside the no-pets park."},
-    {"name": "Buildings, carousel and restaurant", "detail": "The fitness room, the carousel, the snack bar and the Sofrito restaurant are part of the park too."},
+    {"name": "Buildings, carousel and restaurant", "detail": "The fitness room, the theater, the carousel and the Sofrito restaurant are part of the park too."},
     {"name": "Emotional support animals", "detail": "The park page only exempts service animals. If you are unsure whether your animal qualifies, call the park at 212-694-3600 before you go."}
   ],
   "hikes": [],
   "hangouts": [
-    {"name": "142nd Street Dog Run (Riverside Park)", "why": "Not in Riverbank, but the closest legal place to let a dog loose. It is a fenced New York City dog run at West 142nd Street and Riverside Drive."},
+    {"name": "142nd Street Dog Run (Riverside Park)", "why": "Not in Riverbank. A New York City dog run near West 142nd Street. NYC Parks sets the rules there, so read the signs."},
     {"name": "Riverside Drive sidewalks", "why": "City sidewalks outside the park gates. A leashed dog is fine here while one adult takes the kids to the carousel or the rink."}
   ],
   "rules": [
@@ -57,8 +57,7 @@
     "The rule covers the whole park: paths, lawns, picnic areas, sports areas and buildings.",
     "A leash or a carrier does not change the rule. The park page has no leashed-pet exception.",
     "Do not leave a dog in the car in the lower-level lot while you visit.",
-    "In Riverside Park next door, city rules apply: leash of 6 feet or less, except inside dog runs.",
-    "City parks ask you to carry proof of a current dog license and rabies shot.",
+    "In Riverside Park next door, New York City park rules apply. Check them with NYC Parks.",
     "The park is open 6 am to 11 pm every day. Call 212-694-3600 with questions."
   ],
   "barkRanger": {
@@ -70,7 +69,7 @@
       {"name": "No camping", "note": "Riverbank is a day-use park with no campground."}
     ],
     "lodging": [
-      {"name": "Aloft Harlem", "note": "On Frederick Douglass Boulevard in Harlem. Its Marriott page says pets are welcome: up to 2 per room, 40 lb max each, with a non-refundable fee of about $75 per pet, per stay. Confirm when you book."}
+      {"name": "None in the park", "note": "Riverbank has no lodging. We could not confirm a current hotel pet policy nearby, so check hotel sites directly."}
     ],
     "boarding": []
   },
@@ -78,42 +77,41 @@
     {
       "name": "Riverside Park: 142nd Street Dog Run",
       "distance": "About 3 blocks south of the 145th Street entrance",
-      "why": "A fenced New York City dog run at West 142nd Street and Riverside Drive, where dogs can be off leash. It is the simplest swap: one adult plays with the dog here while the rest of the family uses Riverbank.",
+      "why": "A New York City dog run in Riverside Park, a short walk south. The simplest swap: one adult takes the dog here while the rest of the family uses Riverbank. NYC Parks sets the rules.",
       "url": "https://prd2.nycgovparks.org/parks/riverside-park/facilities/dogareas",
       "maps": "142nd Street Dog Run, Riverside Park"
     },
     {
       "name": "Riverside Park paths",
       "distance": "Right next to Riverbank, running south along the Hudson",
-      "why": "Miles of city park where leashed dogs can walk. The park's dog guide says dogs must be leashed from 9 am to 9 pm outside the dog runs. Off-leash courtesy hours run from opening until 9 am and from 9 pm to closing, but not in every section. Dogs are never allowed on ball fields, in playgrounds or on passive-use lawns.",
-      "url": "https://www.nycgovparks.org/sub_your_park/vt_riverside_park/images/dog_owners_guide_riverside_park.pdf",
+      "why": "A long city park along the Hudson, run by NYC Parks. Check NYC Parks for its leash hours and the areas where dogs may not go.",
+      "url": "https://prd2.nycgovparks.org/parks/riverside-park/facilities/dogareas",
       "maps": "Riverside Park, West 145th Street, New York"
     },
     {
       "name": "St. Nicholas Park Dog Run",
       "distance": "A few blocks east, between West 128th and West 141st streets",
-      "why": "A hilly Harlem city park with its own dog run on the official NYC Parks list. Handy if you arrive by the A, B, C or D train at 145th Street and St. Nicholas Avenue.",
+      "why": "A Harlem city park with a dog run on the NYC Parks list. Handy if you arrive by the A, B, C or D train at 145th Street and St. Nicholas Avenue. City rules apply.",
       "url": "https://prd2.nycgovparks.org/facilities/dogruns",
       "maps": "St. Nicholas Park Dog Run, Manhattan"
     },
     {
       "name": "Fort Washington Park Dog Run",
       "distance": "About 1 mile north, at 165th Street and Riverside Drive",
-      "why": "Another city dog run along the Hudson, in the park that leads up toward the George Washington Bridge. City leash rules apply outside the run.",
+      "why": "Another city dog run along the Hudson, on the NYC Parks list. City rules apply.",
       "url": "https://prd2.nycgovparks.org/facilities/dogruns",
       "maps": "Fort Washington Park Dog Run, Manhattan"
     }
   ],
   "seasons": [
-    {"title": "Summer crowds and heat", "level": "warn", "detail": "Memorial Day to Labor Day is the busy picnic and outdoor pool season at Riverbank. City sidewalks and dog run surfaces get hot in the afternoon, so walk the dog early or late."},
+    {"title": "Summer crowds and heat", "level": "warn", "detail": "Memorial Day to Labor Day is the busy picnic season, and the outdoor pool opens in July. City sidewalks get hot in the afternoon, so walk the dog early or late."},
     {"title": "Hot cars", "level": "danger", "detail": "Parking is on the lower level. Since pets cannot come into the park, some visitors are tempted to leave a dog in the car. Never do this. Leave the dog at home."},
     {"title": "Winter on the river", "level": "info", "detail": "The ice rink runs from November through March. It is cold and windy along the Hudson then, so bring a coat for short-haired dogs if you walk Riverside Park."},
-    {"title": "Off-leash hours next door", "level": "info", "detail": "In Riverside Park, off-leash courtesy hours are before 9 am and after 9 pm only, and some sections are excluded. Read the signs where you enter."}
+    {"title": "Leash rules next door", "level": "info", "detail": "Riverside Park is a city park with its own leash hours and dog-free areas. Read the signs where you enter."}
   ],
   "wildlife": [
-    "Riverside Park has a Forever Wild bird sanctuary between 116th and 129th streets. Off-leash hours do not apply there.",
-    "The Riverside Park dog guide asks owners not to let dogs dig, chase or harm wildlife.",
-    "Rabies shots are required by New York State law. City parks ask you to carry proof."
+    "Riverbank is a rooftop park with lawns and sports areas, not a wild place. Wildlife is not a concern for dogs here, since dogs cannot enter.",
+    "In Riverside Park, do not let your dog chase birds or squirrels."
   ],
   "tips": [
     "Decide before you leave home. There is no kennel or dog-check at the gate, and no exception for small dogs in carriers on the park page.",
@@ -124,8 +122,7 @@
   ],
   "checklist": [
     "A plan for the dog: home, a sitter or a second adult",
-    "A 6-foot leash for Riverside Park",
-    "Proof of dog license and rabies shot for city parks",
+    "A leash for Riverside Park",
     "Waste bags",
     "Water and a bowl for the dog run",
     "A MetroCard or phone to pay for the bus or subway"
@@ -138,9 +135,7 @@
     {"label": "NY State Parks: Denny Farrell Riverbank State Park", "url": "https://parks.ny.gov/visit/state-parks/riverbank-state-park-denny-farrell-riverbank-state-park"},
     {"label": "NY State Parks: Riverbank driving and transit directions (PDF)", "url": "https://parks.ny.gov/sites/default/files/2026-07/Driving%20and%20Public%20Transit%20Directions.pdf"},
     {"label": "NYC Parks: Riverside Park dog areas", "url": "https://prd2.nycgovparks.org/parks/riverside-park/facilities/dogareas"},
-    {"label": "NYC Parks: Riverside Park dog owners guide (PDF)", "url": "https://www.nycgovparks.org/sub_your_park/vt_riverside_park/images/dog_owners_guide_riverside_park.pdf"},
     {"label": "NYC Parks: Dogs in New York City parks", "url": "https://prd2.nycgovparks.org/facilities/dogruns"},
-    {"label": "Aloft Harlem (Marriott) pet policy", "url": "https://www.marriott.com/en-us/hotels/nyclh-aloft-harlem/"},
     {"label": "145th Street Animal Hospital listing", "url": "https://vets.greatpetcare.com/new-york/145th-street-animal-hospital/3312"},
     {"label": "Bond Vet, Upper West Side at 112th Street", "url": "https://bondvet.com/c/west-112th-street-animal-hospital"},
     {"label": "NY State Comptroller: State parks visitation", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"}

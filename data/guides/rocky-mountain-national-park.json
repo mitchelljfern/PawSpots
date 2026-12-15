@@ -1,0 +1,150 @@
+{
+  "slug": "rocky-mountain-national-park",
+  "name": "Rocky Mountain National Park",
+  "shortName": "Rocky Mountain",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northern Colorado",
+  "states": ["Colorado"],
+  "visits": {
+    "count": 4171431,
+    "year": 2025,
+    "approx": false,
+    "rank": 6,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Estes Park", "Grand Lake", "Granby", "Glen Haven"],
+  "tagline": "Dogs go where cars go. Every trail, meadow and tundra is closed.",
+  "summary": "Rocky Mountain is one of the strictest big parks for dogs. Pets are banned on every trail, meadow and stretch of tundra. They may only be along roads, in parking areas, in campgrounds and in picnic areas. The good news is right outside the gates: the park itself points dog owners to national forest and town trails around Estes Park and Grand Lake.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a scenic drive and a campground stay, then do your real hiking on the national forest trails next door.",
+  "photo": {
+    "id": "uhHnR7-QHrA",
+    "raw": "https://images.unsplash.com/photo-1647570181612-4b2a5150dddf?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8Um9ja3klMjBNb3VudGFpbiUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk4OTc3fDI&ixlib=rb-4.1.0",
+    "alt": "Snow-covered Hallett Peak rising above dark pine trees in Rocky Mountain National Park",
+    "author": "Michael Kirsh",
+    "authorUrl": "https://unsplash.com/@michaelkirsh",
+    "link": "https://unsplash.com/photos/a-snow-covered-mountain-with-trees-in-the-foreground-uhHnR7-QHrA"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No pets on any park trail, meadow or tundra"},
+    {"key": "camping", "status": "yes",  "note": "Established campgrounds, on a leash"},
+    {"key": "lodging", "status": "some", "note": "None found in the park; many pet rooms in Estes Park"},
+    {"key": "water",   "status": "no",   "note": "No legal lake or river access off the pavement"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $30 per car for 1 day, $35 for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Along established roads", "detail": "The park's rule of thumb: pets may go anywhere cars are allowed. That means roadsides and pullouts, on a leash."},
+    {"name": "Parking areas", "detail": "Dogs can get out at parking lots and roadside overlooks to stretch and take in the view. They cannot follow you onto the trail that starts there."},
+    {"name": "Established campgrounds", "detail": "Leashed pets are allowed in the park's drive-in campgrounds. Walk the campground loops and roads."},
+    {"name": "Picnic areas", "detail": "Leashed pets are welcome at picnic areas. Stay in the developed picnic area and do not wander into the meadow beside it."}
+  ],
+  "notAllowed": [
+    {"name": "Every park trail", "detail": "The official page says pets are prohibited on ALL Rocky Mountain National Park trails. There are no exceptions for short or paved trails."},
+    {"name": "Tundra and meadows", "detail": "Dogs may not step onto the alpine tundra or into any meadow, even right beside the road."},
+    {"name": "Carried pets", "detail": "A dog in your arms, a carrier, a stroller or a backpack is still not allowed on trails."},
+    {"name": "Visitor centers and buildings", "detail": "Pets are not allowed inside visitor centers or other park buildings."},
+    {"name": "Left alone or tied up", "detail": "Pets may not be tied to vehicles, trees or other objects, and may not be left in a vehicle if that puts them at risk or makes them a nuisance."}
+  ],
+  "hikes": [],
+  "hangouts": [
+    {"name": "Roadside overlooks and pullouts", "why": "The big mountain views here are from the road, and that is exactly where dogs are allowed. Stay on the pavement or gravel of the parking area, not the tundra."},
+    {"name": "Picnic areas", "why": "The easiest place for a long break with a dog. Keep the leash short, because elk and deer walk through."},
+    {"name": "Your campground loop", "why": "Early morning and evening walks on the campground roads are the closest thing to a hike you can legally do with a dog inside the park."},
+    {"name": "Lake Estes Trail (just outside the park)", "why": "A 3.75-mile paved loop around the lake in Estes Park, with the Estes Valley Dog Park beside it. Leash required on the trail."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, at all times.",
+    "Pets are only allowed along established roads, in parking areas, in established campgrounds and in picnic areas.",
+    "No pets on any trail, tundra or meadow. Carrying your pet does not change this.",
+    "Do not tie a pet to a vehicle, tree or any other object.",
+    "Do not leave a pet in a vehicle if it could be harmed or become a nuisance. Cars heat up fast, even with the windows cracked.",
+    "Pets may not make noise that disturbs visitors or wildlife.",
+    "Bag waste and put it in a trash can.",
+    "Service animals are allowed. Emotional support animals follow the pet rules.",
+    "Rangers can cite and fine you, or order you to appear in federal court in Denver."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no BARK Ranger program on Rocky Mountain's own pages in December 2026. The park's pet page and ranger program page do not mention one. Ask at a visitor center if you want to be sure."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Moraine Park Campground", "note": "The only campground open in winter (first come, first served from mid-October to mid-May). Summer by reservation on Recreation.gov. About $35 a night, $55 with electric."},
+      {"name": "Glacier Basin and Aspenglen Campgrounds", "note": "East side, summer only. Reservations required on Recreation.gov. About $35 a night for a standard site."},
+      {"name": "Timber Creek Campground", "note": "The west side campground, near Grand Lake. Summer only, reservations required, about $35 a night."},
+      {"name": "Longs Peak Campground", "note": "Tent only, first come, first served, usually early July to early September. About $30 a night. No water."}
+    ],
+    "lodging": [
+      {"name": "Silver Moon Inn, Estes Park", "note": "One dog or cat, about $25 a night. Pets may not be left alone in the room."},
+      {"name": "Murphy's Resort, Estes Park", "note": "Up to 2 dogs, about $20 per dog per night. Walking paths near Lake Estes."},
+      {"name": "Discovery Lodge, Estes Park", "note": "Up to 2 dogs, about $20 per pet per night. Fenced dog park on the property."},
+      {"name": "Coyote Mountain Lodge, Estes Park", "note": "Up to 3 dogs, about $20 per pet per night."},
+      {"name": "Holiday Inn Estes Park", "note": "Up to 2 pets under 80 pounds each, about $40 per pet per night."}
+    ],
+    "boarding": [
+      {"name": "Estes Park Pet Lodge (Animal Medical Center of Estes Park)", "note": "On the park's own list of boarding places near the east entrance. That list is old, so call first: 970-586-6898."},
+      {"name": "Animal House Boarding (Animal Hospital of the Rockies), Estes Park", "note": "Also on the park's list. Call first: 970-586-4703."},
+      {"name": "Four Paws Resort, Granby", "note": "West side option on the park's list. Call first: 970-531-9293."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Lily Mountain Trail (Roosevelt National Forest)", "distance": "6 miles south of Estes Park on Highway 7", "why": "A real summit hike, 1.9 miles one way. The park's pet page says dogs may be off leash here if under voice control. Park along Highway 7, not at Lily Lake.", "url": "https://www.fs.usda.gov/arp", "maps": "Lily Mountain Trailhead, Estes Park"},
+    {"name": "Hermit Park Open Space", "distance": "About 6 miles east of Estes Park on Highway 36", "why": "A Larimer County park with forest trails, about 2.5 miles one way on the route the park suggests. Leash of 6 feet or less. Entry fee.", "url": "https://larimer.gov/naturalresources/parks/hermit-park", "maps": "Hermit Park Open Space"},
+    {"name": "Lake Estes Trail and Estes Valley Dog Park", "distance": "In Estes Park, about 10 minutes from the east entrances", "why": "A 3.75-mile paved lake loop on leash, plus a fenced dog park on Community Drive with a swimming spot and a small-dog area.", "url": "https://www.visitestespark.com/things-to-do/outdoor-adventures/dog-friendly/", "maps": "Estes Valley Dog Park"},
+    {"name": "Lion Gulch to Homestead Meadows", "distance": "8 miles east of Estes Park on Highway 36", "why": "A 3.4-mile national forest trail to old homesteads. Off leash is allowed under voice control, as long as dogs do not bother wildlife or hikers.", "url": "https://www.nps.gov/romo/planyourvisit/pets.htm", "maps": "Lion Gulch Trailhead"},
+    {"name": "Monarch Lake Loop (Indian Peaks Wilderness)", "distance": "West side, about 10 miles up Arapaho Bay Road from Highway 34", "why": "A 4-mile loop around a mountain lake, the best dog walk near Grand Lake. Leash of 6 feet or less in the wilderness. Parking fee.", "url": "https://www.fs.usda.gov/arp", "maps": "Monarch Lake Trailhead"}
+  ],
+  "seasons": [
+    {"title": "Summer timed entry", "level": "warn", "detail": "From late May to mid-October the park has required a timed entry reservation from 9 am to 2 pm, and from 5 am to 6 pm for the Bear Lake Road area. Book on Recreation.gov for about $2. You can enter without one before 9 am or after 2 pm (not Bear Lake Road)."},
+    {"title": "Hot cars", "level": "danger", "detail": "Since dogs cannot join you on any trail, it is tempting to leave them in the car. The park warns that vehicles heat up quickly and cracked windows do little. Use a kennel in town instead."},
+    {"title": "Summer lightning", "level": "warn", "detail": "Lightning is common from June through September. If you hear thunder at a high overlook, get yourself and the dog back in the car. Do not stand in parking areas during a storm."},
+    {"title": "Fall elk rut", "level": "warn", "detail": "From September 1 to October 31 several meadows close from 5 pm to 10 am for the elk mating season. Bull elk are aggressive then. Keep at least 75 feet away and keep your dog quiet and close."},
+    {"title": "Winter", "level": "info", "detail": "Only Moraine Park Campground stays open, and sites are not plowed or shoveled. Near Grand Lake, the Winter's Way dog trails open for winter use outside the park."}
+  ],
+  "wildlife": [
+    "Elk are everywhere along the roads. Stay at least 75 feet away. A barking dog can set off a charge.",
+    "Moose, black bears and mountain lions: the park advises at least 120 feet. Never let a dog approach.",
+    "Coyotes, mountain lions, bobcats and great horned owls can treat a small pet as prey, the park warns.",
+    "Black bears visit campgrounds. Store dog food in the site's food storage locker or closed up in your vehicle, out of sight."
+  ],
+  "tips": [
+    "Plan the day in two halves: a morning drive through the park with the dog, then an afternoon hike in the national forest.",
+    "Enter before 9 am in summer and you do not need a timed entry reservation, except for Bear Lake Road.",
+    "Want to hike a park trail? Book a day kennel in Estes Park or Granby ahead of time. Summer spots fill.",
+    "Staying on the west side? Monarch Lake and the Grand Lake Colorado River Trail are the closest dog walks.",
+    "Call the Forest Service before a long drive to a trailhead: Boulder district 303-541-2500, Sulphur district in Granby 970-887-4100."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a bowl. Some campgrounds have no water",
+    "Waste bags",
+    "Vaccination records for the kennel",
+    "A warm layer or blanket for the dog. Mountain nights are cold",
+    "Your timed entry reservation and park pass",
+    "A plan B trail outside the park"
+  ],
+  "vets": [
+    {"name": "Animal Medical Center of Estes Park", "town": "Estes Park"},
+    {"name": "Animal Hospital of the Rockies", "town": "Estes Park"},
+    {"name": "Granby Veterinary Clinic", "town": "Granby"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Rocky Mountain National Park", "url": "https://www.nps.gov/romo/planyourvisit/pets.htm"},
+    {"label": "NPS: Rocky Mountain pets brochure (2025)", "url": "https://www.npshistory.com/publications/romo/brochures/pets-2025.pdf"},
+    {"label": "NPS: Pet boarding near the park", "url": "https://www.nps.gov/romo/planyourvisit/pet_boarding_near_rmnp.htm"},
+    {"label": "NPS: Camping", "url": "https://www.nps.gov/romo/planyourvisit/camping.htm"},
+    {"label": "NPS: Fees and passes", "url": "https://home.nps.gov/romo/planyourvisit/fees.htm"},
+    {"label": "NPS: Timed entry permit system", "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"},
+    {"label": "NPS: Wildlife safety", "url": "https://www.nps.gov/romo/planyourvisit/wildlife-safety.htm"},
+    {"label": "NPS: Elk rut meadow closures", "url": "https://www.nps.gov/romo/learn/news/beginning-on-september-1-annual-meadow-closures-in-place-for-elk-rut-season-in-rocky-mountain-national-park.htm"},
+    {"label": "Visit Estes Park: pet-friendly hotels", "url": "https://www.visitestespark.com/blog/post/top-pet-friendly-hotels-in-estes-park-one-day-dog-lover-itinerary/"},
+    {"label": "Visit Estes Park: dog-friendly Estes", "url": "https://www.visitestespark.com/things-to-do/outdoor-adventures/dog-friendly/"}
+  ],
+  "official": "https://www.nps.gov/romo/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

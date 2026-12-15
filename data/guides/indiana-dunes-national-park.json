@@ -1,0 +1,154 @@
+{
+  "slug": "indiana-dunes-national-park",
+  "name": "Indiana Dunes National Park",
+  "shortName": "Indiana Dunes",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northwest Indiana",
+  "states": ["Indiana"],
+  "visits": {
+    "count": 2629497, "year": 2025,
+    "approx": false,
+    "rank": 13, "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Chesterton", "Porter", "Portage", "Valparaiso"],
+  "tagline": "Beaches and nearly every trail are open to leashed dogs.",
+  "summary": "Indiana Dunes is one of the most dog-friendly national parks in the country. Leashed dogs are allowed on the Lake Michigan beaches all year and on almost every trail. The few closed spots are easy to remember: the Pinhook Bog Trail, the horse trails at Glenwood Dunes, play areas, and the lifeguarded swim zone at West Beach in summer.",
+  "score": 5,
+  "scoreLabel": "Excellent",
+  "verdict": "Bring the dog. Beach walks, dune hikes and camping are all on the table, as long as the leash stays on.",
+  "photo": {
+    "id": "uusKdBFd6Ic",
+    "raw": "https://images.unsplash.com/photo-1601305351990-82aeeaffda95?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8SW5kaWFuYSUyMER1bmVzJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTkxMTV8Mg&ixlib=rb-4.1.0",
+    "alt": "Wide view of a sandy Indiana Dunes beach on Lake Michigan with a few people walking in the distance on an autumn day",
+    "author": "Steven Van Elk",
+    "authorUrl": "https://unsplash.com/@stevenvanelk",
+    "link": "https://unsplash.com/photos/people-walking-on-beach-during-daytime-uusKdBFd6Ic"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Nearly all. Not Pinhook Bog Trail or the horse trails"},
+    {"key": "camping", "status": "yes",  "note": "Dunewood Campground, leashed and attended"},
+    {"key": "lodging", "status": "info", "note": "No park lodge. Pet-friendly hotels in nearby towns"},
+    {"key": "water",   "status": "yes",  "note": "All beaches year-round, on leash, even while swimming"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $25 per car, good for up to 7 days"}
+  ],
+  "allowed": [
+    {"name": "Lake Michigan beaches", "detail": "Pets are allowed year-round on all park beaches, with one summer exception at West Beach. Kemil, Dunbar, Lake View and Central beaches are open to leashed dogs in every season."},
+    {"name": "Swimming in the lake", "detail": "Dogs may swim, but the leash stays on in the water too. Bring a long-lasting leash that can get wet."},
+    {"name": "Almost every hiking trail", "detail": "Dune, woodland, marsh and prairie trails are open to leashed dogs. Only the Pinhook Bog Trail and the equestrian part of the Glenwood Dunes system are closed to them."},
+    {"name": "Pinhook Upland Trail", "detail": "The bog itself is closed to pets, but the Upland Trail next to it allows dogs on a 6-foot leash."},
+    {"name": "West Beach outside the swim zone", "detail": "In summer, dogs may walk through the lifeguarded area to reach the open beach on either side of it. They cannot stop and stay inside it."},
+    {"name": "Dunewood Campground", "detail": "Pets are welcome if they are attended and on a leash of 6 feet or less."}
+  ],
+  "notAllowed": [
+    {"name": "West Beach lifeguarded swim area (summer)", "detail": "No pets from the Friday of Memorial Day weekend through the Monday of Labor Day weekend. The rest of West Beach stays open to dogs."},
+    {"name": "Pinhook Bog Trail", "detail": "Closed to pets to protect fragile habitat. People can only visit the bog on ranger-led tours."},
+    {"name": "Glenwood Dunes equestrian trails", "detail": "No pets on the horse-riding portion of the Glenwood Dunes trail system."},
+    {"name": "Nature play areas", "detail": "Closed to pets. They are on the east side of the Paul H. Douglas Center main parking lot and in the Mather and Douglas loops of Dunewood Campground."},
+    {"name": "Special event areas", "detail": "During large public events, some areas are closed to pets for a short time. Watch for signs."},
+    {"name": "The state park swimming beach", "detail": "Indiana Dunes State Park is a separate park next door. Dogs are not allowed on its swimming beach."}
+  ],
+  "hikes": [
+    {"name": "Dune Ridge Trail", "distance": "0.7 mi", "difficulty": "Moderate", "surface": "Natural surface, sandy in places", "why": "A short dune walk of about 30 minutes. Pair it with a visit to one of the year-round dog beaches.", "maps": "Dune Ridge Trail, Indiana Dunes National Park"},
+    {"name": "Great Marsh Trail", "distance": "1.3 mi", "difficulty": "Easy", "surface": "Natural surface, plus a separate paved accessible trail", "why": "Flat and quiet, about an hour. A good pick for older dogs and for hot days when the dunes are too much.", "maps": "Great Marsh Trail, Beverly Shores IN"},
+    {"name": "Paul H. Douglas Trail (Miller Woods)", "distance": "3.4 mi", "difficulty": "Moderate", "surface": "Natural surface, sandy in places", "why": "About two hours, starting from the Paul H. Douglas Center. Skip the nature play area by the parking lot: it is closed to pets.", "maps": "Paul H. Douglas Center for Environmental Education"},
+    {"name": "Tolleston Dunes Trail", "distance": "2.9 mi", "difficulty": "Moderate", "surface": "Natural surface, sandy in places", "why": "About two hours of dune hiking. There is also a separate wheelchair-accessible trail here for a shorter stroll.", "maps": "Tolleston Dunes Trail, Indiana Dunes National Park"},
+    {"name": "Cowles Bog Trail", "distance": "4.7 mi", "difficulty": "Moderate to rugged", "surface": "Natural surface, sandy in places", "why": "The big day out: about four hours for fit dogs and owners. Carry plenty of water.", "maps": "Cowles Bog Trail, Indiana Dunes National Park"},
+    {"name": "West Beach 3-Loop Hike", "distance": "3.4 mi", "difficulty": "Moderate to rugged", "surface": "Natural surface, sandy in places", "why": "Dune views and lake views in one walk. In summer, keep your dog out of the lifeguarded swim area when you reach the beach.", "maps": "West Beach, Indiana Dunes National Park"}
+  ],
+  "hangouts": [
+    {"name": "Kemil Beach", "why": "Open to leashed dogs all year. A good first stop for a beach walk."},
+    {"name": "Lake View Beach", "why": "Dog-friendly beach 1.5 miles north of Dunewood Campground. Easy for a sunset walk if you are camping."},
+    {"name": "Central Avenue Beach", "why": "One of the park's year-round dog beaches."},
+    {"name": "Dunbar Beach", "why": "Another beach open to leashed dogs in every season."},
+    {"name": "Portage Lakefront and Riverwalk", "why": "An easy 0.9-mile walk, about 45 minutes, for dogs that prefer flat ground."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, at all times.",
+    "The leash stays on at the beach, even when your dog is swimming in the lake.",
+    "Pick up all waste everywhere in the park and put it in a trash can. Carry it off the beach.",
+    "Do not let your dog chase birds or bother wildlife. Rangers can write a ticket for it.",
+    "No pets in the West Beach lifeguarded swim area from the Friday of Memorial Day weekend through Labor Day.",
+    "No pets on the Pinhook Bog Trail, the Glenwood Dunes equestrian trails or in nature play areas.",
+    "Do not leave a pet alone in a vehicle. The park warns that heat in a car can kill.",
+    "In the campground, pets must be attended and leashed.",
+    "Service animals may go everywhere their owner goes."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Pick up a B.A.R.K. Ranger activity booklet at the Indiana Dunes Visitor Center or the Paul H. Douglas Center. Learn the four rules (Bag waste, Always use a leash, Respect wildlife, Know where you can go) and take the pledge. Dogs then get a collectible dog tag, available for a $5 donation to Friends of Indiana Dunes. The park also runs BARK Ranger hikes, and volunteers with dogs can become BARK Ambassadors.",
+    "url": "https://www.nps.gov/indu/planyourvisit/bark-rangers.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Dunewood Campground", "note": "Open April 1 through November 1. 67 sites, about $25 a night, reserve on Recreation.gov up to six months ahead. Showers and drinking water, but no hookups at sites. Pets must be attended and on a 6-foot leash."},
+      {"name": "Dunewood nature play areas", "note": "The play areas in the Mather and Douglas loops are closed to pets."},
+      {"name": "Indiana Dunes State Park campground", "note": "A separate park with its own fee. Indiana state park rules: 6-foot leash, never leave a pet tied up at the site, and quiet hours from 11 pm to 7 am apply to dogs too."}
+    ],
+    "lodging": [
+      {"name": "Hampton Inn Portage", "note": "Listed as pet-friendly by Indiana Dunes Tourism. Confirm the pet fee and size limit when you book."},
+      {"name": "Fairfield by Marriott, Valparaiso", "note": "Listed as pet-friendly by Indiana Dunes Tourism. Call ahead to confirm the current policy."},
+      {"name": "At Home in the Woods B&B", "note": "A pet-friendly bed and breakfast on the tourism office's list. Ask about pet rules before you book."}
+    ],
+    "boarding": [
+      {"name": "No kennel confirmed", "note": "We did not find a kennel near the park whose current policy we could confirm. With beaches and most trails open to dogs, most visitors will not need one. Ask your hotel or a local vet if you do."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Indiana Dunes State Park", "distance": "Next to the national park, near Chesterton", "why": "Most of its trails, including the 3 Dune Challenge, are open to dogs on a 6-foot leash. Dogs are not allowed on the swimming beach, so use the national park beaches for lake time. The state park charges its own entry fee and national park passes do not work there.", "url": "https://www.in.gov/dnr/state-parks/property-rules-and-regulations/pet-rules/", "maps": "Indiana Dunes State Park"},
+    {"name": "Oak Savannah Trail at Hobart Prairie Grove", "distance": "In Hobart, an outlying unit of the park", "why": "A paved rail trail the park lists as a 4-mile, 2-hour easy hike. Firm, flat footing when the sand is too hot or too soft for your dog.", "url": "https://www.nps.gov/indu/planyourvisit/hiking.htm", "maps": "Hobart Prairie Grove, Indiana Dunes National Park"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "warn", "detail": "The park warns that heat illness is serious and that pets must never be left in a parked car. Open dunes have little shade and sand heats up in the sun. Walk early or late, and offer water before your dog seems thirsty."},
+    {"title": "West Beach swim zone", "level": "info", "detail": "From the Friday of Memorial Day weekend through Labor Day, the lifeguarded area at West Beach is closed to pets. Walk straight through it to the open beach on either side."},
+    {"title": "Waves and rip currents", "level": "danger", "detail": "Lake Michigan can be rough. The park says not to swim when rip current warnings are posted or when large waves are crashing. Keep your dog out of the water on those days too."},
+    {"title": "Water quality", "level": "warn", "detail": "The lake is usually clean, but the park says it can become contaminated with harmful bacteria. Check the park's beach monitoring page for E. coli results before your dog swims or drinks."},
+    {"title": "Winter shelf ice", "level": "danger", "detail": "Ice that builds along the shore looks solid but is not. The park calls walking on shelf ice extremely hazardous. Keep dogs on the sand and off frozen ponds and creeks."},
+    {"title": "Trail construction", "level": "info", "detail": "The park planned some trail closures in 2026 and 2027 for Marquette Greenway construction. Check current conditions before you pick a trail."}
+  ],
+  "wildlife": [
+    "Ticks can be active any time of year, especially above 40 degrees. Stay in the center of the trail and check your dog after every hike.",
+    "Poison ivy grows here. Its oil can ride home on your dog's coat and give you an itchy rash that lasts over a week.",
+    "Mosquitoes are worst at dusk and dawn.",
+    "Shorebirds and other wildlife share the beach. Letting a dog chase birds can earn you a citation.",
+    "Horses use part of the Glenwood Dunes trails. Dogs are not allowed on the equestrian section."
+  ],
+  "tips": [
+    "Start at the Indiana Dunes Visitor Center. You can pay the entry fee there with cash or card, and pick up the B.A.R.K. Ranger booklet.",
+    "You can also buy the entry pass online at Recreation.gov before you arrive. The Paul H. Douglas Center and West Beach take cards only.",
+    "Camping at Dunewood? Lake View Beach is 1.5 miles north and open to dogs all year.",
+    "The state park next door has a separate fee and different beach rules. If you want your dog on the sand, stay on the national park side.",
+    "Bring a towel and fresh water to rinse off sand and lake water before the drive home.",
+    "Dunewood sites for the next season open on Recreation.gov on November 15."
+  ],
+  "checklist": [
+    "A 6-foot leash that can get wet",
+    "Fresh drinking water and a bowl, so your dog does not drink from the lake",
+    "Waste bags, and a way to carry them off the beach",
+    "A tick remover, and tick prevention from your vet",
+    "Towels for sand and water",
+    "Shade for the beach, such as an umbrella",
+    "A long-sleeve layer for you, in case your dog brushes through poison ivy",
+    "$5 for the B.A.R.K. Ranger tag donation"
+  ],
+  "vets": [
+    {"name": "Ark of the Dunes Animal Hospital", "town": "Chesterton"},
+    {"name": "Westchester Animal Clinic", "town": "Chesterton"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Indiana Dunes", "url": "https://www.nps.gov/indu/planyourvisit/pets.htm"},
+    {"label": "NPS: B.A.R.K. Ranger Program", "url": "https://www.nps.gov/indu/planyourvisit/bark-rangers.htm"},
+    {"label": "NPS: Hiking at Indiana Dunes", "url": "https://www.nps.gov/indu/planyourvisit/hiking.htm"},
+    {"label": "NPS: Fees and passes", "url": "https://www.nps.gov/indu/planyourvisit/fees.htm"},
+    {"label": "NPS: Campgrounds at Indiana Dunes", "url": "https://www.nps.gov/indu/planyourvisit/campgrounds.htm"},
+    {"label": "NPS: Safety at Indiana Dunes", "url": "https://www.nps.gov/indu/planyourvisit/safety.htm"},
+    {"label": "NPS: How to be national park smart", "url": "https://www.nps.gov/indu/learn/tips.htm"},
+    {"label": "Indiana DNR: state park pet rules", "url": "https://www.in.gov/dnr/state-parks/property-rules-and-regulations/pet-rules/"},
+    {"label": "Indiana Dunes Tourism: pet-friendly Indiana Dunes", "url": "https://www.indianadunes.com/things-to-do/pet-friendly/"}
+  ],
+  "official": "https://www.nps.gov/indu/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

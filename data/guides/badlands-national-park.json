@@ -1,0 +1,142 @@
+{
+  "slug": "badlands-national-park",
+  "name": "Badlands National Park",
+  "shortName": "Badlands",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Western South Dakota",
+  "states": ["South Dakota"],
+  "visits": {
+    "count": 1139361,
+    "year": 2025,
+    "approx": false,
+    "rank": 26,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Wall", "Interior", "Kadoka", "Rapid City"],
+  "tagline": "Roads, overlooks and campgrounds only. No trails for dogs.",
+  "summary": "Badlands keeps dogs to places where cars can go: paved and gravel roads, parking lots, campgrounds and picnic areas. Every hiking trail, the backcountry and all prairie dog towns are off limits. The good news is that most of the famous views are right at the roadside, and Buffalo Gap National Grassland wraps around the park and does allow dogs.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Fine for a scenic drive with overlook stops or a night of camping, but walk your dog on the national grassland next door, and avoid midday in summer.",
+  "photo": {
+    "id": "bdRdBNEfBog",
+    "raw": "https://images.unsplash.com/photo-1615602291342-570e9af15842?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8QmFkbGFuZHMlMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5OTExNnwy&ixlib=rb-4.1.0",
+    "alt": "Striped, layered rock formations of the Badlands under a blue sky",
+    "author": "Gary Yost",
+    "authorUrl": "https://unsplash.com/@gyostimages",
+    "link": "https://unsplash.com/photos/brown-rocky-mountain-under-blue-sky-during-daytime-bdRdBNEfBog"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No hiking trails. Paved and gravel roads only"},
+    {"key": "camping", "status": "yes",  "note": "Cedar Pass and Sage Creek campgrounds"},
+    {"key": "lodging", "status": "some", "note": "Cedar Pass Lodge cabins: pet policy not confirmed, call first"},
+    {"key": "water",   "status": "no",   "note": "Dry country. Carry all the water your dog needs"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. $30 per car for 7 days, cards only"}
+  ],
+  "allowed": [
+    {"name": "Paved and gravel roads", "detail": "Dogs may walk on roads open to motor vehicles and along the road corridor. That includes the gravel Sage Creek Rim Road. Watch for traffic."},
+    {"name": "Parking lots and overlooks", "detail": "Every parking lot is open to leashed dogs, and most of the park's big views are from roadside overlooks."},
+    {"name": "Campgrounds", "detail": "Dogs are welcome in the developed campgrounds on a leash. They cannot be left alone or tied to a fixed object."},
+    {"name": "Picnic areas", "detail": "Picnic areas count as developed areas, so leashed dogs are fine."}
+  ],
+  "notAllowed": [
+    {"name": "Every hiking trail", "detail": "Pets are prohibited from all hiking trails in the park."},
+    {"name": "Backcountry and the Badlands Wilderness Area", "detail": "No dogs off the road corridor. You cannot walk your dog out into the formations or across the prairie."},
+    {"name": "Prairie dog colonies", "detail": "Closed to all pets. Even service animals are not allowed in prairie dog towns, because of wildlife diseases that can infect them."},
+    {"name": "Public buildings", "detail": "No pets in visitor centers or other public buildings."},
+    {"name": "Left alone anywhere", "detail": "Leaving a pet unattended or tied to a fixed object is prohibited. That includes a parked car."}
+  ],
+  "hikes": [
+    {"name": "Sage Creek Rim Road", "distance": "Any length, out and back", "difficulty": "Easy", "surface": "Gravel road", "why": "Not a trail, but the park allows leashed dogs on gravel roads, and this one crosses open prairie with wide views. Stay on the road, keep well away from prairie dog towns and bison, and expect cars and dust. The road may close after storms.", "maps": "Sage Creek Rim Road, Badlands National Park"}
+  ],
+  "hangouts": [
+    {"name": "Overlook parking lots on the Badlands Loop Road", "why": "Pull in, hop out and take in the view together. Dogs must stay in the parking area and off any trail that starts there."},
+    {"name": "Ben Reifel Visitor Center area", "why": "Parking, drinking water to refill your bottles, and Cedar Pass Campground close by. Dogs cannot go inside the building."},
+    {"name": "Cedar Pass Campground", "why": "Level sites with badlands views. A good place for a slow evening walk on the campground roads."},
+    {"name": "Picnic areas", "why": "Developed picnic areas are open to leashed dogs. Shade is rare, so pick your time."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no more than 6 feet long, at all times.",
+    "Dogs are allowed only in developed areas, such as campgrounds and picnic areas, and on paved or gravel roads, road corridors and parking lots.",
+    "No pets on hiking trails, in the backcountry or wilderness, in public buildings, or in areas with prairie dog colonies.",
+    "Never leave a pet unattended or tied to a fixed object.",
+    "Pick up all waste and put it in a trash can.",
+    "Stay at least 100 feet from all park wildlife, especially bison.",
+    "Service animals are allowed on trails and in buildings, but not in prairie dog colonies. Emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no BARK Ranger program on Badlands National Park's official pages, and the park's pet page does not mention one. Ask at the Ben Reifel Visitor Center if this has changed."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Cedar Pass Campground", "note": "Near the Ben Reifel Visitor Center. 96 sites, some with electric hookups. Run by Cedar Pass Lodge, reservations usually needed on Recreation.gov. Call (605) 433-5460 for current rates. Best pick with a dog."},
+      {"name": "Sage Creek Campground", "note": "Free, 22 first-come sites on the unpaved Sage Creek Rim Road. No water. There is an active prairie dog colony in the campground, and pets are banned from colony areas, so keep your dog well clear of it."},
+      {"name": "Not allowed", "note": "Backcountry camping. Dogs cannot leave the developed areas and roads."}
+    ],
+    "lodging": [
+      {"name": "Cedar Pass Lodge cabins", "note": "The only lodging inside the park. We could not confirm its current pet policy. Call (605) 433-5460 before you book."},
+      {"name": "Motels in Wall, Interior and Kadoka", "note": "Pet policies and fees vary. Confirm with the property before you arrive."}
+    ],
+    "boarding": [
+      {"name": "No kennel in the park", "note": "The park's pages list no kennel, and we could not confirm a current boarding service nearby. If you want to hike the trails, plan boarding in Rapid City ahead of time."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Buffalo Gap National Grassland", "distance": "Borders the park", "why": "The park itself sends dog owners here. It is almost 600,000 acres of Forest Service land where pets are permitted, with hiking on routes like the Saddle Pass Horse Trail and the Prairie Bike Path Trail. Cattle graze in summer, so keep your dog close.", "url": "https://fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland", "maps": "Buffalo Gap National Grassland"},
+    {"name": "Pinnacles dispersed camping area", "distance": "6 miles south of Wall, just outside the Pinnacles Entrance", "why": "Camp on the rim with your dog. Forest Service rules here say pets must be on a leash or under strict voice control. 70 marked sites, first come, 14-day limit. The edges are crumbly and steep, so a leash is the safer choice.", "url": "https://www.fs.usda.gov/r02/nebraska/recreation/pinnacles-dispersed-camping-area", "maps": "Pinnacles dispersed camping area, Wall, SD"},
+    {"name": "National Grasslands Visitor Center, Wall", "distance": "In Wall, north of the park", "why": "Stop here first for maps and current advice on where to walk a dog on the grassland. The park's pet page gives the number: (605) 279-2125.", "url": "https://www.fs.usda.gov/r02/nebraska/recreation/national-grasslands-visitor-center", "maps": "National Grasslands Visitor Center, Wall, SD"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "danger", "detail": "Summer temperatures often pass 100 degrees, and there is very little shade. The park warns that even on an 86 degree day, the inside of a car can quickly reach 134 to 154 degrees. Never leave a dog in the car, and walk only early or late. Pavement and gravel get very hot."},
+    {"title": "Sudden storms", "level": "warn", "detail": "Weather can change fast. Lightning can strike well ahead of a storm, and hail and strong winds are common in this open country. Get back to the car when the sky turns."},
+    {"title": "Wet roads", "level": "warn", "detail": "Sage Creek Rim Road is unpaved and may close for a time after winter storms and spring rains. Slow down on wet gravel."},
+    {"title": "Winter cold", "level": "info", "detail": "The park records extremes from 116 degrees down to 40 below zero. Winter visits are quiet, but be ready for bitter wind and cold."}
+  ],
+  "wildlife": [
+    "Bison roam the park and can run faster than 30 miles per hour. Stay at least 100 feet away, and keep your dog quiet and close.",
+    "Prairie rattlesnakes live here. They hide by day and warm themselves on paved roads at night. Use a light after dark and back away slowly if you hear a rattle.",
+    "Prairie dog towns are closed to pets because of wildlife diseases that can pass to dogs. Do not let your dog near the burrows.",
+    "Porcupines can injure a curious dog. The park names them, along with rattlesnakes, as a risk to pets.",
+    "Cactus spines are common along road edges. Check paws after every walk."
+  ],
+  "tips": [
+    "The park does not take cash. Bring a credit or debit card for the entrance station.",
+    "Fill water bottles at the Ben Reifel Visitor Center. Sage Creek Campground has no water. The park suggests a gallon per person per day, so pack extra for your dog.",
+    "Cell phones do not work in most of the park. Download maps before you leave Wall or Interior.",
+    "Split the day: drive the overlooks at sunrise, then head to Buffalo Gap National Grassland for a real walk.",
+    "The closest full-service vets we found are in Rapid City, so carry a basic first aid kit and tweezers for cactus spines.",
+    "Summer campground reservations at Cedar Pass open in the first week of March."
+  ],
+  "checklist": [
+    "At least a gallon of water for your dog, and a bowl",
+    "A 6-foot leash, not a retractable one",
+    "Booties or paw balm for hot pavement and gravel",
+    "Tweezers or a comb for cactus spines",
+    "Waste bags",
+    "A shade cloth or cooling mat for the campsite",
+    "A flashlight for night walks, as snakes rest on warm roads",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [
+    {"name": "Mountain View Animal Hospital", "town": "Rapid City"},
+    {"name": "Black Hills Animal Hospital", "town": "Rapid City"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Badlands", "url": "https://www.nps.gov/badl/planyourvisit/pets.htm"},
+    {"label": "NPS: Badlands campgrounds", "url": "https://www.nps.gov/thingstodo/campgrounds-badl.htm"},
+    {"label": "NPS: Badlands fees and passes", "url": "https://www.nps.gov/badl/planyourvisit/fees.htm"},
+    {"label": "NPS: Badlands safety", "url": "https://home.nps.gov/badl/planyourvisit/safety.htm"},
+    {"label": "NPS: Badlands eating and sleeping", "url": "https://www.nps.gov/badl/planyourvisit/eatingsleeping.htm"},
+    {"label": "NPS: Badlands basic information", "url": "https://home.nps.gov/badl/planyourvisit/basicinfo.htm"},
+    {"label": "US Forest Service: Buffalo Gap National Grassland", "url": "https://fs.usda.gov/r02/nebraska/recreation/buffalo-gap-national-grassland"},
+    {"label": "US Forest Service: Pinnacles dispersed camping area", "url": "https://www.fs.usda.gov/r02/nebraska/recreation/pinnacles-dispersed-camping-area"},
+    {"label": "BringFido: Veterinarians near Wall, SD", "url": "https://www.bringfido.com/resource/veterinarians/city/wall_sd_us/"}
+  ],
+  "official": "https://www.nps.gov/badl/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

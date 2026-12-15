@@ -1,0 +1,154 @@
+{
+  "slug": "yellowstone-national-park",
+  "name": "Yellowstone National Park",
+  "shortName": "Yellowstone",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northwest Wyoming",
+  "states": ["Wyoming", "Montana", "Idaho"],
+  "visits": {
+    "count": 4762988,
+    "year": 2025,
+    "approx": false,
+    "rank": 3,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["West Yellowstone", "Gardiner", "Cody", "Jackson"],
+  "tagline": "Stay within 100 feet of the road. No trails, no boardwalks.",
+  "summary": "Yellowstone is one of the strictest parks for dogs. Pets must stay in developed areas, within 100 feet of roads, parking areas and campgrounds. Every boardwalk, trail and thermal area is closed to them, even if you carry the dog. The good news: campgrounds and some lodge cabins take pets, and the national forests around the park are wide open.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Fine for a road trip with roadside views and camping, if someone is happy to wait with the dog at each boardwalk. Do the real dog hiking in the national forests outside the gates.",
+  "photo": {
+    "id": "gp2QLJKOvVc",
+    "raw": "https://images.unsplash.com/photo-1570470276043-874a41ad9b40?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8WWVsbG93c3RvbmUlMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5ODk3OHwy&ixlib=rb-4.1.0",
+    "alt": "A river winding through a forested valley in Yellowstone National Park, Wyoming",
+    "author": "Austin Farrington",
+    "authorUrl": "https://unsplash.com/@austinfarrington",
+    "link": "https://unsplash.com/photos/forest-and-body-of-water-during-day-gp2QLJKOvVc"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No trails, boardwalks or backcountry"},
+    {"key": "camping", "status": "yes",  "note": "Campgrounds allow pets, within 100 ft of the campground"},
+    {"key": "lodging", "status": "some", "note": "Pet cabins at 7 lodges, about $40 a night. No hotel rooms"},
+    {"key": "water",   "status": "no",   "note": "Hot springs can burn or kill a dog. Stay out of thermal areas"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, or in a crate or car"},
+    {"key": "fee",     "status": "info", "note": "No park pet fee. About $35 per car, good for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Developed areas near roads", "detail": "Pets are only allowed in developed areas, and must stay within 100 feet of roads, parking areas and campgrounds."},
+    {"name": "Parking areas and roadside pullouts", "detail": "Your dog can get out at any pullout or parking lot, on leash, as long as you stay within 100 feet of the pavement and off the boardwalks."},
+    {"name": "Campgrounds", "detail": "Pets may be in campgrounds and within 100 feet of them. They cannot be left alone or tied to a tree, table or anything else."},
+    {"name": "Designated pet cabins", "detail": "Yellowstone National Park Lodges sets aside pet cabins at Old Faithful Lodge, Old Faithful Snow Lodge, Canyon Lodge, Lake Yellowstone Hotel, Lake Lodge, Mammoth Hot Springs Hotel and Roosevelt Lodge."},
+    {"name": "Your vehicle, for short periods", "detail": "The park allows pets to stay in a vehicle for short periods with enough food, water, shade and ventilation. It recommends that someone stays with them."}
+  ],
+  "notAllowed": [
+    {"name": "All boardwalks", "detail": "That means no close-up walk around Old Faithful, Grand Prismatic or any geyser basin with a dog."},
+    {"name": "All hiking trails", "detail": "There are no dog-legal trails in Yellowstone. Not one."},
+    {"name": "Thermal areas", "detail": "Hot springs can burn or kill a dog. This ban is about keeping your dog alive."},
+    {"name": "The backcountry", "detail": "No pets anywhere away from the developed areas."},
+    {"name": "Carried pets", "detail": "Holding your dog in your arms, or using a stroller, backpack or carrier, does not get around any of the bans above."},
+    {"name": "Hotel rooms and lodge public areas", "detail": "Pets are only allowed in the designated cabins, never in hotel rooms, lobbies or dining rooms."},
+    {"name": "Tour buses and snowcoaches", "detail": "Only service dogs can ride. Plan tours around who will stay with the dog."}
+  ],
+  "hikes": [],
+  "hangouts": [
+    {"name": "Old Faithful parking area", "why": "You cannot take a dog onto the boardwalk, but you can see the eruption from a distance while staying within 100 feet of the parking area. A lodging company's guide describes a dog area about 200 feet from the geyser. Ask a ranger where to stand."},
+    {"name": "Roadside pullouts", "why": "Much of Yellowstone's scenery and wildlife is seen from the road. Any pullout works for a leg stretch, as long as you stay within 100 feet of the road."},
+    {"name": "Your campsite", "why": "Evenings in camp are the best dog time in the park. Keep the leash on and bring the bowls in at night."},
+    {"name": "Outside your pet cabin", "why": "A leashed sniff around the cabin area is fine. Do not leave food or water bowls outside."}
+  ],
+  "rules": [
+    "Pets must stay within 100 feet of roads, parking areas and campgrounds.",
+    "Your pet must be in a car, in a crate, or on a leash no longer than 6 feet at all times.",
+    "No pets on boardwalks, hiking trails, in the backcountry or in thermal areas. Carrying them does not count.",
+    "Pets may not be left unattended or tied to objects.",
+    "A pet in a vehicle must have enough food, water, shade and ventilation, and only for a short time.",
+    "Bag and dispose of all pet waste.",
+    "There are no kennels in the park.",
+    "In pet cabins: two pets at most, dogs or cats only, never left alone, and carry vaccination records.",
+    "Trained service animals are allowed throughout the park on a leash. Emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no B.A.R.K. Ranger program at Yellowstone. The park's pet page and its ranger programs page do not mention one. The park still expects the same basics: bag waste, always leash, respect wildlife, know where you can go.",
+    "url": "https://www.nps.gov/yell/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Madison Campground", "note": "Closest campground to the west entrance. Listed for early May to mid October 2027, about $38 a night plus tax."},
+      {"name": "Canyon and Grant Village Campgrounds", "note": "Listed at about $45 a night plus tax. Canyon runs late May to mid September and Grant mid June to late September in 2027."},
+      {"name": "Bridge Bay Campground", "note": "On Yellowstone Lake. About $38 a night plus tax, early May to mid September 2027."},
+      {"name": "Mammoth Campground", "note": "The only campground listed as open year-round. About $25 a night. Check the park page for reservation dates."},
+      {"name": "Fishing Bridge RV Park", "note": "About $94 a night plus tax, mid May to mid October 2027."},
+      {"name": "How to book", "note": "The park says all campground reservations move to Recreation.gov starting with the 2027 summer season, opening about six months ahead. Pebble Creek is closed for flood repairs."}
+    ],
+    "lodging": [
+      {"name": "Old Faithful Lodge Cabins and Old Faithful Snow Lodge Cabins", "note": "Designated pet cabins, about $40 per night pet fee. Two pets at most."},
+      {"name": "Canyon Lodge Cabins and Roosevelt Lodge Cabins", "note": "Designated pet cabins with the same fee and rules. Ask for a pet cabin when you book."},
+      {"name": "Lake Yellowstone Hotel Cabins and Lake Lodge Cabins", "note": "Pet cabins near Yellowstone Lake. Pets are not allowed in the hotel rooms themselves."},
+      {"name": "Mammoth Hot Springs Hotel Cabins", "note": "Pet cabins near the north entrance. Pets must be quiet, housebroken and never left alone, including in the car."}
+    ],
+    "boarding": [
+      {"name": "Kennels at the Smith Family Ranch, Gardiner", "note": "Near the north entrance. Listed by Yellowstone.net in 2026. Call to confirm it is taking dogs."},
+      {"name": "Chinook Kennels, Cody", "note": "East side of the park. Listed by Yellowstone.net in 2026. Call ahead."},
+      {"name": "Querencia Kennels, Emigrant", "note": "About 36 miles north of Gardiner, according to Yellowstone.net. Call ahead."},
+      {"name": "In the park", "note": "None. The park says boarding is available only in the surrounding communities."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Refuge Point Loop, Earthquake Lake", "distance": "Near West Yellowstone, outside the west entrance", "why": "An easy loop of about 2.3 to 2.5 miles in Custer Gallatin National Forest. Local guides say dogs are welcome. One says voice control is OK, another says to leash. Leash in bear country to be safe.", "url": "https://www.westyellowstonenet.com/blogs/pet_friendly_hotels_activities.php", "maps": "Refuge Point Trailhead, Hebgen Lake"},
+    {"name": "Coffin Lakes Trail", "distance": "Near West Yellowstone, outside the west entrance", "why": "A big day for a fit dog: 11.3 miles round trip on a Forest Service trail to a lake where dogs can swim. A leash is recommended.", "url": "https://www.westyellowstonenet.com/blogs/pet_friendly_hotels_activities.php", "maps": "Coffin Lakes Trailhead, West Yellowstone"},
+    {"name": "Mesa Falls", "distance": "Island Park, Idaho, southwest of West Yellowstone", "why": "A short, easy waterfall walk: 0.6 miles to Upper Falls and 2.2 miles to Lower Falls. Leash required.", "url": "https://www.westyellowstonenet.com/blogs/pet_friendly_hotels_activities.php", "maps": "Upper Mesa Falls, Idaho"},
+    {"name": "Ousel Falls", "distance": "Big Sky, Montana, north of West Yellowstone", "why": "An easy 1.6 mile round trip to a waterfall. The West Yellowstone visitor guide lists it as dog friendly.", "url": "https://www.westyellowstonenet.com/blogs/pet_friendly_hotels_activities.php", "maps": "Ousel Falls Park Trailhead, Big Sky"},
+    {"name": "Hebgen Lake and Henrys Lake", "distance": "About 30 minutes from the West Yellowstone area", "why": "Open water where dogs can join you on a paddleboard or boat. Rentals are at Kirkwood Marina on Hebgen Lake's north shore.", "url": "https://www.undercanvas.com/blog/top-5-things-to-do-in-yellowstone-with-your-dog/", "maps": "Kirkwood Marina, Hebgen Lake"}
+  ],
+  "seasons": [
+    {"title": "Thermal areas, all year", "level": "danger", "detail": "Hot springs and geyser runoff can be boiling. The park says the pet rules exist partly to keep pets from being burned or killed in hot springs. A dog cannot tell hot water from cold, which is why boardwalks and thermal areas are closed to pets."},
+    {"title": "Summer cars", "level": "warn", "detail": "Most stops involve a boardwalk your dog cannot walk. A pet may wait in the car only for a short time with water, shade and ventilation. Take turns instead, with one person staying at the car."},
+    {"title": "Short camping season", "level": "info", "detail": "Most campgrounds open in May or June and close in September or October. Only Mammoth is listed as open year-round."},
+    {"title": "Toxic plants", "level": "warn", "detail": "The park names common yarrow, water hemlock and larkspur as toxic plants found in developed areas. If your dog eats one, get to a vet right away."}
+  ],
+  "wildlife": [
+    "Bears: a loose dog can lead a bear straight back to you. Keep the leash on, even in camp.",
+    "Coyotes, owls and other predators can take a small pet. Never leave a dog outside alone.",
+    "Dogs and park wildlife can pass diseases to each other. Keep vaccinations current and stay away from carcasses and droppings.",
+    "A pet seen chasing or harming wildlife can be impounded, and the owner charged for its care."
+  ],
+  "tips": [
+    "Travel with a second adult if you can. One walks the boardwalk while the other waits with the dog, then swap.",
+    "Book a pet cabin by name. Regular hotel rooms never take pets, so a standard booking will not work.",
+    "Want a full day on the trails or a bus tour? Board the dog in Gardiner, Cody or Emigrant and book ahead in summer.",
+    "Base in or near West Yellowstone for the best mix: a short drive into the park and several national forest trails for the dog.",
+    "Bring the food and water bowls inside at night. Leaving them out is against the cabin rules and attracts wildlife.",
+    "Visitors who are not US residents, age 16 and up, pay an extra $100 each unless they hold an annual pass. Check the fees page."
+  ],
+  "checklist": [
+    "A 6-foot leash and a secure harness",
+    "A travel crate for the car and the cabin",
+    "Vaccination records and a health certificate (cabins can ask for them)",
+    "Water, a bowl and a sunshade for the car windows",
+    "Waste bags",
+    "A warm layer or blanket for cold mountain nights",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [
+    {"name": "Cody Veterinary Hospital", "town": "Cody"},
+    {"name": "Livingston Veterinary Hospital", "town": "Livingston"},
+    {"name": "Jackson Hole Veterinary Clinic", "town": "Jackson"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Yellowstone", "url": "https://www.nps.gov/yell/planyourvisit/pets.htm"},
+    {"label": "NPS: Yellowstone campgrounds", "url": "https://www.nps.gov/yell/planyourvisit/campgrounds.htm"},
+    {"label": "NPS: Yellowstone fees and passes", "url": "https://www.nps.gov/yell/planyourvisit/fees.htm"},
+    {"label": "NPS: Yellowstone ranger programs", "url": "https://www.nps.gov/yell/planyourvisit/ranger-programs.htm"},
+    {"label": "Yellowstone National Park Lodges: Traveling with pets", "url": "https://www.yellowstonenationalparklodges.com/stay/plan/traveling-with-pets/"},
+    {"label": "Yellowstone.net: Pets in Yellowstone (kennels and vets)", "url": "https://yellowstone.net/intro/rules-and-regulations/pets-in-yellowstone-national-park/"},
+    {"label": "West Yellowstone visitor guide: pet friendly activities", "url": "https://www.westyellowstonenet.com/blogs/pet_friendly_hotels_activities.php"},
+    {"label": "Under Canvas: Yellowstone with your dog", "url": "https://www.undercanvas.com/blog/top-5-things-to-do-in-yellowstone-with-your-dog/"}
+  ],
+  "official": "https://www.nps.gov/yell/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

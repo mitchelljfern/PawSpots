@@ -1,0 +1,145 @@
+{
+  "slug": "shenandoah-national-park",
+  "name": "Shenandoah National Park",
+  "shortName": "Shenandoah",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Blue Ridge Mountains",
+  "states": ["Virginia"],
+  "visits": {
+    "count": 1682152,
+    "year": 2025,
+    "approx": false,
+    "rank": 19,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Luray", "Front Royal"],
+  "tagline": "Leashed dogs on most trails, plus pet rooms at the lodges.",
+  "summary": "Shenandoah is one of the few national parks where your dog can really hike. Leashed pets are allowed on most trails, in the campgrounds, and in pet-friendly rooms at the park lodges. A short list of trails is closed to pets, and it includes some famous ones like Old Rag, Dark Hollow Falls and Stony Man. Learn that list and the rest of the park is yours to share.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. You can hike to real summits, camp and even book a lodge room together, as long as you skip the handful of closed trails.",
+  "photo": {
+    "id": "YkpOqgtqulE",
+    "raw": "https://images.unsplash.com/photo-1725983535214-bfaf72111990?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8U2hlbmFuZG9haCUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk5MDk5fDI&ixlib=rb-4.1.0",
+    "alt": "Fall color on Blackrock Summit in Shenandoah National Park, with mountain ridges glowing at sunset",
+    "author": "durul dalkanat",
+    "authorUrl": "https://unsplash.com/@durul",
+    "link": "https://unsplash.com/photos/a-view-of-a-mountain-with-a-sunset-in-the-background-YkpOqgtqulE"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Most trails. A short list is closed to pets"},
+    {"key": "camping", "status": "yes",  "note": "Pets allowed in park campgrounds"},
+    {"key": "lodging", "status": "yes",  "note": "Pet rooms at Skyland, Big Meadows and Lewis Mountain"},
+    {"key": "water",   "status": "some", "note": "Streams on some trails. Carry your own water"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. $30 per car for 7 days, no cash"}
+  ],
+  "allowed": [
+    {"name": "Most trails", "detail": "The park says pets are allowed, if leashed, on most trails. That is very unusual for a national park. Check the closed list below before you pick a hike."},
+    {"name": "Campgrounds", "detail": "Pets are allowed in the park campgrounds. Keep the 6-foot leash on in camp too."},
+    {"name": "Pet-friendly lodge rooms", "detail": "The park lodging company offers pet-friendly rooms at Skyland, Big Meadows Lodge and Lewis Mountain Cabins. Dogs and cats only, two per room at most."},
+    {"name": "Summit hikes like Hawksbill and Blackrock", "detail": "The park's own hike pages list Hawksbill Summit, Upper Hawksbill and Blackrock Summit as open to pets on a 6-foot leash."}
+  ],
+  "notAllowed": [
+    {"name": "Old Rag", "detail": "No pets on the Old Rag Ridge Trail, Old Rag Saddle Trail, the Ridge Access Trail, or from Post Office Junction to Old Rag Shelter."},
+    {"name": "Dark Hollow Falls Trail", "detail": "The popular waterfall trail near Big Meadows (around mile 50.7) is closed to pets."},
+    {"name": "Stony Man Trail", "detail": "At mile 41.7. The park says you cannot make the turn onto the blue-blazed Stony Man Trail to the summit with a pet."},
+    {"name": "Limberlost and Story of the Forest", "detail": "Limberlost Trail (mile 43) and Story of the Forest Trail (mile 51) are both closed to pets."},
+    {"name": "Fox Hollow, Bearfence and Frazier Discovery", "detail": "Fox Hollow Trail (mile 4.6), Bearfence Mountain Trail (mile 56.4) and Frazier Discovery Trail (mile 79.5) are closed to pets."},
+    {"name": "Ranger programs and public buildings", "detail": "Pets are not allowed on ranger programs. The lodging company also says pets are not permitted in any public building."}
+  ],
+  "hikes": [
+    {"name": "Blackrock Summit", "distance": "1 mi circuit", "difficulty": "Easiest", "surface": "Dirt trail and rock", "why": "A short walk with only 175 feet of climbing to a rocky viewpoint over the Shenandoah Valley. Starts at the Blackrock parking area, mile 84.4.", "maps": "Blackrock Summit Parking, Shenandoah National Park"},
+    {"name": "Upper Hawksbill Summit", "distance": "2.1 mi round trip", "difficulty": "Easiest", "surface": "Dirt trail", "why": "The gentler way up the park's highest peak, with 520 feet of climbing and a stone viewing platform with views all around. Starts at mile 46.5.", "maps": "Upper Hawksbill Parking, Shenandoah National Park"},
+    {"name": "Hawksbill Summit from Hawksbill Gap", "distance": "1.7 mi round trip", "difficulty": "Moderate", "surface": "Dirt trail", "why": "Shorter but steeper, with 690 feet of climbing in under a mile. Good for fit dogs. Starts at Hawksbill Gap, mile 45.5.", "maps": "Hawksbill Gap Parking, Shenandoah National Park"}
+  ],
+  "hangouts": [
+    {"name": "Skyline Drive overlooks", "why": "Pull over, clip on the leash and take in the view. An easy way to break up the drive for a restless dog."},
+    {"name": "Hawksbill summit platform", "why": "The stone viewing platform on the park's highest peak has views of the valley, the Blue Ridge and the Piedmont."},
+    {"name": "Blackrock talus slope", "why": "A wide rocky viewpoint a short walk from the car. Watch paws on the loose rock."},
+    {"name": "Your campsite or lodge porch", "why": "Shenandoah is one of the few parks where the dog can stay with you overnight, in a tent or a pet room."}
+  ],
+  "rules": [
+    "Your pet must be on a physical leash no longer than 6 feet at all times.",
+    "Pets are allowed on most trails. Know the closed trails before you go.",
+    "Pets are not allowed on ranger programs.",
+    "Bag your pet's waste and carry it to a trash can.",
+    "Do not leave waste bags in trees, on trail posts or in the woods.",
+    "Keep your dog away from wildlife. The park asks how your pet will react to a bear, a skunk or a snake.",
+    "In lodge rooms, pets cannot be left alone unless they are in a portable kennel.",
+    "Rules can change. The park's pet page and phone line, (540) 999-3500, have the latest."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Shenandoah has its own B.A.R.K. Ranger program. Read the B.A.R.K. rules, learn the dog-friendly trails, then take a photo of your pet doing one of the listed activities, such as hiking a dog-friendly trail or dropping bagged waste in the trash. Take the pledge and a park ranger gives your pet a B.A.R.K. Ranger badge. Pledge cards are at the visitor centers. The park page does not list a cost.",
+    "url": "https://www.nps.gov/shen/planyourvisit/be-a-shenandoah-bark-ranger.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Big Meadows Campground", "note": "Reservation only, on Recreation.gov. Pets allowed."},
+      {"name": "Mathews Arm and Loft Mountain campgrounds", "note": "A mix of reservable and first-come, first-served sites."},
+      {"name": "Lewis Mountain Campground", "note": "First-come, first-served only."},
+      {"name": "Season and 2027 changes", "note": "Campgrounds open from early spring to late fall. The park says campground reservations are moving to a new operator, and early 2027 dates and rates were still pending in December 2026. Check the park site before you plan."}
+    ],
+    "lodging": [
+      {"name": "Skyland", "note": "Pet-friendly rooms. About $30 per pet, per night, as a non-refundable cleaning fee. Two pets per room at most, dogs or cats only."},
+      {"name": "Big Meadows Lodge", "note": "Pet-friendly rooms with the same fee and rules. Ask for a pet room when you book."},
+      {"name": "Lewis Mountain Cabins", "note": "Pet-friendly cabins with the same fee and rules. Pets cannot be left alone unless kenneled."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "George Washington and Jefferson National Forests", "distance": "National forest land west and south of the park", "why": "Dogs are allowed at developed recreation sites, such as Wolf Gap and Sherando Lake, on a leash of 6 feet or less. The forest order lists no pet trail closures like the park's.", "url": "https://www.fs.usda.gov/r08/gwj/alerts/prohibitions-designated-recreation-sites", "maps": "Wolf Gap Recreation Area, Virginia"},
+    {"name": "Shenandoah River State Park", "distance": "Near Bentonville, below the park's north end", "why": "Virginia State Parks welcome pets in most outdoor areas on a 6-foot leash. No extra charge for pets in campgrounds, and cabins take dogs and cats for about $20 per pet, per night.", "url": "https://dcr.virginia.gov/state-parks/pets", "maps": "Shenandoah River State Park, Bentonville VA"}
+  ],
+  "seasons": [
+    {"title": "Winter snow and ice", "level": "warn", "detail": "If there is snow or ice, Skyline Drive may close, and it can close at any time in severe weather. Watch for ice on shaded curves. There are no commercial services in winter, so lodges and camp stores are shut. Bring everything your dog needs."},
+    {"title": "Ticks", "level": "warn", "detail": "The park says Lyme disease and Rocky Mountain spotted fever have both been caught in Shenandoah. Check yourself and your pets for ticks after every outing, at the end of the day and again the next morning."},
+    {"title": "Summer", "level": "info", "detail": "Carry water for your dog on every hike, and take breaks in the shade on climbs like Hawksbill."},
+    {"title": "Camping season", "level": "info", "detail": "Campgrounds are open from early spring until late fall. Outside that season, plan on a day trip or a stay outside the park."}
+  ],
+  "wildlife": [
+    "Black bears live across the park. A short leash keeps your dog from chasing one or bringing it back to you.",
+    "Snakes, including copperheads, are seen in the park. Keep your dog on the trail and out of leaf piles and rocks.",
+    "Skunks are named on the park's pet page for a reason. A leashed dog is much less likely to get sprayed.",
+    "The park says you may see white-tailed deer. Do not let your dog lunge or bark at them.",
+    "Ticks can carry Lyme disease and Rocky Mountain spotted fever. Use tick prevention and check your dog daily."
+  ],
+  "tips": [
+    "The park does not accept cash. Bring a card or pay on your phone for the entrance and campground fees.",
+    "Trailheads are listed by Skyline Drive milepost. Save the mileposts for your hikes before you lose signal.",
+    "Want Hawksbill with an older dog? Use the Upper Hawksbill parking area at mile 46.5. It is longer but gentler than the Hawksbill Gap route.",
+    "At Stony Man, do not turn onto the blue-blazed summit trail with a pet. Pick a different summit, like Hawksbill.",
+    "Book a pet room by name at Skyland, Big Meadows Lodge or Lewis Mountain Cabins. Not every room takes pets.",
+    "Pick up a B.A.R.K. Ranger pledge card at a visitor center and ask a ranger which trails are open to dogs that day."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a bowl for every hike",
+    "Waste bags, plus a way to carry full ones to a trash can",
+    "Tick prevention and a tick remover",
+    "A printed or saved list of the trails closed to pets",
+    "A portable kennel if you book a lodge room",
+    "A warm layer or blanket for the dog in spring, fall and winter"
+  ],
+  "vets": [
+    {"name": "Blue Mountain Animal Clinic", "town": "Luray"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Shenandoah", "url": "https://www.nps.gov/shen/planyourvisit/pets.htm"},
+    {"label": "NPS: Be a Shenandoah BARK Ranger", "url": "https://www.nps.gov/shen/planyourvisit/be-a-shenandoah-bark-ranger.htm"},
+    {"label": "NPS: Shenandoah fees and passes", "url": "https://www.nps.gov/shen/planyourvisit/fees.htm"},
+    {"label": "NPS: Shenandoah campgrounds", "url": "https://www.nps.gov/shen/planyourvisit/campgrounds.htm"},
+    {"label": "NPS: Blackrock Summit hike", "url": "https://www.nps.gov/thingstodo/blackrock-summit.htm"},
+    {"label": "NPS: Hawksbill Summit hike", "url": "https://www.nps.gov/thingstodo/hawksbill-summit.htm"},
+    {"label": "NPS: Upper Hawksbill Summit hike", "url": "https://www.nps.gov/thingstodo/upper-hawksbill-summit.htm"},
+    {"label": "NPS: Tick safety in Shenandoah", "url": "https://home.nps.gov/shen/planyourvisit/tick-safety.htm"},
+    {"label": "Go Shenandoah: lodging and pet policies", "url": "https://goshenandoah.com/lodging/policies"},
+    {"label": "Virginia State Parks: pets", "url": "https://dcr.virginia.gov/state-parks/pets"}
+  ],
+  "official": "https://www.nps.gov/shen/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

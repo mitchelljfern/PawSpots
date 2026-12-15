@@ -1,0 +1,149 @@
+{
+  "slug": "acadia-national-park",
+  "name": "Acadia National Park",
+  "shortName": "Acadia",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Downeast Maine",
+  "states": ["Maine"],
+  "visits": {
+    "count": 4079318,
+    "year": 2025,
+    "approx": false,
+    "rank": 7,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Bar Harbor", "Northeast Harbor", "Trenton", "Ellsworth"],
+  "tagline": "100 miles of trails and 45 miles of carriage roads open to dogs.",
+  "summary": "Acadia is one of the most dog-friendly national parks in the country. Leashed dogs can use about 100 miles of hiking trails and all 45 miles of carriage roads, and three of the four campgrounds. The limits are short and clear: no ladder trails, no swimming beaches in season, and no park buildings.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. This is a real hiking trip for both of you, as long as you skip the iron-rung trails and the summer beaches.",
+  "photo": {
+    "id": "QgrQVM3A04A",
+    "raw": "https://images.unsplash.com/photo-1614602020898-afd9165b8788?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8QWNhZGlhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTkxMzJ8Mg&ixlib=rb-4.1.0",
+    "alt": "Sunrise over forest and ocean islands seen from Cadillac Mountain in Acadia National Park",
+    "author": "Ran Ding",
+    "authorUrl": "https://unsplash.com/@dingran",
+    "link": "https://unsplash.com/photos/green-trees-near-body-of-water-during-daytime-QgrQVM3A04A"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "About 100 miles of trail plus 45 miles of carriage road"},
+    {"key": "camping", "status": "yes",  "note": "Blackwoods, Seawall and Schoodic Woods. Not Duck Harbor"},
+    {"key": "lodging", "status": "some", "note": "No park lodges. Some pet rooms in Bar Harbor"},
+    {"key": "water",   "status": "some", "note": "Sand Beach and Echo Lake beach closed to pets in season"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $35 per car, good for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Most hiking trails", "detail": "The park says about 100 miles of hiking trails are open to leashed pets. If a trail is not on the closed list below, your dog can walk it."},
+    {"name": "All carriage roads", "detail": "45 miles of wide, crushed-stone roads with no cars and gentle grades. The best dog walking in any national park."},
+    {"name": "Ocean Path", "detail": "The park's own page for this 2.2-mile coastal walk says pets are allowed on a leash of 6 feet or shorter."},
+    {"name": "Blackwoods, Seawall and Schoodic Woods campgrounds", "detail": "All three drive-in campgrounds allow pets. Do not leave them alone at the site."},
+    {"name": "Isle au Haut, for day hikes", "detail": "Dogs can come over for a day hike on this island section of the park. They cannot stay at its campground."},
+    {"name": "Island Explorer bus", "detail": "Local guides say leashed pets may ride the free shuttle, which runs from mid-June to mid-October. The bike van does not take dogs."}
+  ],
+  "notAllowed": [
+    {"name": "Six ladder and cliff trails", "detail": "Closed to pets: Precipice, Beehive, the Ladder Trail to Dorr Mountain, Beech Cliffs, Perpendicular, and Jordan Cliffs between Penobscot East Trail and the carriage road."},
+    {"name": "Sand Beach and Echo Lake beach", "detail": "The park lists both beaches as closed to pets from May 15 to October 15. Some local guides give shorter dates, so follow the signs."},
+    {"name": "Public buildings", "detail": "No pets in any park building, including Hulls Cove Visitor Center."},
+    {"name": "Wild Gardens of Acadia", "detail": "The garden at Sieur de Monts is closed to pets."},
+    {"name": "Duck Harbor Campground", "detail": "No pets at the Isle au Haut campground."},
+    {"name": "Ranger-led programs", "detail": "Pets cannot join ranger walks and talks."},
+    {"name": "Lakes that supply drinking water", "detail": "A local guide notes that most park lakes are public water supplies, so pets may not swim in them. Check the signs at the shore."}
+  ],
+  "hikes": [
+    {"name": "Ocean Path", "distance": "2.2 mi one way", "difficulty": "Easy", "surface": "Gravel and concrete, then uneven", "why": "Mostly flat walk along the cliffs from Sand Beach past Thunder Hole to Otter Point. The first 0.7 mile is the widest and smoothest. It gets crowded, so go early.", "maps": "Ocean Path Trailhead, Acadia National Park"},
+    {"name": "Carriage roads: Witch Hole Pond and Eagle Lake", "distance": "45 mi of roads, pick any loop", "difficulty": "Easy", "surface": "Crushed stone", "why": "Wide, car-free and gently graded. The loops around Witch Hole Pond and Eagle Lake are good first outings.", "maps": "Eagle Lake Carriage Road, Acadia National Park"},
+    {"name": "Jordan Pond Path", "distance": "Loop around the pond", "difficulty": "Easy to moderate", "surface": "Dirt, rock and log boardwalk", "why": "A full circle of the pond with mountain views. The log bridges are narrow and slippery when wet, so keep the leash short.", "maps": "Jordan Pond Path, Acadia National Park"},
+    {"name": "Ship Harbor Trail", "distance": "Short figure-eight loop", "difficulty": "Easy", "surface": "Dirt", "why": "Level and shaded, ending at a quiet tidal inlet. A good pick for older or nervous dogs.", "maps": "Ship Harbor Trail, Acadia National Park"},
+    {"name": "Gorham Mountain", "distance": "Moderate climb", "difficulty": "Moderate", "surface": "Open granite", "why": "Ocean views from bare rock with no ladders or rungs. Check the rock with your hand on hot days.", "maps": "Gorham Mountain Trailhead, Acadia National Park"}
+  ],
+  "hangouts": [
+    {"name": "Cadillac Mountain summit", "why": "The summit loop is open to dogs. You need a vehicle reservation to drive up from late May to late October."},
+    {"name": "Otter Point", "why": "The far end of Ocean Path. Flat rock ledges above the surf for a rest and a view."},
+    {"name": "Bar Island land bridge", "why": "A gravel bar from Bar Harbor that appears at low tide. Check the tide table so you do not get stranded."},
+    {"name": "Your campground", "why": "Blackwoods, Seawall and Schoodic Woods all welcome leashed dogs, with trails and coast close by."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, at all times. It is federal law here.",
+    "No pets on the six ladder and cliff trails, even if you could carry them.",
+    "No pets on Sand Beach or Echo Lake beach in season (the park lists May 15 to October 15).",
+    "No pets in public buildings, the Wild Gardens of Acadia, or ranger-led programs.",
+    "Never leave a pet alone, at a campsite or in a car.",
+    "Bag waste and carry it to a trash can. Do not leave bags beside the trail or hang them in trees.",
+    "Check yourself and your dog for ticks after every walk.",
+    "Service animals may go everywhere. Emotional support and therapy animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Acadia runs its own Bark Ranger program. Pick up the checklist at a campground ranger station, the Sieur de Monts Nature Center or Hulls Cove Visitor Center. Learn the rules of B.A.R.K. (Bag your poop, Always wear a leash, Respect wildlife, Know where to go) and your dog can be sworn in. You can then buy the Bark Ranger collar tag at the park bookstore at Hulls Cove. The page gives no price.",
+    "url": "https://www.nps.gov/articles/be-an-acadia-bark-ranger.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Blackwoods Campground", "note": "East side of Mount Desert Island, near the Park Loop Road. Pets OK. Reserve on Recreation.gov; most sites open 6 months ahead."},
+      {"name": "Seawall Campground", "note": "Quieter west side of the island, near the shore and Ship Harbor. Pets OK. Reserve on Recreation.gov."},
+      {"name": "Schoodic Woods Campground", "note": "On the Schoodic Peninsula, the only mainland part of the park. Pets OK. Reserve on Recreation.gov."},
+      {"name": "Not allowed: Duck Harbor", "note": "The Isle au Haut campground does not take pets."}
+    ],
+    "lodging": [
+      {"name": "Bar Harbor hotels and inns", "note": "There are no lodges inside the park. A few Bar Harbor hotels take dogs, often with a fee and size limits. Policies change, so call before you book."}
+    ],
+    "boarding": [
+      {"name": "Acadia Woods Kennel", "note": "Named by a local guide as a boarding option near the park. Call ahead to check space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Little Long Pond (Land and Garden Preserve)", "distance": "On Mount Desert Island, beside the park near Seal Harbor", "why": "The one place nearby where dogs can swim and run. Dogs may swim at four water access areas. From May 1 to September 30 they must be leashed between 10 am and 4 pm, except while swimming at those spots.", "url": "https://gardenpreserve.org/dog-policies-faq", "maps": "Little Long Pond, Seal Harbor"},
+    {"name": "Hunters Cliffs and the Thuya Garden trails", "distance": "On Mount Desert Island, a short drive from the Park Loop Road", "why": "Quiet preserve trails away from the park crowds. Dogs must be leashed at all times. Skip the Harbor Brook Trail, where no dogs are allowed.", "url": "https://gardenpreserve.org/dog-policies-faq", "maps": "Thuya Garden, Northeast Harbor"}
+  ],
+  "seasons": [
+    {"title": "Summer beach closures", "level": "warn", "detail": "Sand Beach and Echo Lake beach are closed to pets through the swimming season. The park lists May 15 to October 15. Walk Ocean Path above Sand Beach instead."},
+    {"title": "Ticks", "level": "warn", "detail": "The park asks you to check yourself and your pet for ticks. Local guides report more deer ticks on the coast, mostly in the grassy edges of carriage roads. Talk to your vet about prevention before the trip."},
+    {"title": "Hot granite", "level": "warn", "detail": "Bare summit rock can be much hotter than the air on sunny days. Test it with the back of your hand and carry plenty of water."},
+    {"title": "Cadillac Summit Road reservations", "level": "info", "detail": "In 2026 a vehicle reservation was required from May 20 to October 25. It costs about $6 on Recreation.gov and is not sold at the park."},
+    {"title": "Tides", "level": "warn", "detail": "The Bar Island crossing floods at high tide. Do not let your dog drink salt water. Bring fresh water to the shore."}
+  ],
+  "wildlife": [
+    "Porcupines are common and active at dusk. Keep your dog leashed at camp after dark.",
+    "Deer ticks. Check ears, toes and belly after every walk.",
+    "Wild animals here can carry diseases that spread to pets, the park warns. Do not let your dog chase or sniff them.",
+    "Nesting wildlife closes some remote islands to all visitors. Obey closure signs."
+  ],
+  "tips": [
+    "Start with a carriage road loop. They are wide, so there is room to pass bikes, horses and other dogs.",
+    "Walk Ocean Path early. It is the busiest trail in the park and can be stressful for reactive dogs by midday.",
+    "The Island Explorer bus puts seated passengers first. With a big dog you may need to wait for a less crowded bus.",
+    "Book Cadillac Summit Road two days ahead at 10 am Eastern, when most of the reservations are released.",
+    "For a swim, go to Little Long Pond. Most park beaches and lakes are off limits to dogs in summer.",
+    "Do the Bark Ranger checklist on day one. It is a quick way to learn which trails to avoid."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Fresh water and a bowl, even at the shore",
+    "Tick remover and tick prevention",
+    "Waste bags, and a way to carry full ones out",
+    "A towel for wet paws and salt spray",
+    "A tide table if you plan to cross to Bar Island",
+    "Your park pass and any Cadillac reservation"
+  ],
+  "vets": [
+    {"name": "Acadia Veterinary Hospital", "town": "Bar Harbor"}
+  ],
+  "sources": [
+    {"label": "NPS: Visiting Acadia with pets", "url": "https://www.nps.gov/acad/planyourvisit/pets.htm"},
+    {"label": "NPS: Be an Acadia Bark Ranger", "url": "https://www.nps.gov/articles/be-an-acadia-bark-ranger.htm"},
+    {"label": "NPS: Hike Ocean Path", "url": "https://www.nps.gov/thingstodo/hike-ocean-path-trail-with-island-explorer-bus.htm"},
+    {"label": "NPS: Acadia camping", "url": "https://www.nps.gov/acad/planyourvisit/camping.htm"},
+    {"label": "NPS: Acadia fees and passes", "url": "https://home.nps.gov/acad/planyourvisit/fees.htm"},
+    {"label": "NPS: Cadillac Summit Road vehicle reservations", "url": "https://www.nps.gov/acad/planyourvisit/vehicle_reservations.htm"},
+    {"label": "Land and Garden Preserve: dog policies", "url": "https://gardenpreserve.org/dog-policies-faq"},
+    {"label": "Maine.com: Acadia with dogs", "url": "https://maine.com/guides/acadia-with-dogs"},
+    {"label": "Acadia Adventures: places you and your dog can explore", "url": "https://acadiaadventures.substack.com/p/places-you-and-your-dog-can-explore"}
+  ],
+  "official": "https://www.nps.gov/acad/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

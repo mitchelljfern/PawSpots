@@ -57,6 +57,18 @@ Hero images, card thumbnails and the social-sharing card for each guide are hotl
 
 Rules were researched in October 2026 from the official NPS and California State Parks pages and recent third-party guides, by web search. Where sources disagree the text says so. Every page ends with the official pet-rules link and a "check before you go" box, because superintendents can close areas to dogs at any time. Fees and hotel pet policies are the least stable facts; treat them as "about" and confirm when booking.
 
+## Accounts and community (demo)
+
+Sign-in, saved spots, member reviews, "add a spot", "suggest an edit" and the community board at `community/` are a **demo with no server behind them**. A member is a record in the visitor's own `localStorage`; so are their saved spots, reviews, submissions, posts, comments and paw reactions. Nothing is sent anywhere, the password field is never read, and every surface carries a "Demo preview" note saying so. Nobody can see anyone else's content yet.
+
+- `account/account.js` and `account/account.css` hold all of it and are shared by the map, `community/` and `admin/`. `index.html` only exposes `window.PawSpots`, an `extraFilter` hook in `filtered()`, and two events (`pawspots:list`, `pawspots:detail`) that the account layer hangs off.
+- Saved spots and reviews key on a slug of name + city (`placeKey`), because the importer renumbers place ids whenever the CSVs change.
+- `community/` is the board: starter posts from the PawSpots team (defined at the top of `community/community.js`), a composer with photo upload, topics, paw reactions, comments, reporting and paw points. Photos are re-encoded in the browser to a 1280px JPEG, which also strips location metadata.
+- `admin/` is the review queue for new spots, edits, held posts and reports. In the demo it shows only what was submitted in the same browser and has no staff sign-in; it is `noindex`.
+- Safeguards already modelled: nothing a member submits changes the map without approval, text with links is held for review, daily limits on posts and submissions, a report button that hides the post for the reporter.
+
+To make it real, replace the `db` and `Auth` objects at the top of `account/account.js` with calls to a backend. The UI code calls nothing else.
+
 ## Data
 
 All 79 places are real, imported from two CSVs in `data/`:

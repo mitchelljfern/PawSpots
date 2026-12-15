@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://pawspots.netlify.app/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://pawspots.netlify.app/community/</loc><changefreq>weekly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/</loc><lastmod>2026-10-12</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/anza-borrego-desert-state-park/</loc><lastmod>2026-10-12</lastmod><changefreq>monthly</changefreq></url>
 <url><loc>https://pawspots.netlify.app/guides/big-basin-redwoods-state-park/</loc><lastmod>2026-10-12</lastmod><changefreq>monthly</changefreq></url>

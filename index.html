@@ -66,7 +66,10 @@ svg{flex:none;vertical-align:-2px}
 .nav a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--green);font-weight:650;font-size:14px;color:var(--green-dark);white-space:nowrap;text-decoration:none}
 .nav a:hover{background:var(--green-soft);text-decoration:none;color:var(--green-dark)}
 .nav a[aria-current="page"]{display:none}
-@media(max-width:379px){.logo>span:last-child{display:none}}
+/* Community sits in the account menu on phones, where the bar has no room. */
+@media(max-width:1023px){.nav a.nav-community{display:none}}
+/* The account button shares the bar now, so the wordmark gives way to the search box on phones. */
+@media(max-width:479px){.logo>span:last-child{display:none}}
 .searchwrap{flex:1;position:relative;max-width:520px}
 .searchbox{display:flex;align-items:center;gap:8px;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;transition:border-color .15s}
 .searchbox:focus-within{border-color:var(--green)}
@@ -290,6 +293,10 @@ svg{flex:none;vertical-align:-2px}
   .pin:hover,.pin.sel{transform:none}
 }
 </style>
+<!-- Accounts, saved spots, reviews and submissions (demo build: data stays in
+     the visitor's browser). All of it lives in account/. -->
+<link rel="stylesheet" href="account/account.css">
+<script src="account/account.js" defer></script>
 </head>
 <body>
 <div id="app">
@@ -298,6 +305,7 @@ svg{flex:none;vertical-align:-2px}
     <nav class="nav" aria-label="Site">
       <a href="./" aria-current="page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
       <a href="guides/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
+      <a href="community/" class="nav-community"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Community</a>
     </nav>
     <div class="searchwrap">
       <div class="searchbox">
@@ -714,6 +722,11 @@ const AREAS = [
  {q:'Lone Pine',zip:'93545',lat:36.6060,lng:-118.0631,z:13}
 ];
 const byId = new Map(PLACES.map(p=>[p.id,p]));
+/* Surface for account/account.js. It adds saved spots, member reviews and
+   submissions on top of the map through this object and the two events fired
+   from renderList() and openDetail(), so that code stays out of this file. */
+window.PawSpots = {places:PLACES, byId, extraFilter:null,
+  renderList:()=>renderList(), closeDetail:()=>closeDetail(), showList:()=>{ if(!DESKTOP.matches) setSheet(true); }};
 
 /* ============ state ============ */
 // How many featured places the list shows before "Show all".
@@ -794,7 +807,9 @@ function filtered(){
     [...state.amen].every(a=>p.amen.includes(a)) &&
     // Unrated places can't satisfy a minimum rating, but must survive "Any".
     (!state.minRating || (p.rating != null && p.rating >= state.minRating)) &&
-    (!state.maxDist || dist(p)<=state.maxDist)
+    (!state.maxDist || dist(p)<=state.maxDist) &&
+    // account/account.js narrows the list to saved spots through this hook.
+    (!window.PawSpots.extraFilter || window.PawSpots.extraFilter(p))
   ).sort((a,b)=>dist(a)-dist(b));
 }
 /* "Inside + outside" makes no sense for a park or a shop, so the wording follows
@@ -862,6 +877,7 @@ function renderList(){
   if(state.selected!==null && !list.some(p=>p.id===state.selected)) clearSelection();
   else if(state.selected!==null) $('preview').innerHTML = cardHtml(byId.get(state.selected));
   renderMarkers(list);
+  document.dispatchEvent(new CustomEvent('pawspots:list'));
 }
 /* One delegated handler covers featured, main list and the mobile preview card. */
 function onCardClick(e){
@@ -925,7 +941,7 @@ function detailHtml(p){
         <div class="photos">${p.photo ? `<img src="photos/${p.photo}-thumb.jpg" alt="${esc(p.alt)}" loading="lazy" decoding="async">` : ''}<div class="ph">user photo</div><div class="ph">user photo</div><div class="ph">google photo</div></div>
         <div class="srcnote">${p.credit ? 'Photo via Wikimedia Commons. ' : ''}User uploads and Google Maps photos will appear here too.</div>
       </div>
-      <div class="d-sec"><h3>Reviews</h3>
+      <div class="d-sec" id="d-reviews"><h3>Reviews</h3>
         <div class="empty" style="padding:20px 12px"><b>No reviews yet</b>Reviews will appear here once a reviews source is connected.</div>
       </div>
       <div class="d-actions">
@@ -947,6 +963,7 @@ function openDetail(id){
   d.scrollTop = 0;
   $('dclose').addEventListener('click',closeDetail);
   $('dclose').focus({preventScroll:true});
+  document.dispatchEvent(new CustomEvent('pawspots:detail',{detail:{place:p}}));
 }
 function closeDetail(){
   const d = $('detail');

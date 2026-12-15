@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../community/community.css">
+<link rel="stylesheet" href="../account/account.css">
+<script src="../account/account.js" defer></script>
+<title>PawSpots Community: talk dogs with local owners</title>
+<meta name="description" content="Share photos, ask questions, plan meetups and swap tips with other dog owners on the PawSpots community board.">
+<link rel="canonical" href="https://pawspots.netlify.app/community/">
+<meta property="og:title" content="PawSpots Community">
+<meta property="og:description" content="Share photos, ask questions and swap tips with other dog owners.">
+<meta property="og:image" content="https://pawspots.netlify.app/og.png">
+<meta property="og:url" content="https://pawspots.netlify.app/community/">
+<script src="community.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="../"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span>PawSpots</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Map</a>
+    <a href="../guides/">Guides</a>
+    <a href="../community/" aria-current="page">Community</a>
+  </nav>
+</header>
+<div class="wrap">
+  <main id="main">
+    <div class="hero">
+      <h1>The dog park, online</h1>
+      <p>Share photos, ask questions, plan meetups and swap tips with other dog owners.</p>
+      <p class="demo-banner"><b>Demo preview.</b> The board isn't live yet. Posts from the PawSpots team are starters; anything you post is saved in this browser only and other people can't see it.</p>
+    </div>
+
+    <form class="composer" id="composer" novalidate>
+      <div class="composer-row">
+        <span class="avatar" id="c-avatar" aria-hidden="true">?</span>
+        <label class="sr-only" for="c-text">Write a post</label>
+        <textarea id="c-text" rows="2" maxlength="1500" placeholder="Share a photo, a question or a tip…"></textarea>
+      </div>
+      <div id="c-preview"></div>
+      <div class="composer-tools">
+        <label class="sr-only" for="c-topic">Topic</label>
+        <select id="c-topic"></select>
+        <label class="tool" for="c-file"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4 17 5-4.500 3.500 3 3-2.500 4.500 4"/></svg>Photo</label>
+        <input class="sr-only" type="file" id="c-file" accept="image/jpeg,image/png,image/webp">
+        <button type="submit" class="post-btn">Post</button>
+      </div>
+      <p class="cerr" id="c-err" role="alert"></p>
+    </form>
+
+    <div class="filters" id="filters" role="group" aria-label="Topics"></div>
+    <div class="sortrow"><span id="count" role="status" aria-live="polite"></span>
+      <span><button type="button" id="sort-new" aria-pressed="true">Newest</button><button type="button" id="sort-top" aria-pressed="false">Most pawed</button></span></div>
+    <div class="feed" id="feed"></div>
+  </main>
+
+  <aside class="side" aria-label="Community extras">
+    <section class="panel prompt"><h2>This week's prompt</h2><p id="prompt-text"></p><button type="button" class="pa-btn" id="prompt-go">Answer the prompt</button></section>
+    <section class="panel points" id="points"></section>
+    <section class="panel"><h2>Help grow the map</h2><p>Know a dog-friendly place we're missing? Add it and our team will check it.</p><button type="button" class="pa-btn" id="side-add">Add a spot</button></section>
+    <section class="panel"><h2>Community guidelines</h2>
+      <ul><li>Be kind. Every dog is somebody's best friend.</li><li>Post your own photos, and only ones you're happy to share.</li><li>No ads, sales or links to other sites.</li><li>Don't share anyone's private details.</li><li>For a sick or injured dog, call a vet. Advice here isn't medical care.</li><li>See something off? Use Report and our team will review it.</li></ul>
+    </section>
+  </aside>
+</div>
+</body>
+</html>

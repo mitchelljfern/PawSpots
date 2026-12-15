@@ -1,0 +1,334 @@
+{
+  "slug": "chatfield-state-park",
+  "name": "Chatfield State Park",
+  "shortName": "Chatfield",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Denver metro, Front Range",
+  "states": [
+    "Colorado"
+  ],
+  "visits": {
+    "count": 2100000,
+    "year": 2023,
+    "approx": true,
+    "source": "Colorado Parks and Wildlife figures via The Gazette",
+    "url": "https://gazette.com/?p=79669"
+  },
+  "nearestTowns": [
+    "Littleton",
+    "Highlands Ranch",
+    "Lakewood"
+  ],
+  "tagline": "26 miles of dog-friendly trail and a 69-acre fenced off-leash area.",
+  "summary": "Chatfield is a big reservoir park on the southwest edge of Denver, and it is one of the most dog-friendly state parks in Colorado. Leashed dogs may go almost everywhere: all the park trails, the campgrounds, the picnic areas and the shoreline. The one place they cannot go is the swim beach. The star is a 69-acre fenced off-leash area with two ponds, which needs its own small pass.",
+  "score": 5,
+  "scoreLabel": "Excellent",
+  "verdict": "Bring the dog. A day at the off-leash area plus a walk on the dam trail is about as easy as dog outings get near Denver.",
+  "photo": {
+    "id": "Chatfield_Reservoir_from_Chatfield_Overlook.jpeg",
+    "raw": "https://upload.wikimedia.org/wikipedia/commons/9/95/Chatfield_Reservoir_from_Chatfield_Overlook.jpeg",
+    "alt": "Chatfield Reservoir seen from the Chatfield Overlook, with the foothills beyond",
+    "author": "Dough4872",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Dough4872",
+    "link": "https://commons.wikimedia.org/wiki/File:Chatfield_Reservoir_from_Chatfield_Overlook.jpeg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "yes",
+      "note": "All 26 miles of park trails are listed as dog friendly"
+    },
+    {
+      "key": "camping",
+      "status": "yes",
+      "note": "Leashed pets allowed at campsites"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No cabins or lodges in the park"
+    },
+    {
+      "key": "water",
+      "status": "yes",
+      "note": "Two ponds in the off-leash area. Not the swim beach"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft or shorter, outside the off-leash area"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "Park pass $10 to $17 per car. Off-leash pass $3 a day"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "The whole park, on leash",
+      "detail": "The park's off-leash rules page and the brochure both say leashed pets are allowed throughout the park, except at the swim beach."
+    },
+    {
+      "name": "Every park trail",
+      "detail": "Colorado Parks and Wildlife lists the 2.7-mile paved Dam Trail, the 3.2-mile Equestrian Loop and the 26-mile internal trail network as dog friendly. The brochure lists dog walking as a trail use."
+    },
+    {
+      "name": "Dog Off-Leash Area",
+      "detail": "69 fully fenced acres at the north end of the park, with two ponds, paved and dirt walking paths, two parking lots and restrooms. Dogs may run free under voice control. It needs a dog off-leash pass on top of your park pass."
+    },
+    {
+      "name": "Campgrounds",
+      "detail": "The camping page says Chatfield is pet friendly and leashed pets are allowed at campsites."
+    },
+    {
+      "name": "Reservoir shoreline and picnic areas",
+      "detail": "The only spot the park names as closed to pets is the swim beach, so the rest of the shoreline and the picnic areas are open on leash."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "The swim beach",
+      "detail": "The park's pages and brochure both say leashed pets are allowed everywhere except the swim beach. That applies all year, not only in summer."
+    },
+    {
+      "name": "Off leash outside the fenced area",
+      "detail": "Colorado state park rules require a leash no longer than 6 feet on all park land. CPW says an e-collar does not count as a leash, and a dog dragging a leash nobody is holding is not under control."
+    },
+    {
+      "name": "Tied to park property",
+      "detail": "At campsites, pets may not be tied to park signs, trees, shrubs or hydrants."
+    },
+    {
+      "name": "Left alone",
+      "detail": "The camping page says pets may not be left unattended."
+    },
+    {
+      "name": "Closed tree-removal areas",
+      "detail": "CPW has been clearing dead trees from the reservoir, with closures that move around the park. Respect all closure signs."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Chatfield Dam Trail",
+      "distance": "2.7 mi, paved",
+      "difficulty": "Easy",
+      "surface": "Paved",
+      "why": "Runs along the top of the dam with big views of the reservoir and the foothills. Flat, wide and ADA accessible. There is no shade, so go early in summer.",
+      "maps": "Chatfield Dam Overlook parking, Chatfield State Park"
+    },
+    {
+      "name": "Dog Off-Leash Area loop",
+      "distance": "Several short loops inside 69 acres",
+      "difficulty": "Easy",
+      "surface": "Paved and dirt",
+      "why": "The only place in the park where your dog can run free. Paths circle two ponds, so a water-loving dog can swim.",
+      "maps": "Chatfield State Park Dog Off Leash Area"
+    },
+    {
+      "name": "Chatfield Equestrian Loop",
+      "distance": "3.2 mi loop",
+      "difficulty": "Easy",
+      "surface": "Dirt",
+      "why": "A quieter dirt loop that starts at the stables. You will share it with horses, so keep your dog close and step aside for riders.",
+      "maps": "Big Horn Stables, Chatfield State Park"
+    },
+    {
+      "name": "Internal trail network",
+      "distance": "Up to 26 mi, pick any section",
+      "difficulty": "Easy",
+      "surface": "Paved and dirt",
+      "why": "Mostly flat trails loop around the reservoir and along the South Platte River and Plum Creek. Good for bird watching, with more than 300 bird species seen here.",
+      "maps": "Chatfield State Park trails"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Off-leash area ponds",
+      "why": "Two small ponds inside the fenced area. The best place in the park for a dog to swim."
+    },
+    {
+      "name": "Dam overlook",
+      "why": "Paved lot and viewpoint on top of the dam, with the lake and mountains laid out in front of you."
+    },
+    {
+      "name": "Heronry picnic area",
+      "why": "On the east side near the park office. A good lunch stop on leash."
+    },
+    {
+      "name": "Plum Creek and South Platte River nature areas",
+      "why": "The wilder south end of the park, with cottonwoods and wetlands. Watch for beaver and muskrat."
+    }
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, everywhere outside the fenced off-leash area.",
+    "No pets at the swim beach.",
+    "In the off-leash area: three dogs per handler at most, dogs under voice control, and a leash in your hand at all times.",
+    "Leash your dog between your car and the off-leash area gate.",
+    "Wear your off-leash pass where staff can see it while you are in the off-leash area.",
+    "Pick up after your dog in the off-leash area and throughout the park.",
+    "Never leave a pet unattended, and do not tie it to signs, trees, shrubs or hydrants.",
+    "A dog that causes a nuisance or is not under control can get you evicted from the park."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Colorado Parks and Wildlife version at Chatfield."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "Chatfield campgrounds",
+        "note": "197 sites in four camping areas, all with electric hookups and 146 with full hookups. Leashed pets allowed. About $36 to $41 a night plus a park pass."
+      },
+      {
+        "name": "Group camping loops",
+        "note": "10 reservable group sites, each for up to 36 people."
+      },
+      {
+        "name": "Winter camping",
+        "note": "Only C-Loop (sites 103 to 153) is open in winter. Water hookups are off from mid-October to early April."
+      },
+      {
+        "name": "How to book",
+        "note": "Reservations are required, at cpwshop.com or 1-800-244-5613, up to six months ahead. The park office cannot take bookings."
+      }
+    ],
+    "lodging": [
+      {
+        "name": "No lodging in the park",
+        "note": "Chatfield has campsites only. Look for pet-friendly hotels in Littleton or Lakewood and check each hotel's current pet fee."
+      }
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Cherry Creek State Park off-leash area",
+      "distance": "Across the Denver metro area, in Aurora",
+      "why": "More than 100 acres of off-leash space in the 12 Mile area. It uses the same $3 daily or $25 annual off-leash pass. It is not completely fenced, with no fence along the creek, so only go if your dog has a solid recall.",
+      "url": "https://cpw.state.co.us/state-parks/cherry-creek-state-park/cherry-creek-state-park-activities-trails",
+      "maps": "Cherry Creek State Park Dog Off Leash Area"
+    },
+    {
+      "name": "Indian Creek Trailhead (Pike National Forest)",
+      "distance": "About 30 minutes south, on Highway 67 west of Sedalia",
+      "why": "A real foothills loop in the national forest instead of flat lakeside paths. The Forest Service campground next to the trailhead says dogs must be on a leash at all times. Part of the loop crosses into Roxborough State Park, where pets are banned, so turn back at that junction. Day use costs about $11.",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/indian-creek-trailhead",
+      "maps": "Indian Creek Trailhead, Sedalia, CO"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Summer heat and crowds",
+      "level": "warn",
+      "detail": "The park sits at 5,450 feet with little shade on the dam and prairie trails. Walk early or late, carry water, and expect lines at the entrance and the off-leash area on hot weekends."
+    },
+    {
+      "title": "Afternoon storms",
+      "level": "warn",
+      "detail": "CPW warns that Colorado summer storms often build in the afternoon and arrive fast from the west. Get off the open dam and the water before lightning starts."
+    },
+    {
+      "title": "Cold water",
+      "level": "info",
+      "detail": "CPW says Colorado lakes are cold water for most of the year. Keep swims short for dogs, and towel them off in wind."
+    },
+    {
+      "title": "Winter ice",
+      "level": "warn",
+      "detail": "The reservoir freezes for ice fishing, and the park keeps ice rescue stations for people who fall through. Keep your dog off the ice."
+    },
+    {
+      "title": "Toxic algae in warm months",
+      "level": "warn",
+      "detail": "Colorado lakes and ponds can grow harmful algae in hot weather. Keep your dog out of water that looks like green paint or scum, and obey any posted warnings."
+    },
+    {
+      "title": "Tree-removal closures",
+      "level": "info",
+      "detail": "CPW has been removing dead trees around the reservoir, with picnic areas and trail sections closed for weeks at a time. Check the Closures section of the park page before you go."
+    }
+  ],
+  "wildlife": [
+    "Prairie rattlesnakes live in the park. Keep your dog on the trail and out of tall grass and rock piles in warm months.",
+    "Coyotes and red foxes are common. Keep small dogs close, especially at dawn and dusk.",
+    "The park brochure says mountain lions and bears also live or feed in the area. Never let a dog chase into the brush.",
+    "Mule deer, white-tailed deer and elk graze the open areas. Keep a firm grip on the leash when they are near.",
+    "Prickly-pear cactus and yucca grow on the prairie uplands and can spike paws.",
+    "Snapping turtles live in the ponds and wetlands. Do not let your dog poke at one."
+  ],
+  "tips": [
+    "Do not type 'Chatfield State Park' into your map app. The park says it gives wrong directions. Use 11500 N Roxborough Park Rd or 9700 S Wadsworth Blvd, Littleton.",
+    "Buy the off-leash pass at the visitor center, the entrance station or the self-service station. Daily is $3 for one handler and up to three dogs. Annual is $25, valid 12 months.",
+    "The off-leash area is at the north end of the park and has its own two parking lots and restrooms.",
+    "Waterton Canyon, next to the park, is run by Denver Water, not CPW, and has its own pet rules. Check them before you head up the canyon.",
+    "Roxborough State Park, a few miles south, does not allow pets anywhere in the park. Do not plan a combined trip with the dog.",
+    "Carry a leash in the off-leash area. The rules require it."
+  ],
+  "checklist": [
+    "A leash of 6 feet or less, plus the off-leash pass if you plan to use the fenced area",
+    "Park pass on the dashboard",
+    "Plenty of water and a bowl: the trails are open and sunny",
+    "Waste bags, one per dog at least",
+    "A towel for wet dogs after the ponds",
+    "Paw balm or booties for hot pavement on the Dam Trail",
+    "A rain shell for afternoon storms"
+  ],
+  "vets": [
+    {
+      "name": "VCA Deer Creek Animal Hospital",
+      "town": "Littleton"
+    },
+    {
+      "name": "Chatfield Veterinary Hospital",
+      "town": "Littleton"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPW: Chatfield State Park activities and trails (pet and off-leash rules)",
+      "url": "https://cpw.state.co.us/state-parks/chatfield-state-park/chatfield-state-park-activities-and-trails"
+    },
+    {
+      "label": "CPW: Chatfield State Park main page (fees, closures, wildlife)",
+      "url": "https://cpw.state.co.us/state-parks/chatfield-state-park"
+    },
+    {
+      "label": "CPW: Chatfield camping and pet policy",
+      "url": "https://cpw.state.co.us/state-parks/chatfield-state-park/chatfield-state-park-camping-and-lodging"
+    },
+    {
+      "label": "CPW: Chatfield State Park brochure (PDF)",
+      "url": "https://cpw.state.co.us/sites/default/files/dam/tskv7n0amk/chatfield-state-park-brochure.pdf"
+    },
+    {
+      "label": "CPW: statewide 6-foot leash rule (Ridgway news release)",
+      "url": "https://cpw.state.co.us/news/05242024/ridgway-state-park-reminds-visitors-keep-dogs-leash"
+    },
+    {
+      "label": "CPW: Chatfield tree removal project",
+      "url": "https://cpw.state.co.us/news/11072025/chatfield-reservoir-tree-removal-project-resumes-next-week"
+    },
+    {
+      "label": "CPW: Roxborough State Park (no pets)",
+      "url": "https://cpw.state.co.us/state-parks/roxborough-state-park"
+    },
+    {
+      "label": "CPW: Cherry Creek State Park off-leash area",
+      "url": "https://cpw.state.co.us/state-parks/cherry-creek-state-park/cherry-creek-state-park-activities-trails"
+    },
+    {
+      "label": "USFS: Indian Creek Trailhead",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/indian-creek-trailhead"
+    },
+    {
+      "label": "USFS: Indian Creek Campground (dogs on leash)",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/indian-creek-campground"
+    }
+  ],
+  "official": "https://cpw.state.co.us/state-parks/chatfield-state-park/chatfield-state-park-activities-and-trails",
+  "verified": "December 2026"
+}

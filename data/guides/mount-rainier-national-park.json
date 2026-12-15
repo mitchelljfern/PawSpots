@@ -1,0 +1,148 @@
+{
+  "slug": "mount-rainier-national-park",
+  "name": "Mount Rainier National Park",
+  "shortName": "Mount Rainier",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Cascade Range",
+  "states": ["Washington"],
+  "visits": {
+    "count": 1635342,
+    "year": 2025,
+    "approx": false,
+    "rank": 20,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Ashford", "Packwood", "Greenwater", "Eatonville"],
+  "tagline": "Pavement and campgrounds only. The real dog hikes are next door.",
+  "summary": "Mount Rainier is strict. Dogs are banned from every trail, from the backcountry and from snow, which covers much of the park for much of the year. They may be in parking lots, campgrounds and along paved roads that are open to cars. The one exception is the Pacific Crest Trail on the east edge of the park, and the national forests around the park are full of trails that do welcome dogs.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a summer camping trip and scenic drive, and plan your actual hikes in the national forest just outside the park.",
+  "photo": {
+    "id": "YxuOvQk8PT8",
+    "raw": "https://images.unsplash.com/photo-1763053711988-d6de332f47a3?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8TW91bnQlMjBSYWluaWVyJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTg5Nzh8Mg&ixlib=rb-4.1.0",
+    "alt": "Snow-capped Mount Rainier rising above pine trees and a meadow of wildflowers on a sunny day",
+    "author": "John Cardamone",
+    "authorUrl": "https://unsplash.com/@john_cardamone",
+    "link": "https://unsplash.com/photos/snow-capped-mountain-peak-surrounded-by-pine-trees-and-wildflowers-YxuOvQk8PT8"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No park trails. Pacific Crest Trail on the east edge only"},
+    {"key": "camping", "status": "yes",  "note": "Drive-in campgrounds, summer only"},
+    {"key": "lodging", "status": "no",   "note": "No pets in the park inns"},
+    {"key": "water",   "status": "no",   "note": "Dogs must stay within 6 ft of pavement"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max, or in a crate, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. $30 per car for 7 days, cards only"}
+  ],
+  "allowed": [
+    {"name": "Paved roads open to cars", "detail": "Dogs may walk along paved public roads, but must stay within 6 feet of the pavement. Watch for traffic, as most park roads have narrow shoulders."},
+    {"name": "Parking lots", "detail": "Every parking lot is fine, including the big viewpoints. This is how most dogs see the mountain."},
+    {"name": "Campgrounds", "detail": "Dogs are welcome in the drive-in campgrounds. They must be leashed, crated or otherwise held at all times and kept quiet."},
+    {"name": "Picnic areas", "detail": "The park's pet handout lists picnic areas as open to leashed pets."},
+    {"name": "Pacific Crest Trail", "detail": "The one trail exception. Leashed dogs may hike the Pacific Crest Trail along the park's eastern border, near Chinook Pass and Tipsoo Lake."}
+  ],
+  "notAllowed": [
+    {"name": "Every park trail", "detail": "No dogs on any trail inside the park, paved or not. Carrying your dog does not change this."},
+    {"name": "Off-trail areas and meadows", "detail": "No dogs off the pavement. The subalpine meadows are fragile and closed to pets."},
+    {"name": "Snow", "detail": "Pets are not allowed on snow anywhere in the park. That rules out winter play areas and much of the high country into early summer."},
+    {"name": "Roads closed for winter", "detail": "Once a road is closed to cars for the season, it is closed to dogs too."},
+    {"name": "Carbon River Road and Westside Road", "detail": "Both are closed to vehicles, and the park lists both as closed to pets."},
+    {"name": "Wilderness and backcountry", "detail": "No dogs in any wilderness area or backcountry camp."},
+    {"name": "Buildings, inns and amphitheaters", "detail": "No pets in visitor centers, the park inns, amphitheaters or at ranger programs."},
+    {"name": "The park side of Naches Peak Loop", "detail": "Only the Pacific Crest Trail part of this popular loop is open to dogs. The part inside the park is not, so you cannot do the full loop."}
+  ],
+  "hikes": [
+    {"name": "Pacific Crest Trail at Chinook Pass", "distance": "Out and back, your choice of length", "difficulty": "Easy to moderate", "surface": "Dirt trail", "why": "The only trail in the park area where leashed dogs are legal. It runs along the east border above Tipsoo Lake, mostly on national forest land. Turn around where the Pacific Crest Trail meets the park section of the Naches Peak Loop.", "maps": "Chinook Pass Pacific Crest Trail trailhead"}
+  ],
+  "hangouts": [
+    {"name": "Paradise parking area", "why": "Big mountain views from the pavement. Dogs must stay on the paved lot and road edge, not the meadow trails."},
+    {"name": "Tipsoo Lake parking area", "why": "About half a mile west of Chinook Pass on SR 410. Park here for views, and for the nearby Pacific Crest Trail."},
+    {"name": "Cougar Rock Campground", "why": "A forested base camp in the southwest part of the park at 3,180 feet, with campground roads to stroll."},
+    {"name": "Roadside pullouts", "why": "Many of the best views are from paved pullouts. Keep your dog within 6 feet of the pavement."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, or in a crate or cage, at all times.",
+    "Dogs are allowed only in parking lots, campgrounds, picnic areas and along paved roads open to cars, within 6 feet of the pavement.",
+    "No dogs on any park trail, off trail, in wilderness, or on snow.",
+    "The Pacific Crest Trail on the east border is the only trail exception, on leash.",
+    "Never leave a pet unattended in a campground or outside a building. Do not tie pets to trees.",
+    "Pick up all waste and put it in the trash. Pet waste can spread parasites and disease to wildlife.",
+    "No pets in buildings, park inns, amphitheaters or ranger programs.",
+    "Service animals are exempt from the pet restrictions."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no BARK Ranger program on Mount Rainier's official pages, and the park's pet page does not mention one. Ask at a visitor center if this has changed."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Cougar Rock Campground", "note": "Southwest side, 178 sites, about $20 a night. Open late May to late September. Reserve on Recreation.gov."},
+      {"name": "White River Campground", "note": "Northeast side at 4,400 feet, 88 sites, about $20 a night. Late June to late September. First come, first served, pay by card or app. No cell service."},
+      {"name": "Ohanapecosh Campground", "note": "Southeast side, 179 sites. Closed for repairs in 2026. The park expects it to reopen for summer 2027; check before you plan."},
+      {"name": "Not for dogs", "note": "Mowich Lake is a walk-in camp that needs a wilderness permit and is reached by trail, so it does not work with a dog."}
+    ],
+    "lodging": [
+      {"name": "Not allowed: National Park Inn and Paradise Inn", "note": "The park says pets are not allowed in the park inns."},
+      {"name": "Crystal Mountain (Alta Crystal Hotel, Alpine Inn)", "note": "The resort's own blog lists both as having pet-friendly rooms. The post is a few years old, so confirm rates and rules when you book."},
+      {"name": "Cabins in Ashford and Packwood", "note": "Many private cabins near the Nisqually entrance take dogs. Policies and fees vary by listing, so check each one."}
+    ],
+    "boarding": [
+      {"name": "No kennel in the park", "note": "The park says it has no kennels. We could not confirm a current boarding option near the entrances. Arrange one at home or along your route before you come."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Skookum Flats Trail, Mt. Baker-Snoqualmie National Forest", "distance": "North of the park, off SR 410 near Greenwater", "why": "Dogs are welcome on leash on this river trail. It is about 4.6 miles round trip to Skookum Falls, or 8.5 miles one way for the whole trail. You need a Northwest Forest Pass, an interagency pass or a $5 day pass to park.", "url": "https://visitrainier.com/skookum-flats-winter-hiking/", "maps": "Skookum Flats Trailhead"},
+    {"name": "Crystal Mountain Resort trails", "distance": "Northeast of the park, off SR 410", "why": "In summer the resort's walking trails are open to leashed dogs, and dogs may ride the Mt. Rainier Gondola. Trails named by the resort include Elizabeth Lake, Henskin Lakes and the Northway Trail.", "url": "https://blog.crystalmountainresort.com/pet-friendly-hikes/", "maps": "Crystal Mountain Resort"},
+    {"name": "Sheep Lake, Mt. Baker-Snoqualmie National Forest", "distance": "Just east of Chinook Pass, at the park's east edge", "why": "A national forest trail to an alpine lake, right outside the park boundary, where dogs can actually hike.", "url": "https://visitrainier.com/mt-rainier-with-dogs/", "maps": "Sheep Lake Trailhead Chinook Pass"},
+    {"name": "High Rock Lookout", "distance": "South of Ashford, off Forest Road 52", "why": "A dog-friendly national forest hike outside the park, listed by the local visitor bureau, with a fire lookout and a view of the mountain. Check road and trail conditions first.", "url": "https://visitrainier.com/mt-rainier-with-dogs/", "maps": "High Rock Lookout Trailhead"}
+  ],
+  "seasons": [
+    {"title": "Winter and spring snow", "level": "danger", "detail": "Pets are not allowed on snow or on roads closed for winter. The park also warns that walking on any open park road in winter is unsafe because of snowplows. In the snowy months there is almost nowhere legal to walk a dog."},
+    {"title": "Summer weekends", "level": "warn", "detail": "The park says to expect long waits at entrances and full parking lots on busy summer weekends. Arrive early or come midweek. Timed entry reservations were not required in 2026; check the park site for the current year."},
+    {"title": "Mountain terrain", "level": "warn", "detail": "The park lists steep slopes, icy snow, cliffs and fast rivers as real dangers to pets. Its pet handout says pets are lost in the park every year and never found. Keep the leash on."},
+    {"title": "Short camping season", "level": "info", "detail": "Campgrounds open from about late May or late June to late September. Outside those months there is no drive-in camping in the park."}
+  ],
+  "wildlife": [
+    "Black bears live in the park. The park suggests staying about 300 feet away and never feeding them.",
+    "Cougars are present. If you see one, give it plenty of space, and report bear and cougar sightings to a ranger.",
+    "Marmots and ground squirrels that are used to people can become aggressive and bite. Keep your dog away from them.",
+    "Park rules require at least 50 yards between you and any wildlife. A dog that chases wildlife can be hurt or killed.",
+    "Secure dog food and trash so rodents and other animals cannot get to it."
+  ],
+  "tips": [
+    "Entrances and campgrounds are cashless. Bring a card, or buy a $30 pass with cash in Ashford or at the Packwood Visitor Center before you enter.",
+    "For a real hike, drive SR 410 to Chinook Pass. The Pacific Crest Trail and Sheep Lake both start there, outside the no-dog zone.",
+    "National forest trailheads near the park usually need a Northwest Forest Pass or an interagency pass. A day pass costs about $5.",
+    "White River Campground has no cell service. Download the Recreation.gov app and your maps before you drive up.",
+    "The park handout says to ask a ranger about dog-friendly trails outside the park. Rangers at the entrances know the current conditions."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "A crate or secure tie-out plan for the campsite",
+    "Waste bags",
+    "Water and a bowl, as you cannot reach streams from the pavement",
+    "A warm layer or blanket for cold mountain nights",
+    "A recreation pass for national forest trailheads",
+    "An ID tag with your mobile number, and a recent photo of your dog"
+  ],
+  "vets": [
+    {"name": "Eatonville Veterinary Clinic", "town": "Eatonville"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Mount Rainier", "url": "https://www.nps.gov/mora/planyourvisit/pets.htm"},
+    {"label": "NPS: Pets in the Park handout (PDF)", "url": "https://www.nps.gov/mora/planyourvisit/upload/Pets-in-the-Park-Dec18.pdf"},
+    {"label": "NPS: Naches Peak Loop Trail", "url": "https://www.nps.gov/mora/planyourvisit/natches-peak-loop.htm"},
+    {"label": "NPS: Mount Rainier campgrounds", "url": "https://www.nps.gov/mora/planyourvisit/campgrounds.htm"},
+    {"label": "NPS: Fees and passes", "url": "https://www.nps.gov/mora/planyourvisit/fees.htm"},
+    {"label": "NPS: Wildlife safety", "url": "https://home.nps.gov/mora/planyourvisit/wildlife.htm"},
+    {"label": "Visit Rainier: Mt. Rainier with dogs", "url": "https://visitrainier.com/mt-rainier-with-dogs/"},
+    {"label": "Visit Rainier: Skookum Flats", "url": "https://visitrainier.com/skookum-flats-winter-hiking/"},
+    {"label": "Crystal Mountain Resort: Pet friendly hikes", "url": "https://blog.crystalmountainresort.com/pet-friendly-hikes/"},
+    {"label": "Washington Trails Association: Hiking with dogs", "url": "https://www.wta.org/go-outside/basics/hiking-with-dogs"}
+  ],
+  "official": "https://www.nps.gov/mora/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

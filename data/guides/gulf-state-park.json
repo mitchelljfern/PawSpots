@@ -1,0 +1,156 @@
+{
+  "slug": "gulf-state-park",
+  "name": "Gulf State Park",
+  "shortName": "Gulf",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Gulf Coast",
+  "states": ["Alabama"],
+  "visits": {
+    "count": 3129664, "year": 2024,
+    "approx": false,
+    "source": "Alabama State Parks figures via Gadsden Times",
+    "url": "https://www.aol.com/alabama-21-state-parks-10-100607210.html"
+  },
+  "nearestTowns": ["Gulf Shores", "Orange Beach"],
+  "tagline": "28 miles of paved trails and a dog pond. No dogs on the beach.",
+  "summary": "Gulf State Park is two parks in one for dog owners. The white sand beaches are closed to dogs, and so are park buildings and the swimming pool. Behind the beach it is a different story: more than 28 miles of paved trails and boardwalks are shared by walkers and dog walkers, the huge campground takes leashed pets, and the Dog Pond at Lake Shelby lets dogs play off leash under voice control.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring your dog for a camping and trail trip. Do not bring them for a beach trip, because they cannot set a paw on the sand.",
+  "photo": {
+    "id": "s0yqNj7sbnc",
+    "raw": "https://images.unsplash.com/photo-1529707003676-f799c1097a72?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8R3VsZiUyMFN0YXRlJTIwUGFyayUyMHBpZXIlMjBBbGFiYW1hfGVufDB8MHx8fDE3OTczMDAyMTd8Mg&ixlib=rb-4.1.0",
+    "alt": "A wooden bench on a white sand beach in Orange Beach, Alabama",
+    "author": "Angel Madera Jr",
+    "authorUrl": "https://unsplash.com/@angel_madera",
+    "link": "https://unsplash.com/photos/a-wooden-bench-sitting-on-top-of-a-sandy-beach-s0yqNj7sbnc"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "28+ miles of paved trail and boardwalk, on leash"},
+    {"key": "camping", "status": "yes",  "note": "Pets welcome in the campground on a 6 ft leash"},
+    {"key": "lodging", "status": "some", "note": "Not in the Lodge. Ask the park about pets in the cabins"},
+    {"key": "water",   "status": "some", "note": "Dog Pond at Lake Shelby only. No dogs on beaches"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max in the campground. Leashed on all trails"},
+    {"key": "fee",     "status": "info", "note": "No day-use pet fee listed. Beach parking about $15 a day"}
+  ],
+  "allowed": [
+    {"name": "Hugh S. Branyon Backcountry Trail", "detail": "The park's trail system: more than 28 miles of paved path and boardwalk, plus a few short unpaved trails. The park says dog walkers use these trails, and the state policy says dogs on trails must be kept with you and on a leash."},
+    {"name": "Dog Pond at Lake Shelby", "detail": "A dog park at the Lake Shelby Picnic Area, open 8 am to sunset. The park describes green space with room to play under the trees or in the lake. Dogs may be off leash here if they stay under voice control."},
+    {"name": "Campground", "detail": "The campground rules say pets are welcome but must always be on a leash no longer than 6 feet. Dogs can stay in your tent or camper with you."},
+    {"name": "Cabins (check first)", "detail": "The park has 24 cabins, most on Lake Shelby. The state dog policy mentions a $150 non-refundable pet deposit for Gulf State Park, but Gulf is not on the same page's list of parks with dog-friendly cabins. Call the park at (251) 948-7275 before you book."},
+    {"name": "Picnic and day-use areas", "detail": "The state policy allows dogs in designated day-use areas if they are leashed and attended at all times. The Lake Shelby page says pets are allowed in the Picnic Area, but must be leashed."}
+  ],
+  "notAllowed": [
+    {"name": "All beaches", "detail": "The campground rules say it plainly: pets are not allowed on the beaches. That covers the Beach Pavilion, Pier, Romar Beach, Cotton Bayou, Alabama Point and Shell Beach access areas."},
+    {"name": "The Lodge at Gulf State Park", "detail": "Gulf State Park is not on the state's list of parks with dog-friendly rooms, and the state policy says dogs are not allowed in any other building. Service animals are welcome."},
+    {"name": "Swimming pool and bathhouses", "detail": "The Alabama State Parks dog policy bans dogs from pools, bathhouses and swimming areas."},
+    {"name": "Buildings, stores and restaurants", "detail": "No dogs in park buildings, the camp store, restaurants or food service areas, apart from lodging that is set aside as dog-friendly."},
+    {"name": "The fishing pier", "detail": "The pier page does not mention pets, and the pier sits on the beach, where pets are banned. Plan on no dogs and call (251) 948-7275 if you need a firm answer."},
+    {"name": "Left alone or tied up", "detail": "Pets may not be left unattended anywhere in an Alabama state park. Dogs may not be tied to railings or trees, or ride in truck beds."}
+  ],
+  "hikes": [
+    {"name": "Gopher Tortoise Trail", "distance": "1.5 mi", "difficulty": "Easy", "surface": "Paved", "why": "Runs along Lake Shelby, close to the Dog Pond. The park suggests this trail for people who hope to see an alligator, so keep the leash short near the water.", "maps": "Gopher Tortoise Trail, Gulf State Park"},
+    {"name": "Rosemary Dunes", "distance": "2.1 mi", "difficulty": "Easy", "surface": "Paved", "why": "Flat paved path through dune country. The park says to be on the lookout for the elusive bobcat here, so keep the leash short.", "maps": "Rosemary Dunes Trailhead, Orange Beach"},
+    {"name": "Catman Trail", "distance": "2.7 mi", "difficulty": "Easy", "surface": "Paved", "why": "One of the longer paved legs of the Backcountry Trail. Good for a long, steady walk.", "maps": "Catman Road Trailhead, Orange Beach"},
+    {"name": "Gulf Oak Ridge", "distance": "3 mi", "difficulty": "Easy", "surface": "Paved", "why": "The longest single trail on the park's list, under live oaks hung with Spanish moss. Turn around whenever your dog has had enough.", "maps": "Gulf Oak Ridge Trail, Gulf State Park"},
+    {"name": "Campground Trail", "distance": "2.2 mi", "difficulty": "Easy", "surface": "Paved and boardwalk", "why": "As the name says, the trail for campers. An easy morning walk if you are staying in the campground.", "maps": "Gulf State Park Campground"},
+    {"name": "Lake Shelby Overlook", "distance": "0.3 mi", "difficulty": "Easy", "surface": "Boardwalk", "why": "A very short boardwalk to a lake view. A nice add-on for old dogs and small legs.", "maps": "Lake Shelby, Gulf State Park"}
+  ],
+  "hangouts": [
+    {"name": "Dog Pond at Lake Shelby", "why": "The one place in the park where a dog can run and get wet. Open 8 am to sunset at the Lake Shelby Picnic Area."},
+    {"name": "Lake Shelby Picnic Area", "why": "Shady tables by the lake, right next to the Dog Pond. Keep dogs leashed outside the dog park."},
+    {"name": "Your campsite", "why": "Sites have picnic tables and grill tops. Pets must be on a 6-foot leash and never left outside alone."},
+    {"name": "Backcountry Trail trailheads", "why": "Easy places to start and finish a walk. The park says trailheads surround the park's edge. See the park map for the one nearest you."}
+  ],
+  "rules": [
+    "No pets on any Gulf State Park beach.",
+    "In the campground, pets must always be on a leash no longer than 6 feet.",
+    "Dogs on the trails must be kept with you and on a leash.",
+    "Never leave a pet unattended in the park, at a campsite or in a vehicle.",
+    "Pick up after your pet. Bring your own bags; there are trash cans along the trails.",
+    "Dogs must be current on vaccinations. Carry tags or paperwork, as staff may ask.",
+    "At the Dog Pond: leash on when entering and leaving, keep the leash in hand, and no choke, prong or spike collars.",
+    "No dogs in the Lodge, pool, bathhouses, stores or restaurants.",
+    "Trails are open dawn to dusk. The Dog Pond is open 8 am to sunset."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. Alabama State Parks pages for Gulf State Park do not list an equivalent."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Gulf State Park Campground", "note": "496 full-hookup sites with paved pads, plus 8 primitive tent sites, by Middle Lake. Pets welcome on a 6-foot leash. Book through the Alabama State Parks reservations page."},
+      {"name": "Good to know", "note": "Quiet hours are 10 pm to 6 am. Guests visiting campers pay a day-use fee of about $3 per vehicle to enter the campground."}
+    ],
+    "lodging": [
+      {"name": "The Cabins at Gulf State Park", "note": "The state dog policy mentions a $150 non-refundable deposit for this park, but does not list Gulf among parks with dog-friendly cabins. Ask the park at (251) 948-7275 whether any cabin takes dogs before you book."},
+      {"name": "The Lodge at Gulf State Park", "note": "Not on the state list of dog-friendly lodging. Service animals only."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Unleashed Dog Park, Orange Beach",
+      "distance": "In Orange Beach, on Canal Road, a short drive from the park's east side",
+      "why": "A city-run dog park, for the off-leash time dogs cannot have on the beach. Check the city page for hours and rules before you go.",
+      "url": "https://orangebeachal.gov/374/Unleashed-Dog-Park",
+      "maps": "Unleashed Dog Park, 27920 Canal Road, Orange Beach"
+    },
+    {
+      "name": "Gulf Shores Dog Park",
+      "distance": "In Gulf Shores, on Clubhouse Drive, a short drive from the park's west side",
+      "why": "A city-run dog park on the Gulf Shores side. Check the city page for hours and rules before you go.",
+      "url": "https://gulfshoresal.gov/1217/Dog-Park",
+      "maps": "Gulf Shores Dog Park, 308 Clubhouse Drive, Gulf Shores"
+    }
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "danger", "detail": "Almost every trail here is paved, and the park warns that hot asphalt can burn paws. Its test: hold your bare hand or foot on the ground for 7 to 8 seconds. If you cannot, it is too hot. Walk first thing in the morning or in the evening."},
+    {"title": "Water on the trail", "level": "warn", "detail": "The park says there are several water fountains on the trail system, but asks you to bring enough water for yourself and your pets anyway."},
+    {"title": "Alligators, all year", "level": "danger", "detail": "The Dog Pond page warns that the park is home to alligators and asks owners to be aware at all times. Watch the water before your dog goes in, and keep dogs leashed and back from the edge on lakeside trails."},
+    {"title": "Busy season crowds", "level": "info", "detail": "The trails are shared with cyclists. Keep your dog on a short leash on one side of the path so bikes can pass."}
+  ],
+  "wildlife": [
+    "Alligators live in the park's lakes and canals. Never let a dog drink or wade at the water's edge outside the Dog Pond.",
+    "Snakes live here. The park asks visitors to keep their distance from wildlife such as alligators and snakes.",
+    "Bobcats live in the park. The park suggests looking out for them on Rosemary Dunes.",
+    "Wildlife has the right of way on the trails, and it is against the law to chase or catch any wild animal in the park."
+  ],
+  "tips": [
+    "Pick the campground over the beach side. Beach lots charge about $15 a day to park, and dogs are not allowed on the sand.",
+    "Go to the Dog Pond early. It opens at 8 am, before the heat of the day.",
+    "Want a beach day? Plan care for the dog first. Under state rules a dog cannot be left alone at a campsite, and in a dog-friendly cabin only if it is in a crate.",
+    "Use the park map to pick a trailhead that fits your walk. Trailheads ring the park, and the trails are open dawn to dusk.",
+    "Hoping to stay in a cabin with your dog? Call the park first. The state dog page is not clear on whether Gulf has dog-friendly cabins."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water for you and the dog, plus a bowl",
+    "Waste bags for the trails",
+    "Vaccination records and ID tags",
+    "Booties or paw balm for hot pavement",
+    "A towel for after the Dog Pond",
+    "A flat collar or harness. Prong and choke collars are banned at the Dog Pond",
+    "A crate, in case you need to leave the dog in lodging"
+  ],
+  "vets": [
+    {"name": "VCA Magnolia by the Gulf", "town": "Gulf Shores"},
+    {"name": "Canal Road Animal Hospital", "town": "Orange Beach"}
+  ],
+  "sources": [
+    {"label": "Alabama State Parks: Gulf State Park", "url": "https://www.alapark.com/parks/gulf-state-park"},
+    {"label": "Alabama State Parks: Dog-friendly policies", "url": "https://www.alapark.com/dog-friendly-policies"},
+    {"label": "Alabama State Parks: Dog Pond at Lake Shelby", "url": "https://www.alapark.com/parks/gulf-state-park/dog-pond-at-lake-shelby"},
+    {"label": "Gulf State Park campground rules and regulations (PDF, October 2025)", "url": "https://www.alapark.com/sites/default/files/2025-10/Rules%20%26%20Regulations%2010.2025.pdf"},
+    {"label": "Alabama State Parks: Gulf State Park trails", "url": "https://www.alapark.com/parks/gulf-state-park/trails"},
+    {"label": "Alabama State Parks: Gulf State Park safety and etiquette", "url": "https://www.alapark.com/parks/gulf-state-park/safety-and-etiquette"},
+    {"label": "Alabama State Parks: Gulf State Park beaches", "url": "https://www.alapark.com/parks/gulf-state-park/beaches"},
+    {"label": "Alabama State Parks: Lake Shelby", "url": "https://www.alapark.com/parks/gulf-state-park/lake-shelby"},
+    {"label": "Alabama State Parks: Gulf State Park RV and primitive campground", "url": "https://www.alapark.com/parks/gulf-state-park/rv-and-primitive-campground"},
+    {"label": "Alabama State Parks: The Cabins at Gulf State Park", "url": "https://www.alapark.com/parks/gulf-state-park/cabins"},
+    {"label": "Alabama State Parks: Fishing and Education Pier", "url": "https://www.alapark.com/parks/gulf-state-park/fishing-and-education-pier"}
+  ],
+  "official": "https://www.alapark.com/parks/gulf-state-park",
+  "verified": "December 2026"
+}

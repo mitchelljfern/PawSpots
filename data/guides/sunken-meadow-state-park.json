@@ -1,0 +1,271 @@
+{
+  "slug": "sunken-meadow-state-park",
+  "name": "Sunken Meadow State Park",
+  "shortName": "Sunken Meadow",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Long Island",
+  "states": [
+    "New York"
+  ],
+  "visits": {
+    "count": 3551316,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via the State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": [
+    "Kings Park",
+    "Commack",
+    "Smithtown"
+  ],
+  "tagline": "One back-trail dog walk. No beach, boardwalk or picnic areas.",
+  "summary": "Sunken Meadow is a big Long Island Sound beach park with a 3/4-mile boardwalk, picnic fields and 27 holes of golf. Pets are banned from all of that. The one opening is the Dog Walking Trail on Old Dock Road in Kings Park, which leads leashed dogs into the undeveloped back trails at the east end. Official pages do not fully agree, so check before you go.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Worth it for a quiet leashed woods walk from Old Dock Road. Not a place to bring a dog for a beach day.",
+  "photo": {
+    "id": "OnNnua4wBdc",
+    "raw": "https://images.unsplash.com/photo-1658211578943-cf8c0972b2de?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8TG9uZyUyMElzbGFuZCUyMFNvdW5kJTIwYmVhY2h8ZW58MHwwfHx8MTc5NzI5OTgxOXwy&ixlib=rb-4.1.0",
+    "alt": "Black and white photo of the tide coming in on a Long Island Sound beach",
+    "author": "Tyler Donaghy",
+    "authorUrl": "https://unsplash.com/@tylerdonaghy",
+    "link": "https://unsplash.com/photos/a-black-and-white-photo-of-a-beach-with-waves-crashing-on-it-OnNnua4wBdc"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "some",
+      "note": "Back trails from the Old Dock Road dog walk only"
+    },
+    {
+      "key": "camping",
+      "status": "no",
+      "note": "Day-use park. No campground"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park"
+    },
+    {
+      "key": "water",
+      "status": "no",
+      "note": "No pets on the beaches or in bathing areas"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft max, at all times"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee. About $10 per car in summer at the main gate"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "The Dog Walking Trail on Old Dock Road",
+      "detail": "The state's detail page says: \"Pets are permitted in back trails only beginning from Dog Walking Trail located on Old Dock Road in Kings Park.\" This is the way in with a dog. Do not use the main parkway entrance."
+    },
+    {
+      "name": "Undeveloped back trails at the east end",
+      "detail": "The Long Island region's dog-walking guide says dogs are permitted only in the undeveloped areas at the east end of the park. That means woods and dirt paths, away from the beach fields."
+    },
+    {
+      "name": "Service animals",
+      "detail": "New York State Parks says service animals are generally allowed regardless of a park's pet policy."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "The main park",
+      "detail": "The state's wording is blunt: \"Pets are NOT permitted in Park.\" The parkway entrance, the numbered parking fields and everything around them are off limits."
+    },
+    {
+      "name": "Beaches and bathing areas",
+      "detail": "Main Beach at Field 1 and East Beach at Field 3 are closed to pets. The regional rules ban dogs from all bathing areas."
+    },
+    {
+      "name": "The 3/4-mile boardwalk",
+      "detail": "Dogs are barred from improved walks and boardwalks under the Long Island state park rules."
+    },
+    {
+      "name": "Picnic areas and pavilions",
+      "detail": "The picnic grounds with grills at Fields 2 and 4 are closed to pets."
+    },
+    {
+      "name": "Buildings and the golf course",
+      "detail": "No pets in any building. The 27-hole golf course is a developed area, so it is outside the dog zone."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Dog Walking Trail and east-end back trails",
+      "distance": "No official mileage posted; walk out and back as far as you like",
+      "difficulty": "Easy to moderate",
+      "surface": "Dirt",
+      "why": "The only dog-legal walk in the park. It starts on Old Dock Road and runs through the undeveloped east end, well away from the beach crowds.",
+      "maps": "Old Dock Road, Kings Park, NY"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Old Dock Road trailhead",
+      "why": "The start of the dog walk and the only part of the park where a leashed dog is clearly welcome. Keep to the back trails from here."
+    }
+  ],
+  "rules": [
+    "Pets are not permitted in the main park. This includes the beaches, boardwalk, picnic areas, buildings and parking fields.",
+    "Pets are permitted on the back trails only, starting from the Dog Walking Trail on Old Dock Road in Kings Park.",
+    "Keep your dog on a leash no longer than 6 feet.",
+    "Stay in the undeveloped east end. Turn around if a trail brings you to a beach, picnic field or the boardwalk.",
+    "Pick up after your dog and carry the bag out.",
+    "Service animals are generally allowed in New York state parks regardless of the pet policy.",
+    "Sources conflict: the park's current main page says \"No Pets Permitted Year-Round\" without mentioning the dog trail. Call the park at (631) 269-4333 to confirm before a long drive."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "New York State Parks has no BARK Ranger style program at Sunken Meadow."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "None in the park",
+        "note": "Sunken Meadow is a day-use park with no campground."
+      }
+    ],
+    "lodging": [
+      {
+        "name": "None in the park",
+        "note": "There are no cabins or hotels inside the park. Look in Commack or Smithtown and confirm the pet policy with the hotel directly."
+      }
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Nissequogue River State Park",
+      "distance": "Also in Kings Park, a short drive east",
+      "why": "Much looser rules. Up to two pets are allowed in day-use areas on a leash of 6 feet or less, unless a sign says no. The Greenbelt Trail runs along the Nissequogue River here. About $8 per car when the booth is open.",
+      "url": "https://staffportal.parks.ny.gov/parks/110/details.aspx",
+      "maps": "Nissequogue River State Park, 799 St Johnland Rd, Kings Park"
+    },
+    {
+      "name": "Blydenburgh County Park",
+      "distance": "In Smithtown, to the south",
+      "why": "A Suffolk County park with a 1.8-acre fenced dog park, with separate areas for large and small dogs, plus leashed walking around Stump Pond.",
+      "url": "https://suffolkcountyny.gov/Departments/Parks/Doing-Business/Rules-and-Regulations",
+      "maps": "Blydenburgh County Park dog park, Smithtown"
+    },
+    {
+      "name": "West Hills County Park",
+      "distance": "In Huntington, to the west",
+      "why": "Fenced dog run for off-leash time, and leashed dogs on the trails. A local guide puts the Walt Whitman Trail here at about 3.6 miles.",
+      "url": "https://tbrnewsmedia.com/?p=148541",
+      "maps": "West Hills County Park dog park, Huntington"
+    },
+    {
+      "name": "Makamah Nature Preserve",
+      "distance": "In Fort Salonga, just west of the park",
+      "why": "A small preserve with hiking trails listed by a local guide as open to leashed dogs.",
+      "url": "https://tbrnewsmedia.com/?p=148541",
+      "maps": "Makamah Nature Preserve, Fort Salonga"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Summer (late May to mid September)",
+      "level": "warn",
+      "detail": "The beach side is packed and staffed, and the pet ban is enforced there. Use only the Old Dock Road entrance. Never leave a dog in a car at the beach fields."
+    },
+    {
+      "title": "Tick season (spring to fall)",
+      "level": "warn",
+      "detail": "The dog area is woods and brush. The National Park Service warns that ticks on Long Island's Fire Island may carry Lyme disease, and the same care makes sense here. Stay on the path and check your dog after."
+    },
+    {
+      "title": "Winter",
+      "level": "info",
+      "detail": "The park is open daily all year, sunrise to sunset. The back trails are quiet. The state lists snowshoeing and cross-country skiing here, so expect skiers after snow."
+    }
+  ],
+  "wildlife": [
+    "Ticks: check ears, armpits and between toes after every woods walk.",
+    "Poison ivy is common along Long Island trails. The National Park Service notes the oil can ride on dog fur and rub off on your skin.",
+    "The park has a bridle trail at Field 5. If you meet a horse anywhere, step off the path and hold your dog close and quiet."
+  ],
+  "tips": [
+    "Put \"Old Dock Road, Kings Park\" into your map app, not the park's main address. The main gate leads only to the no-pets side.",
+    "Call (631) 269-4333 first. The park's main web page lists no pets year-round, while two other state pages describe the dog trail.",
+    "Want more room? Nissequogue River State Park is in the same town and allows leashed dogs in its day-use areas.",
+    "Bring your own water. The fountains, showers and food stands are all on the beach side where dogs cannot go.",
+    "Main-gate parking is about $10 per car in summer and $8 on spring and fall weekends. That fee is for the beach fields, which are closed to pets anyway.",
+    "For off-leash time, the fenced dog park at Blydenburgh County Park in Smithtown is the nearest good bet."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a collapsible bowl",
+    "Waste bags, and a plan to carry them out",
+    "Tick remover and a tick preventive that is up to date",
+    "A towel for muddy paws",
+    "The park phone number: (631) 269-4333",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [
+    {
+      "name": "VEG ER for Pets",
+      "town": "Commack"
+    },
+    {
+      "name": "Peace Love Pets Veterinary Care",
+      "town": "Commack"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NY State Parks: Sunken Meadow State Park",
+      "url": "https://parks.ny.gov/parks/sunkenmeadow/"
+    },
+    {
+      "label": "NY State Parks: Sunken Meadow details and pet policy",
+      "url": "https://staffportal.parks.ny.gov/parks/37/details.aspx"
+    },
+    {
+      "label": "NY State Parks Long Island: Walking Your Dog",
+      "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf"
+    },
+    {
+      "label": "NY State Parks FAQ: pet policies and service animals",
+      "url": "https://parks.ny.gov/about/contact-us/FAQ"
+    },
+    {
+      "label": "NY State Parks: Nissequogue River State Park pet policy",
+      "url": "https://staffportal.parks.ny.gov/parks/110/details.aspx"
+    },
+    {
+      "label": "Suffolk County Parks rules",
+      "url": "https://suffolkcountyny.gov/Departments/Parks/Doing-Business/Rules-and-Regulations"
+    },
+    {
+      "label": "LongIsland.com: dog friendly parks",
+      "url": "https://longisland.com/dog-friendly-parks.html"
+    },
+    {
+      "label": "TBR News Media: dog-friendly parks on the North Shore (2022)",
+      "url": "https://tbrnewsmedia.com/?p=148541"
+    },
+    {
+      "label": "NPS: Pets at Fire Island (ticks and poison ivy)",
+      "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm"
+    },
+    {
+      "label": "NY State Comptroller: state park attendance",
+      "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+    }
+  ],
+  "official": "https://parks.ny.gov/parks/sunkenmeadow/",
+  "verified": "December 2026"
+}

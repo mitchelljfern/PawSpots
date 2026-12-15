@@ -1,0 +1,145 @@
+{
+  "slug": "great-smoky-mountains-national-park",
+  "name": "Great Smoky Mountains National Park",
+  "shortName": "Great Smoky Mountains",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Southern Appalachians",
+  "states": ["Tennessee", "North Carolina"],
+  "visits": {
+    "count": 11527939, "year": 2025,
+    "approx": false,
+    "rank": 1, "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Gatlinburg", "Cherokee", "Townsend", "Bryson City"],
+  "tagline": "Two riverside trails, campgrounds and roadsides. Nothing else.",
+  "summary": "The busiest national park in the country lets dogs on exactly two trails: the Gatlinburg Trail in Tennessee and the Oconaluftee River Trail in North Carolina. Both are easy riverside walks that start at a visitor center. Beyond that, dogs are limited to campgrounds, picnic areas and roadsides, and the park has kept them out of the backcountry since the 1930s.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a camping or scenic-drive trip with two easy river walks. For real mountain hiking together, use the national forests next door.",
+  "photo": {
+    "id": "kXzhYqnmd8c",
+    "raw": "https://images.unsplash.com/photo-1600173220389-b1a12c9d053b?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8N3x8R3JlYXQlMjBTbW9reSUyME1vdW50YWlucyUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3MjkxMzk4fDI&ixlib=rb-4.1.0",
+    "alt": "Layers of forested ridges under low white clouds, seen from the top of the Great Smoky Mountains",
+    "author": "Wes Hicks",
+    "authorUrl": "https://unsplash.com/@sickhews",
+    "link": "https://unsplash.com/photos/green-trees-on-mountain-under-white-clouds-during-daytime-kXzhYqnmd8c"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "Only 2: Gatlinburg Trail and Oconaluftee River Trail"},
+    {"key": "camping", "status": "yes",  "note": "Frontcountry campgrounds, on a leash"},
+    {"key": "lodging", "status": "no",   "note": "No pet lodging in the park. Stay in a gateway town"},
+    {"key": "water",   "status": "some", "note": "Both dog trails follow a river"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee, free entry. Parking tag about $5 a day"}
+  ],
+  "allowed": [
+    {"name": "Gatlinburg Trail", "detail": "About 4 miles round trip between Sugarlands Visitor Center and River Road in Gatlinburg. It follows the river and passes old stone chimneys."},
+    {"name": "Oconaluftee River Trail", "detail": "About 3 miles round trip from Oconaluftee Visitor Center to the park boundary at Cherokee. Flat, wide and graveled."},
+    {"name": "Frontcountry campgrounds", "detail": "Dogs are welcome in the drive-in campgrounds on a leash no longer than 6 feet."},
+    {"name": "Picnic areas", "detail": "Leashed dogs can join you at picnic areas. The Deep Creek picnic area is fine, for example, even though the Deep Creek trails are not."},
+    {"name": "Along roads", "detail": "The park allows leashed pets along roadways, so overlooks and pullouts on the scenic drives are open to you both."}
+  ],
+  "notAllowed": [
+    {"name": "Every other trail", "detail": "The official page is blunt: pets are not allowed on any other park trails. That covers the waterfall hikes, the high peaks and the trails at Deep Creek."},
+    {"name": "The backcountry", "detail": "Dogs have been banned from the backcountry since the 1930s. The park lists disease risk to wildlife, stress on wild animals, and dogs drawing in predators as reasons."},
+    {"name": "LeConte Lodge", "detail": "It is the only lodging inside the park, and you can only reach it by hiking trails that are closed to dogs."},
+    {"name": "Left alone in a vehicle or RV", "detail": "The park says never to leave pets unattended in vehicles or RVs."}
+  ],
+  "hikes": [
+    {"name": "Gatlinburg Trail", "distance": "About 4 mi round trip", "difficulty": "Easy", "surface": "Sidewalk, then wide dirt path", "why": "River beside you most of the way, with stone chimneys from old homes. Mostly well graded, with a few steep, rooty spots. Bikes share the trail.", "maps": "Gatlinburg Trail, Sugarlands Visitor Center"},
+    {"name": "Oconaluftee River Trail", "distance": "About 3 mi round trip", "difficulty": "Easy", "surface": "Wide gravel", "why": "Flat and shady along the Oconaluftee River, starting past the Mountain Farm Museum. Stroller friendly. Elk use this valley, so keep the leash short.", "maps": "Oconaluftee River Trail, Oconaluftee Visitor Center"}
+  ],
+  "hangouts": [
+    {"name": "Sugarlands Visitor Center area", "why": "Start of the Gatlinburg Trail, with restrooms and parking. A good first stop on the Tennessee side."},
+    {"name": "Oconaluftee Visitor Center area", "why": "Start of the river trail on the North Carolina side. Elk are often in the fields here, so watch from a distance."},
+    {"name": "Deep Creek picnic area", "why": "A dog-legal picnic spot near Bryson City. Stay in the picnic area: the trails here are closed to pets."},
+    {"name": "Roadside overlooks", "why": "Pets are allowed along park roads, so you can share the mountain views from pullouts without stepping on a trail."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, at all times.",
+    "Only two trails are open to pets: the Gatlinburg Trail and the Oconaluftee River Trail.",
+    "Dogs are also allowed in frontcountry campgrounds, in picnic areas and along roads.",
+    "Clean up after your pet every time.",
+    "Never leave a pet unattended in a vehicle or RV.",
+    "Do not let your dog chase or corner a bear. Turn around if you see one.",
+    "Service dogs may go anywhere visitors can go. Emotional support, therapy and companion animals follow the pet rules.",
+    "A parking tag is required if you park for more than 15 minutes anywhere in the park."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "The park's pet page invites you to take the BARK pledge and become a BARK Ranger at a visitor center. The pledge: Bag your pet's waste, Always leash your pet, Respect wildlife, Know where you can go. The page does not say whether a tag is sold or what it costs, so ask at Sugarlands or Oconaluftee.",
+    "url": "https://www.nps.gov/grsm/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Cades Cove Campground", "note": "Open year-round. Reservations required on Recreation.gov. Pets on a 6-foot leash."},
+      {"name": "Smokemont Campground", "note": "Open year-round on the North Carolina side, a short drive from the Oconaluftee River Trail. Reservations required."},
+      {"name": "Elkmont, Cosby, Deep Creek and Look Rock", "note": "Seasonal campgrounds. Reservations required. Check dates on Recreation.gov before you plan."}
+    ],
+    "lodging": [
+      {"name": "Westgate Smoky Mountain Resort, Gatlinburg", "note": "Westgate's own policy lists a pet fee of about $150 per stay, up to two dogs, 60 lb combined limit. An older AAA article quotes $100, so confirm when booking."},
+      {"name": "Cabins and motels in Gatlinburg, Townsend, Cherokee and Bryson City", "note": "Many take dogs, but fees and size limits vary a lot. Check each listing's own pet policy."}
+    ],
+    "boarding": [
+      {"name": "The Wag Social, Sevierville", "note": "Listed by the Pigeon Forge Chamber for dog boarding, daycare and grooming. Call ahead for space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Nantahala National Forest", "distance": "South of the park, around Bryson City, NC", "why": "The park itself points pet owners here. Local guides list dog-friendly walks such as the 2-mile Joyce Kilmer Memorial Forest loop and the 2.8-mile round trip to Wesser Bald.", "url": "https://www.explorebrysoncity.com/blog/post/the-best-pet-friendly-hiking-trails-near-bryson-city"},
+    {"name": "Cherokee National Forest", "distance": "Borders the park on the Tennessee side", "why": "Named on the park's pet page as public land with wider options, including hiking with your pet. Check the forest's site for the area you choose.", "url": "https://www.fs.usda.gov/cherokee/"},
+    {"name": "Waterrock Knob, Blue Ridge Parkway", "distance": "On the Parkway, east of the Oconaluftee entrance", "why": "A 1.2-mile round trip to a high summit view that the Bryson City tourism office lists as pet friendly. A real mountain hike you can do together.", "maps": "Waterrock Knob Visitor Center"},
+    {"name": "Mills Park dog park, Gatlinburg", "distance": "In Gatlinburg, a few miles from the park entrance", "why": "A city dog park with separate areas for large and small dogs, plus a walking trail. The place to let them run after a day on a 6-foot leash.", "maps": "Mills Park, 309 Mills Park Rd, Gatlinburg"}
+  ],
+  "seasons": [
+    {"title": "Summer heat and crowds", "level": "warn", "detail": "The park tells hikers to avoid the hottest part of the day and to drink plenty of water. Both dog trails are at low elevation, so walk early and carry water for your dog too."},
+    {"title": "Yellowjackets in late summer", "level": "warn", "detail": "Yellowjackets nest in the ground beside trails and streams and get more aggressive late in summer. A sniffing dog can find a nest fast. Move on quickly if you see them."},
+    {"title": "Rain and fast water", "level": "warn", "detail": "Rain can fall daily for much of the year and streams rise quickly. Keep dogs out of swollen rivers and off wet rocks, where most park accidents happen."},
+    {"title": "Winter and spring", "level": "info", "detail": "Snow can fall into the end of May up high, and high-elevation trails ice over. The two low dog trails are usually the easiest winter walks, but several campgrounds close for the season."}
+  ],
+  "wildlife": [
+    "Black bears live throughout the park. Do not let your dog chase or corner one: the park warns a dog that runs after a bear may lead it back to you. Turn around if you see a bear.",
+    "Elk graze around Oconaluftee, right by the river trail. Stay 50 yards from elk and all wildlife.",
+    "Two venomous snakes live here: the northern copperhead and the timber rattlesnake. Keep your dog on the path and out of brush and rock piles.",
+    "Ticks are present. Check your dog and yourself after every walk.",
+    "Feeding wildlife can bring a fine of up to $5,000. Store dog food and bowls like your own food, and use the bear-proof dumpsters."
+  ],
+  "tips": [
+    "Buy a parking tag before you arrive or at a visitor center: about $5 a day, $15 a week or $40 a year. Entry to the park itself is free.",
+    "Park at Sugarlands Visitor Center for the Gatlinburg Trail. The trailhead is behind the building, past the restrooms and the brick headquarters.",
+    "Park at Oconaluftee Visitor Center for the river trail and walk past the Mountain Farm Museum to reach the start.",
+    "Staying in Gatlinburg? You can start the Gatlinburg Trail from the River Road end and skip the drive.",
+    "Want a long hiking day on closed trails? Book daycare outside the park in advance. Do not leave your dog in the car or RV.",
+    "Ask about the BARK Ranger pledge at either visitor center while you are there."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a collapsible bowl",
+    "Waste bags",
+    "A printed or displayed parking tag",
+    "Tick remover or tweezers, and tick prevention",
+    "A towel for a wet, muddy river dog",
+    "Vaccination records if you plan to use daycare or boarding",
+    "A sealed container for dog food at camp"
+  ],
+  "vets": [
+    {"name": "Mountain Home Veterinary Hospital", "town": "Sevierville"},
+    {"name": "Knoxville Pet Emergency Clinic (after hours)", "town": "Knoxville"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Great Smoky Mountains", "url": "https://www.nps.gov/grsm/planyourvisit/pets.htm"},
+    {"label": "NPS: Hike the Gatlinburg Trail", "url": "https://www.nps.gov/thingstodo/hike-the-gatlinburg-trail.htm"},
+    {"label": "NPS: Hike the Oconaluftee River Trail", "url": "https://www.nps.gov/thingstodo/hike-the-oconaluftee-river-trail.htm"},
+    {"label": "NPS: Great Smoky Mountains FAQ (fees, parking tags, lodging)", "url": "https://www.nps.gov/grsm/faqs.htm"},
+    {"label": "NPS: Frontcountry camping", "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"},
+    {"label": "NPS: Hiking safety", "url": "https://www.nps.gov/grsm/planyourvisit/hikingsafety.htm"},
+    {"label": "Gatlinburg CVB: Pets in the park", "url": "https://www.gatlinburg.com/great-smoky-mountains/pets/"},
+    {"label": "Explore Bryson City: Pet-friendly hiking trails", "url": "https://www.explorebrysoncity.com/blog/post/the-best-pet-friendly-hiking-trails-near-bryson-city"},
+    {"label": "Westgate Resorts: Gatlinburg pet policy", "url": "https://www.westgateresorts.com/pet-friendly-hotels/gatlinburg/"},
+    {"label": "Pigeon Forge Chamber: The Wag Social", "url": "https://www.pigeonforgechamber.com/listing/the-wag-social"}
+  ],
+  "official": "https://www.nps.gov/grsm/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

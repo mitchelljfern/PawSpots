@@ -1,0 +1,362 @@
+{
+  "slug": "pymatuning-state-park",
+  "name": "Pymatuning State Park",
+  "shortName": "Pymatuning",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Northwest Pennsylvania",
+  "states": [
+    "Pennsylvania"
+  ],
+  "visits": {
+    "count": 3800000,
+    "year": 2024,
+    "approx": true,
+    "source": "Press figure (GoErie, via Islands.com), not a DCNR report",
+    "url": "https://www.islands.com/2132041/pennsylvania-state-parks-ranked-most-visited/"
+  },
+  "nearestTowns": [
+    "Jamestown",
+    "Linesville",
+    "Conneaut Lake",
+    "Meadville"
+  ],
+  "tagline": "Easy lakeside trails and dog-friendly camping. No beach swims.",
+  "summary": "Pymatuning is a big, flat reservoir park on the Ohio border, and it is easy with a dog. Leashed pets are welcome in the day-use areas and on the trails, two of the three campgrounds take pets on every site, and nine cabins allow dogs. The main limit is the water: pets are banned from the swimming beaches, and the lake gets harmful algae blooms in late summer. This guide covers the Pennsylvania park. Ohio runs its own Pymatuning State Park across the lake.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog for a relaxed camping or cabin trip with flat walks and lake views. Do not plan on beach days together.",
+  "photo": {
+    "id": "Pymatuning_State_Park_aerial_20241208_(4).jpg",
+    "raw": "https://upload.wikimedia.org/wikipedia/commons/2/27/Pymatuning_State_Park_aerial_20241208_%284%29.jpg",
+    "alt": "Aerial view of Pymatuning Reservoir in winter, with snowy fields and wooded shores around the lake",
+    "author": "Designism",
+    "authorUrl": "https://commons.wikimedia.org/wiki/File:Pymatuning_State_Park_aerial_20241208_(4).jpg",
+    "link": "https://commons.wikimedia.org/wiki/File:Pymatuning_State_Park_aerial_20241208_(4).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "yes",
+      "note": "Seven easy trails; leashed pets welcome in day-use areas"
+    },
+    {
+      "key": "camping",
+      "status": "yes",
+      "note": "All sites at Linesville and Tuttle; designated sites at Jamestown"
+    },
+    {
+      "key": "lodging",
+      "status": "some",
+      "note": "Dogs in Jamestown Cabins 1 to 4 and Linesville Cabins 21 to 25"
+    },
+    {
+      "key": "water",
+      "status": "some",
+      "note": "No pets in swimming areas; watch for algae elsewhere"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "Leashed, caged or crated at all times; ask the office about length"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "DCNR lists no pet fee for day use or camping"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "Day-use areas",
+      "detail": "Pennsylvania state parks allow pets in day-use areas. At Pymatuning they must be leashed or safely restrained."
+    },
+    {
+      "name": "Hiking trails",
+      "detail": "The park lists seven trails, all rated Easiest, from a quarter mile to almost 10 miles. The paved Spillway Trail is the best known."
+    },
+    {
+      "name": "Linesville and Tuttle campgrounds",
+      "detail": "Pets are permitted on all sites at both campgrounds."
+    },
+    {
+      "name": "Jamestown Campground, designated sites",
+      "detail": "Pets are permitted on designated sites only. Pick a pet site when you reserve."
+    },
+    {
+      "name": "Dog-friendly cabins",
+      "detail": "Dogs are permitted in Jamestown Cabins 1 to 4, open all year, and in Linesville Cabins 21 to 25, open mid-April to late October."
+    },
+    {
+      "name": "Some picnic pavilions",
+      "detail": "The park's accessibility page lists Pavilions 3, 6, 12 and 13 as allowing pets. Ask the office about the others before you reserve."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "Swimming areas",
+      "detail": "State park rules ban pets from swimming areas. That covers the sand beaches at Jamestown, Linesville and Tuttle."
+    },
+    {
+      "name": "Inside buildings",
+      "detail": "No pets in the park office, bathhouses or other park buildings."
+    },
+    {
+      "name": "Non-pet overnight areas",
+      "detail": "Pets may not stay in cabins or on campsites that are not marked for pets. At Jamestown that is 16 of the 20 cabins and part of the campground."
+    },
+    {
+      "name": "Areas signed as closed to pets",
+      "detail": "The park can close any area to pets. Follow the signs, and ask at the office if you are unsure about the spillway or a pavilion."
+    },
+    {
+      "name": "Electronic fences and leashes",
+      "detail": "Not allowed as a way to control a pet. Use a real leash, a cage or a crate."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Spillway Trail",
+      "distance": "3.25 mi out and back",
+      "difficulty": "Easy",
+      "surface": "Paved rail-trail",
+      "why": "Flat, paved and wide, on an old railroad bed. Known for warblers in summer, waterfowl in spring and sunsets. Start at Fries Road or the spillway lot.",
+      "maps": "Pymatuning Spillway Trail, Linesville, PA"
+    },
+    {
+      "name": "Ackerman Trail",
+      "distance": "1.9 mi out and back",
+      "difficulty": "Easy",
+      "surface": "Old rail corridor",
+      "why": "Runs beside Ackerman and Carrituning bays, past an osprey nesting platform and through shady pines.",
+      "maps": "Ackerman Trail, Pymatuning State Park, PA"
+    },
+    {
+      "name": "Tamarack Trail",
+      "distance": "1.2 mi loop",
+      "difficulty": "Easy",
+      "surface": "Forest path",
+      "why": "A quiet loop along a bay edge off West Lake Road. Herons and hawks are common sights.",
+      "maps": "Tamarack Trail, Pymatuning State Park, Jamestown, PA"
+    },
+    {
+      "name": "Log Cabin Trail",
+      "distance": "1.3 mi out and back",
+      "difficulty": "Easy",
+      "surface": "Forest path",
+      "why": "Links Jamestown Campground and the cabins to the Tamarack loop, so you can walk from your site. Spring wildflowers.",
+      "maps": "Jamestown Campground, Pymatuning State Park"
+    },
+    {
+      "name": "Sugar Run Trail",
+      "distance": "1 mi loop",
+      "difficulty": "Easy",
+      "surface": "Dirt",
+      "why": "Follows Sugar Run and the Shenango River past small rapids and big sandstone rocks. Shared with bikes.",
+      "maps": "Sugar Run Trail, Pymatuning State Park, PA"
+    },
+    {
+      "name": "Snowmobile Trail",
+      "distance": "Up to 9.75 mi, in four segments",
+      "difficulty": "Easy",
+      "surface": "Mixed, lightly maintained outside winter",
+      "why": "The long option. Passes lakefront, pine stands and campgrounds. Expect rougher footing in summer.",
+      "maps": "Pymatuning State Park, Jamestown, PA"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Linesville spillway area",
+      "why": "A scenic view and one of the park's top sunset spots, at the end of the Spillway Trail. Keep the leash short around the crowds and waterfowl."
+    },
+    {
+      "name": "Jamestown day-use picnic areas",
+      "why": "Most of the park's pavilions are here, with lake views. Unreserved pavilions are free, first come, first served."
+    },
+    {
+      "name": "Espyville Launch",
+      "why": "Pavilion 13 here is listed as pet friendly, with open views across the reservoir."
+    },
+    {
+      "name": "Westinghouse Bay",
+      "why": "The short Classroom Trail, a quarter mile, runs along the shore to a bay once used for torpedo testing in World War II."
+    }
+  ],
+  "rules": [
+    "Pets must be on a leash, caged or crated, and attended, at all times.",
+    "DCNR does not publish one leash length for all parks. Ask at the park office. A 6-foot leash is the safe choice.",
+    "No pets in swimming areas, inside buildings, or in overnight areas not marked for pets.",
+    "Dogs and cats must have current rabies vaccinations.",
+    "Do not leave a pet alone, except briefly while you use a restroom or step into a park building.",
+    "Pick up after your pet and put the waste in the trash.",
+    "No more than two uncaged pets on a campsite, and no more than two dogs in a cabin.",
+    "Too much barking counts as a disturbance. Staff can ask you to leave.",
+    "Keep pet food inside your camper or car so it does not draw wildlife."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Pennsylvania state park version at Pymatuning."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "Linesville Campground",
+        "note": "North end of the park. Showers and flush toilets; about half the sites have electric. Pets on all sites."
+      },
+      {
+        "name": "Tuttle Campground",
+        "note": "Central part of the park. All sites have electric and water, most are full hookup. Pets on all sites."
+      },
+      {
+        "name": "Jamestown Campground",
+        "note": "South shore. Pets on designated sites only. Camp store usually open Memorial Day to Labor Day."
+      },
+      {
+        "name": "Season and booking",
+        "note": "Campgrounds run mid-April to mid-October. Reserve at pennsylvaniastateparks.reserveamerica.com."
+      }
+    ],
+    "lodging": [
+      {
+        "name": "Jamestown Cabins 1 to 4",
+        "note": "Dog-friendly cabins, open all year. Two dogs at most, house-trained, clean and free of fleas and ticks. You pay for any damage or extra cleaning."
+      },
+      {
+        "name": "Linesville Cabins 21 to 25",
+        "note": "Five accessible cabins, all dog friendly, open mid-April to late October."
+      },
+      {
+        "name": "Glamping sites",
+        "note": "Six sites, new for 2026. The park page does not state a pet policy. Ask before you book."
+      }
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Mosquito Lake State Park, Ohio",
+      "distance": "In Cortland, Ohio, under an hour southwest (check your route)",
+      "why": "Has a fenced 5-acre off-leash dog park with a splash pad, and a dog beach nearby where dogs can swim. That is the lake swim you cannot get at Pymatuning's beaches.",
+      "maps": "Cooperation Station Dog Park, Mosquito Lake State Park, Cortland, OH"
+    },
+    {
+      "name": "Pymatuning State Park, Ohio side",
+      "distance": "Across the lake, near Andover, Ohio",
+      "why": "More short trails, such as Lake Overlook (1.2 mi) and Beaver Dam (1 mi), plus dog-friendly camping. Ohio's park map says no pets on the beach. Some dog sites report a dog swim area at Andover Beach, so check with the Ohio park first.",
+      "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/parks/parkmaps/pymatuningparkmap.pdf"
+    },
+    {
+      "name": "Shenango Trail",
+      "distance": "Trailheads around Greenville, PA, south of the park",
+      "why": "A rail-trail listed as dog friendly, for a longer flat walk away from the lake crowds.",
+      "maps": "Shenango Trail, Greenville, PA"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Late summer algae",
+      "level": "danger",
+      "detail": "Harmful algal blooms have closed Linesville Beach in past Augusts. The toxins can sicken or kill dogs that drink the water or lick their fur after a swim. If the water looks green or scummy, keep your dog out."
+    },
+    {
+      "title": "Bacteria after rain",
+      "level": "warn",
+      "detail": "A Jamestown beach has been closed for high E. coli after heavy rain washed goose droppings into the lake. Skip shoreline wading for a few days after storms."
+    },
+    {
+      "title": "Hunting season",
+      "level": "warn",
+      "detail": "Hunting is allowed on about 10,300 acres of the park in season, including big game, small game, waterfowl and trapping. From fall through winter, stay on main trails and put bright colors on you and your dog."
+    },
+    {
+      "title": "Summer beach season",
+      "level": "info",
+      "detail": "Beaches are open Memorial Day to Labor Day, 8 am to sunset, and that is when the park is busiest. Pets cannot join you on the sand, so plan who stays with the dog."
+    },
+    {
+      "title": "Winter",
+      "level": "info",
+      "detail": "Campgrounds close in mid-October, but Jamestown Cabins 1 to 4 stay open for dogs all year. Several trails are shared with snowmobiles in winter."
+    }
+  ],
+  "wildlife": [
+    "Canada geese gather on the lawns and beaches. Their droppings are everywhere near the water, so watch what your dog eats.",
+    "Ospreys, herons and hawks nest and hunt along the bays. Keep dogs leashed and away from nesting platforms.",
+    "Trapping is allowed in season in the hunting areas. Keep your dog on the trail and on the leash.",
+    "White-tailed deer are common. A dog that chases one can be gone fast in this much forest and marsh."
+  ],
+  "tips": [
+    "The park wraps around a very large lake. Jamestown is on the south shore, Tuttle in the middle and Linesville at the north end. Pick your base before you book.",
+    "For the simplest stay, choose Linesville or Tuttle, where every campsite takes pets.",
+    "Check for beach closure or algae notices at the park office before letting your dog near the water. The office is at 2660 Williamsfield Road, Jamestown, phone 724-932-3142.",
+    "Walk the paved Spillway Trail early or near sunset. It has little shade in places and pavement gets hot in summer.",
+    "Bring rabies paperwork. Pennsylvania requires current rabies shots for dogs in state parks.",
+    "Dog training is allowed in designated hunting areas from the day after Labor Day through March 31. Ask the office where."
+  ],
+  "checklist": [
+    "A sturdy 6-foot leash, plus a crate or tie-out for camp",
+    "Proof of current rabies vaccination",
+    "Fresh drinking water, so your dog does not drink from the lake",
+    "Waste bags",
+    "A towel and rinse water for after any shoreline stop",
+    "A bright vest or bandana in hunting season",
+    "Tick and flea preventive; cabin dogs must be free of both",
+    "ID tag with your mobile number"
+  ],
+  "vets": [
+    {
+      "name": "Linesville Veterinary Services",
+      "town": "Linesville"
+    },
+    {
+      "name": "Conneaut Lake Veterinary Hospital",
+      "town": "Conneaut Lake"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PA DCNR: Pets in State Parks",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/rules-and-regulations/pets-in-parks"
+    },
+    {
+      "label": "PA DCNR: Pymatuning State Park, staying overnight",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park/stay"
+    },
+    {
+      "label": "PA DCNR: Pymatuning State Park, hiking",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park/hiking"
+    },
+    {
+      "label": "PA DCNR: Pymatuning State Park, picnicking",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park/picnicking"
+    },
+    {
+      "label": "PA DCNR: Pymatuning State Park, accessibility",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park/accessibility"
+    },
+    {
+      "label": "PA DCNR: Pymatuning State Park, hunting",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park/hunting.html"
+    },
+    {
+      "label": "PA Department of Health: harmful algal blooms",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health/habs"
+    },
+    {
+      "label": "News report: water issues close some Pymatuning beaches",
+      "url": "https://www.aol.com/water-issues-close-pymatuning-state-134800880.html"
+    },
+    {
+      "label": "Ohio DNR: Pymatuning State Park (Ohio) map",
+      "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/parks/parkmaps/pymatuningparkmap.pdf"
+    },
+    {
+      "label": "BringFido: dog-friendly places near Pymatuning",
+      "url": "https://www.bringfido.com/attraction/city/pymatuning-central-pa-us/"
+    }
+  ],
+  "official": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/rules-and-regulations/pets-in-parks",
+  "verified": "December 2026"
+}

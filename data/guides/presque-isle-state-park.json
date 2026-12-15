@@ -1,0 +1,173 @@
+{
+  "slug": "presque-isle-state-park",
+  "name": "Presque Isle State Park",
+  "shortName": "Presque Isle",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Lake Erie shore",
+  "states": ["Pennsylvania"],
+  "visits": {
+    "count": 3500000, "year": 2024,
+    "approx": true,
+    "source": "Press figure (GoErie, via Islands.com), not a DCNR report",
+    "url": "https://www.islands.com/2132041/pennsylvania-state-parks-ranked-most-visited/"
+  },
+  "nearestTowns": ["Erie", "Lake City"],
+  "tagline": "Lake Erie sand and surf for leashed dogs, away from the lifeguards.",
+  "summary": "Presque Isle is a sandy peninsula that curls into Lake Erie, four miles west of downtown Erie. It is one of the better beach parks for dogs in the East. Leashed dogs can walk the sand and get in the lake anywhere outside the guarded swimming zones, and there is a 13.5-mile paved loop plus a web of short, flat trails. It is a day-use park, so you sleep in town.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog. Plan a beach morning on an unguarded stretch, a walk on the paved loop, and a pet-friendly room or campsite in Erie.",
+  "photo": {
+    "id": "Jhln2s4TmNE",
+    "raw": "https://images.unsplash.com/photo-1722817282376-949b65ab3543?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8UHJlc3F1ZSUyMElzbGUlMjBFcmllfGVufDB8MHx8fDE3OTcyOTk5OTV8Mg&ixlib=rb-4.1.0",
+    "alt": "A white house with a lighthouse tower behind it on the Lake Erie shore at Presque Isle State Park",
+    "author": "zhendong wang",
+    "authorUrl": "https://unsplash.com/@tonybear2",
+    "link": "https://unsplash.com/photos/a-white-house-with-a-light-house-in-the-background-Jhln2s4TmNE"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "13.5-mile paved loop and 15 short, flat trails"},
+    {"key": "camping", "status": "no",   "note": "Day-use park. Private campgrounds sit near the entrance"},
+    {"key": "lodging", "status": "no",   "note": "Nothing in the park. Pet-friendly hotels in Erie"},
+    {"key": "water",   "status": "some", "note": "Sand and lake are open outside guarded swim zones"},
+    {"key": "leash",   "status": "rule", "note": "Leashed at all times. Park staff say 6 ft or shorter"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Entry and parking are free"}
+  ],
+  "allowed": [
+    {"name": "Unguarded beaches", "detail": "The park's swimming page says that outside the guarded zones, leashed dogs are allowed on the sand and in the water. This is the main reason to come."},
+    {"name": "The tree line at guarded beaches", "detail": "Inside a guarded swimming zone, leashed dogs may stay only in the tree line area at the back of the beach. Not on the open sand in front of the lifeguards, and not in the water."},
+    {"name": "Karl Boyes Multi-Purpose Trail", "detail": "A 13.5-mile paved loop around the whole peninsula. It is flat and ADA accessible, with restrooms, water and benches along the way."},
+    {"name": "Hiking trails", "detail": "Pennsylvania allows leashed pets in day-use areas, and this whole park is day use. The 15 sand and dirt trails are short and rated easiest, apart from Gull Point Trail."},
+    {"name": "Picnic areas", "detail": "Visit Erie, the local tourism office, says pets are welcome in all picnic areas. Tables and grills are spread through the park."},
+    {"name": "Roadside pull-offs and vistas", "detail": "The bay side has numbered vista lots with lawn, benches and views of the Erie skyline."}
+  ],
+  "notAllowed": [
+    {"name": "Guarded swimming zones", "detail": "No dogs on the open sand or in the water where lifeguards are on duty. Guarded beaches run from Memorial Day weekend to Labor Day. Signs near the park entrance show which beaches are guarded that day."},
+    {"name": "Gull Point Natural Area", "detail": "Closed to all public use from April 1 to November 30 to protect nesting and migrating birds. On Gull Point Trail you must stay on the trail surface from April 1 to October 31."},
+    {"name": "Buildings", "detail": "State rules keep pets out of park buildings. That includes the Tom Ridge Environmental Center, the park office, bathhouses and restrooms."},
+    {"name": "Running loose", "detail": "There is no off-leash beach or dog run in the park. Electronic leashes and shock collars do not count as control under state rules."},
+    {"name": "Being left alone", "detail": "A dog may not be left unattended, except briefly in your vehicle while you use a restroom, and only if the weather allows."}
+  ],
+  "hikes": [
+    {"name": "Karl Boyes Multi-Purpose National Recreation Trail", "distance": "13.5 mi loop, walk any part", "difficulty": "Easy", "surface": "Paved", "why": "Flat, wide and never far from water. The bay side is shadier and calmer. It is shared with bikes and skaters, so keep the leash short and stay right.", "maps": "Karl Boyes Multi-Purpose Trail, Presque Isle State Park"},
+    {"name": "Sidewalk Trail", "distance": "1.25 mi one way", "difficulty": "Easy", "surface": "Old concrete path", "why": "A straight, historic path built for the lighthouse keepers. It cuts through the wooded middle of the peninsula near the Presque Isle Lighthouse.", "maps": "Sidewalk Trail, Presque Isle State Park"},
+    {"name": "Dead Pond Trail", "distance": "2 mi one way", "difficulty": "Easy", "surface": "Sand and dirt", "why": "The longest footpath in the park. It crosses old dunes, oak and maple forest, pines and open sand plains, with no bikes allowed.", "maps": "Dead Pond Trail, Presque Isle State Park"},
+    {"name": "Long Pond Trail", "distance": "1 mi one way", "difficulty": "Easy", "surface": "Dirt, usually wet", "why": "Follows the Long Pond shoreline past beaver work. Expect mud and wet paws. Keep your dog out of pond water in bloom season.", "maps": "Long Pond Trail, Presque Isle State Park"},
+    {"name": "North Pier Trail", "distance": "0.7 mi one way", "difficulty": "Easy", "surface": "Sand ridge", "why": "A shoreline walk between North Pier and Beach 11, with restrooms and water at the trailhead.", "maps": "North Pier, Presque Isle State Park"},
+    {"name": "Gull Point Trail", "distance": "1.5 mi one way", "difficulty": "Hard", "surface": "Soft sand, wet in places", "why": "The wildest corner of the park, ending at a bird viewing platform. Stay on the trail and check conditions at the Tom Ridge center first. The park's pages do not say whether dogs may use this trail in nesting season, so ask before you go.", "maps": "Gull Point Trail, Presque Isle State Park"}
+  ],
+  "hangouts": [
+    {"name": "The stretch between Barracks Beach (Beach 3) and Beach 6", "why": "Visit Erie lists this as an unguarded stretch where leashed dogs can use the sand and water."},
+    {"name": "Mill Road Beaches", "why": "Just past Beach 8. No lifeguards and no swimming for people, so it is a calmer place for a dog to splash. These beaches are smoke-free."},
+    {"name": "Waterworks area, between Beach 6 and Beach 7", "why": "Unguarded shoreline close to picnic shelters, restrooms and the Old Gas Well Trail."},
+    {"name": "Between Beach 10 and Gull Point", "why": "The far end of the peninsula. Quieter sand, a longer walk from the car. Stop at the Gull Point closure signs."},
+    {"name": "Perry Monument and the bay-side vistas", "why": "Lawn, benches and sunset views over Presque Isle Bay. Good for a rest. Do not let dogs swim in the bay when algae warnings are posted."},
+    {"name": "Presque Isle Lighthouse grounds", "why": "A photo stop next to a beach and the start of the Sidewalk Trail."}
+  ],
+  "rules": [
+    "Keep your dog on a leash, and under control, at all times. Park staff told the Erie Times-News the limit is 6 feet.",
+    "At guarded beaches, dogs stay in the tree line. Outside guarded zones, leashed dogs may use the sand and the lake.",
+    "No pets in park buildings.",
+    "Never leave your dog alone.",
+    "Pick up waste and put it in a trash can.",
+    "Dogs and cats must have current rabies shots. Your dog must wear a license if your home state requires one.",
+    "Electronic fences, electronic leashes and shock collars do not count as a leash. Do not tie a pet to a tree.",
+    "Aggressive pets are not allowed in the park, and too much barking counts as a disturbance.",
+    "People may swim only at guarded beaches. Elsewhere you may wade knee deep, within 10 feet of shore."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Pennsylvania state park version. The park has run free ranger-led dog walks, such as Pups of Presque Isle, so check the DCNR events calendar.",
+    "url": "https://events.dcnr.pa.gov/presque_isle_state_park"
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping in the park", "note": "Presque Isle is day use only. It opens at 5 am and closes at sunset."},
+      {"name": "Sara's Campground, Erie", "note": "Right at the park entrance. The Dyrt lists it as pet-friendly but says pets are kept to the bayside camping area, not the beach side. Confirm when you book."},
+      {"name": "Lampe Marina Campground, Erie", "note": "On the Erie waterfront. Listed as pet-friendly at designated sites. One recent review says campers were asked to leave over barking."},
+      {"name": "Erie KOA", "note": "About 10 miles from Erie. Listed with pet-friendly cabins plus tent and RV sites."}
+    ],
+    "lodging": [
+      {"name": "Red Roof Inn Erie, I-90", "note": "South of the city on Perry Highway. Its site says up to 2 pets per room, 80 pounds or less. The first pet is free and the second is about $15 a night."},
+      {"name": "Candlewood Suites Erie", "note": "Tagged pet-friendly by Visit Erie. Call for the current fee."},
+      {"name": "Cobblestone Hotel and Suites, Erie Bayfront", "note": "Tagged pet-friendly by Visit Erie, close to the bayfront. Call for the current fee."},
+      {"name": "More options", "note": "Visit Erie marks pet-friendly places with a paw print and says to confirm the policy with each one before you book."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Asbury Woods",
+      "distance": "In Erie, a short drive from the park entrance",
+      "why": "Shady woodland trails for hot or windy days. Visit Erie says leashed dogs are welcome on all trails, and entry is free. The Greenway Trail is 2.2 miles. BringFido names only some of the trails and says no pets during events and festivals, so read the signs at the trailhead.",
+      "url": "https://visiterie.com/blog/erie-pa-summer-guide-5-must-dos-when-traveling-with-your-dog",
+      "maps": "Asbury Woods, Erie, PA"
+    },
+    {
+      "name": "Erie Bluffs State Park",
+      "distance": "About 12 miles west of Erie, at Lake City",
+      "why": "A quiet, undeveloped state park with 90-foot bluffs and a mile of Lake Erie shoreline. The same state rule applies: leashed pets in day-use areas. Far fewer people than Presque Isle. Swimming is not allowed, and there are few facilities, so bring water.",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/erie-bluffs-state-park",
+      "maps": "Erie Bluffs State Park, 11122 West Lake Road, Lake City, PA"
+    },
+    {
+      "name": "Scott Park",
+      "distance": "A short drive east, beside Presque Isle Bay",
+      "why": "A wooded town park for a quick leashed walk when the peninsula is packed. BringFido lists it as dog-friendly, leash required.",
+      "url": "https://www.bringfido.com/attraction/trails/airport/eri/",
+      "maps": "Scott Park, Erie, PA"
+    }
+  ],
+  "seasons": [
+    {"title": "Summer and fall algae", "level": "danger", "detail": "Harmful algal blooms show up in the calm, warm water on the bay side. In August 2019 the county health department warned dog owners away from park spots that included the Marina, Horseshoe Pond, Perry Monument, Sturgeon Bay and Beach 11. The toxins can make a dog very sick. The county tests from about May or June to late October and posts signs. If water is green, scummy or smelly, keep your dog out. If in doubt, stay out."},
+    {"title": "Bacteria after storms", "level": "warn", "detail": "The county tests beach water for E. coli. Levels rise after heavy rain, high lake levels and strong west winds. A red restriction means no swimming. Check the county's beach testing map before a swim day."},
+    {"title": "Summer beach season", "level": "warn", "detail": "Lifeguards are on duty from Memorial Day weekend to Labor Day, and that is when dogs are pushed back to the tree line at those beaches. Sand gets hot by midday. Go early or late."},
+    {"title": "Nesting season at Gull Point", "level": "info", "detail": "The natural area at the tip is closed from April 1 to November 30. On Gull Point Trail, stay on the trail surface from April 1 to October 31."},
+    {"title": "Hunting", "level": "warn", "detail": "Hunting is banned in the park except for controlled duck, goose and deer hunts in season. Waterfowl hunters use assigned blinds. Deer hunts are archery and flintlock only, with permits starting in November. In fall and early winter, stick to the paved trail and wear bright colors."},
+    {"title": "Winter", "level": "info", "detail": "The park stays open all year. The paved loop is plowed for walkers in part and left snowy for skiers in part. Lake Erie wind is harsh on the open beaches."}
+  ],
+  "wildlife": [
+    "Wild canines live on the peninsula. The park has run a ranger walk about them and the risks to pet dogs. Keep small dogs close at dawn and dusk.",
+    "Ticks: Visit Erie warns dog owners about ticks here. Use a preventive and check your dog after the wooded and grassy trails.",
+    "Shorebirds and waterfowl rest and nest on the beaches, most of all near Gull Point. A dog on a leash is what keeps those beaches open to dogs.",
+    "Beavers are active along Long Pond Trail and have cut a channel through it. Keep your dog out of the ponds.",
+    "Trails can flood when the lake is high. Standing water in summer can hold algae."
+  ],
+  "tips": [
+    "Read the beach board near the park entrance on your way in. It shows which beaches have lifeguards that day. Every beach not on it is open sand and water for a leashed dog.",
+    "Cell service is patchy on the peninsula. Download the park map before you leave town.",
+    "The park road is a loop of about 13 miles. Pick a lot and walk from it instead of driving beach to beach on a summer weekend.",
+    "Rinse your dog with clean water after any lake or bay swim, and do not let them lick their coat dry if the water looked off.",
+    "The Tom Ridge Environmental Center at the entrance has trail conditions and maps. Dogs wait outside with someone from your group.",
+    "The hiking page lists restrooms and drinking water along the paved loop and at several trailheads. Carry your own water anyway, most of all in the cold months."
+  ],
+  "checklist": [
+    "A 6-foot leash, plus a long towel for a wet, sandy dog",
+    "Fresh water and a bowl, so your dog does not drink the lake",
+    "A jug of clean water to rinse off after a swim",
+    "Waste bags",
+    "Tick preventive and a tick remover",
+    "Rabies certificate and license tag",
+    "Shade: a beach umbrella or pop-up tent",
+    "A bright vest for fall hunting season"
+  ],
+  "vets": [
+    {"name": "Northwest PA Pet Emergency Center", "town": "Erie"},
+    {"name": "Erie Animal Hospital", "town": "Erie"}
+  ],
+  "sources": [
+    {"label": "PA DCNR: Presque Isle State Park, swimming (beach pet rules)", "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/swimming"},
+    {"label": "PA DCNR: Pets in State Parks", "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/rules-and-regulations/pets-in-parks"},
+    {"label": "PA DCNR: Presque Isle State Park", "url": "https://www.pa.gov/PresqueIsleStatePark"},
+    {"label": "PA DCNR: Presque Isle State Park, hiking", "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/hiking"},
+    {"label": "PA DCNR: Presque Isle State Park, hunting", "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/hunting"},
+    {"label": "PA DCNR: Presque Isle State Park, wildlife watching", "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/wildlife-watching"},
+    {"label": "Erie County Department of Health: beach water testing", "url": "https://eriecountypa.gov/departments/health/services-and-programs/health-and-wellness/beach-water-testing-results/"},
+    {"label": "Erie Times-News: what is and is not allowed on Presque Isle beaches", "url": "https://www.yahoo.com/lifestyle/planning-day-fun-sun-isnt-093004313.html"},
+    {"label": "Visit Erie: dog friendly in Erie", "url": "https://www.visiterie.com/dog-friendly-in-erie/"},
+    {"label": "Erie Reader: Lake Erie's harmful algal blooms dangerous to dogs", "url": "https://www.eriereader.com/article/lake-eries-harmful-algal-blooms-dangerous-to-dogs"}
+  ],
+  "official": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/swimming",
+  "verified": "December 2026"
+}

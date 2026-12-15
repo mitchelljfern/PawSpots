@@ -1,0 +1,260 @@
+{
+  "slug": "cardiff-state-beach",
+  "name": "Cardiff State Beach",
+  "shortName": "Cardiff",
+  "type": "state",
+  "designation": "State Beach",
+  "region": "San Diego",
+  "states": [
+    "California"
+  ],
+  "visits": {
+    "count": 2287974,
+    "year": 2023,
+    "approx": false,
+    "source": "CA State Parks Statistical Report",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": [
+    "Cardiff-by-the-Sea",
+    "Encinitas",
+    "Solana Beach"
+  ],
+  "tagline": "A rare San Diego state beach where leashed dogs can hit the sand.",
+  "summary": "Most state beaches in San Diego County keep dogs off the sand. Cardiff is the exception. Leashed dogs may walk the beach from the mouth of San Elijo Lagoon south to the park boundary, which covers the Cardiff Reef and Seaside areas. The fenced dunes are off limits, and so are the beaches just north and south of here.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog for a leashed beach walk at low tide. Plan to camp or sleep somewhere else, since this is a day-use beach.",
+  "photo": {
+    "id": "Cardiff_Beach_looking_north.jpg",
+    "raw": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cardiff_Beach_looking_north.jpg",
+    "alt": "Surfers off the sand at Cardiff State Beach, looking north along the shore toward the bluffs",
+    "author": "Bovlb",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Bovlb",
+    "link": "https://commons.wikimedia.org/wiki/File:Cardiff_Beach_looking_north.jpg",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "no",
+      "note": "No trails. The beach itself is the walk"
+    },
+    {
+      "key": "camping",
+      "status": "no",
+      "note": "Day use only. Dogs OK at San Elijo SB campground next door"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park"
+    },
+    {
+      "key": "water",
+      "status": "yes",
+      "note": "Sandy beach open to leashed dogs, south of the lagoon mouth"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft or shorter, at all times"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee. About $12 to $25 per car, by demand"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "The beach, south of the lagoon mouth",
+      "detail": "The park's posted order allows dogs on leash and under control from the north edge of the San Elijo Lagoon mouth south to the southern park boundary. That is nearly the whole beach."
+    },
+    {
+      "name": "Cardiff Reef and Seaside",
+      "detail": "The two parking areas and the beach in front of them. The park page says dogs are permitted on Cardiff State Beach on a 6-foot leash, under the owner's control at all times. The statewide dog table words it as Cardiff Reef and Seaside, south of Tower 16, which is narrower than the posted order. If in doubt, follow the signs or ask a lifeguard."
+    },
+    {
+      "name": "Parking lots",
+      "detail": "Dogs can come with you from the car to the sand. Keep them close, since the lots are busy all year."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "The Living Shoreline dune area",
+      "detail": "The posted order says dogs are not permitted in the Living Shoreline dune area. All fenced dune areas are closed to people too."
+    },
+    {
+      "name": "North of the lagoon mouth",
+      "detail": "Dog access starts at the north edge of the San Elijo Lagoon mouth. North of that is San Elijo State Beach, where dogs are allowed only in the campground, not on the beach."
+    },
+    {
+      "name": "Wading in San Elijo Lagoon",
+      "detail": "The lagoon is a no-take marine conservation area. Swimming and wading are prohibited there, so keep your dog out of the lagoon water."
+    },
+    {
+      "name": "Coastal bluffs",
+      "detail": "The posted order says everyone must stay off the coastal bluffs and set up gear at least 10 feet away."
+    },
+    {
+      "name": "Off leash anywhere",
+      "detail": "The park has no off-leash area. State rules require a 6-foot leash at all times."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Cardiff Reef to Seaside beach walk",
+      "distance": "Varies with the tide",
+      "difficulty": "Easy",
+      "surface": "Sand",
+      "why": "The whole dog-legal stretch of the park, from the lagoon mouth to the south end. Best at low tide when there is more sand to walk on.",
+      "maps": "Cardiff State Beach, Cardiff, CA"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Cardiff Reef",
+      "why": "A famous surf break at the lagoon mouth. Watch the surfers from the sand with your dog on a short leash."
+    },
+    {
+      "name": "Seaside",
+      "why": "The south lot and beach, also a well-known surf spot. A good place to start a walk north."
+    },
+    {
+      "name": "Lifeguard Tower 15 Mobi Mat",
+      "why": "In summer the park lays a firm mat from Tower 15 down to the high tide line. Easier for older dogs and anyone with a stroller or wheelchair."
+    }
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet and under control at all times.",
+    "Dogs are allowed only from the north edge of the San Elijo Lagoon mouth south to the park boundary.",
+    "No dogs in the Living Shoreline dune area or any fenced dune area.",
+    "Stay off the coastal bluffs.",
+    "Do not leave your dog unattended.",
+    "Clean up after your dog.",
+    "The parking lots close at sunset and open at 7 am. The beach itself is closed from 11 pm to 6 am.",
+    "No fires, no glass on the beach, no alcohol and no drones."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. California State Parks' dog pages list no version of it for Cardiff."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "San Elijo State Beach Campground",
+        "note": "Right next door, on the bluff north of the lagoon. The state lists dogs as allowed in the campground but not on San Elijo's beach. Reserve on ReserveCalifornia."
+      },
+      {
+        "name": "No camping at Cardiff",
+        "note": "Cardiff State Beach is day use only."
+      }
+    ],
+    "lodging": [],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Palomar Mountain State Park",
+      "distance": "Inland in North San Diego County, roughly 1.5 hours away",
+      "why": "A cool mountain forest for hot summer days. Leashed dogs may use the campgrounds, designated paved park roads and Myers Fire Road. They are not allowed on the hiking trails.",
+      "url": "https://www.parks.ca.gov/?page_id=637",
+      "maps": "Palomar Mountain State Park, 19952 State Park Rd, Palomar, CA"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Rip currents and inshore holes",
+      "level": "danger",
+      "detail": "The state's San Diego Coast brochure warns that inshore holes and strong rip currents at Cardiff and San Elijo can be dangerous. Do not let your dog swim out, and do not throw toys into the surf."
+    },
+    {
+      "title": "Winter storms and high tides",
+      "level": "warn",
+      "detail": "The City of Encinitas reports that the January 2024 storms eroded a lot of sand from the restored Living Shoreline dunes. Check a tide table and plan your walk near low tide."
+    },
+    {
+      "title": "Summer crowds",
+      "level": "info",
+      "detail": "Cardiff is one of the busiest beaches in the state park system, and the park says the lots are busy all year. Arrive early on summer weekends."
+    },
+    {
+      "title": "Seasonal closures",
+      "level": "info",
+      "detail": "The posted order lets the park close the beach, lots or day-use areas for events, maintenance or safety. Follow any posted closure signs."
+    }
+  ],
+  "wildlife": [
+    "San Elijo Lagoon is one of the county's largest coastal wetlands, with more than 700 kinds of plants and animals. Keep your dog out of the lagoon.",
+    "The lagoon and the waters off the park are marine protected areas. Taking any sea life in the lagoon is prohibited, so do not let your dog dig for or chase it.",
+    "Feeding wild or feral animals is against the park's posted order. Keep dog treats and food packed away."
+  ],
+  "tips": [
+    "Two state pages describe the dog zone a little differently: the posted order says from the lagoon mouth south, and the statewide dog table says south of Tower 16. Start at Seaside or the south end of Cardiff Reef and you are inside both.",
+    "If no one is in the entrance kiosk, pay at the machine near the Cardiff Reef restroom or at the Seaside lot entrance.",
+    "Rigs 25 feet or longer cannot park at the Cardiff Reef lot. Seaside allows them with a pass, but not from Memorial Day weekend through Labor Day.",
+    "Tailgating is not allowed. No chairs, tables or grills in the parking lots.",
+    "There are outdoor showers and drinking water at the park. Rinse salt and sand off your dog before the drive home.",
+    "Free beach wheelchairs can be checked out at the San Elijo State Beach campground entrance."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Fresh water and a bowl",
+    "Waste bags",
+    "A towel for wet, sandy paws",
+    "A tide table",
+    "Shade or a light shirt for your dog in summer"
+  ],
+  "vets": [
+    {
+      "name": "Cardiff Animal Hospital & Wellness Center",
+      "town": "Cardiff-by-the-Sea"
+    },
+    {
+      "name": "Encinitas Animal Hospital",
+      "town": "Encinitas"
+    },
+    {
+      "name": "The Drake Center for Veterinary Care",
+      "town": "Encinitas"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California State Parks: Cardiff State Beach",
+      "url": "https://www.parks.ca.gov/?page_id=656"
+    },
+    {
+      "label": "Cardiff SB Posted Order No. 935-621-001 (May 2024, PDF)",
+      "url": "https://www.parks.ca.gov/pages/656/files/2024%20SDCD%20Posted%20Order%20-%20Cardiff%20SB.pdf"
+    },
+    {
+      "label": "California State Parks: Visiting State Parks With Your Dog",
+      "url": "https://www.parks.ca.gov/Dogs"
+    },
+    {
+      "label": "California State Parks: San Elijo Lagoon SMCA and Swami's SMCA",
+      "url": "https://www.parks.ca.gov/?page_id=27909"
+    },
+    {
+      "label": "California State Parks: San Elijo State Beach",
+      "url": "https://www.parks.ca.gov/?page_id=662"
+    },
+    {
+      "label": "California State Parks: San Diego Coast brochure (PDF)",
+      "url": "https://www.parks.ca.gov/pages/656/files/SanDiegoCoastWebLayout041509.pdf"
+    },
+    {
+      "label": "California State Parks: Palomar Mountain State Park",
+      "url": "https://www.parks.ca.gov/?page_id=637"
+    },
+    {
+      "label": "City of Encinitas: Cardiff State Beach Living Shoreline Project",
+      "url": "https://encinitasca.gov/government/departments/development-services/sustainability/coastal-zone-management/cardiff-state-beach-living-shoreline-project"
+    }
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=656",
+  "verified": "December 2026"
+}

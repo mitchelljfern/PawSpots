@@ -1,0 +1,149 @@
+{
+  "slug": "hocking-hills-state-park",
+  "name": "Hocking Hills State Park",
+  "shortName": "Hocking Hills",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Southeast Ohio",
+  "states": ["Ohio"],
+  "visits": {
+    "count": 4000000,
+    "year": 2025,
+    "approx": true,
+    "source": "WVXU / Ohio Newsroom report (press figure, not an agency count)",
+    "url": "https://www.wvxu.org/2025-07-08/hocking-hills-is-grappling-with-the-challenges-of-booming-crowds"
+  },
+  "nearestTowns": ["Logan", "Laurelville", "Nelsonville"],
+  "tagline": "Leashed dogs can hike to the caves and falls. No swimming.",
+  "summary": "Hocking Hills is one of the easier big-name parks to visit with a dog. Leashed dogs can walk the trails to Old Man's Cave, Cedar Falls, Ash Cave, Rock House and Cantwell Cliffs, and can camp with you. The catches: nobody, dog or human, may swim or wade in the park's water, the nearby state nature preserves ban pets, and the park lodge does not take dogs.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog if it is steady on stairs and calm in crowds. This is a real hiking trip, as long as you skip the nature preserves and keep away from cliff edges.",
+  "photo": {
+    "id": "3pVq3Iq7X7s",
+    "raw": "https://images.unsplash.com/photo-1570110744041-4208e04f0c9f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8SG9ja2luZyUyMEhpbGxzJTIwU3RhdGUlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTkzMzN8Mg&ixlib=rb-4.1.0",
+    "alt": "Cedar Falls pouring down a sandstone rock face into a pool in Hocking Hills State Park",
+    "author": "Amy Baugess",
+    "authorUrl": "https://unsplash.com/@amybaugess",
+    "link": "https://unsplash.com/photos/waterfalls-photo-during-daytime-3pVq3Iq7X7s"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "State park trails are open to leashed dogs; nature preserves are not"},
+    {"key": "camping", "status": "yes",  "note": "Pets on all campsites and hike-in sites; not in Sherman Cabins"},
+    {"key": "lodging", "status": "some", "note": "Only the designated pet-friendly cabins. No pets in the lodge"},
+    {"key": "water",   "status": "no",   "note": "No swimming or wading in any park water"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max, hand to dog, at all times"},
+    {"key": "fee",     "status": "info", "note": "No entry fee and no day-use pet fee"}
+  ],
+  "allowed": [
+    {"name": "State park hiking trails", "detail": "The park map's rule is short: dogs must be on a 6-foot leash. That covers the trails at Old Man's Cave, Cedar Falls, Ash Cave, Rock House, Cantwell Cliffs and Whispering Cave."},
+    {"name": "Old Man's Cave and Cedar Falls", "detail": "The local tourism board rates these two the best areas for dogs. Expect stone steps, bridges and a lot of other hikers."},
+    {"name": "Ash Cave", "detail": "The gorge trail is a paved, flat quarter mile. The exit stairway uses anti-slip steel grating that can hurt paw pads, so many owners walk back out the way they came in."},
+    {"name": "The campground", "detail": "Pets are permitted on all campsites and the hike-in sites. Ohio allows up to two pets per campsite."},
+    {"name": "Pet-friendly cabins", "detail": "The park lodge rents a selection of cabins marked pet friendly. You must book one of those; pets are not allowed in the other cabins."},
+    {"name": "Picnic areas and parking lots", "detail": "Leashed dogs are fine at the trailhead picnic areas. Trails and picnic areas are open from half an hour before sunrise to half an hour after sunset."}
+  ],
+  "notAllowed": [
+    {"name": "State nature preserves", "detail": "Conkles Hollow, right next to the park, bans pets. So do Rockbridge and Boch Hollow nearby. The park map says it plainly: no pets allowed in state nature preserves."},
+    {"name": "Any water", "detail": "The park map says no swimming or wading in any water. That means no dips in the creek or under the falls, for dogs or people."},
+    {"name": "Off the trail", "detail": "You must stay on the marked trail at all times. Dogs may not roam the gorge floor, climb ledges or cut switchbacks."},
+    {"name": "The lodge", "detail": "No pets in Hocking Hills State Park Lodge, including its guest rooms."},
+    {"name": "Sherman Cabins and regular cabins", "detail": "The campground's Sherman Cabins do not take pets, and neither do lodge cabins that are not marked pet friendly."},
+    {"name": "Swimming pools and campground showers", "detail": "Ohio state park rules keep pets out of pools and say pets may not be bathed in the shower houses."}
+  ],
+  "hikes": [
+    {"name": "Old Man's Cave", "distance": "About 1 mi", "difficulty": "Moderate", "surface": "Stone steps, dirt and bridges", "why": "The park's signature gorge, with a cave, falls and tunnels close together. Many trails here are one-way, so follow the signs. Busy, so keep the leash short.", "maps": "Old Man's Cave Visitor Center, Logan, OH"},
+    {"name": "Cedar Falls", "distance": "About 1 mi (the falls trail itself is about half a mile)", "difficulty": "Moderate", "surface": "Dirt and steps", "why": "A short walk down to a 50-foot waterfall in a shady hemlock gorge. Cool even on warm days.", "maps": "Cedar Falls Trailhead, Hocking Hills State Park"},
+    {"name": "Ash Cave Gorge Trail", "distance": "1/4 mi each way", "difficulty": "Easy", "surface": "Paved", "why": "Flat and accessible, good for old dogs and small legs. Turn around at the cave to avoid the steel grate stairs.", "maps": "Ash Cave, Hocking Hills State Park"},
+    {"name": "Ash Cave to Cedar Falls", "distance": "About 5 mi round trip", "difficulty": "Moderate", "surface": "Dirt forest trail", "why": "A 2.3-mile one-way connecting trail through state forest land. Far quieter than the main gorges and a good leg-stretcher.", "maps": "Ash Cave, Hocking Hills State Park"},
+    {"name": "Rock House", "distance": "About 1 mi", "difficulty": "Moderate", "surface": "Dirt and about 200 steps", "why": "A tunnel-like cave in the cliff face. Steep drop-offs, so go only with a dog that walks calmly beside you.", "maps": "Rock House, Hocking Hills State Park"},
+    {"name": "Cantwell Cliffs", "distance": "About 2 mi", "difficulty": "Difficult", "surface": "Narrow rock passages and steep steps", "why": "The quietest area, 17 miles from Old Man's Cave. Best for fit, experienced trail dogs only.", "maps": "Cantwell Cliffs, Hocking Hills State Park"}
+  ],
+  "hangouts": [
+    {"name": "Ash Cave", "why": "A huge rock overhang at the end of a flat paved path. Easy to reach and a good spot to sit with a nervous or older dog."},
+    {"name": "Old Man's Cave picnic area", "why": "Tables near the visitor center and main trailhead. A handy place to rest and refill water before or after the gorge."},
+    {"name": "Cedar Falls picnic area", "why": "Shady tables at the trailhead, usually calmer than Old Man's Cave."},
+    {"name": "Hocking River canoe liveries", "why": "Outside the park. The area's canoe liveries take dogs: leashed on shore, off the leash once you are in the boat."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, measured from hand to dog, at all times.",
+    "Stay on the marked trail. Leaving the trail is against park rules and is how most falls happen.",
+    "No swimming or wading in any water in the park, for dogs or people.",
+    "No pets in state nature preserves, including Conkles Hollow next door.",
+    "Pick up after your dog and carry the bag out.",
+    "Leave the trails before the park closes at dark.",
+    "Up to two pets per campsite. Do not wash pets in the shower houses.",
+    "Pets stay out of the lodge and any cabin that is not marked pet friendly."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Ohio State Parks version for Hocking Hills."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Hocking Hills State Park Campground", "note": "Full hookup, electric and non-electric sites. Pets OK on all campsites. Reservations required, up to 6 months ahead, at reserveohio.com or (866) 644-6727."},
+      {"name": "Hike-in campground", "note": "Primitive tent sites with no road access. You carry gear up to half a mile. Pets OK."},
+      {"name": "Sherman Cabins", "note": "Not allowed: these camper cabins do not take pets."}
+    ],
+    "lodging": [
+      {"name": "Hocking Hills State Park Lodge pet-friendly cabins", "note": "Inside the park. Only cabins marked pet friendly; a pet cleaning fee is built into the nightly rate. Call 1-800-282-7275 to check availability."},
+      {"name": "The Inn and Spa at Cedar Falls", "note": "Next to the park. A few cottages and cabins take dogs under a strict pet policy. Read the policy on their site before booking."},
+      {"name": "Private cabins around Logan", "note": "The tourism board says more than 200 area cabins and lodges take pets. Most need approval first and charge a fee or deposit."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Lake Hope State Park", "distance": "About 30 min from the main trailheads", "why": "Over 30 miles of hiking trails where leashed dogs are welcome, with a fraction of the Hocking Hills crowds.", "maps": "Lake Hope State Park, Ohio"},
+    {"name": "Wayne National Forest", "distance": "Athens Unit, roughly 30 to 45 min east", "why": "Long forest trails with room to spread out. Local sources say dogs must be leashed in developed areas and may be under voice control in the backcountry. Confirm with the forest before you unclip.", "url": "https://www.fs.usda.gov/r09/wayne/recreation/opportunities/hiking"},
+    {"name": "Hocking River by canoe", "distance": "Liveries near Logan, about 20 to 30 min", "why": "The one easy way to get your dog on the water here, since park streams are off limits.", "maps": "Hocking River canoe livery, Logan, OH"}
+  ],
+  "seasons": [
+    {"title": "Cliffs, all year", "level": "danger", "detail": "Rock House, Old Man's Cave and Cantwell Cliffs have steep, unfenced drops. A dog that lunges or pulls is a real risk here. Keep the leash short near every edge."},
+    {"title": "Winter ice", "level": "warn", "detail": "Trails ice over in winter and the park recommends ice cleats for people. Stone steps are slick for paws too. Frozen waterfalls are beautiful, but go slowly."},
+    {"title": "Ticks, spring to fall", "level": "warn", "detail": "The neighboring Wayne National Forest warns that ticks are abundant in southeast Ohio and that Lyme disease is a particular concern. Use a tick preventive and check your dog after every hike."},
+    {"title": "Weekend and fall color crowds", "level": "warn", "detail": "The park sees millions of visitors and the gorges get packed on summer weekends and in October. Narrow one-way trails leave little room to pass other dogs."},
+    {"title": "Hunting seasons", "level": "info", "detail": "Hunting is permitted in designated parts of the park and in the adjacent Hocking State Forest. Stick to the marked trails and consider a bright vest for your dog in fall."},
+    {"title": "Steel grate stairs", "level": "info", "detail": "The exit stairway at Ash Cave is anti-slip steel grating. It can cut or trap paws. Carry small dogs or turn back the way you came."}
+  ],
+  "wildlife": [
+    "Ticks are the main worry. Deer ticks in this part of Ohio can carry Lyme disease.",
+    "Copperheads and timber rattlesnakes live in the forests of southeast Ohio. Keep your dog on the trail and out of rock crevices and leaf piles.",
+    "Black bears are present in the region's forests, though rarely seen. Store dog food in the car at camp.",
+    "Horses use the bridle trails. Keep dogs off horse trails and step well aside if you meet riders."
+  ],
+  "tips": [
+    "Go early or on a weekday. Old Man's Cave is the busiest spot; Cantwell Cliffs and the Ash Cave to Cedar Falls trail are much quieter.",
+    "Many trails are one-way. Check the map at the trailhead so you do not end up on stairs your dog cannot handle.",
+    "Dogs may not drink from or wade in the streams, so carry all the water your dog needs.",
+    "At Ash Cave, walk in and out on the paved gorge trail to skip the steel grate stairway.",
+    "Want Conkles Hollow? Pets are banned there, so plan it for a day the dog stays at the cabin with someone.",
+    "The park office is at (740) 385-6842, weekdays 8 am to 4:30 pm, for trail and closure questions."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a bowl; streams are off limits",
+    "Waste bags, and a way to carry them out",
+    "Tick preventive and a tick remover",
+    "A harness with a handle for steps and ledges",
+    "Booties for ice or metal grate stairs",
+    "A towel for muddy paws",
+    "ID tag with your mobile number"
+  ],
+  "vets": [
+    {"name": "Hocking Hills Animal Clinic", "town": "Logan"},
+    {"name": "Logan Animal Clinic", "town": "Logan"}
+  ],
+  "sources": [
+    {"label": "Ohio DNR: Hocking Hills State Park", "url": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/hocking-hills-state-park"},
+    {"label": "Ohio DNR: Hocking Hills park and region map (rules panel)", "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/parks/parkmaps/hockinghillsparkmap.pdf"},
+    {"label": "Ohio Administrative Code 1501:46-3-06, animal leash requirement", "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:46-3-06"},
+    {"label": "America's State Parks: Hocking Hills State Park", "url": "https://www.americasstateparks.org/state-park/hocking-hills-state-park/"},
+    {"label": "Hocking Hills State Park Lodge: pet-friendly cabins", "url": "https://www.hockinghillsparklodge.com/cabins/pet-friendly-cabins"},
+    {"label": "Hocking Hills Tourism: dog-friendly guide", "url": "https://www.hockinghillsohio.org/blog/dog-friendly-hocking-hills.html"},
+    {"label": "Explore Hocking Hills: dog days of summer", "url": "https://www.explorehockinghills.com/blog/summer/dog-days-of-summer"},
+    {"label": "Inn and Spa at Cedar Falls: pet-friendly cabins", "url": "https://innatcedarfalls.com/hocking-hills-lodging/hocking-hills-pet-friendly-cabins/"},
+    {"label": "Wayne National Forest: safety and ethics", "url": "https://fs.usda.gov/r09/wayne/safety-ethics"}
+  ],
+  "official": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/hocking-hills-state-park",
+  "verified": "December 2026"
+}

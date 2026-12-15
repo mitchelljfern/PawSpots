@@ -1,0 +1,260 @@
+{
+  "slug": "bear-mountain-state-park",
+  "name": "Bear Mountain State Park",
+  "shortName": "Bear Mountain",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Hudson Valley",
+  "states": [
+    "New York"
+  ],
+  "visits": {
+    "count": 2091384,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": [
+    "Fort Montgomery",
+    "Highland Falls",
+    "Stony Point",
+    "Peekskill"
+  ],
+  "tagline": "Leashed dogs on mountain trails, but not picnic areas or walkways.",
+  "summary": "Bear Mountain rises straight up from the Hudson River, with a historic inn, a lake and a famous stone tower on top. Leashed dogs are welcome on the hiking trails. The rules get tight down by the inn: no dogs in buildings, picnic areas, bathing areas, on walkways or in the Trailside Museums and Zoo. Many trails south and west of the mountain are still closed after 2023 flood damage.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring a fit dog for a real climb to Perkins Memorial Tower. Skip it if you want an easy lakeside picnic with your dog.",
+  "photo": {
+    "id": "otjpT8Bw4p4",
+    "raw": "https://images.unsplash.com/photo-1679267523273-9623370d51c7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8QmVhciUyME1vdW50YWluJTIwU3RhdGUlMjBQYXJrfGVufDB8MHx8fDE3OTczMDE4NTd8Mg&ixlib=rb-4.1.0",
+    "alt": "Still water reflecting a lush green wooded hillside at Bear Mountain",
+    "author": "Clay Banks",
+    "authorUrl": "https://unsplash.com/@claybanks",
+    "link": "https://unsplash.com/photos/a-body-of-water-surrounded-by-a-lush-green-hillside-otjpT8Bw4p4"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "some",
+      "note": "Dogs OK on trails, but many trails are closed after 2023 floods"
+    },
+    {
+      "key": "camping",
+      "status": "no",
+      "note": "No campground in the park"
+    },
+    {
+      "key": "lodging",
+      "status": "some",
+      "note": "Overlook Lodge pet rooms only. Not the Inn or Stone Cottages"
+    },
+    {
+      "key": "water",
+      "status": "no",
+      "note": "No dogs in bathing areas or the pool"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft or shorter, at all times"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee. $10 per car"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "Hiking trails",
+      "detail": "The park's pet policy lists the places dogs cannot go, and trails are not on that list. Leashed dogs may hike the open trails, such as the Major Welch Trail and the Appalachian Trail up Bear Mountain."
+    },
+    {
+      "name": "Dogs only",
+      "detail": "The park page says the pet policy is for dogs only. Leave other pets at home."
+    },
+    {
+      "name": "Overlook Lodge pet rooms",
+      "detail": "The lodging operator's pet waiver says pet-friendly rooms are only at Overlook Lodge, for up to two dogs per room."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "Picnic areas",
+      "detail": "That includes the shaded picnic groves near the inn and the picnic area near Perkins Memorial Tower on the summit."
+    },
+    {
+      "name": "Walkways",
+      "detail": "The park page bans dogs on walkways, and the regulation says improved walks. It does not say which paved paths count. The 1.5-mile paved path around Hessian Lake may be one of them, so ask at the park office before you walk it."
+    },
+    {
+      "name": "Trailside Museums and Zoo",
+      "detail": "No dogs in the Trailside Museums and Wildlife Center. The Appalachian Trail and the Fort Montgomery hike pass through the zoo, so dogs cannot follow those routes."
+    },
+    {
+      "name": "Buildings",
+      "detail": "That covers the Bear Mountain Inn, the gift shop, food areas and the visitor center."
+    },
+    {
+      "name": "Bathing areas and the pool",
+      "detail": "The pool and any bathing area are off limits to dogs."
+    },
+    {
+      "name": "Bear Mountain Inn and Stone Cottages",
+      "detail": "The pet waiver says pets are not allowed in the inn, the Stone Cottages or any indoor area other than the Overlook Lodge pet rooms."
+    },
+    {
+      "name": "Closed trails",
+      "detail": "Large areas of Bear Mountain and Harriman State Parks were closed after a summer 2023 storm. In the December 2025 trail map, that includes Doodletown and Popolopen Gorge. Hiking is not allowed in closed areas."
+    }
+  ],
+  "hikes": [
+    {
+      "name": "Perkins Memorial Tower Loop",
+      "distance": "3.9 mi loop",
+      "difficulty": "Challenging",
+      "surface": "Rocky dirt, some pavement",
+      "why": "The park's own suggested hike. The Major Welch Trail starts behind the inn and follows a paved path along Hessian Lake, then climbs steeply about 900 feet to the 1,305-foot summit. You come down on the Appalachian Trail and the Suffern-Bear Mountain Trail. Two cautions: dogs are banned on walkways, so ask the park office whether the paved lakeside start counts, and the summit picnic area is off limits. Expect detours near the inn through summer 2027.",
+      "maps": "Major Welch Trail, Bear Mountain State Park"
+    }
+  ],
+  "hangouts": [
+    {
+      "name": "Perkins Memorial Tower and Drive",
+      "why": "The drive and tower are open from April to late November, weather permitting. The park says the tower gives views of the park, the Hudson Highlands and Harriman State Park. Enjoy it from outside with your dog, and stay out of the summit picnic area."
+    },
+    {
+      "name": "Trailheads behind the inn",
+      "why": "The starting point for the Major Welch, Appalachian and Suffern-Bear Mountain trails. Follow the posted detours during construction."
+    }
+  ],
+  "rules": [
+    "Dogs only. Keep your dog on a leash no longer than 6 feet.",
+    "No dogs in buildings, picnic areas, bathing areas, on walkways, or in the Trailside Museums and Zoo.",
+    "Stay out of closed trails and closed areas. Many are still closed after 2023 storm damage.",
+    "Be ready to show proof of a rabies shot if staff ask. State park rules allow this.",
+    "Obey any sign or staff order that keeps pets out of an area.",
+    "The written Palisades Interstate Park Commission rule, still in state regulations, also says dogs must be properly muzzled. The park's own pet policy does not mention a muzzle. Ask the park office (845-786-2701) before you go.",
+    "Pick up after your dog and carry the bag out."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no New York State Parks version at Bear Mountain."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "No campground at Bear Mountain",
+        "note": "The park lists the inn and lodges as its only overnight stays. The Palisades Commission rules also keep dogs out of camping areas in its parks."
+      }
+    ],
+    "lodging": [
+      {
+        "name": "Overlook Lodge, Bear Mountain",
+        "note": "The only pet-friendly rooms on site. Dogs only, two per room at most, about $60 per dog per night (2024 pet waiver and a booking listing). Dogs may not be left alone in the room from 9 pm to 10 am. Confirm when you book."
+      },
+      {
+        "name": "Not allowed",
+        "note": "Bear Mountain Inn and the Stone Cottages do not take pets."
+      }
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Hudson Highlands State Park Preserve",
+      "distance": "East side of the Hudson, across the Bear Mountain Bridge. Parcels run from Peekskill north to Beacon",
+      "why": "More than 70 miles of trails in a mostly undeveloped preserve. Its pet policy only bans pets from playgrounds, buildings, boardwalks, pools, spray-grounds and guarded beaches. Picnic areas and walkways are not on that list. Up to two dogs, on a 6-foot leash.",
+      "url": "https://parks.ny.gov/visit/state-parks/hudson-highlands-state-park-preserve",
+      "maps": "Hudson Highlands State Park Preserve"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Flood-damaged trails",
+      "level": "warn",
+      "detail": "An extreme rainfall event in summer 2023 badly damaged trails. As of the December 2025 trail map, big areas are still closed, including Doodletown and Popolopen Gorge, and repair work goes on even on open trails. Check the trail closure map on the park page before you go."
+    },
+    {
+      "title": "Detours near the inn",
+      "level": "info",
+      "detail": "Construction is detouring the Suffern-Bear Mountain, Appalachian and Major Welch trails near the Bear Mountain Inn through summer 2027."
+    },
+    {
+      "title": "Summer and fall crowds",
+      "level": "info",
+      "detail": "This is one of New York's busiest state parks. Arrive early on summer and fall foliage weekends. The park is open dawn to dusk all year."
+    },
+    {
+      "title": "Winter ice",
+      "level": "warn",
+      "detail": "Perkins Memorial Drive and the tower close from late November to April. Expect snow and ice on the steep trails in winter, and carry traction for yourself."
+    }
+  ],
+  "wildlife": [
+    "Timber rattlesnakes are reported in the rocky Hudson Highlands from spring to fall. Keep your dog out of rock piles and ledges.",
+    "Ticks are common in Hudson Valley woods. Check your dog after every hike, especially ears, armpits and between the toes.",
+    "Deer and other wild animals live along the trails. Keep the leash short so your dog cannot chase.",
+    "The Trailside Zoo holds native wild animals. That is one reason dogs are not allowed inside."
+  ],
+  "tips": [
+    "Park in the main lot by the Bear Mountain Inn ($10 per car) and start the Major Welch Trail from behind the inn.",
+    "Download the park's trail closure map before you go. Many trails shown on older maps are still closed.",
+    "Your dog cannot come into the zoo, the inn or the picnic groves. If you want those, bring a second adult to take turns.",
+    "The park says buses are not accepted on weekends and holidays from May through October, a sign of how busy it gets. Go on a weekday if you can.",
+    "Carry all the water your dog needs. The trails climb steeply and there is no listed place for a dog to swim."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Proof of rabies vaccination, on paper or your phone",
+    "Lots of water and a bowl for the climb",
+    "Waste bags",
+    "Tick remover and a tick check after the hike",
+    "The December 2025 trail closure map",
+    "Traction cleats for you in winter"
+  ],
+  "vets": [
+    {
+      "name": "Cornwall Veterinary Hospital",
+      "town": "Cornwall"
+    },
+    {
+      "name": "Monroe Animal Hospital",
+      "town": "Monroe"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NY State Parks: Bear Mountain State Park (pet policy, fees, alerts)",
+      "url": "https://parks.ny.gov/visit/state-parks/bear-mountain-state-park"
+    },
+    {
+      "label": "NY State Parks: Bear Mountain suggested hikes (PDF)",
+      "url": "https://parks.ny.gov/sites/default/files/BearMountainSuggestedHikes.pdf"
+    },
+    {
+      "label": "NY State Parks / NY-NJ Trail Conference: trail closures map, December 2025 (PDF)",
+      "url": "https://parks.ny.gov/sites/default/files/2025-12/BearMtnTrailClosuresMap_Dec2025_NYNJTC.pdf"
+    },
+    {
+      "label": "NY State Parks regulations, 9 NYCRR (Palisades Commission pet rule, section 410.1)",
+      "url": "https://parks.ny.gov/sites/default/files/2025-11/OPRHPRegulations9NYCRRSubtitleI.pdf"
+    },
+    {
+      "label": "NY State Parks: Hudson Highlands State Park Preserve",
+      "url": "https://parks.ny.gov/visit/state-parks/hudson-highlands-state-park-preserve"
+    },
+    {
+      "label": "Bear Mountain Inn pet waiver, 2024 (PDF)",
+      "url": "https://visitbearmountain.com/wp-content/uploads/2024/04/BMI-Pet-Waiver-2024.pdf"
+    },
+    {
+      "label": "Travelocity: Overlook Lodge at Bear Mountain",
+      "url": "https://www.travelocity.com/Bear-Mountain-Hotels-Overlook-Lodge-At-Bear-Mountain.h3425772.Hotel-Information"
+    }
+  ],
+  "official": "https://parks.ny.gov/visit/state-parks/bear-mountain-state-park",
+  "verified": "December 2026"
+}

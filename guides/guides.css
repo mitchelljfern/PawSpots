@@ -241,6 +241,37 @@ svg{flex:none}
   .grid{grid-template-columns:repeat(3,1fr)}
   .hero{min-height:440px}
 }
+/* ---------- full width ----------
+   From tablet up the page fills the window instead of sitting in a narrow
+   column: gutters grow with the screen, card lists flow into as many columns
+   as fit, and only running text keeps a reading-width cap. */
+.bark{margin-top:14px;padding:16px;display:grid;gap:8px;justify-items:start}
+.bark.yes{border-color:var(--green-line);background:var(--green-soft)} .bark.yes b{color:var(--green-dark)}
+.bark p{color:var(--ink-2)} .bark .note{font-size:.9em}
+.towns a{color:inherit}
+.sortwrap label{margin-left:6px}
+@media(min-width:720px){
+  :root{--gutter:clamp(24px,3.2vw,72px);--page:140rem;--col:22rem}
+  .wrap,.hero .in,.jump ul,
+  .hub .filters .wrap,.hub .count,.hub .grid,.hub>.wrap,.hub .explain{max-width:var(--page)}
+  .sec .lede,.hub-hero p,.verdict p,.verify p{max-width:60em}
+  .hub-hero .searchbox{max-width:44rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+  .explain ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:12px 28px}
+  .tiles{grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
+  .ynlist,.hikes,.spots,.rules,.seasons,.plain,.check,.vets,.stay,.sources{
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--col)),1fr));align-items:stretch}
+  .stay{grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--col)),1fr));align-items:start}
+  .stay ul{grid-template-columns:1fr}
+  .check li{padding:0} .check label{height:100%}
+  .hike{align-content:start}
+  .jump ul{flex-wrap:wrap;overflow:visible}
+  .sec{scroll-margin-top:calc(var(--topbar) + 120px)}
+}
+@media(min-width:1500px){
+  :root{--col:24rem}
+  .hero{min-height:520px}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}

@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Southern California",
+  "states": ["California"],
   "nearestTowns": ["Laguna Beach", "Newport Beach", "Irvine"],
   "tagline": "A 3-mile paved bluff path with ocean views. Not the sand.",
   "summary": "Crystal Cove keeps dogs on pavement: the 3-mile multi-use trail along the bluffs above the beach, the parking lots and Moro Campground. No beach, no Historic District cottages and none of the backcountry canyons across the highway. It still makes a fine ocean-view walk with a dog, and real dog beaches sit 20 to 30 minutes away in each direction.",

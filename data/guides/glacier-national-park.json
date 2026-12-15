@@ -1,0 +1,150 @@
+{
+  "slug": "glacier-national-park",
+  "name": "Glacier National Park",
+  "shortName": "Glacier",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northwest Montana",
+  "states": ["Montana"],
+  "visits": {
+    "count": 3136557, "year": 2025,
+    "approx": false,
+    "rank": 10, "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["West Glacier", "Columbia Falls", "Whitefish", "Kalispell"],
+  "tagline": "Epic scenery from the car. One paved path, no trails.",
+  "summary": "Glacier is one of the strictest big parks for dogs. Pets may ride in the car, stay in drive-in campgrounds and picnic areas, and stretch their legs at roadside stops and parking areas. No trail is open to them, and the only real walk is the paved Apgar Bike Path. The good news is that the national forest and town trails just outside the park welcome dogs.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a scenic drive and a campground stay, and plan your real hikes together in the Flathead National Forest or on the Whitefish Trail.",
+  "photo": {
+    "id": "fxSf2ykpauk",
+    "raw": "https://images.unsplash.com/photo-1579368135505-baeb6899fd69?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8R2xhY2llciUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk4OTc3fDI&ixlib=rb-4.1.0",
+    "alt": "Lake Josephine ringed by forest and steep rocky peaks in Glacier National Park",
+    "author": "David Morris",
+    "authorUrl": "https://unsplash.com/@davidm91",
+    "link": "https://unsplash.com/photos/a-scenic-view-of-a-lake-surrounded-by-mountains-fxSf2ykpauk"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No trails. One paved bike path when it is free of snow"},
+    {"key": "camping", "status": "yes",  "note": "Drive-in (frontcountry) campgrounds"},
+    {"key": "lodging", "status": "no",   "note": "No pets in any park building"},
+    {"key": "water",   "status": "some", "note": "Lake shores only at developed areas; boats on motorboat lakes"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, or caged, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $35 per car in summer, good for 7 days"}
+  ],
+  "allowed": [
+    {"name": "In your car on park roads", "detail": "Dogs can ride along on any road that is open to vehicles, including Going-to-the-Sun Road. This is how most dogs see Glacier."},
+    {"name": "Roadsides and parking areas", "detail": "When you pull over, your dog can get out on leash along the road and in parking areas. Stay close to the car and off any trail that starts there."},
+    {"name": "Frontcountry campgrounds", "detail": "Pets are allowed in the park's drive-in campgrounds. They cannot be left tied up alone at the site."},
+    {"name": "Picnic areas", "detail": "Leashed dogs can join you at picnic areas."},
+    {"name": "Apgar Bike Path", "detail": "The paved path between Apgar Village and West Glacier is the one walking route open to dogs. It is open to them only when it is free of snow."},
+    {"name": "Boats", "detail": "Pets may ride in boats on lakes where motorized watercraft are permitted."}
+  ],
+  "notAllowed": [
+    {"name": "Every hiking trail", "detail": "The park's pet page is blunt: pets are not permitted on trails. That covers all of them, short or long."},
+    {"name": "Lake shores away from developed areas", "detail": "Dogs may not walk the shoreline outside developed locations such as campgrounds and picnic areas."},
+    {"name": "Backcountry", "detail": "No pets anywhere in the backcountry, day or night."},
+    {"name": "Closed roads", "detail": "When a road is closed to vehicles, the park treats it as a backcountry trail. Dogs are not allowed on it, even if people are walking or cycling there."},
+    {"name": "Buildings", "detail": "No pets in any building, which includes visitor centers, stores and lodges."},
+    {"name": "The bike path in snow", "detail": "Once the Apgar to West Glacier path has snow on it, it is closed to dogs."}
+  ],
+  "hikes": [
+    {"name": "Apgar Bike Path", "distance": "1.5 mi one way", "difficulty": "Easy", "surface": "Paved", "why": "Flat and shaded, with only 16 feet of climb. It runs from Apgar Village to West Glacier. The path crosses Going-to-the-Sun Road more than once, so keep the leash short near traffic.", "maps": "Apgar Bike Path, Glacier National Park"}
+  ],
+  "hangouts": [
+    {"name": "Apgar Village", "why": "The start of the bike path, at the foot of Lake McDonald. Stay in the developed area with your dog and off the trails that leave from it."},
+    {"name": "Going-to-the-Sun Road pullouts", "why": "Leashed dogs can hop out at roadside stops and parking areas for the views. Do not step onto trails or boardwalks."},
+    {"name": "Picnic areas", "why": "The easiest place for a long rest with a dog. Pack out or bin all food scraps: this is bear country."},
+    {"name": "Your campsite", "why": "Evenings in a frontcountry campground are the most relaxed time a dog gets in Glacier. Someone must stay with them."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, or in a cage or crate, at all times.",
+    "Dogs in the open bed of a pickup must also be restrained or caged.",
+    "No pets on trails, in the backcountry, in buildings, or on lake shores outside developed areas.",
+    "Never leave a pet tied to an object and unattended.",
+    "Pick up all waste and put it in a trash can.",
+    "Do not let your dog make unreasonable noise.",
+    "A road closed to vehicles counts as a backcountry trail, so dogs are not allowed on it.",
+    "Do not leave a dog in a closed car. The park warns that at 80 degrees outside, a car can pass 94 degrees in two minutes and 120 degrees within an hour."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no BARK Ranger pledge or tag program for visitor dogs on Glacier's pages. The park's famous \"Bark Ranger\" is Gracie, a working border collie trained to move mountain goats and bighorn sheep away from the Logan Pass parking lot. She is park staff, not a program you can join."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Apgar and Fish Creek", "note": "West side, near Lake McDonald. All sites are reserved ahead on Recreation.gov. Apgar puts you next to the bike path."},
+      {"name": "Sprague Creek and Avalanche", "note": "Along Going-to-the-Sun Road on the west side. Reserve on Recreation.gov."},
+      {"name": "St. Mary, Rising Sun, Many Glacier and Two Medicine", "note": "East side campgrounds. Reserve on Recreation.gov. Dogs stay in the campground, not on the nearby trails."},
+      {"name": "First-come, first-served campgrounds", "note": "The park also has smaller campgrounds with no reservations. See the park's camping pages for which are open."},
+      {"name": "Lid Creek Campground (Flathead National Forest)", "note": "On Hungry Horse Reservoir, 23 miles southwest of the West Glacier entrance. 23 first-come sites, about $16 a night, mid May through September. Pets on leash in the campground."}
+    ],
+    "lodging": [
+      {"name": "Under Canvas Glacier, Coram", "note": "Glamping tents 7 miles from the west entrance. Its own site says dogs are welcome. Ask about the pet fee and limits when you book."},
+      {"name": "Hotels and rentals in Whitefish, Columbia Falls and Kalispell", "note": "Policies vary and change often. Confirm the pet fee and size limit with the property before you book."},
+      {"name": "Not allowed", "note": "No lodge or cabin inside the park takes pets, since pets are not permitted in any park building."}
+    ],
+    "boarding": [
+      {"name": "Flathead Valley kennels", "note": "The park itself suggests boarding your dog for a day or two so you can hike. It says to search for \"Flathead Valley Kennels\"."},
+      {"name": "Three Dog Ranch, The Dog Club, Glacier K9 Resort & Spa", "note": "Daycares listed by Kalispell's tourism office. We did not confirm hours, prices or vaccine rules, so call ahead and book early in summer."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Flathead National Forest: Hungry Horse Reservoir", "distance": "About 23 miles southwest of the West Glacier entrance", "why": "A 2.4 million acre forest with more than 2,000 miles of trail, and dogs can hike here. Pets must be leashed in campgrounds. Grizzly bears live here too, so keep your dog close on the trail.", "url": "https://www.fs.usda.gov/r01/flathead/recreation/lid-creek-campground"},
+    {"name": "The Whitefish Trail", "distance": "In Whitefish, in the Flathead Valley west of the park", "why": "A large trail network with many trailheads, including Lion Mountain. Dogs must be leashed unless they are under strict voice control. Waste bags are provided at every trailhead.", "url": "https://www.whitefishlegacy.org/maps-conditions"},
+    {"name": "Foy's to Blacktail Trails (Herron Park)", "distance": "Near Kalispell, less than 10 minutes from town", "why": "Trails shared by hikers and mountain bikers, listed by Kalispell's tourism office as a dog-friendly outing. Check the signs for leash rules.", "url": "https://discoverkalispell.com/dog-friendly-travel/"},
+    {"name": "Swan River Nature Trail, Bigfork", "distance": "In Bigfork, on the north end of Flathead Lake", "why": "An easy riverside walk where leashed dogs are allowed. Guides list it at about 4 miles, though sources differ on the exact length.", "maps": "Swan River Nature Trail, Bigfork MT"}
+  ],
+  "seasons": [
+    {"title": "Summer cars and heat", "level": "danger", "detail": "With no trails open, it is tempting to leave the dog in the car while you hike. Do not. The park warns a closed car at 80 degrees can pass 94 degrees in two minutes and 120 degrees within an hour."},
+    {"title": "Snow season", "level": "warn", "detail": "The Apgar Bike Path closes to dogs when it has snow on it. Roads closed for winter count as backcountry trails, so dogs cannot walk, ski or snowshoe on them with you."},
+    {"title": "Spring road closures", "level": "warn", "detail": "Going-to-the-Sun Road opens in stages. The closed section is popular with walkers and cyclists, but it is off limits to dogs until cars are allowed."},
+    {"title": "Entry fees and reservations", "level": "info", "detail": "Entry is about $35 per car, or about $25 from November 1 to April 30, and lasts seven days. The park said no vehicle reservations were required in 2026. Check the park website for the current year before you drive up."},
+    {"title": "Ticks", "level": "info", "detail": "The park says ticks are most active in spring and early summer. Check your dog after any time in grass or brush, in the park or the forest."}
+  ],
+  "wildlife": [
+    "Grizzly and black bears live throughout the park. Stay at least 100 yards away, and never get out of the car for a bear photo.",
+    "Keep dog food, bowls and treats locked in a bear box or a closed vehicle whenever you leave your campsite, even for a minute.",
+    "Mountain lions live here and the park lists them as a real threat. Keep small dogs close at camp, especially at dawn and dusk.",
+    "Stay at least 25 yards from moose, elk, deer, bighorn sheep, mountain goats and coyotes. A barking dog can make any of them charge.",
+    "Ticks are most active in spring and early summer."
+  ],
+  "tips": [
+    "Base yourself on the west side. Apgar has the bike path, and the dog-friendly forest and Whitefish trails are a short drive away.",
+    "Split the trip: one day of scenic driving with the dog, one day with the dog at a Flathead Valley kennel while you hike.",
+    "Kennels can fill in summer. Book before you leave home and ask which vaccine records they need.",
+    "Walk the bike path early or late. It is shaded, but it crosses Going-to-the-Sun Road, and traffic is lighter at the ends of the day.",
+    "Travel with two adults if you can, so one can wait with the dog at a pullout while the other walks a short trail."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "A crate or harness for the car, and for a pickup bed",
+    "Water and a bowl for long drives over Logan Pass",
+    "Waste bags",
+    "Vaccination records for a kennel stay",
+    "A tick remover",
+    "A sealed bin for dog food that fits in a bear box",
+    "A warm layer or blanket: nights are cold in the mountains"
+  ],
+  "vets": [
+    {"name": "Glacier Animal Hospital", "town": "Columbia Falls"},
+    {"name": "Whitefish Animal Hospital", "town": "Whitefish"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Glacier", "url": "https://www.nps.gov/glac/planyourvisit/pets.htm"},
+    {"label": "NPS: Apgar Bike Path", "url": "https://www.nps.gov/places/apgar-bike-path.htm"},
+    {"label": "NPS: Glacier fees and passes", "url": "https://home.nps.gov/glac/planyourvisit/fees.htm"},
+    {"label": "NPS: Glacier reservation campgrounds", "url": "https://www.nps.gov/glac/planyourvisit/reservation-campgrounds.htm"},
+    {"label": "NPS: Glacier wildlife safety", "url": "https://www.nps.gov/glac/planyourvisit/wildlifesafety.htm"},
+    {"label": "NPS: Bark Ranger to protect Glacier's goats (2016)", "url": "https://www.nps.gov/glac/learn/news/media16-27.htm"},
+    {"label": "US Forest Service: Lid Creek Campground, Flathead National Forest", "url": "https://www.fs.usda.gov/r01/flathead/recreation/lid-creek-campground"},
+    {"label": "Whitefish Legacy Partners: Whitefish Trail maps and rules", "url": "https://www.whitefishlegacy.org/maps-conditions"},
+    {"label": "Discover Kalispell: dog-friendly travel", "url": "https://discoverkalispell.com/dog-friendly-travel/"},
+    {"label": "Under Canvas: Glacier with dogs", "url": "https://www.undercanvas.com/blog/guide-to-glacier-national-park-with-dogs/"}
+  ],
+  "official": "https://www.nps.gov/glac/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

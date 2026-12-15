@@ -1,0 +1,147 @@
+{
+  "slug": "hawaii-volcanoes-national-park",
+  "name": "Hawaii Volcanoes National Park",
+  "shortName": "Hawaii Volcanoes",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Island of Hawaii",
+  "states": ["Hawaii"],
+  "visits": {
+    "count": 1877854,
+    "year": 2025,
+    "approx": false,
+    "rank": 18,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Volcano", "Keaau", "Hilo", "Pahoa"],
+  "tagline": "Roads, parking lots and overlooks only. Every trail is closed.",
+  "summary": "Hawaii Volcanoes is one of the stricter national parks for dogs. Pets may use the main park roads, parking areas and their curbs, one campground and a few developed spots. Every trail is closed to them, even the short ones. The reasons are real: endangered nene geese nest here, and the ground is full of cracks and steam vents.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Fine for a scenic drive with leg stretches at the pullouts. Leave your dog with a sitter if you want to hike or see the crater from a trail.",
+  "photo": {
+    "id": "lZFVzfcjqKA",
+    "raw": "https://images.unsplash.com/photo-1506368153642-f361edca71a1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8SGF3YWlpJTIwVm9sY2Fub2VzJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTEzOTh8Mg&ixlib=rb-4.1.0",
+    "alt": "A lava flow on dark volcanic rock at sunrise in Hawaii Volcanoes National Park",
+    "author": "Jack Ebnet",
+    "authorUrl": "https://unsplash.com/@krackajak21",
+    "link": "https://unsplash.com/photos/gray-rock-formation-lZFVzfcjqKA"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No trails at all. Roads and parking areas only"},
+    {"key": "camping", "status": "some", "note": "Park lists Nāmakanipaio; its operator says no pets. Call first"},
+    {"key": "lodging", "status": "some", "note": "Pet-friendly inns and cabins in Volcano Village, outside the gate"},
+    {"key": "water",   "status": "no",   "note": "No swimming spots for dogs. Bring all their water"},
+    {"key": "leash",   "status": "rule", "note": "6 ft leash, under control at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $30 per car to enter"}
+  ],
+  "allowed": [
+    {"name": "Parking areas and their curbs", "detail": "All parking areas and the curbs around them are open to leashed pets, except along Hilina Pali Road and at Kulanaokuaiki Campground."},
+    {"name": "Crater Rim Drive", "detail": "Dogs may be on the road in the sections that are open to vehicles."},
+    {"name": "Chain of Craters Road", "detail": "Open to pets from the top down to the Puʻuloa Petroglyphs area. Use the pullouts for short breaks."},
+    {"name": "Mauna Loa Road", "detail": "Sometimes called the Strip Road. A quiet paved road off Highway 11 and the best place in the park for a longer walk."},
+    {"name": "Nāmakanipaio Campground", "detail": "On the park's list of pet areas. The company that runs it says no pets on its own website, so call before you plan on it."},
+    {"name": "Kilauea Military Camp", "detail": "Paved roads, parking areas and the picnic area up to the ball field gate. The ball field itself is closed to pets."},
+    {"name": "Kahuku Unit", "detail": "The developed area near the Visitor Contact Station and park buildings, Kahuku Road from Highway 11 to the cross fence gate (including the airstrip), and the Old Mamalahoa Highway spur road."}
+  ],
+  "notAllowed": [
+    {"name": "Every trail", "detail": "All frontcountry and backcountry trails are closed to pets. That includes the short walks near the summit."},
+    {"name": "Undeveloped areas and wilderness", "detail": "No pets off the road or beyond the developed areas, anywhere in the park."},
+    {"name": "Hilina Pali Road", "detail": "The whole road is closed to pets, including its parking areas. This is nene habitat."},
+    {"name": "Kulanaokuaiki Campground", "detail": "No pets in this campground or any backcountry campsite."},
+    {"name": "The ball field at Kilauea Military Camp", "detail": "Pets must stop at the ball field gate."}
+  ],
+  "hikes": [
+    {"name": "Mauna Loa Road", "distance": "Pick your own length, out and back", "difficulty": "Easy", "surface": "Paved road", "why": "A road walk, not a trail, but it is quiet and it is legal. Walk the shoulder and watch for cars.", "maps": "Mauna Loa Road, Hawaii Volcanoes National Park"},
+    {"name": "Kahuku Road (Kahuku Unit)", "distance": "Pick your own length, out and back", "difficulty": "Easy", "surface": "Road", "why": "Open to pets from Highway 11 to the cross fence gate, including the old airstrip. Far fewer people than the summit. Check Kahuku opening days before you drive.", "maps": "Kahuku Unit, Hawaii Volcanoes National Park"}
+  ],
+  "hangouts": [
+    {"name": "Crater Rim Drive pullouts", "why": "The parking areas and curbs are open to pets, so one person can stay with the dog while others walk to the view."},
+    {"name": "Chain of Craters Road pullouts", "why": "Roadside stops with wide lava field views, all the way down toward Puʻuloa Petroglyphs."},
+    {"name": "Kilauea Military Camp picnic area", "why": "A legal spot to sit down with a leashed dog, up to the ball field gate."},
+    {"name": "Kahuku Visitor Contact Station area", "why": "Developed area in the southern unit of the park. Quiet and grassy."}
+  ],
+  "rules": [
+    "Use a 6-foot leash and keep your dog under control at all times.",
+    "Stay on the listed roads, parking areas and developed areas. No trails, ever.",
+    "Bag and remove all waste.",
+    "Stay well away from nene, Hawaii's state bird. They are endangered and nest on the ground.",
+    "No pets on Hilina Pali Road or at Kulanaokuaiki Campground.",
+    "Service animals have their own rules. The park can still keep them out of some areas to protect nene. Ask a ranger.",
+    "Know where you can go before you arrive. The official pet page has the full list."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "The park has run a BARK Ranger program since 2021. Take the pledge on the park's pet page, print and fill out the certificate, and have a ranger stamp it at Kīlauea Visitor Center. Tags and bandanas are sold at the Hawaii Pacific Parks Association store. The tag was $5.95 when the program started.",
+    "url": "https://www.nps.gov/havo/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Nāmakanipaio Campground", "note": "About 4,000 feet up, with water and restrooms. About $15 a night. The park lists it as a pet area but the operator's site says no pets. Call Volcano House at (808) 756-9625 to settle it."},
+      {"name": "Kulanaokuaiki Campground", "note": "Not allowed. No pets here or anywhere on Hilina Pali Road."}
+    ],
+    "lodging": [
+      {"name": "Volcano Inn, Volcano Village", "note": "Listed as pet friendly, about $25 per pet per stay. Dogs only."},
+      {"name": "Aloha Junction Guest House, Volcano Village", "note": "Listed as taking up to 2 dogs in set rooms, about $35 per pet per night."},
+      {"name": "Volcano Mist Cottage, Volcano Village", "note": "Listed as taking up to 2 pets with no fee. You must call before booking."},
+      {"name": "Vacation rentals in Volcano Village", "note": "Several cabins and cottages take dogs for a fee. Rules vary by owner, so confirm in writing."}
+    ],
+    "boarding": [
+      {"name": "Hilo Kennels & DayCamp, Hilo", "note": "Listed dog boarding and day care in Hilo. Call ahead for space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Kaulana Manu Nature Trail", "distance": "Saddle Road mile marker 21, beyond Hilo", "why": "A real forest walk, which the park cannot give you. A loop of under a mile at about 5,500 feet, listed as open to leashed, quiet dogs. Stay on the trail: rare birds live here.", "url": "https://dlnr.hawaii.gov/?p=21073", "maps": "Kaulana Manu Nature Trail"},
+    {"name": "Puna Trail", "distance": "Near Keaau, toward the Puna coast", "why": "A state Nā Ala Hele trail listed as open to leashed dogs. Just over 5 miles out and back through forest to a quiet beach. State rules say pets stay on leash on all trails.", "url": "https://dlnr.hawaii.gov/recreation/nah/hawaii", "maps": "Puna Trail, Keaau"},
+    {"name": "Keaau Shelter Bark Park", "distance": "In Keaau, on the way to Hilo", "why": "A fenced dog park run by the Hawaii Island Humane Society, with large and small dog areas. Adults can bring up to 3 dogs. Check hours with the shelter.", "url": "https://www.bringfido.com/attraction/city/volcano_hi_us/", "maps": "Hawaii Island Humane Society Keaau Shelter"}
+  ],
+  "seasons": [
+    {"title": "Hot, sharp lava", "level": "danger", "detail": "The park says lava fields are shadeless and hot, and the rock is uneven and sharp. Dark rock and pavement burn paws on sunny days. Test the ground with your hand."},
+    {"title": "Volcanic gas", "level": "warn", "detail": "The park warns that volcanic gases such as sulfur dioxide can be a danger to sensitive groups. If the air smells sharp or your dog coughs, get back in the car and leave the area."},
+    {"title": "Rain, fog and cool air", "level": "info", "detail": "The summit area sits around 4,000 feet. The park says to be ready for intense rain, fog and fast changes. Pack a towel and a dry layer for the car."},
+    {"title": "Busy lots", "level": "info", "detail": "The park says parking lots can fill by about 10 am. Since parking areas are most of what your dog can use, go early or late."}
+  ],
+  "wildlife": [
+    "Nene (Hawaiian geese) are endangered and walk on roads and in parking areas. Keep the leash short and drive slowly.",
+    "Earth cracks and steam vents hide in the grass and brush. The park says pets have fallen into them and died. In 2015 rangers pulled a dog out of a crack 20 feet deep.",
+    "Cliff edges near the crater can be slippery or collapse. The park says dogs have chased birds over cliffs.",
+    "Outside the park, some state trails cross public hunting areas. You may meet hunters and their dogs."
+  ],
+  "tips": [
+    "Travel with two adults if you can. One waits with the dog at the parking area while the other walks to the overlook, then swap.",
+    "Never count on leaving a dog in the car. Lava fields have no shade.",
+    "Kīlauea Visitor Center reopened on December 1, 2026 after a long renovation. It is open 9 am to 5 pm and has the park store that sells BARK Ranger tags.",
+    "Carry all the water your dog needs. Kulanaokuaiki has none, and the roads have no taps.",
+    "Book a pet-friendly place in Volcano Village and use a Hilo kennel for your big hiking day.",
+    "Hawaii has strict animal import rules. If you are flying in with a dog, check the state's quarantine rules well ahead."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water for the whole day, and a bowl",
+    "Booties or paw balm for hot, sharp lava rock",
+    "Waste bags",
+    "A towel and a rain layer for wet summit weather",
+    "The printed BARK Ranger certificate",
+    "Vaccine records if you plan to use a kennel",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [
+    {"name": "Kilauea Veterinary Services", "town": "Keaau"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Hawaii Volcanoes", "url": "https://www.nps.gov/havo/planyourvisit/pets.htm"},
+    {"label": "NPS: BARK Ranger program news release (2021)", "url": "https://www.nps.gov/havo/learn/news/20210225_nr_park-unleashes-bark-ranger-program.htm"},
+    {"label": "NPS: Camping at Hawaii Volcanoes", "url": "https://www.nps.gov/havo/planyourvisit/camp.htm"},
+    {"label": "NPS: Safety", "url": "https://www.nps.gov/havo/planyourvisit/safety.htm"},
+    {"label": "NPS: Dog rescued from earth crack (2015)", "url": "https://www.nps.gov/havo/learn/news/romeo.htm"},
+    {"label": "NPS: Kīlauea Visitor Center to reopen December 1", "url": "https://www.nps.gov/havo/learn/news/20261127-nr-kvc-to-reopen-dec-1.htm"},
+    {"label": "Volcano House: Cabins and campsites", "url": "https://hawaiivolcanohouse.com/campground/"},
+    {"label": "Hawaii DLNR: Be Pono Outdoors (leash rules on state trails)", "url": "https://dlnr.hawaii.gov/dofaw/pono/"},
+    {"label": "BringFido: Pet-friendly lodging in Volcano", "url": "https://www.bringfido.ca/lodging/city/volcano_hi_us/"},
+    {"label": "BBB: Dog boarding in Hilo", "url": "https://www.bbb.org/us/hi/hilo/category/dog-boarding"}
+  ],
+  "official": "https://www.nps.gov/havo/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

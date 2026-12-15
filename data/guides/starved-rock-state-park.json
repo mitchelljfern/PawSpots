@@ -1,0 +1,154 @@
+{
+  "slug": "starved-rock-state-park",
+  "name": "Starved Rock State Park",
+  "shortName": "Starved Rock",
+  "type": "state",
+  "designation": "State Park",
+  "region": "North Central Illinois",
+  "states": ["Illinois"],
+  "visits": {
+    "count": 2400000, "year": 2024,
+    "approx": true,
+    "source": "Illinois DNR data via Capitol News Illinois",
+    "url": "https://capitolnewsillinois.com/news/illinois-state-parks-draw-highest-number-of-visitors-in-more-than-a-decade/"
+  },
+  "nearestTowns": ["Utica", "Oglesby", "Ottawa", "La Salle"],
+  "tagline": "Leashed dogs can hike the canyons. No swimming, lots of stairs.",
+  "summary": "Starved Rock has sandstone canyons along the Illinois River and 13 miles of clearly marked trails. The park says dogs are permitted as long as they are leashed and you clean up after them, so the canyon and bluff trails are open to you both. The catches: nobody may wade or swim anywhere, dogs should not drink from the creeks or the river, and the trails have many staircases. Entry and parking are free.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring a dog that is fine with stairs and crowds, and go early or on a weekday. It is a hiking trip, not a swimming trip.",
+  "photo": {
+    "id": "T0jWY-HRyQI",
+    "raw": "https://images.unsplash.com/photo-1615055111114-02519a801c8f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8U3RhcnZlZCUyMFJvY2slMjBTdGF0ZSUyMFBhcmt8ZW58MHwwfHx8MTc5NzMwMDA3Mnwy&ixlib=rb-4.1.0",
+    "alt": "Brown sandstone rock formations beside the water in a shaded canyon at Starved Rock State Park",
+    "author": "Ryan Heuer",
+    "authorUrl": "https://unsplash.com/@rheuer22",
+    "link": "https://unsplash.com/photos/brown-rock-formation-on-river-T0jWY-HRyQI"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Leashed dogs on the marked trails; many stairs"},
+    {"key": "camping", "status": "yes",  "note": "Pets leashed and supervised in the campground"},
+    {"key": "lodging", "status": "some", "note": "Lodge pet rules not posted; call before you book"},
+    {"key": "water",   "status": "no",   "note": "No wading or swimming anywhere, for people or dogs"},
+    {"key": "leash",   "status": "rule", "note": "Always leashed. Ask the park about leash length"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Entry and parking are free"}
+  ],
+  "allowed": [
+    {"name": "The marked trail system", "detail": "The park page says dogs are permitted in the park as long as they are leashed and their owners clean up after them. That covers the 13 miles of marked bluff, river and canyon trails."},
+    {"name": "Starved Rock, French Canyon and Wildcat Canyon", "detail": "The classic short walks from the visitor center and lodge. The DNR project page listed them as open in December 2026."},
+    {"name": "St. Louis and Aurora Canyons", "detail": "Reached from the west side of the lodge, or from the St. Louis Canyon lot off Route 178."},
+    {"name": "East end canyons", "detail": "The DNR project page says the Hennepin, Ottawa, Kaskaskia and Illinois Canyon lots along Route 71 give trail access. The park says Illinois, Ottawa and Kaskaskia Canyon trails have no staircases, though there are a few creek crossings."},
+    {"name": "Campground", "detail": "The campground brochure says pets must be leashed and supervised at all times, and you must clean up after them."},
+    {"name": "Picnic areas", "detail": "Developed picnic areas have tables, drinking water and restrooms. Picnic only in those areas."}
+  ],
+  "notAllowed": [
+    {"name": "Buildings", "detail": "The park's question and answer sheet says dogs are not allowed inside buildings unless they are certified service animals with a vest or collar. That includes the visitor center."},
+    {"name": "The river, creeks and canyon pools", "detail": "Wading, swimming and sliding in any water are banned, and fines start at $195 per person. The park also says not to let your dog drink from the waterfalls, creeks or the Illinois River."},
+    {"name": "Guided hikes and programs", "detail": "The park page says dogs are not permitted on guided hikes or programs."},
+    {"name": "Off-trail and on the rock", "detail": "Stay on the marked paths. Climbing on canyon walls and sandstone features is prohibited."},
+    {"name": "Trails after dark", "detail": "Trails open at 7 am and close at sunset. Being on the trails after dark brings a fine."},
+    {"name": "Closed canyons (through summer 2027)", "detail": "A trail rebuild has closed LaSalle, Tonti, Basswood and Lonetree Canyons, Sandstone Point and the Parkman's Plain lot (December 2026 update). The list changes, so check the project page."},
+    {"name": "Picnicking on the trails", "detail": "Picnics are allowed only in the picnic areas, not on the trails or in the canyons. Bring snacks for the dog, but eat at the tables."}
+  ],
+  "hikes": [
+    {"name": "Starved Rock", "distance": "Short; see trail map", "difficulty": "Easy", "surface": "Uneven, with stairs", "why": "The short climb to the top of the rock the park is named for, with river views. Close to the visitor center.", "maps": "Starved Rock Visitor Center"},
+    {"name": "French Canyon", "distance": "Short; see trail map", "difficulty": "Easy", "surface": "Uneven, with stairs", "why": "The nearest canyon to the visitor center. A good first taste of the sandstone walls.", "maps": "French Canyon, Starved Rock State Park"},
+    {"name": "Wildcat Canyon Loop", "distance": "See trail map", "difficulty": "Moderate", "surface": "Uneven, with stairs", "why": "A loop from the visitor center to one of the park's best known canyons. Expect staircases, so it suits a fit dog.", "maps": "Wildcat Canyon, Starved Rock State Park"},
+    {"name": "Aurora and St. Louis Canyons", "distance": "See trail map", "difficulty": "Moderate", "surface": "Uneven, with stairs", "why": "A longer walk west of the lodge. You can also start at the St. Louis Canyon lot off Route 178, across from Grand Bear Lodge.", "maps": "St. Louis Canyon Parking, Starved Rock State Park"}
+  ],
+  "hangouts": [
+    {"name": "Lover's Leap and Eagle Cliff overlooks", "why": "Bluff-top views over the Illinois River, reached from the visitor center and lodge. Keep the leash short near the edge."},
+    {"name": "Illinois, Ottawa and Kaskaskia Canyons", "why": "The park says these canyon trails have no staircases. A good pick for older dogs. Expect a few muddy creek crossings."},
+    {"name": "Picnic areas by the visitor center", "why": "Tables, drinking water and restrooms. The trails have no water fountains, trash cans or bathrooms."},
+    {"name": "Lone Point Shelter area", "why": "Off Route 71 on the east edge of the park, with bathrooms and a fishing spot on the river. Look, but stay out of the water."}
+  ],
+  "rules": [
+    "Dogs must always be on a leash.",
+    "Clean up after your dog. Trash cans are only at trailheads, parking lots and picnic areas, so carry bags out.",
+    "Bring water for your dog. Do not let them drink from waterfalls, creeks or the river.",
+    "No wading or swimming for anyone. Fines start at $195.",
+    "No dogs inside buildings, except service animals.",
+    "Never leave a dog unattended, tied up, or alone in a parked car.",
+    "No dogs on guided hikes or programs.",
+    "Stay on marked trails and off the trails after sunset.",
+    "Do not let your dog climb on canyon walls or sandstone features."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. The Illinois DNR pages for Starved Rock show no state version."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Starved Rock Campground", "note": "133 electric sites with two shower houses. Pets must be leashed and supervised at all times, and you must clean up after them."},
+      {"name": "Booking", "note": "Reservations are online only at recreation.exploremoreil.com, from 6 months to 4 days ahead. Weekends from May to October fill first. The park's pages we read do not list prices."},
+      {"name": "Good to know", "note": "Alcohol is always banned in the campground. The gate is open 8:30 am to 10 pm. The West Loop is open all year. The East Loop closes from the weekend before Thanksgiving to April 1."}
+    ],
+    "lodging": [
+      {"name": "Starved Rock Lodge", "note": "The historic lodge has 69 rooms and cabins. Its state page does not mention pets, so ask the lodge about dogs before you book."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Matthiessen State Park",
+      "distance": "A short drive from Starved Rock",
+      "why": "Five miles of well-marked hiking trails in its own Dells area, with picnic tables and water fountains. The park page says all pets must be on a leash.",
+      "url": "https://dnr.illinois.gov/parks/activity/park.matthiessen.html",
+      "maps": "Matthiessen State Park Dells Area"
+    },
+    {
+      "name": "Buffalo Rock State Park",
+      "distance": "A short drive east, along the Illinois River",
+      "why": "A River Bluff Trail with two observation decks over the Illinois River, a Woodland Trail and two bison in a pen. The I&M Canal State Trail access is across the road. The park page does not list pet rules, so keep the dog leashed and ask staff.",
+      "url": "https://dnr.illinois.gov/parks/activity/park.buffalorock.html",
+      "maps": "Buffalo Rock State Park, Ottawa, IL"
+    }
+  ],
+  "seasons": [
+    {"title": "Full parking lots (mid-March to early November)", "level": "warn", "detail": "The park says lots are busiest Friday to Sunday from 11 am to 3 pm. Lots close when full and may reopen after 3 pm. Arrive at the 7 am opening or come on a weekday."},
+    {"title": "Trail project closures", "level": "warn", "detail": "A rebuild that started in winter 2025 runs through summer 2027. Several canyons and one parking lot are closed, and the list is updated often. Check the DNR project page the day before you go."},
+    {"title": "Winter ice", "level": "warn", "detail": "The park says trails get icy and snow-packed and highly recommends traction devices for people. Icefalls form in January. Stairs are slick for paws too, so keep it slow."},
+    {"title": "Waterfalls", "level": "info", "detail": "The waterfalls depend on rain and usually dry up by the end of June. In summer the park warns that hikers and pets get heat exhaustion, so pack plenty of water. Canyons stay shaded and cool; overlooks are in full sun."},
+    {"title": "Hunting seasons", "level": "info", "detail": "The park runs hunting programs for deer, turkey, waterfowl and more. Call the park at 815-667-5351 on weekdays to ask which areas and dates are affected."}
+  ],
+  "wildlife": [
+    "The park tells owners not to let dogs drink from canyon waterfalls, creeks or the Illinois River. Carry all the water your dog needs.",
+    "The park warns of strong currents and powerful undertows near the dam. Keep dogs out of the river and back from the bank.",
+    "Bluff-top overlooks like Starved Rock, Eagle Cliff and Lover's Leap sit high above the river. A short leash is the safety gear here.",
+    "The park's pages do not cover ticks or poison ivy. Check your dog after a wooded hike anyway, and ask your vet about tick prevention."
+  ],
+  "tips": [
+    "If the visitor center lot is full, try the St. Louis Canyon lot off Route 178 or the east end lots on Route 71.",
+    "There are no water fountains, trash cans or bathrooms on the trail system. Fill up at the picnic area first.",
+    "The red QR codes and 911 stickers on trail maps give your location. Take a photo of the one nearest your route.",
+    "Trails are natural dirt and sand with many staircases. Small, old or sore dogs may do better on the short Starved Rock and French Canyon walks.",
+    "Bikes, scooters and skateboards are not permitted, so you share the trails with hikers.",
+    "The visitor center is open daily from 9 am to 4 pm, but dogs wait outside. Go in turns."
+  ],
+  "checklist": [
+    "Water for you and the dog, plus a bowl",
+    "A short leash, about 6 feet, for stairs and cliff edges",
+    "Waste bags and a way to carry them out",
+    "Proof of rabies and other vaccinations, in case you need a vet",
+    "A towel for muddy paws",
+    "Traction for your own shoes in winter",
+    "A harness for dogs that pull on stairs"
+  ],
+  "vets": [
+    {"name": "Fox Valley Veterinary Hospital", "town": "Ottawa"},
+    {"name": "AnCare Veterinary Hospital", "town": "La Salle"}
+  ],
+  "sources": [
+    {"label": "Illinois DNR: Starved Rock State Park activities and rules", "url": "https://dnr.illinois.gov/parks/activity/park.starvedrock.html"},
+    {"label": "Illinois DNR: Starved Rock common questions (PDF)", "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/starvedrock-common-park-qa.pdf"},
+    {"label": "Illinois DNR: Starved Rock trail improvement closures", "url": "https://dnr.illinois.gov/closures/starved-rock-trail-improvement.html"},
+    {"label": "Illinois DNR: Starved Rock camping", "url": "https://dnr.illinois.gov/parks/camp/park.starvedrock.html"},
+    {"label": "Illinois DNR: Starved Rock campground brochure 2026 (PDF)", "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/Starved%20Rock%20Campground%20brochure%202026.pdf"},
+    {"label": "Illinois DNR: Starved Rock Lodge", "url": "https://dnr.illinois.gov/parks/lodge/park.starvedrock.html"},
+    {"label": "Illinois DNR: Matthiessen State Park", "url": "https://dnr.illinois.gov/parks/activity/park.matthiessen.html"},
+    {"label": "Illinois DNR: Buffalo Rock State Park", "url": "https://dnr.illinois.gov/parks/activity/park.buffalorock.html"}
+  ],
+  "official": "https://dnr.illinois.gov/parks/activity/park.starvedrock.html",
+  "verified": "December 2026"
+}

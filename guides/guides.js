@@ -88,15 +88,17 @@
   if (grid) {
     var cards = $$('.gcard', grid).map(function (a) {
       return { el: a.parentNode, hay: (a.getAttribute('data-hay') || '').toLowerCase(), type: a.getAttribute('data-type'),
-               score: +a.getAttribute('data-score'), name: a.getAttribute('data-name') };
+               score: +a.getAttribute('data-score'), name: a.getAttribute('data-name'),
+               states: (a.getAttribute('data-states') || '').split('|'), visits: +a.getAttribute('data-visits') || 0 };
     });
-    var q = $('#q'), clear = $('#qclear'), countEl = $('#count'), empty = $('#empty'), sort = $('#sort');
+    var q = $('#q'), clear = $('#qclear'), countEl = $('#count'), empty = $('#empty'), sort = $('#sort'), stateSel = $('#state');
     var type = 'all';
     function params() {
       try {
         var p = new URLSearchParams(location.search);
         if (p.get('type')) type = p.get('type');
         if (p.get('q') && q) q.value = p.get('q');
+        if (p.get('state') && stateSel) stateSel.value = p.get('state');
       } catch (e) {}
     }
     function render() {
@@ -105,10 +107,12 @@
       var shown = 0;
       var order = cards.slice().sort(function (a, b) {
         if (sort && sort.value === 'score') return b.score - a.score || a.name.localeCompare(b.name);
+        if (sort && sort.value === 'visits') return b.visits - a.visits || a.name.localeCompare(b.name);
         return a.name.localeCompare(b.name);
       });
+      var st = stateSel ? stateSel.value : '';
       order.forEach(function (c) {
-        var ok = (type === 'all' || c.type === type) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
+        var ok = (type === 'all' || c.type === type) && (!st || c.states.indexOf(st) >= 0) && words.every(function (w) { return c.hay.indexOf(w) >= 0; });
         c.el.hidden = !ok; if (ok) shown++;
         grid.appendChild(c.el);
       });
@@ -120,6 +124,7 @@
         var u = new URL(location.href);
         if (type === 'all') u.searchParams.delete('type'); else u.searchParams.set('type', type);
         if (text) u.searchParams.set('q', text); else u.searchParams.delete('q');
+        if (st) u.searchParams.set('state', st); else u.searchParams.delete('state');
         history.replaceState(null, '', u);
       } catch (e) {}
     }
@@ -127,6 +132,7 @@
     if (q) q.addEventListener('input', render);
     if (clear) clear.addEventListener('click', function () { q.value = ''; q.focus(); render(); });
     if (sort) sort.addEventListener('change', render);
+    if (stateSel) stateSel.addEventListener('change', render);
     $$('.chip[data-type]').forEach(function (b) { b.addEventListener('click', function () { type = b.getAttribute('data-type'); render(); }); });
     render();
   }

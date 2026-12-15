@@ -1,0 +1,140 @@
+{
+  "slug": "lake-pueblo-state-park",
+  "name": "Lake Pueblo State Park",
+  "shortName": "Lake Pueblo",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Southern Colorado",
+  "states": ["Colorado"],
+  "visits": {
+    "count": 2900000, "year": 2023,
+    "approx": true,
+    "source": "Colorado Parks and Wildlife figures via The Gazette",
+    "url": "https://gazette.com/?p=79669"
+  },
+  "nearestTowns": ["Pueblo", "Pueblo West"],
+  "tagline": "Leashed dogs on the trails and in camp. Not on the swim beach.",
+  "summary": "Lake Pueblo is a big desert reservoir with a 60-mile shoreline and about 15 miles of trail, and Colorado Parks and Wildlife lists leashed dogs as permitted. Dogs can join you on the paved reservoir trail and in the campgrounds. The one firm no is the swim area below the dam. Shade is scarce, so the time of day matters more than the rules here.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog for camping and trail walks from fall to spring, or at dawn in summer. Skip it if a beach day at the swim area is the plan.",
+  "photo": {
+    "id": "hHCsSdEDlD8",
+    "raw": "https://images.unsplash.com/photo-1598618415302-72ad088a70e3?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8QXJrYW5zYXMlMjBSaXZlciUyMENvbG9yYWRvfGVufDB8MHx8fDE3OTczMDAwNzJ8Mg&ixlib=rb-4.1.0",
+    "alt": "A white suspension bridge crossing the Royal Gorge, with the Arkansas River far below, in the dry foothills of southern Colorado",
+    "author": "K. Mitch Hodge",
+    "authorUrl": "https://unsplash.com/@kmitchhodge",
+    "link": "https://unsplash.com/photos/white-bridge-over-the-mountain-during-daytime-hHCsSdEDlD8"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Leashed dogs on the paved and dirt trails"},
+    {"key": "camping", "status": "yes",  "note": "Leashed pets allowed in the campgrounds"},
+    {"key": "lodging", "status": "no",   "note": "No cabins or lodge in the park"},
+    {"key": "water",   "status": "some", "note": "No pets in the swim area; ask rangers about the shore"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Daily vehicle pass about $10 to $17"}
+  ],
+  "allowed": [
+    {"name": "Pueblo Reservoir Trail", "detail": "The park's paved trail. CPW lists it at 13.9 miles. It links Rock Canyon, the visitor center, both marinas and the campgrounds, so you can walk any piece of it."},
+    {"name": "Arkansas Point Trail", "detail": "CPW lists this 1.5-mile trail on the south side of the park. Leashed dogs are a permitted animal in the park, and no dog closure is posted for it."},
+    {"name": "Campgrounds", "detail": "CPW says leashed pets are allowed in the campgrounds. They must be under control on a leash of 6 feet at most, at all times, and may not be left unattended."},
+    {"name": "Picnic areas and roadside paths", "detail": "The park lists leashed dogs as a permitted animal. Outside the swim area, no dog closure is posted on the park's pages."},
+    {"name": "Pueblo River Trail", "detail": "CPW says this paved trail connects the city of Pueblo to the park, for bicyclists and hikers."}
+  ],
+  "notAllowed": [
+    {"name": "Rock Canyon swim beach", "detail": "The brochure says no glass or pets are allowed inside the swim area below the dam."},
+    {"name": "Off-leash anywhere", "detail": "There is no off-leash area in the park. The leash rule applies on trails, in camp and at the shore."},
+    {"name": "Areas closed to the public", "detail": "The brochure mentions areas closed to public access, such as the face of the dam. Follow posted signs."},
+    {"name": "Park buildings", "detail": "The park pages do not spell out a rule for the visitor center. Plan on your dog waiting outside with someone, and ask at the desk."}
+  ],
+  "hikes": [
+    {"name": "Pueblo Reservoir Trail", "distance": "Up to 13.9 mi one way, pick any section", "difficulty": "Easy", "surface": "Paved", "why": "Smooth and wide, with lake views. It links the visitor center, marinas and campgrounds, so a short walk is easy to plan. No shade, so go early.", "maps": "Lake Pueblo State Park Visitor Center"},
+    {"name": "Arkansas Point Trail", "distance": "1.5 mi", "difficulty": "Easy", "surface": "Check the trail map", "why": "A short trail near the Arkansas Point Campground on the south shore. Mountain bikers love this park, so keep the leash short on blind corners.", "maps": "Arkansas Point Campground, Lake Pueblo State Park"},
+    {"name": "Anticline Pond loop", "distance": "Short loop", "difficulty": "Easy", "surface": "Paved", "why": "The brochure says a paved trail circles Anticline Fishing Pond in Rock Canyon. A good short walk for old dogs. Stay out of the swim area nearby.", "maps": "Anticline Pond, Lake Pueblo State Park"}
+  ],
+  "hangouts": [
+    {"name": "Anticline Pond, Rock Canyon", "why": "A small pond below the dam with a fishing dock and a paved path around it. Stay out of the swim area, where pets are not allowed."},
+    {"name": "Arkansas Point", "why": "The south shore campground, with electric sites, water hydrants, flush toilets and showers. An easy base for a dog day."},
+    {"name": "Marina areas", "why": "The paved trail passes both the North Shore and South Shore marinas. Good spots to stop and watch the boats."}
+  ],
+  "rules": [
+    "Keep pets under control on a leash of 6 feet or shorter, at all times.",
+    "Pick up after your pet.",
+    "No pets inside the Rock Canyon swim area.",
+    "Do not leave pets unattended, and do not tie them to park signs, trees, shrubs or hydrants.",
+    "Stay out of areas closed to public access.",
+    "Hunting is allowed in marked areas of the park from the Tuesday after Labor Day to the Friday before Memorial Day.",
+    "Every vehicle needs a daily or annual parks pass."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. The Lake Pueblo and CPW pages we read show no state version of it."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Arkansas Point Campground", "note": "South shore. 50-amp electric sites, central water hydrants, flush toilets and showers."},
+      {"name": "Northern Plains Campground", "note": "North shore. The Prairie Ridge, Eagle View and Yucca Flats loops have 50-amp electric. Kettle Creek loop has none. CPW's page showed all Northern Plains campgrounds closed for the winter season."},
+      {"name": "Juniper Breaks Campground", "note": "No electricity. Water hydrants and vault toilets. Quieter and more basic."},
+      {"name": "Booking and cost", "note": "About 400 sites in all. About $28 to $36 a night, plus the park pass. A reservation is required: cpwshop.com or 1-800-244-5613, up to six months ahead."}
+    ],
+    "lodging": [
+      {"name": "None in the park", "note": "Lake Pueblo has campsites but no cabins or lodge. We could not confirm a current hotel pet policy nearby, so check hotel sites directly."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Pueblo River Trail toward the city",
+      "distance": "Starts at the park and runs east into Pueblo",
+      "why": "CPW says this paved trail links the park with the city of Pueblo, for hikers and bikers. A longer walk along the Arkansas River. Outside the park, city rules apply, so read the signs.",
+      "url": "https://cpw.state.co.us/state-parks/lake-pueblo-state-park/lake-pueblo-state-park-activities-trails",
+      "maps": "Pueblo River Trail, Pueblo, CO"
+    }
+  ],
+  "seasons": [
+    {"title": "Summer heat and little shade", "level": "warn", "detail": "The park sits at about 4,900 feet in dry, open country. Expect little shade on the trails and the paved path. Walk at dawn, carry water for the dog, and test the pavement with your hand."},
+    {"title": "Sudden wind and storms", "level": "warn", "detail": "CPW warns that weather can change fast here, and high winds can turn a boating day dangerous. Signs at the boat ramps, marinas and busy shorelines have QR codes for a National Weather Service wind forecast. Put a life jacket on a dog that rides in your boat or kayak."},
+    {"title": "Hunting season", "level": "warn", "detail": "The brochure says controlled hunting runs from the Tuesday after Labor Day to the Friday before Memorial Day, in marked areas, with bows and shotguns. Stay on the main trails and consider a bright vest for your dog."},
+    {"title": "Cold water", "level": "info", "detail": "CPW warns that cold water can quickly cause a drowning emergency. Keep any dog paddles short and close to shore outside of summer."},
+    {"title": "Winter", "level": "info", "detail": "Camping is open all year and the brochure notes a mild climate, so it is a good cold-season walk. The Northern Plains campgrounds close for winter, and amenities are limited."}
+  ],
+  "wildlife": [
+    "The brochure lists several species of snakes in the park. A short leash is the best protection.",
+    "Coyotes and bobcats live in the park. Keep small dogs close at dawn and dusk.",
+    "Prairie dogs, mule deer and whitetail deer are common. Do not let your dog chase them or dig at burrows.",
+    "Bald and golden eagles winter here. Give birds space, and expect some areas to be signed off for nesting.",
+    "Skip any water that looks green or scummy. It could be toxic algae."
+  ],
+  "tips": [
+    "Bring all the water your dog needs. The trails have little shade.",
+    "The paved Pueblo Reservoir Trail touches the visitor center, marinas and campgrounds. Park at any one and walk out and back.",
+    "A daily pass is good until noon the next day, so one pass covers an evening walk and a morning walk.",
+    "Horses are allowed on the park's unpaved trails, and mountain bikers are common. Step aside and keep your dog close when they pass.",
+    "Dogs cannot go in the swim area below the dam, so plan your walk elsewhere on a hot beach day.",
+    "The visitor center on South Marina Road is open daily from 9 am. Ask there which trails are quiet and whether any areas are closed."
+  ],
+  "checklist": [
+    "At least a quart of water per dog, and a bowl",
+    "A 6-foot leash, not a retractable one",
+    "Waste bags",
+    "Booties or paw balm for hot pavement and thorns",
+    "A dog life jacket if you plan to boat or paddle",
+    "A bright vest for the dog in hunting season",
+    "A towel and shade for the car or campsite"
+  ],
+  "vets": [
+    {"name": "Belaire Animal Hospital", "town": "Pueblo"},
+    {"name": "Veterinary Hospital Associates", "town": "Pueblo"},
+    {"name": "Pueblo Area Pet Emergency Hospital", "town": "Pueblo"}
+  ],
+  "sources": [
+    {"label": "CPW: Lake Pueblo State Park", "url": "https://cpw.state.co.us/state-parks/lake-pueblo-state-park"},
+    {"label": "CPW: Lake Pueblo camping and pet policy", "url": "https://cpw.state.co.us/state-parks/lake-pueblo-state-park/lake-pueblo-state-park-camping-lodging"},
+    {"label": "CPW: Lake Pueblo park brochure (PDF)", "url": "https://cpw.state.co.us/sites/default/files/dam/9g7ygtgvxs/lake-pueblo-state-park-brochure.pdf"},
+    {"label": "CPW: Lake Pueblo activities and trails", "url": "https://cpw.state.co.us/state-parks/lake-pueblo-state-park/lake-pueblo-state-park-activities-trails"},
+    {"label": "CPW news: state 6-foot leash regulation (Ridgway State Park)", "url": "https://cpw.state.co.us/news/05242024/ridgway-state-park-reminds-visitors-keep-dogs-leash"},
+    {"label": "CPW news: wind and storm warnings at Lake Pueblo", "url": "https://cpw.state.co.us/news/08022023/cpw-national-weather-service-team-warn-lake-pueblo-guests-wind-storms"}
+  ],
+  "official": "https://cpw.state.co.us/state-parks/lake-pueblo-state-park",
+  "verified": "December 2026"
+}

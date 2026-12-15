@@ -1,0 +1,148 @@
+{
+  "slug": "sonoma-coast-state-park",
+  "name": "Sonoma Coast State Park",
+  "shortName": "Sonoma Coast",
+  "type": "state",
+  "designation": "State Park",
+  "region": "North Coast",
+  "states": ["California"],
+  "visits": {
+    "count": 6001811,
+    "year": 2023,
+    "approx": false,
+    "source": "California State Parks Statistical Report, fiscal year 2022-23",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": ["Bodega Bay", "Jenner"],
+  "tagline": "Ten dog beaches on a wild coast. No trails, no swimming.",
+  "summary": "Sonoma Coast is about 16 miles of beaches split by rocky bluffs. State Parks lists ten of those beaches as open to leashed dogs, which is rare for a California state park. The catch: dogs are not allowed on any trail, on Goat Rock Beach, on Salmon Creek Beach or in the Bodega Dunes, and the surf here is too dangerous for people or dogs to play in.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring your dog for leashed beach walks and a night at Wright's Beach. Skip it if you want bluff-top hiking together.",
+  "photo": {
+    "id": "OZQgiVtVBG0",
+    "raw": "https://images.unsplash.com/photo-1633907141988-5b1296eeb441?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8U29ub21hJTIwQ29hc3QlMjBTdGF0ZSUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5OTMzNXwy&ixlib=rb-4.1.0",
+    "alt": "Wide view of a sandy beach, sea stacks and green headlands at Goat Rock on the Sonoma Coast",
+    "author": "Simon Hurry",
+    "authorUrl": "https://unsplash.com/@bullterriere",
+    "link": "https://unsplash.com/photos/a-scenic-view-of-a-beach-with-a-mountain-in-the-background-OZQgiVtVBG0"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No dogs on any park trail, including Kortum and Bodega Head"},
+    {"key": "camping", "status": "yes",  "note": "Wright's Beach and Bodega Dunes; not the environmental camps"},
+    {"key": "lodging", "status": "some", "note": "None in the park. Pet rooms in Bodega Bay and near Jenner"},
+    {"key": "water",   "status": "some", "note": "Ten named beaches on leash. Stay out of the surf"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times, on the sand too"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $10 per car at campground lots only"}
+  ],
+  "allowed": [
+    {"name": "Ten named beaches", "detail": "The State Parks page lists these for dogs: Marshall Gulch, Carmet Beach, Schoolhouse Beach, Portuguese Beach, Duncan's Cove, Wright's Beach, Furlong Gulch, Shell Beach, Blind Beach and Russian Gulch. Leash on, always."},
+    {"name": "Blind Beach", "detail": "The dog-legal beach at Goat Rock. The park says it is reached from the south parking lot at Goat Rock. Goat Rock Beach itself, to the north, is closed to dogs."},
+    {"name": "Wright's Beach Campground", "detail": "About 27 campsites right next to a beach that is open to leashed dogs. The easiest base in the park with a dog."},
+    {"name": "Bodega Dunes Campground", "detail": "Leashed dogs are allowed in the campground. They are not allowed in the dunes or on the beach beyond it."},
+    {"name": "Parking lots and picnic areas", "detail": "The park's dog brochure says leashed dogs may be in picnic and campground areas. Many of the best views are from roadside lots on Highway 1."},
+    {"name": "Bodega Head, Campbell Cove and others: call first", "detail": "A 2014 park dog brochure also lists Bodega Head, Campbell Cove, Coleman Beach and Miwok Beach. The current park page does not. Sources conflict, so call the park at (707) 875-3483 before you count on these."}
+  ],
+  "notAllowed": [
+    {"name": "Every trail", "detail": "The park infosheet says dogs are not allowed on any trails. That covers the Kortum Trail, the Bodega Head Trail, the Vista Trail and the Pomo Canyon Trail."},
+    {"name": "Goat Rock Beach", "detail": "No dogs. Harbor seals raise pups at the Russian River mouth here."},
+    {"name": "Salmon Creek Beach, north and south", "detail": "No dogs, horses or fires. This beach is protected habitat for the snowy plover, a threatened shorebird."},
+    {"name": "Bodega Dunes beach and dune trails", "detail": "Dogs must stay in the campground. The dunes and the beach are also snowy plover habitat."},
+    {"name": "Pomo Canyon and Willow Creek environmental camps", "detail": "No dogs in either walk-in campground."},
+    {"name": "Buildings", "detail": "The statewide rule keeps dogs out of park buildings."}
+  ],
+  "hikes": [
+    {"name": "Wright's Beach", "distance": "Beach walk, as far as the sand and tide allow", "difficulty": "Easy", "surface": "Sand", "why": "The beach next to the campground. Walk on the dry sand well back from the water. The surf here is rough.", "maps": "Wright's Beach, Sonoma Coast State Park"},
+    {"name": "Portuguese Beach", "distance": "Beach walk, as far as the sand and tide allow", "difficulty": "Easy", "surface": "Sand", "why": "The park calls this a beautiful sandy beach ringed by rocky headlands. Room to stretch out on a leash.", "maps": "Portuguese Beach, Sonoma Coast State Park"},
+    {"name": "Schoolhouse Beach", "distance": "Beach walk, as far as the sand and tide allow", "difficulty": "Easy", "surface": "Sand", "why": "Another cove between headlands, listed by the park as open to dogs. Good for a short leg stretch on a Highway 1 drive.", "maps": "Schoolhouse Beach, Sonoma Coast State Park"},
+    {"name": "Blind Beach", "distance": "Beach walk, as far as the sand and tide allow", "difficulty": "Easy", "surface": "Sand", "why": "The one beach at Goat Rock where your dog can be on the sand.", "maps": "Blind Beach, Jenner"}
+  ],
+  "hangouts": [
+    {"name": "Shell Beach", "why": "Listed by the park as a dog beach. Keep to the beach itself: the Kortum and Pomo Canyon trails that start here are closed to dogs."},
+    {"name": "Duncan's Cove", "why": "A dog-legal cove. Stay well clear of nearby Duncan's Landing, which the park calls the most dangerous point on the Sonoma Coast because of large, unpredictable surf."},
+    {"name": "Carmet Beach and Marshall Gulch", "why": "Two more beaches on the park's dog list. The 2014 dog brochure says no dogs south of Marshall Gulch."},
+    {"name": "Furlong Gulch and Russian Gulch", "why": "Two more beaches on the park's dog list."},
+    {"name": "Wright's Beach campsites", "why": "Camp beside the sand and watch the sunset with your dog at your feet."}
+  ],
+  "rules": [
+    "Leash of 6 feet or shorter at all times, and the dog must be under your control.",
+    "Dogs are allowed only on the beaches the park lists. They are not allowed on any trail.",
+    "No dogs on Goat Rock Beach, Salmon Creek Beach, or the Bodega Dunes beach and dunes.",
+    "Never leave your dog unattended.",
+    "At night in a campground, your dog must be inside a tent or vehicle.",
+    "Stay at least 50 yards from seals, and farther in pupping season. The park brochure asks for 300 feet from seal colonies.",
+    "Vicious or unusually noisy dogs can be removed from the park.",
+    "Rangers may ask for proof of a current license and shots.",
+    "Service animals may go where the public can go. Passing a pet off as a service animal is a misdemeanor."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "California State Parks' dog pages do not list a B.A.R.K. Ranger or similar program for this park."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Wright's Beach Campground", "note": "About 27 sites next to a dog-legal beach. No showers. About $45 a night. Reserve at ReserveCalifornia or (800) 444-7275."},
+      {"name": "Bodega Dunes Campground", "note": "About 99 sites with hot pay showers. About $45 a night. Dogs in the campground only, not on the dunes or beach."},
+      {"name": "Not allowed", "note": "Pomo Canyon and Willow Creek environmental camps. Both were also closed for the season when we checked."}
+    ],
+    "lodging": [
+      {"name": "Bodega Bay Inn, Bodega Bay", "note": "BringFido lists up to 2 dogs, 40 lb combined, about $50 per stay. Call to confirm a pet room."},
+      {"name": "Bodega Harbor Inn, Bodega Bay", "note": "BringFido lists 1 dog up to 40 lb in set rooms, about $30 a night. Dogs cannot be left alone in the room."},
+      {"name": "Timber Cove Resort, north of Jenner", "note": "Sonoma Magazine reports pets in all rooms, 2 per room, about $150 per stay. Confirm when you book."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Doran Regional Park", "distance": "In Bodega Bay, at the south end of the coast", "why": "A wide 2-mile county beach on the calmer waters of Bodega Bay. Dogs are allowed on leash, on the beach and in the campground. Parking is about $8. Keep out of fenced snowy plover areas.", "url": "https://parks.sonomacounty.gov/visit/find-a-park/doran-regional-park", "maps": "Doran Regional Park, Bodega Bay"},
+    {"name": "Pinnacle Gulch Coastal Access Trail", "distance": "In Bodega Bay", "why": "A real trail your dog can walk: a half-mile path down to a quarter-mile beach with rocks and tide pools. Leash required. Parking is free but limited.", "url": "https://parks.sonomacounty.gov/visit/find-a-park/pinnacle-gulch-coastal-access-trail", "maps": "Pinnacle Gulch Coastal Access Trail, Bodega Bay"},
+    {"name": "Stillwater Cove Regional Park", "distance": "North of Jenner, past Fort Ross", "why": "County park where leashed dogs are welcome, with a canyon trail under redwoods and a campground that takes dogs for a small nightly fee.", "url": "https://parks.sonomacounty.gov/learn/blog/dog-friendly-trails-in-sonoma-county", "maps": "Stillwater Cove Regional Park"},
+    {"name": "Gualala Point Regional Park", "distance": "At the far north end of the Sonoma County coast", "why": "Sonoma County Regional Parks says leashed dogs are welcome at all of its coastal parks, including this one and the Sea Ranch coastal access trails.", "url": "https://parks.sonomacounty.gov/learn/blog/dog-friendly-trails-in-sonoma-county", "maps": "Gualala Point Regional Park"}
+  ],
+  "seasons": [
+    {"title": "Dangerous surf, all year", "level": "danger", "detail": "The park says this coast is not for swimming. Large surf, cold water, sudden drop-offs, pounding shore break and rip currents can be deadly. Keep your dog out of the water and never turn your back on the ocean."},
+    {"title": "Seal pupping (March to August)", "level": "warn", "detail": "Harbor seals have pups at the Russian River mouth by Goat Rock. Dogs are banned from that beach. On nearby beaches keep well back from any seal. A pup alone is not abandoned."},
+    {"title": "Fog, wind and cold", "level": "info", "detail": "The coast is often chilly, windy and foggy, even in summer. Morning fog usually clears by afternoon. Bring a towel and a warm layer for a wet dog."},
+    {"title": "Storm closures", "level": "warn", "detail": "The Goat Rock gate sometimes closes to cars when ocean conditions are dangerous. Check the park page for alerts before you drive out."},
+    {"title": "Crumbling bluffs", "level": "warn", "detail": "The park says bluffs and rocks are unstable and unsafe to climb. Use the marked beach access paths and keep the leash short near edges."}
+  ],
+  "wildlife": [
+    "Harbor seals rest and raise pups on the beaches. Stay at least 50 yards away, and more if you can.",
+    "Snowy plovers nest on Salmon Creek Beach and the Bodega Dunes beach. That is why dogs are banned there.",
+    "The park's dog brochure says loose dogs frighten, harass and can kill wildlife, and can pass diseases to marine mammals.",
+    "Gray whales pass offshore from December to April. Bodega Head is the park's whale-watch point, but check the dog rules there first."
+  ],
+  "tips": [
+    "Most beach lots along Highway 1 are free. The park infosheet says the $10 day-use fee is charged at campground parking areas only.",
+    "For Goat Rock, use the south parking lot and go to Blind Beach. Do not walk your dog north onto Goat Rock Beach.",
+    "Want a proper trail walk? Drive to Pinnacle Gulch in Bodega Bay. The state park trails are all closed to dogs.",
+    "Wright's Beach has no showers. Pack water to rinse sand and salt off your dog.",
+    "The dog-beach list has changed over the years. If a sign at the lot says no dogs, follow the sign."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Fresh water and a bowl, so your dog does not drink seawater",
+    "Towels and a jug of rinse water",
+    "A warm layer or dog coat for wind and fog",
+    "Waste bags, and carry them back to a bin",
+    "License and vaccination records",
+    "A tent or vehicle your dog can sleep in at camp"
+  ],
+  "vets": [
+    {"name": "VCA Forestville Animal Hospital", "town": "Forestville"},
+    {"name": "Emergency Animal Hospital of Santa Rosa", "town": "Santa Rosa"}
+  ],
+  "sources": [
+    {"label": "California State Parks: Sonoma Coast State Park", "url": "https://www.parks.ca.gov/?page_id=451"},
+    {"label": "California State Parks: Visiting State Parks With Your Dog", "url": "https://parks.ca.gov/Dogs"},
+    {"label": "California State Parks: Sonoma Coast infosheet (PDF)", "url": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"},
+    {"label": "California State Parks: Where can I take my dog, Sonoma Coast (2014 PDF)", "url": "https://www.parks.ca.gov/pages/937/files/DogsInParksSonomaCoast062614.pdf"},
+    {"label": "California State Parks: Sonoma Coast brochure (PDF)", "url": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSPFinalWebLayout2017.pdf"},
+    {"label": "Sonoma County Regional Parks: Doran Regional Park", "url": "https://parks.sonomacounty.gov/visit/find-a-park/doran-regional-park"},
+    {"label": "Sonoma County Regional Parks: Pinnacle Gulch Coastal Access Trail", "url": "https://parks.sonomacounty.gov/visit/find-a-park/pinnacle-gulch-coastal-access-trail"},
+    {"label": "Sonoma County Regional Parks: Dog-friendly trails", "url": "https://parks.sonomacounty.gov/learn/blog/dog-friendly-trails-in-sonoma-county"},
+    {"label": "Sonoma Magazine: Escape to the Sonoma Coast with your dog", "url": "https://www.sonomamag.com/how-to-escape-to-the-sonoma-coast-with-your-dog/"},
+    {"label": "BringFido: Pet-friendly lodging in Bodega Bay", "url": "https://www.bringfido.com/lodging/city/bodega_bay_ca_us/"}
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=451",
+  "verified": "December 2026"
+}

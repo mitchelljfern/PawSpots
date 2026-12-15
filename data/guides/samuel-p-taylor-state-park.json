@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Bay Area",
+  "states": ["California"],
   "nearestTowns": ["Lagunitas", "Point Reyes Station", "Olema", "Fairfax"],
   "tagline": "One flat, shaded creekside path. Nothing else, but it is a good one.",
   "summary": "Samuel P. Taylor is a redwood canyon in West Marin with one route for dogs: the paved Cross Marin Trail, which runs about 3 miles along Lagunitas Creek through the whole park. Add a campground under the redwoods and a shady picnic grove and you have a relaxed weekend. You do not get the Pioneer Tree loop, Barnabe Peak or any other trail, and your dog can never go in the creek.",

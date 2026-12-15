@@ -16,8 +16,16 @@ recent source; when sources disagree, say so in the text ("check before you go")
   "designation": "National Park",             // shown as a badge: National Park, National Seashore,
                                               // National Recreation Area, State Park, State Beach,
                                               // State Natural Reserve, State Historic Park ...
-  "region": "Sierra Nevada",                  // Sierra Nevada | Desert | Central Coast | Bay Area |
-                                              // North Coast | Southern California | Far North | Lake Tahoe
+  "region": "Sierra Nevada",                  // the part of the state, shown on the card before the state
+                                              // code: "Southern Utah", "Long Island", "Sierra Nevada" ...
+  "states": ["California"],                   // full state names; more than one for parks that span states
+  "visits": {                                 // optional. Annual visits, with where the number comes from
+    "count": 4278413, "year": 2025,
+    "approx": false,                          // true when the agency publishes a rounded estimate
+    "rank": 5, "rankAmong": "national parks", // optional; only when the source ranks it
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
   "nearestTowns": ["Mariposa", "Oakhurst"],
   "tagline": "Huge views from paved paths — but almost no trails.",   // <= 70 chars, card subtitle
   "summary": "Two or three sentences, from a dog owner's point of view.",
@@ -33,6 +41,10 @@ recent source; when sources disagree, say so in the text ("check before you go")
     "authorUrl": "https://unsplash.com/@adamkool",
     "link": "https://unsplash.com/photos/el-capitan-in-yosemite-national-park-ndN00KmbJ1c"
   },
+  // No Unsplash photo of the park? Use a free-licensed Wikimedia Commons file instead:
+  // "raw" = the original upload.wikimedia.org/wikipedia/commons/... URL (pick one at least 1920 px wide),
+  // "author", "authorUrl" (the author's page, or the file page), "link" (the file page),
+  // "license" (e.g. "CC BY-SA 2.0", "Public domain") and "licenseUrl". The page credits author and licence.
 
   "glance": [                                 // exactly these six, in this order
     {"key": "trails",  "status": "no",   "note": "Paved paths and one meadow loop only"},
@@ -55,16 +67,32 @@ recent source; when sources disagree, say so in the text ("check before you go")
 
   "rules": ["Leash no longer than 6 feet, at all times.", "..."],   // 5-9 plain-language rules
 
+  "barkRanger": {                             // optional. status: "yes" | "no" | "unknown"
+    "status": "yes",                          // "yes" only if an official page says so; "no" for state
+    "detail": "How it works here: where to pick up the pledge card, whether a tag is sold and where.",
+    "url": "https://www.nps.gov/..."          // official program page, if there is one
+  },                                          // parks unless the state runs its own version
+
   "stay": {
     "camping": [{"name": "Upper Pines Campground", "note": "Reserve on Recreation.gov; pets OK"}],
     "lodging": [{"name": "Tenaya at Yosemite (Fish Camp)", "note": "Pet rooms with a fee"}],
     "boarding": [{"name": "Tenaya at Yosemite kennel", "note": "Day boarding, reserve ahead"}]
   },
 
+  "alternatives": [                           // optional but expected: 2-5 places near the park with looser
+    {"name": "Dixie National Forest: Red Canyon", "distance": "20 min west of the entrance",   // dog rules
+     "why": "What the dog can do there that it cannot do in the park.",
+     "url": "https://www.fs.usda.gov/...",     // official page (preferred) ...
+     "maps": "Red Canyon Visitor Center"}      // ... or text for a Google Maps search
+  ],
+
   "seasons": [                                // level: "info" | "warn" | "danger"
     {"title": "Summer heat", "level": "warn", "detail": "..."}
   ],
   "wildlife": ["Black bears — store dog food in bear lockers, never in the car."],
+
+  "tips": ["Park at X before 8 am; the lot fills.", "..."],   // optional: 3-6 practical tips that are
+                                                              // not rules, hazards or packing items
 
   "checklist": ["Extra water and a bowl", "..."],   // 5-8 items, park-specific where possible
 

@@ -1,0 +1,152 @@
+{
+  "slug": "zion-national-park",
+  "name": "Zion National Park",
+  "shortName": "Zion",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Southern Utah",
+  "states": ["Utah"],
+  "visits": {
+    "count": 4984525,
+    "year": 2025,
+    "approx": false,
+    "rank": 2,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Springdale", "Rockville", "Hurricane", "Kanab"],
+  "tagline": "One paved riverside trail, and the river itself is off limits.",
+  "summary": "Zion lets dogs on exactly one trail: the paved Pa'rus Trail along the Virgin River. Beyond that it is roads, parking areas, picnic areas and the developed campgrounds. Dogs cannot ride the park shuttle, and the park tells owners to keep dogs out of the river because of toxic algae.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog if you are camping at Watchman and happy with one easy riverside walk. For real hiking, book a kennel day or head to the dog-friendly state parks and national forest nearby.",
+  "photo": {
+    "id": "fyMy4WgK1kI",
+    "raw": "https://images.unsplash.com/photo-1776798973362-c985f57c08e5?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8WmlvbiUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3Mjk4OTc4fDI&ixlib=rb-4.1.0",
+    "alt": "Sunlight streaming across the red and white cliffs of a canyon, seen from an overlook in Zion National Park",
+    "author": "noelle",
+    "authorUrl": "https://unsplash.com/@noellejlee",
+    "link": "https://unsplash.com/photos/sunlight-streams-through-a-canyon-landscape-fyMy4WgK1kI"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "Pa'rus Trail only. Every other trail is closed to pets"},
+    {"key": "camping", "status": "yes",  "note": "Developed campgrounds, dogs restrained"},
+    {"key": "lodging", "status": "some", "note": "Pet rooms in Springdale. Ask Zion Lodge directly about rooms"},
+    {"key": "water",   "status": "no",   "note": "Keep dogs out of the Virgin River: toxic algae risk"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $35 per car, good for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Pa'rus Trail", "detail": "The only trail in the park open to pets. It is flat and paved, follows the Virgin River, and runs from the Zion Canyon Visitor Center to Canyon Junction. Bikes share it."},
+    {"name": "Public roads and parking areas", "detail": "Leashed dogs may be on park roads and in parking lots. That includes pullouts and viewpoints you can drive to."},
+    {"name": "Developed campgrounds", "detail": "Pets are allowed in the developed campgrounds. They must be restrained and must not make unreasonable noise."},
+    {"name": "Picnic areas", "detail": "Leashed dogs are welcome in developed picnic areas."},
+    {"name": "Zion Lodge grounds", "detail": "The Greater Zion tourism office says restrained pets are allowed on the lodge grounds. That is the lawn and outdoor areas, not the buildings."}
+  ],
+  "notAllowed": [
+    {"name": "Every other trail", "detail": "Angels Landing, The Narrows, Emerald Pools, Riverside Walk, Canyon Overlook and all the rest are closed to pets. Carrying a dog does not change that."},
+    {"name": "Shuttle buses", "detail": "Only service animals may ride. If the shuttle is the only way up the canyon on the day you visit, you cannot take the dog there."},
+    {"name": "The Virgin River", "detail": "The park says to keep dogs out of the water. Toxic cyanobacteria can be present at any time of year and can poison a dog that drinks or licks it."},
+    {"name": "Wilderness areas", "detail": "No pets anywhere in the Zion backcountry."},
+    {"name": "Public buildings", "detail": "Visitor centers, the museum and other park buildings."},
+    {"name": "The dirt connector to the Human History Museum", "detail": "This unpaved spur off the Pa'rus Trail is not approved for pets or bikes."},
+    {"name": "Anywhere signed closed", "detail": "Rangers can close other areas to pets with a sign. Follow the signs."}
+  ],
+  "hikes": [
+    {"name": "Pa'rus Trail", "distance": "About 3.5 mi round trip", "difficulty": "Easy", "surface": "Paved, with five bridges", "why": "The one legal dog walk in Zion, and a good one: river, meadows and canyon walls the whole way. It gains only about 150 feet. The park page lists the length two ways (3.5 miles, and 1.6 miles one way), so plan on about 1.6 to 1.75 miles each way.", "maps": "Pa'rus Trail, Zion National Park"}
+  ],
+  "hangouts": [
+    {"name": "Zion Canyon Visitor Center plaza", "why": "Start of the Pa'rus Trail, with restrooms and water filling stations. Top up bottles here before you walk."},
+    {"name": "Pa'rus Trail meadows", "why": "Open views of the canyon walls. Deer are often in the meadows, so keep the leash short."},
+    {"name": "Canyon Junction", "why": "The far end of the Pa'rus Trail and a classic spot to look up the canyon before you turn around."},
+    {"name": "Watchman Campground", "why": "A short walk from the visitor center, with the Pa'rus Trail reachable straight from camp."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet at all times.",
+    "The Pa'rus Trail is the only trail open to pets. All other trails are closed.",
+    "Keep dogs out of the Virgin River and do not let them drink from it.",
+    "Pets cannot ride the park shuttle or enter public buildings.",
+    "Do not leave a pet in a vehicle when conditions could harm it. Zion is hot for most of the year.",
+    "In developed campgrounds a restrained pet may be left alone only when conditions are safe and it is not making unreasonable noise.",
+    "Bag your dog's waste and put it in the garbage.",
+    "Stay at least 25 yards from wildlife.",
+    "Owners who break the rules can be cited. The minimum fine is $100.",
+    "Service animals may go anywhere their owner can. Comfort or emotional support dogs follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Zion runs a B.A.R.K. Ranger program. Stop in any Zion visitor center to pick up the official B.A.R.K. Ranger pledge card. The code: Bag your pet's poop, Always wear a leash, Respect wildlife, Know where you can go. The park pages we read do not mention a tag or a cost, so ask at the desk.",
+    "url": "https://www.nps.gov/zion/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Watchman Campground", "note": "Open year-round, a short walk from the visitor center, with direct access to the Pa'rus Trail. Reserve on Recreation.gov up to 6 months ahead. Most sites are in partial to full sun."},
+      {"name": "South Campground", "note": "Reopened on May 29, 2026. Reservations are required on Recreation.gov and open up to 14 days before arrival. They fill fast in summer."},
+      {"name": "Lava Point Campground", "note": "The park's third developed campground. Check the park website for its season before you plan on it."}
+    ],
+    "lodging": [
+      {"name": "Hyatt Place Springdale / Zion National Park", "note": "Pet friendly. The hotel lists a pet fee of about $75 per stay for one to six nights. Pets cannot be left alone in the room."},
+      {"name": "Sand Hollow State Park cottages (Hurricane area)", "note": "The state park says Cottage 1 is pet friendly and Cottage 2 is not."},
+      {"name": "Days Inn Cedar City", "note": "Visit Utah lists it as taking two dogs under 50 pounds with no extra fee. Confirm when you book."},
+      {"name": "Zion Lodge (in the park)", "note": "We could not confirm a pet room policy. Pets are not allowed in park public buildings, so call the lodge before you count on it."}
+    ],
+    "boarding": [
+      {"name": "Canyon Paws, Rockville", "note": "Dog daycare and boarding a few miles from the park, listed on BringFido. Care for a few hours or a full day. Call ahead for prices and space."},
+      {"name": "Red Rover retreat, Cedar City", "note": "Daycare, overnight stays and grooming, listed by Visit Utah."},
+      {"name": "Other kennels", "note": "The park does not run a kennel. It says boarding is available in Rockville, Hurricane, St. George, Kanab and Cedar City."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Snow Canyon State Park", "distance": "About 1 hour west, near St. George", "why": "Red and white sandstone much like Zion, and the state park says its trails are dog friendly on a 6-foot leash. Dogs must stay on the marked trails. Check trailhead signs when you arrive.", "url": "https://stateparks.utah.gov/?p=72226", "maps": "Snow Canyon State Park"},
+    {"name": "Sand Hollow State Park", "distance": "About 45 minutes west, near Hurricane", "why": "Pets are welcome throughout the park, including the campground, on a leash at all times. Waste bag stations are at the visitor center and day-use areas.", "url": "https://stateparks.utah.gov/?p=121738", "maps": "Sand Hollow State Park"},
+    {"name": "Dixie National Forest", "distance": "North of Zion, about 1 to 1.5 hours by road", "why": "Visit Utah says all trails here are pet friendly with dogs on leash. It names Cascade Falls, Bristlecone Pine Trail, Duck Creek Trail and Aspen Mirror Pond. Higher and cooler than the canyon in summer.", "url": "https://www.visitutah.com/Articles/dog-friendly-utah-the-road-to-mighty", "maps": "Cascade Falls Trailhead, Dixie National Forest"},
+    {"name": "Quail Creek and Gunlock State Parks", "distance": "In the St. George area, about 45 minutes to 1.5 hours west", "why": "Reservoir parks where pets are welcome on a leash no longer than 6 feet, according to Visit Utah.", "url": "https://www.visitutah.com/Articles/dog-friendly-utah-the-road-to-mighty", "maps": "Quail Creek State Park"}
+  ],
+  "seasons": [
+    {"title": "Heat, most of the year", "level": "danger", "detail": "The park's own warning is blunt: Zion is hot. For most of the year the inside of a car can reach dangerous temperatures quickly. Walk the paved Pa'rus Trail early or late, and test the pavement with your hand first."},
+    {"title": "Toxic algae in the Virgin River", "level": "danger", "detail": "Cyanobacteria in the river can produce toxins, and the park says they may be present at any time of year. Dogs can be poisoned by drinking the water or eating algae. Keep your dog out of the river and carry all its drinking water."},
+    {"title": "Sun at the campground", "level": "warn", "detail": "Most Watchman sites sit in partial to full sun. Bring your own shade and never leave a dog tied out in the heat of the day."},
+    {"title": "Busy shuttle season", "level": "info", "detail": "Dogs cannot ride the shuttle. Check the park's shuttle page before your trip so you know which roads you can drive with your dog on your dates."}
+  ],
+  "wildlife": [
+    "Mule deer are often in the meadows along the Pa'rus Trail. Keep the leash short and stay 25 yards back.",
+    "Stay at least 25 yards from any wildlife you meet. A barking or lunging dog counts as disturbing it.",
+    "Cyanobacteria mats in the Virgin River are the biggest danger to dogs here. Do not let your dog sniff or mouth anything along the water's edge."
+  ],
+  "tips": [
+    "Camp at Watchman if you can. You can walk the Pa'rus Trail from your site at sunrise without moving the car.",
+    "Fill water bottles at the visitor center. Do not plan on the river for your dog.",
+    "Want to hike Angels Landing or The Narrows? Book a daycare spot in Rockville, a few minutes from the south entrance, before your trip.",
+    "The Pa'rus Trail is shared with bikes. Walk on the right and keep the leash short on the bridges, which have gaps in the decking up to 3 inches wide.",
+    "Pick up the B.A.R.K. Ranger pledge card at the visitor center before you start your walk.",
+    "Visitors who are not US residents, age 16 and up, pay an extra $100 each on top of the entry fee unless they hold an annual pass. Check the fees page."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "At least a gallon of water for the dog, and a bowl",
+    "Booties or paw balm for hot pavement",
+    "Waste bags",
+    "A shade tarp or canopy for the campsite",
+    "Vaccination records for daycare or boarding",
+    "A cooling vest or wet bandana for summer"
+  ],
+  "vets": [
+    {"name": "Zion Veterinary Hospital", "town": "Hurricane"},
+    {"name": "Kanab Veterinary Hospital", "town": "Kanab"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Zion", "url": "https://www.nps.gov/zion/planyourvisit/pets.htm"},
+    {"label": "NPS: Zion B.A.R.K. Ranger", "url": "https://home.nps.gov/articles/000/zionbarkranger.htm"},
+    {"label": "NPS: Hike the Pa'rus Trail", "url": "https://www.nps.gov/thingstodo/hike-pa-rus-trail.htm"},
+    {"label": "NPS: Zion fees and passes", "url": "https://www.nps.gov/zion/planyourvisit/fees.htm"},
+    {"label": "NPS news: South Campground reopening, May 2026", "url": "https://home.nps.gov/zion/learn/news/zion-national-park-to-reopen-south-campground-on-may-29.htm"},
+    {"label": "Recreation.gov: Watchman Campground", "url": "https://www.recreation.gov/camping/campgrounds/232445"},
+    {"label": "Utah State Parks: Snow Canyon with dogs", "url": "https://stateparks.utah.gov/?p=72226"},
+    {"label": "Utah State Parks: Sand Hollow", "url": "https://stateparks.utah.gov/?p=121738"},
+    {"label": "Visit Utah: Dog-Friendly Utah", "url": "https://www.visitutah.com/Articles/dog-friendly-utah-the-road-to-mighty"},
+    {"label": "Hyatt Place Springdale policies", "url": "https://www.hyatt.com/hyatt-place/en-US/sguzz-hyatt-place-springdale-zion-national-park/policies"}
+  ],
+  "official": "https://www.nps.gov/zion/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

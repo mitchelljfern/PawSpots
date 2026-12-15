@@ -5,6 +5,14 @@
   "type": "national",
   "designation": "National Parks",
   "region": "Sierra Nevada",
+  "states": ["California"],
+  "visits": {
+    "count": 1378337, "year": 2025,
+    "approx": false,
+    "rank": 23, "rankAmong": "national parks (Sequoia alone; Kings Canyon had 779,791)",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
   "nearestTowns": ["Three Rivers", "Visalia", "Fresno"],
   "tagline": "No trails, not even paved ones. But the forest next door says yes.",
   "summary": "Inside the parks, dogs are limited to campgrounds, picnic areas, parking lots and paved roads. Every trail is closed to them, including the paved paths to the General Sherman Tree, Big Trees and the General Grant Tree. The good news is twofold: the in-park lodges now take dogs, and the Sequoia National Forest that wraps around the parks allows leashed dogs on its trails, including giant sequoia groves of its own.",
@@ -45,8 +53,8 @@
   ],
   "hikes": [
     {"name": "Hume Lake Loop (Sequoia National Forest)", "distance": "2.6 to 2.9 mi loop", "difficulty": "Easy", "surface": "Dirt and paved", "why": "Flat lap around a mountain lake 10 miles from Grant Grove, outside the park boundary. Dogs on leash can swim at the shoreline. The one real dog hike within easy reach of the parks.", "maps": "Hume Lake Loop Trail, Hume Lake"},
-    {"name": "Boole Tree Loop, Converse Basin Grove (Sequoia National Forest)", "distance": "2.5 mi loop", "difficulty": "Moderate", "surface": "Dirt", "why": "Reaches the Boole Tree, one of the biggest sequoias anywhere, on national forest land north of Grant Grove where leashed dogs are allowed. Rough dirt access road off Highway 180.", "maps": "Boole Tree Trailhead, Converse Basin"},
-    {"name": "Trail of 100 Giants (Giant Sequoia National Monument)", "distance": "1.3 mi loop", "difficulty": "Easy", "surface": "Paved", "why": "Paved loop through a sequoia grove where leashed dogs are welcome. It is a long drive south of Three Rivers via Highway 190 and the Western Divide Highway, and sections were under repair in 2024; check the forest website before you go.", "maps": "Trail of 100 Giants, Long Meadow Grove"}
+    {"name": "Boole Tree Loop, Converse Basin Grove (Sequoia National Forest)", "distance": "2.2 mi loop", "difficulty": "Moderate", "surface": "Dirt", "why": "Reaches the Boole Tree, the largest sequoia on Forest Service land, north of Grant Grove where leashed dogs are allowed. Rough dirt access road off Highway 180. Open about June to November, no fee and no water. The Forest Service warns of washouts and downed trees after recent fires.", "maps": "Boole Tree Trailhead, Converse Basin"},
+    {"name": "Trail of 100 Giants (Giant Sequoia National Monument)", "distance": "1.3 mi loop", "difficulty": "Easy", "surface": "Paved", "why": "Paved loop through a sequoia grove where leashed dogs are welcome. It is a long drive south of Three Rivers via Highway 190 and the Western Divide Highway. The season is about May 15 to November 15 and parking is $12 per vehicle, cash or check. In late 2026 the Forest Service listed a boardwalk and area closure here, so check the forest website before you go.", "maps": "Trail of 100 Giants, Long Meadow Grove"}
   ],
   "hangouts": [
     {"name": "Hospital Rock picnic area", "why": "Low in the foothills near Potwisha, shaded, with the Middle Fork Kaweah close by. Warm in winter when the groves are under snow."},
@@ -65,6 +73,10 @@
     "Lodge pet rooms need advance approval and a nightly fee; dogs cannot be left alone in rooms.",
     "Service dogs are allowed everywhere; emotional support animals follow the pet rules."
   ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no B.A.R.K. Ranger program on any Sequoia and Kings Canyon page in December 2026. The parks' pet page does not mention one. Ask at a visitor center if you want to be sure."
+  },
   "stay": {
     "camping": [
       {"name": "Lodgepole Campground", "note": "Biggest campground, by the Marble Fork Kaweah at 6,700 feet. Reserve on Recreation.gov; open spring to fall."},
@@ -82,17 +94,55 @@
     ],
     "boarding": []
   },
+  "alternatives": [
+    {
+      "name": "Hume Lake area (Sequoia National Forest)",
+      "distance": "Off Highway 180, north of Grant Grove",
+      "why": "The Park Service lists the Hume Lake area among the national forest spots where pets are allowed in developed areas and on trails, on a leash of 6 feet or less. That means a real lakeside walk, which the parks do not allow.",
+      "url": "https://www.fs.usda.gov/r05/sequoia/recreation/hume-lake-ranger-district",
+      "maps": "Hume Lake, Sequoia National Forest"
+    },
+    {
+      "name": "Boole Tree Trail (Giant Sequoia National Monument)",
+      "distance": "Off Highway 180 north of Grant Grove, on forest road 13S55",
+      "why": "A 2.2-mile loop to the sixth largest giant sequoia in the world. It is on national forest land, so your leashed dog can walk right up to a giant tree. Season is about June to November. No fee, no water.",
+      "url": "https://www.fs.usda.gov/r05/sequoia/recreation/trails/boole-tree-trail",
+      "maps": "Boole Tree Trailhead"
+    },
+    {
+      "name": "Big Meadows and Jennie Lakes Wilderness (Sequoia National Forest)",
+      "distance": "Off the Generals Highway, between the two parks",
+      "why": "High country hiking with a dog on leash. The Big Meadow Trail runs about 2 miles from the Big Meadows Trailhead to the Jennie Lake and Weaver Lake trail junction. The trailhead has parking and a vault toilet. In winter this is a ski and snowshoe area, and the campground was listed as closed in late 2026.",
+      "url": "https://www.fs.usda.gov/r05/sequoia/recreation/trails/big-meadow-trail-hl",
+      "maps": "Big Meadows Trailhead, Sequoia National Forest"
+    },
+    {
+      "name": "Trail of 100 Giants (Giant Sequoia National Monument)",
+      "distance": "A long drive south: 41 miles southeast of Springville on the Western Divide Highway",
+      "why": "A 1.3-mile paved trail through a sequoia grove on national forest land. Parking is $12 per vehicle, cash or check. Open about May 15 to November 15. Part of the boardwalk burned in the 2021 Windy Fire and a closure was posted in late 2026, so check before you go.",
+      "url": "https://www.fs.usda.gov/r05/sequoia/recreation/trail-100-giants-long-meadow-grove",
+      "maps": "Trail of 100 Giants"
+    }
+  ],
   "seasons": [
-    {"title": "Winter (December to March)", "level": "warn", "detail": "Chains are often required on the Generals Highway, and the road between the two parks can close. Potwisha and Azalea stay open; snow-covered roads are not open to dogs on foot."},
+    {"title": "Winter (December to March)", "level": "warn", "detail": "Chains are often required on the Generals Highway, and the road between the two parks can close. Potwisha and Azalea stay open. Highway 180 closes at the Hume Lake junction for the winter, so Cedar Grove is out of reach."},
     {"title": "Summer crowds and heat", "level": "warn", "detail": "Three Rivers and the foothills top 100 F in July and August. Base at Lodgepole or Grant Grove where it is 20 degrees cooler, and walk early."},
     {"title": "Kings Canyon Scenic Byway", "level": "info", "detail": "The road into Cedar Grove opens around late April and closes in November. Hume Lake is reachable most of the year."},
     {"title": "Fire and smoke", "level": "warn", "detail": "Late summer wildfire smoke can make exercise hard on dogs. Check air quality and park alerts before you drive up."}
   ],
   "wildlife": [
-    "Black bears are everywhere. Keep dog food and bowls in the bear locker and never in the car or tent.",
+    "Black bears are everywhere. Keep dog food and bowls in the food storage box when not in use. If there is no box, the park says to keep food out of sight, best in the trunk.",
     "Mountain lions live in the foothills and canyons. Keep dogs close at dawn and dusk and do not let them run ahead.",
     "Rattlesnakes are common below 6,000 feet around Potwisha, Hospital Rock and Cedar Grove in warm months.",
     "Ticks and foxtails fill the foothill grass from spring into summer. Check paws, ears and armpits after every walk."
+  ],
+  "tips": [
+    "The parks and the national forest look the same from the road, but the dog rule flips at the boundary. In the forest, leashed dogs can use trails. Check the map before you step out.",
+    "Take turns at the General Sherman Tree. One person walks down to the tree while the other waits with the dog in the parking lot. Do not leave the dog in a hot car.",
+    "Hunting is allowed in the national forest but not in the parks. In fall, keep your dog leashed and put something bright on it.",
+    "Bear spray is not permitted in the parks or the neighboring forests, so leave it at home.",
+    "Bring cash or a check if you plan to visit the Trail of 100 Giants. Parking is $12 per vehicle.",
+    "Plan Hume Lake and the Boole Tree for the same day. Both are off Highway 180 north of Grant Grove."
   ],
   "checklist": [
     "Water and a bowl; campground taps can be far from your site",
@@ -110,8 +160,12 @@
     {"label": "NPS: Pets in Sequoia and Kings Canyon", "url": "https://www.nps.gov/seki/planyourvisit/pets.htm"},
     {"label": "NPS: Campground regulations", "url": "https://www.nps.gov/seki/planyourvisit/cg_regs.htm"},
     {"label": "Sequoia and Kings Canyon lodging policies (pet rooms)", "url": "https://www.visitsequoia.com/stay/policies/"},
-    {"label": "Sequoia National Forest (dog-friendly trails)", "url": "https://www.fs.usda.gov/sequoia"}
+    {"label": "Sequoia National Forest (dog-friendly trails)", "url": "https://www.fs.usda.gov/sequoia"},
+    {"label": "NPS: national parks and national forests, what is allowed where", "url": "https://home.nps.gov/seki/planyourvisit/wherecani.htm"},
+    {"label": "Forest Service: Hume Lake Ranger District", "url": "https://www.fs.usda.gov/r05/sequoia/recreation/hume-lake-ranger-district"},
+    {"label": "Forest Service: Boole Tree Trail", "url": "https://www.fs.usda.gov/r05/sequoia/recreation/trails/boole-tree-trail"},
+    {"label": "Forest Service: Trail of 100 Giants", "url": "https://www.fs.usda.gov/r05/sequoia/recreation/trail-100-giants-long-meadow-grove"}
   ],
   "official": "https://www.nps.gov/seki/planyourvisit/pets.htm",
-  "verified": "October 2026"
+  "verified": "December 2026"
 }

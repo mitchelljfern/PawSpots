@@ -1,0 +1,136 @@
+{
+  "slug": "gantry-plaza-state-park",
+  "name": "Gantry Plaza State Park",
+  "shortName": "Gantry Plaza",
+  "type": "state",
+  "designation": "State Park",
+  "region": "New York City (Queens)",
+  "states": ["New York"],
+  "visits": {
+    "count": 4231517,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via the State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": ["Long Island City", "Hunters Point", "Queens"],
+  "tagline": "Skyline walks on pavement, plus two off-leash dog runs.",
+  "summary": "Gantry Plaza is a 12-acre city park on the East River in Long Island City, facing the Midtown Manhattan skyline. Leashed dogs may walk the paved pathways and plazas, and there are two fenced dog runs where they can go off leash. The lawns, gardens and all four piers are closed to dogs, so this is a stroll and a play session, not a day out in nature.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Great for a skyline walk and a romp in the dog run if you are already in the city. Not worth a special trip for the dog alone.",
+  "photo": {
+    "id": "ZGGVTQxod0s",
+    "raw": "https://images.unsplash.com/photo-1586664887423-cbbe33ad988d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8R2FudHJ5JTIwUGxhemElMjBTdGF0ZSUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5OTMzNHwy&ixlib=rb-4.1.0",
+    "alt": "The black and red Long Island gantry cranes at Gantry Plaza State Park with high-rise buildings behind them",
+    "author": "Brian Lundquist",
+    "authorUrl": "https://unsplash.com/@bwl667",
+    "link": "https://unsplash.com/photos/black-and-red-metal-crane-near-high-rise-buildings-during-daytime-ZGGVTQxod0s"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "No trails. Paved pathways and plazas only"},
+    {"key": "camping", "status": "no",   "note": "No camping. This is a day-use city park"},
+    {"key": "lodging", "status": "no",   "note": "None in the park. Pet-friendly hotels nearby"},
+    {"key": "water",   "status": "no",   "note": "No river access. Piers are closed to dogs"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max. Off leash only inside the two dog runs"},
+    {"key": "fee",     "status": "info", "note": "No entry or pet fee listed by the park"}
+  ],
+  "allowed": [
+    {"name": "Paved pathways and plazas", "detail": "The park page says leashed dogs are permitted on paved pathways and plazas throughout the park during regular park hours. This covers the main waterfront walk past the old gantry cranes."},
+    {"name": "Dog run at 48th Avenue and Vernon Boulevard", "detail": "One of the park's two fenced dog runs. Dogs are welcome on leash and off."},
+    {"name": "Dog run on Center Boulevard", "detail": "The second run, on Center Boulevard between 46th and 47th Avenues. Dogs are welcome on leash and off."},
+    {"name": "Up to two pets per person", "detail": "State Parks allows a maximum of two pets in day-use areas. Inside the dog runs the posted limit is three dogs per person."}
+  ],
+  "notAllowed": [
+    {"name": "All grass, gardens and landscaped areas", "detail": "Dogs are prohibited on every lawn and planted area in the park. This is the rule people break most, and park police help enforce it."},
+    {"name": "All four piers", "detail": "Dogs may not go out on any pier, including the fishing pier. Enjoy the skyline from the paved plaza behind them."},
+    {"name": "Playgrounds and spray pads", "detail": "No dogs in the tot lot playground, the mist fountain or the spray pad."},
+    {"name": "Sports field and courts", "detail": "The playing field, basketball courts and handball courts are closed to dogs."},
+    {"name": "Buildings", "detail": "The statewide rule keeps pets out of buildings. Service animals are exempt."},
+    {"name": "The river", "detail": "There is no place for a dog to reach the East River here. The shoreline is piers and railings."}
+  ],
+  "hikes": [
+    {"name": "Gantry Plaza waterfront walk", "distance": "Short. The whole park is 12 acres", "difficulty": "Easy", "surface": "Paved", "why": "Flat paved pathways and plazas along the East River, past the giant gantry cranes, with the Midtown skyline across the water the whole way. Stay on the pavement and off the piers.", "maps": "Gantry Plaza State Park, Long Island City"}
+  ],
+  "hangouts": [
+    {"name": "The gantry plaza", "why": "The paved plaza under the restored black and red gantry cranes is the classic photo spot. Dogs are fine here on leash."},
+    {"name": "Center Boulevard dog run", "why": "Fenced off-leash space between 46th and 47th Avenues, a short walk from the waterfront paths."},
+    {"name": "48th Avenue and Vernon Boulevard dog run", "why": "The second fenced run, at the corner of 48th Avenue and Vernon Boulevard, close to the shops and cafes on Vernon."},
+    {"name": "Benches along the pathways", "why": "Plenty of places to sit with the skyline in front of you. Keep the dog on the pavement beside you, not on the lawn behind."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet everywhere outside the dog runs, or keep the pet crated.",
+    "Leashed dogs may use paved pathways and plazas only, during regular park hours. Sources give these as 8 am to 10 pm. Check the signs.",
+    "No dogs on grass, gardens, landscaped areas or piers.",
+    "No dogs on the sports field, courts, spray pads or playgrounds, or in buildings.",
+    "Maximum of two pets per person in day-use areas.",
+    "Carry proof of rabies vaccination. Staff may ask to see it.",
+    "Pick up after your dog. Waste bag dispensers are placed along the pathways.",
+    "In the dog runs: dogs must be immunized and licensed, take off prong, spike and choke collars, no more than three dogs per person, and remove any dog that acts aggressively.",
+    "Service animals are exempt from the area bans."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. New York State Parks does not list an equivalent for this park."
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping", "note": "Gantry Plaza is a day-use park with no campground."}
+    ],
+    "lodging": [
+      {"name": "Aloft Long Island City-Manhattan View", "note": "Its Marriott page says pets are welcome, up to 2 per room and about 50 lb each. No fee is stated, so ask when you book."},
+      {"name": "TownePlace Suites New York Long Island City/Manhattan View", "note": "Pets welcome up to 25 lb, 2 per room. The hotel page shows both a $100 and a $150 non-refundable fee per stay, so confirm the amount."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Hunter's Point South Park Dog Run", "distance": "On the same Long Island City waterfront, a short walk away", "why": "A New York City park, not a state park, with its own dog run on the city's official list. City park rules apply there: leash of 6 feet or less outside the run.", "url": "https://www.nycgovparks.org/facilities/dogruns", "maps": "Hunter's Point South Park Dog Run"},
+    {"name": "Queensbridge Park Off-Leash Area", "distance": "North along the Queens waterfront, a short drive or bus ride", "why": "A city park with a designated off-leash area. In these areas NYC Parks allows dogs off leash from park opening until 9 am and from 9 pm until closing.", "url": "https://www.nycgovparks.org/facilities/dogruns", "maps": "Queensbridge Park, Queens"},
+    {"name": "Astoria Park Off-Leash Area", "distance": "Farther north in Astoria, a short drive or subway ride", "why": "A big riverside city park on the NYC Parks off-leash list, with far more open ground than Gantry Plaza. Off-leash hours are early morning and late evening only.", "url": "https://www.nycgovparks.org/facilities/dogruns", "maps": "Astoria Park, Queens"}
+  ],
+  "seasons": [
+    {"title": "Summer pavement", "level": "warn", "detail": "Dogs are limited to pavement here and may not cool off on the grass. On hot sunny days walk early or in the evening and test the ground with the back of your hand."},
+    {"title": "Winter wind and ice", "level": "info", "detail": "The open riverfront is windy and cold in winter, and paved paths can be icy after storms. Keep walks short and wipe road salt off paws afterward."},
+    {"title": "Crowded evenings and weekends", "level": "info", "detail": "This small park drew more than 4 million visits in 2025. Sunset and warm weekends are packed. A nervous dog will be happier on a weekday morning."},
+    {"title": "Spray pad season", "level": "info", "detail": "The spray pad and mist fountain run in warm months and close for the season in fall. Dogs are not allowed in them at any time."}
+  ],
+  "wildlife": [
+    "There is no large wildlife here. The hazards are city ones: dropped food, broken glass and other dogs.",
+    "The park has a fishing pier with a cleaning table. Dogs are not allowed on it, but watch for stray hooks, line and bait on nearby pavement.",
+    "The dog runs are shared, off-leash spaces. Dogs must be vaccinated, and you should leave if play turns rough."
+  ],
+  "tips": [
+    "Use the two dog runs for exercise and the waterfront paths for the view. Together they make a good hour.",
+    "The Center Boulevard run was reported as open 24 hours when it opened in 2015. The current posted rules do not list hours, so read the sign at the gate.",
+    "Dog run rules ask you to control barking, especially early in the morning and late in the evening. Apartments face both runs.",
+    "The city's Murray Playground dog run nearby is listed as closed until further notice, and NYC Parks points people to Gantry Plaza instead. Expect the runs here to be busy.",
+    "The park page lists no parking lot. Plan on public transit or street parking in Long Island City.",
+    "Questions about the rules: the park office is at (347) 935-3039."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Proof of rabies vaccination and your dog license",
+    "Waste bags (dispensers are along the paths, but bring your own)",
+    "Water and a bowl, since there is no river access",
+    "A flat collar or harness for the dog run (no prong, spike or choke collars)",
+    "Paw balm or booties for hot or salted pavement",
+    "A towel for muddy paws after the dog run"
+  ],
+  "vets": [
+    {"name": "Bond Vet", "town": "Long Island City"},
+    {"name": "Long Island City Veterinary Center", "town": "Long Island City"}
+  ],
+  "sources": [
+    {"label": "NY State Parks: Gantry Plaza State Park", "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park"},
+    {"label": "NY State Parks: Gantry Plaza dog run rules (PDF)", "url": "https://parks.ny.gov/sites/default/files/2026-09/Gantryplaza_Dog_Run_Rules.pdf"},
+    {"label": "QNS: Gantry Plaza to permit leashed dogs on paved pathways (2018)", "url": "https://qns.com/2018/10/gantry-plaza-state-park-to-update-dog-rules-will-permit-leashed-dogs-on-paved-pathways"},
+    {"label": "DNAinfo: 24-hour dog run opens in Hunters Point (2015)", "url": "https://www.dnainfo.com/new-york/20150827/long-island-city/24-hour-dog-run-opens-pup-friendly-hunters-point"},
+    {"label": "NYC Parks: Dogs in New York City parks", "url": "https://www.nycgovparks.org/facilities/dogruns"},
+    {"label": "Bond Vet Long Island City", "url": "https://bondvet.com/c/long-island-city-animal-hospital"},
+    {"label": "Aloft Long Island City-Manhattan View (Marriott)", "url": "https://www.marriott.com/hotels/travel/ispva-aloft-long-island-city-manhattan-view"},
+    {"label": "TownePlace Suites Long Island City (Marriott)", "url": "https://marriott.com/en-us/hotels/nycqt-towneplace-suites-new-york-long-island-city-manhattan-view"},
+    {"label": "NY State Comptroller: State parks visitation", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"}
+  ],
+  "official": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+  "verified": "December 2026"
+}

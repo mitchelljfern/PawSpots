@@ -5,6 +5,7 @@
   "type": "state",
   "designation": "State Park",
   "region": "Bay Area",
+  "states": ["California"],
   "nearestTowns": [
     "Mill Valley",
     "Stinson Beach",

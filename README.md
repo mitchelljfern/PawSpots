@@ -28,7 +28,7 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 - **Detail view** — amenities grid, photo gallery, pet fee and limits for hotels, and a banner spelling out the dog policy. The wording follows the place type: patio-only for restaurants, off-leash for parks, dogs-welcome-inside for shops.
 - **Photos** — 19 places have a real photo, shown as the card thumbnail and the detail hero. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.
 - **Link previews** — favicon, Apple touch icon and a 1200x630 social card, so links unfurl properly in iMessage, Slack, Facebook and X.
-- **Park guides** — a Guides tab in the top bar leads to per-park dog guides for California's national and state parks. See [Park guides](#park-guides).
+- **Park guides** — a Guides tab in the top bar leads to per-park dog guides for the 25 most visited US national parks, the 25 most visited state parks and more of California's parks. See [Park guides](#park-guides).
 - **Near me** — on arrival the page asks for the visitor's location. If they allow it and are within 60 miles of a listed place, the map frames them and their nearest places, and distances are measured from them. If they decline or are further away, the page stays on the all-California view (with a short note when they're out of range). The locate button above the zoom control asks again.
 - **Newsletter** — a signup popup appears once per visitor, after 35 seconds or after they've opened two places, and never on top of another panel. Closing it snoozes it for 30 days; subscribing hides it for good. A link at the bottom of the list opens it any time. Signups go to **Netlify Forms** (form name `newsletter`: email, optional city/ZIP, and where they signed up). Form detection must be switched on under Forms in the Netlify dashboard for submissions to be accepted.
 - **Accessibility** — labelled map pins, ARIA states on every control, focus trapping in modals, Escape-to-dismiss, and `prefers-reduced-motion` support.
@@ -51,11 +51,11 @@ The builder validates every file (required fields, the six at-a-glance keys in o
 
 ### Guide photos
 
-Hero images, card thumbnails and the social-sharing card for each guide are hotlinked from [Unsplash](https://unsplash.com) at the sizes the page needs, which is what Unsplash asks for; nothing is downloaded. Each JSON `photo` block holds the `urls.raw` link plus the photographer's name and profile, and the page credits them under the hero. The guides hub uses `data/guides/hub-photo.json` for its own share image. Pick a photo of the park itself, landscape, at least 3000px wide.
+Hero images, card thumbnails and the social-sharing card for each guide are hotlinked from [Unsplash](https://unsplash.com) at the sizes the page needs, which is what Unsplash asks for; nothing is downloaded. Each JSON `photo` block holds the `urls.raw` link plus the photographer's name and profile, and the page credits them under the hero. The guides hub uses `data/guides/hub-photo.json` for its own share image. Pick a photo of the park itself, landscape, at least 3000px wide. When Unsplash has no photo of the park, a guide can use a free-licensed Wikimedia Commons file instead: `raw` is the original `upload.wikimedia.org` URL, the block adds `license` and `licenseUrl`, the builder serves Wikimedia's standard thumbnail widths, and the page credits author, licence and the file page.
 
 ### Accuracy
 
-Rules were researched in October 2026 from the official NPS and California State Parks pages and recent third-party guides, by web search. Where sources disagree the text says so. Every page ends with the official pet-rules link and a "check before you go" box, because superintendents can close areas to dogs at any time. Fees and hotel pet policies are the least stable facts; treat them as "about" and confirm when booking.
+Rules were researched in October to December 2026 from the official NPS and state park agency pages and recent third-party guides, by web search. Where sources disagree the text says so. Every page ends with the official pet-rules link and a "check before you go" box, because superintendents can close areas to dogs at any time. Fees and hotel pet policies are the least stable facts; treat them as "about" and confirm when booking.
 
 ## Accounts and community (demo)
 

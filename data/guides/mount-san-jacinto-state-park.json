@@ -1,0 +1,264 @@
+{
+  "slug": "mount-san-jacinto-state-park",
+  "name": "Mount San Jacinto State Park",
+  "shortName": "Mount San Jacinto",
+  "type": "state",
+  "designation": "State Park",
+  "region": "San Jacinto Mountains",
+  "states": [
+    "California"
+  ],
+  "visits": {
+    "count": 2286854,
+    "year": 2023,
+    "approx": false,
+    "source": "CA State Parks Statistical Report",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": [
+    "Idyllwild",
+    "Palm Springs",
+    "Hemet"
+  ],
+  "tagline": "Dogs camp in Idyllwild. No tram ride, no wilderness trails.",
+  "summary": "Mount San Jacinto has two sides. The high country is reached by the Palm Springs Aerial Tramway or steep trails, and both the tram and the state wilderness are closed to dogs. The Idyllwild side has two campgrounds near town, and that is where your dog can stay with you.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring the dog only for a campground stay in Idyllwild, and plan your walks on national forest land outside the state wilderness.",
+  "photo": {
+    "id": "ppOwc2dVFPg",
+    "raw": "https://images.unsplash.com/photo-1788903838273-8b880921b4ca?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8TW91bnQlMjBTYW4lMjBKYWNpbnRvfGVufDB8MHx8fDE3OTczMDE3Njd8Mg&ixlib=rb-4.1.0",
+    "alt": "Sunrise lighting the rugged peaks of Mount San Jacinto above Palm Springs, with desert palms in front",
+    "author": "Hunter Owens",
+    "authorUrl": "https://unsplash.com/@owens",
+    "link": "https://unsplash.com/photos/rugged-mountains-with-warm-light-ppOwc2dVFPg"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "no",
+      "note": "No dogs in the state wilderness or on its trails"
+    },
+    {
+      "key": "camping",
+      "status": "yes",
+      "note": "Idyllwild and Stone Creek campgrounds only"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park"
+    },
+    {
+      "key": "water",
+      "status": "no",
+      "note": "No lake or beach access for dogs"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft or shorter, at all times"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee. $10 day use in Idyllwild; sites $25 to $45"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "Idyllwild Campground",
+      "detail": "Open all year, in the town of Idyllwild and within walking distance of shops and restaurants. The state's dog rule for this park names it as one of the two places dogs may go."
+    },
+    {
+      "name": "Stone Creek Campground",
+      "detail": "About 5 miles north of Idyllwild on Highway 243. Open spring, summer and fall. Quieter and more basic, with vault toilets and no showers."
+    },
+    {
+      "name": "Service animals",
+      "detail": "Trained service animals may go into the wilderness and ride the tram. Pets, therapy and emotional support animals do not count as service animals."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "The state wilderness",
+      "detail": "Except for trained service animals, all dogs are prohibited in the wilderness areas. That covers nearly all of the park's 50-plus miles of trail, including San Jacinto Peak and Round Valley."
+    },
+    {
+      "name": "The Palm Springs Aerial Tramway",
+      "detail": "Both the park and the tramway say pets are not allowed on the tram. So Long Valley and the trails at the top are out of reach with a dog."
+    },
+    {
+      "name": "Hike-in campgrounds",
+      "detail": "Round Valley, Tamarack Valley, Little Round Valley and Strawberry Junction are in the wilderness. The rules there list no dogs."
+    },
+    {
+      "name": "Day-use areas outside the campgrounds",
+      "detail": "The state's rule for this park says dogs are allowed only in the two campgrounds. Ask at the Idyllwild ranger station before walking a dog anywhere else in the park, including the nature trails."
+    }
+  ],
+  "hikes": [],
+  "hangouts": [
+    {
+      "name": "Idyllwild Campground",
+      "why": "Your base camp. Town is a short walk away, and the park headquarters is at the campground entrance."
+    },
+    {
+      "name": "Stone Creek Campground",
+      "why": "A quieter pine forest camp outside town, with electric sites. Closed in winter."
+    }
+  ],
+  "rules": [
+    "Dogs are allowed only in the Idyllwild and Stone Creek campgrounds.",
+    "No dogs in the state wilderness or on the Palm Springs Aerial Tramway. Trained service animals are the only exception.",
+    "Keep your dog on a leash no longer than 6 feet and under your control at all times.",
+    "Never leave your dog unattended. Overnight, campers must keep their dog in a tent or vehicle.",
+    "Vicious or unusually noisy dogs are not allowed in the park.",
+    "Clean up after your dog.",
+    "Campfires only in the campground fire rings, and only when fire restrictions allow."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. California State Parks' dog pages list no version of it for Mount San Jacinto."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "Idyllwild Campground",
+        "note": "Open all year. 28 sites, including full hook-up and electric. Flush toilets and coin showers. Trailers up to 24 feet. Reserve on ReserveCalifornia."
+      },
+      {
+        "name": "Stone Creek Campground",
+        "note": "Spring to fall. 44 tent and electric sites, vault toilets, no showers. Trailers up to 24 feet."
+      },
+      {
+        "name": "Fees",
+        "note": "About $25 a night for a tent site, $35 with electric, $45 with full hook-ups, plus $10 for a second vehicle. The ReserveCalifornia booking fee is about $8.25."
+      },
+      {
+        "name": "Not allowed",
+        "note": "The four hike-in wilderness campgrounds."
+      }
+    ],
+    "lodging": [],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "John Wayne National Forest trails near Idyllwild",
+      "distance": "All around Idyllwild. The San Jacinto Ranger District office is in town",
+      "why": "The forest around Idyllwild was called the San Bernardino National Forest until December 2026. The Forest Service says if you bring your dog on its trails, it should be on a leash. Many Idyllwild trails start on forest land and then cross into the state wilderness, where dogs are banned, so ask at the San Jacinto Ranger District office (54270 Pine Crest) which routes stay outside it.",
+      "url": "https://www.fs.usda.gov/r05/johnwayne/recreation/opportunities/hiking",
+      "maps": "San Jacinto Ranger District, 54270 Pine Crest, Idyllwild, CA"
+    },
+    {
+      "name": "Palomar Mountain State Park",
+      "distance": "In North San Diego County, a long drive south",
+      "why": "Another cool mountain park with a little more room for dogs: the campgrounds, designated paved park roads and Myers Fire Road. Dogs are still not allowed on its hiking trails.",
+      "url": "https://www.parks.ca.gov/?page_id=637",
+      "maps": "Palomar Mountain State Park, 19952 State Park Rd, Palomar, CA"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Winter snow and cold",
+      "level": "warn",
+      "detail": "The park brochure says snow normally covers the high country from November through April, with high winds and nights in the single digits. Idyllwild Campground stays open, so bring a warm bed and coat for your dog."
+    },
+    {
+      "title": "Fire restrictions",
+      "level": "info",
+      "detail": "Campfires can be banned on short notice when fire danger is high. In December 2026 the park lifted its restrictions at Idyllwild Campground. Check the park page before you go."
+    },
+    {
+      "title": "Summer weekends",
+      "level": "info",
+      "detail": "The brochure says summer days are usually in the 70s, and summer weekends fill quickly. Reserve your campsite early."
+    },
+    {
+      "title": "Storm closures",
+      "level": "info",
+      "detail": "After a December 2026 storm the Forest Service closed several roads in the San Jacinto Ranger District. Check forest alerts before driving to a trailhead."
+    }
+  ],
+  "wildlife": [
+    "The Forest Service says many black bears live in the forest and will walk through camps looking for food. Keep dog food and bowls packed away.",
+    "Rattlesnakes may appear in warm months, often on sunny rocks. Keep your dog on the trail and away from rock piles.",
+    "Ticks, mosquitoes and deer flies are present in the forest. Ticks can carry Lyme disease, so check your dog after every walk.",
+    "The Forest Service lists mountain lions among the forest's wildlife and posts safety tips for them. Keep your dog close on a short leash."
+  ],
+  "tips": [
+    "Do not drive to the tram with your dog. Pets cannot ride it, and the top station is the only way into the high country from Palm Springs.",
+    "Traveling with two adults? One can ride the tram or hike while the other stays with the dog in Idyllwild. A dog cannot be left alone at camp.",
+    "The park headquarters at Idyllwild Campground is open 8 am to 4 pm every day. Ask there which nearby trails are outside the state wilderness.",
+    "Pay the $10 day-use fee at the headquarters or with the LAZ parking app. A National Forest Adventure Pass is not sold there.",
+    "Stone Creek has no showers. Pick Idyllwild Campground if you want to wash a muddy dog."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "A crate or tent space for your dog at night",
+    "A warm dog coat and bed from fall to spring",
+    "Fresh water and a bowl",
+    "Waste bags",
+    "Tick remover and a flea and tick preventive",
+    "Current vaccination records and dog license"
+  ],
+  "vets": [
+    {
+      "name": "Sadie's Clinic for Pet Wellness",
+      "town": "Idyllwild"
+    },
+    {
+      "name": "Hemet Animal Hospital",
+      "town": "Hemet"
+    },
+    {
+      "name": "Small Animal Care Center",
+      "town": "San Jacinto"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California State Parks: Mount San Jacinto State Park",
+      "url": "https://www.parks.ca.gov/?page_id=636"
+    },
+    {
+      "label": "California State Parks: Visiting State Parks With Your Dog",
+      "url": "https://www.parks.ca.gov/Dogs"
+    },
+    {
+      "label": "Mount San Jacinto SP: Plan Your Visit",
+      "url": "https://www.parks.ca.gov/?page_id=26659"
+    },
+    {
+      "label": "Mount San Jacinto SP: Camping",
+      "url": "https://www.parks.ca.gov/?page_id=30376"
+    },
+    {
+      "label": "Mount San Jacinto SP: Hiking Trails",
+      "url": "https://www.parks.ca.gov/?page_id=30375"
+    },
+    {
+      "label": "Mount San Jacinto SP brochure (PDF)",
+      "url": "https://www.parks.ca.gov/pages/636/files/MtSanJacintoSPFinalWebLayout2018.pdf"
+    },
+    {
+      "label": "Palm Springs Aerial Tramway: Tickets (pet policy)",
+      "url": "https://pstramway.com/tickets/"
+    },
+    {
+      "label": "Palm Springs Aerial Tramway: Accessibility and service animals",
+      "url": "https://pstramway.com/accessibility/"
+    },
+    {
+      "label": "USFS John Wayne National Forest: Hiking",
+      "url": "https://www.fs.usda.gov/r05/johnwayne/recreation/opportunities/hiking"
+    },
+    {
+      "label": "USFS John Wayne National Forest: Respect Wildlife",
+      "url": "https://www.fs.usda.gov/r05/johnwayne/safety-ethics/respect-wildlife"
+    }
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=636",
+  "verified": "December 2026"
+}

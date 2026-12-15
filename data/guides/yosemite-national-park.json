@@ -5,9 +5,17 @@
   "type": "national",
   "designation": "National Park",
   "region": "Sierra Nevada",
+  "states": ["California"],
+  "visits": {
+    "count": 4278413, "year": 2025,
+    "approx": false,
+    "rank": 5, "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
   "nearestTowns": ["Mariposa", "Oakhurst", "Groveland", "El Portal"],
   "tagline": "Big granite views from paved paths. Almost no trails.",
-  "summary": "Yosemite follows the standard national park rule: dogs stay on pavement and in campgrounds. That still gets you Yosemite Falls, El Capitan Meadow, Glacier Point and a lot of riverbank. What it does not get you is any real hiking, and no lodge or tent cabin in the park takes pets.",
+  "summary": "Yosemite follows the standard national park rule: dogs stay on pavement and in campgrounds. That still gets you Yosemite Falls, El Capitan views, Glacier Point and miles of paved valley path. What it does not get you is any real hiking, and no lodge or tent cabin in the park takes pets.",
   "score": 2,
   "scoreLabel": "Limited",
   "verdict": "Bring your dog for a camping trip with easy valley strolls. Leave them home if hiking is the point of the trip.",
@@ -23,7 +31,7 @@
     {"key": "trails",  "status": "no",   "note": "Paved paths and one meadow loop only"},
     {"key": "camping", "status": "yes",  "note": "Most drive-in campgrounds; not Camp 4 or group sites"},
     {"key": "lodging", "status": "no",   "note": "No pets in any lodge, cabin or tent cabin inside the park"},
-    {"key": "water",   "status": "some", "note": "Merced River banks next to paved paths and campgrounds"},
+    {"key": "water",   "status": "no",   "note": "Park rules keep pets off all beaches, meadows and waterways"},
     {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
     {"key": "fee",     "status": "info", "note": "No pet fee. $35 per car entry, good for 7 days"}
   ],
@@ -34,11 +42,12 @@
     {"name": "Glacier Point", "detail": "The paved 0.3-mile path from the parking lot to the famous overlook is open to dogs. Road usually open late May to October."},
     {"name": "Wawona Meadow Loop", "detail": "The one real trail dogs may use: a 3.5-mile dirt loop road around Wawona Meadow, near the Wawona Hotel."},
     {"name": "Campgrounds", "detail": "Every drive-in campground, except walk-in campgrounds like Camp 4 and all group sites."},
-    {"name": "Picnic areas and parking lots", "detail": "Including Cathedral Beach, Swinging Bridge, El Capitan and Church Bowl picnic areas."}
+    {"name": "Picnic areas and parking lots", "detail": "Including Cathedral Beach, Swinging Bridge, El Capitan and Church Bowl picnic areas. Stay on the developed part. The beach and the river are closed to pets."}
   ],
   "notAllowed": [
     {"name": "Every unpaved trail", "detail": "That includes the Mist Trail, Four Mile Trail, Mirror Lake trail, Vernal Fall and Nevada Fall. The paved road to Mirror Lake is fine; the dirt loop around it is not."},
     {"name": "Mariposa Grove of Giant Sequoias", "detail": "No dogs anywhere in the grove, carried or not. Try the paved path at Tuolumne Grove instead, and stay on the pavement there."},
+    {"name": "Meadows, beaches and waterways", "detail": "The park's pet page lists all three as closed to pets. That means no wading in the Merced River and no walking out into the meadows, even on leash."},
     {"name": "Shuttle buses", "detail": "Dogs cannot ride the free Valley or Mariposa Grove shuttles, so plan to park near what you want to see."},
     {"name": "Lodging and tent cabins", "detail": "The Ahwahnee, Yosemite Valley Lodge, Curry Village, Housekeeping Camp, Wawona Hotel and White Wolf do not take pets."},
     {"name": "Buildings", "detail": "Visitor centers, stores and restaurants. Patios are at the manager's discretion."},
@@ -53,7 +62,7 @@
   ],
   "hangouts": [
     {"name": "Cook's Meadow and Sentinel Bridge", "why": "Classic Half Dome reflection spot at sunset, right off the paved path."},
-    {"name": "Cathedral Beach picnic area", "why": "Sandy river bar on the Merced with El Capitan straight across. Dogs on leash can wade at the edge."},
+    {"name": "Cathedral Beach picnic area", "why": "Sandy river bar on the Merced with El Capitan straight across. Enjoy it from the picnic tables: park rules keep pets off the beach itself and out of the river."},
     {"name": "El Capitan Meadow", "why": "Lie back and watch climbers on the wall. Stay on the roadside edge, as the meadow interior is closed for restoration."},
     {"name": "Tunnel View", "why": "The postcard view, from a paved parking lot. No walking required."},
     {"name": "Tuolumne Meadows (summer)", "why": "Paved road shoulders and the campground at 8,600 feet, cool when the Valley is hot. Tioga Road opens around late May."}
@@ -68,6 +77,11 @@
     "Rangers can fine you for violations. Fines start at $100 and go up for repeat offences.",
     "Service dogs are allowed everywhere; emotional support animals follow the pet rules."
   ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Yosemite runs a B.A.R.K. Ranger program. Stop at any Yosemite visitor center and pick up the pledge card. You do a few simple activities, learn the four rules (Bag waste, Always leash, Respect wildlife, Know where you can go) and sign the pledge. An official dog tag badge is sold at Yosemite Conservancy bookstores in the park. The park page does not list a price.",
+    "url": "https://www.nps.gov/articles/000/yosemitebarkranger.htm"
+  },
   "stay": {
     "camping": [
       {"name": "Upper Pines, Lower Pines and North Pines", "note": "In Yosemite Valley. Reserve on Recreation.gov up to 5 months ahead; they sell out in minutes."},
@@ -84,20 +98,45 @@
     ],
     "boarding": [
       {"name": "Tenaya at Yosemite kennel and dog-sitting", "note": "Day kennel and sitters for guests, advance notice required. Lets you hike the Mist Trail or Mariposa Grove."},
-      {"name": "Yosemite Valley Stable kennel", "note": "Reports conflict on whether the seasonal in-park kennel still runs. Call the park at (209) 372-0200 before relying on it."}
+      {"name": "Yosemite Valley Stable kennel", "note": "Do not count on it. The park's pet page no longer mentions a kennel, and an older NPS page says it closed in 2022 for repairs. Call the park at (209) 372-0200 before relying on it."}
     ]
   },
+  "alternatives": [
+    {
+      "name": "Lewis Creek Trail (Sierra National Forest)",
+      "distance": "About 7 miles south of the south entrance, on Highway 41",
+      "why": "A real forest hike with two waterfalls, and leashed dogs are welcome. It is about half a mile round trip to Corlieu Falls and 3 miles round trip to Red Rock Falls. The lot holds about a dozen cars, so go early. Watch for poison oak near Corlieu Falls, and ask about the creek crossing near Red Rock Falls, where a bridge has washed out before.",
+      "url": "https://www.yosemitehikes.com/not-yosemite/lewis-creek/lewis-creek.htm",
+      "maps": "Lewis Creek Trailhead, Highway 41, Oakhurst"
+    },
+    {
+      "name": "Other Sierra National Forest trails",
+      "distance": "South of the park, along Highway 41 toward Oakhurst",
+      "why": "The rule flips at the park boundary. The Park Service's own guide to the Sierra forests says pets are allowed in developed areas and on trails in the Sierra National Forest, on a leash of 6 feet or less. Call the forest office about the trail you pick before you drive.",
+      "url": "https://home.nps.gov/seki/planyourvisit/wherecani.htm",
+      "maps": "Sierra National Forest, Bass Lake Ranger District"
+    }
+  ],
   "seasons": [
     {"title": "Spring (April to June)", "level": "info", "detail": "Waterfalls at full roar and the paved paths are at their best. Expect spray at Lower Yosemite Fall and Bridalveil."},
     {"title": "Summer heat and crowds", "level": "warn", "detail": "Valley pavement reaches paw-burning temperatures by midday in July and August. Walk early, and bring more water than you think."},
     {"title": "Reservations", "level": "warn", "detail": "Peak-season entry reservations have been required in recent summers. Check the park website before you drive up."},
-    {"title": "Winter", "level": "info", "detail": "Glacier Point Road and Tioga Road close with snow. The Valley stays open and quiet, and dogs are fine on plowed paths."}
+    {"title": "Winter", "level": "info", "detail": "Glacier Point Road and Tioga Road close with snow. The Valley stays open and quiet, and dogs are fine on plowed paths. Pets are not allowed on unplowed roads covered in snow."}
   ],
   "wildlife": [
     "Black bears live throughout the park. Keep dog food, bowls and treats in the bear locker.",
     "Coyotes hunt in the Valley meadows and will approach small dogs. Keep the leash short at dawn and dusk.",
     "Rattlesnakes are common below 7,000 feet on sunny rock and roadsides from spring to fall.",
-    "Foxtails (barbed grass seeds) fill the meadows in summer and can lodge in paws, ears and noses."
+    "Foxtails (barbed grass seeds) fill the meadows in summer and can lodge in paws, ears and noses.",
+    "Harmful algae can bloom in park waters. The park asks visitors to report large blooms, which is one more reason to keep dogs out of the water."
+  ],
+  "tips": [
+    "Dogs cannot ride the shuttle, so pick one parking spot near Yosemite Falls and link the paved paths on foot from there.",
+    "Use the park's five-second test. Hold the back of your hand on the pavement. If you cannot keep it there for five seconds, it is too hot for paws.",
+    "Want a quieter walk? The park also allows leashed dogs on Chowchilla Mountain Road, the Four Mile and Eleven Mile fire roads (not the Four Mile Trail) and the old road down into Tuolumne Grove. They are lightly signed, so ask a ranger to mark them on your map.",
+    "At Tuolumne Grove, stay on the old road. The nature trail among the big trees is closed to dogs.",
+    "Traveling with two adults? Take turns on the Mist Trail while the other walks the dog on the paved paths. A dog cannot be left alone, even on a leash.",
+    "Pick up the B.A.R.K. Ranger pledge card at a visitor center on day one. It doubles as a cheat sheet for where dogs can go."
   ],
   "checklist": [
     "Water for two, and a collapsible bowl",
@@ -115,8 +154,12 @@
   "sources": [
     {"label": "NPS: Pets in Yosemite", "url": "https://www.nps.gov/yose/planyourvisit/pets.htm"},
     {"label": "NPS: Yosemite campgrounds", "url": "https://www.nps.gov/yose/planyourvisit/campgrounds.htm"},
-    {"label": "Tenaya at Yosemite pet policy", "url": "https://www.tenayalodge.com/"}
+    {"label": "Tenaya at Yosemite pet policy", "url": "https://www.tenayalodge.com/"},
+    {"label": "NPS: Become a Yosemite B.A.R.K. Ranger", "url": "https://www.nps.gov/articles/000/yosemitebarkranger.htm"},
+    {"label": "NPS: pets in the parks and the national forests", "url": "https://home.nps.gov/seki/planyourvisit/wherecani.htm"},
+    {"label": "Yosemite Hikes: Lewis Creek Trail", "url": "https://www.yosemitehikes.com/not-yosemite/lewis-creek/lewis-creek.htm"},
+    {"label": "DogTrekker: Lewis Creek Trail", "url": "https://dogtrekker.com/directories/lewis-creek-trail/"}
   ],
   "official": "https://www.nps.gov/yose/planyourvisit/pets.htm",
-  "verified": "October 2026"
+  "verified": "December 2026"
 }

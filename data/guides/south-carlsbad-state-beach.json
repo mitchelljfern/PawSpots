@@ -1,0 +1,258 @@
+{
+  "slug": "south-carlsbad-state-beach",
+  "name": "South Carlsbad State Beach",
+  "shortName": "South Carlsbad",
+  "type": "state",
+  "designation": "State Beach",
+  "region": "San Diego",
+  "states": [
+    "California"
+  ],
+  "visits": {
+    "count": 2002328,
+    "year": 2023,
+    "approx": false,
+    "source": "CA State Parks Statistical Report",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": [
+    "Carlsbad",
+    "Encinitas"
+  ],
+  "tagline": "Dogs welcome in the bluff-top campground, but not on the beach below.",
+  "summary": "South Carlsbad is a big, busy campground on a bluff above the ocean, with stairs down to a narrow beach. Leashed dogs are welcome in the campground. They are not allowed on the beach, and the state says dogs are allowed only in the campground.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring the dog if you are camping and happy with ocean views from the bluff. For sand time with your dog, drive south to Cardiff State Beach.",
+  "photo": {
+    "id": "Powerplant_Paradise_(Unsplash).jpg",
+    "raw": "https://upload.wikimedia.org/wikipedia/commons/5/56/Powerplant_Paradise_%28Unsplash%29.jpg",
+    "alt": "Sunset over the surf and sandstone bluffs at South Carlsbad State Beach, with the power plant stack in the distance",
+    "author": "Marcel Fuentes",
+    "authorUrl": "https://commons.wikimedia.org/wiki/File:Powerplant_Paradise_(Unsplash).jpg",
+    "link": "https://commons.wikimedia.org/wiki/File:Powerplant_Paradise_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "glance": [
+    {
+      "key": "trails",
+      "status": "no",
+      "note": "No dog trails. Walks stay on campground roads"
+    },
+    {
+      "key": "camping",
+      "status": "yes",
+      "note": "Dogs OK in the bluff-top campground"
+    },
+    {
+      "key": "lodging",
+      "status": "no",
+      "note": "No lodging in the park"
+    },
+    {
+      "key": "water",
+      "status": "no",
+      "note": "No dogs on the beach"
+    },
+    {
+      "key": "leash",
+      "status": "rule",
+      "note": "6 ft max, at all times; in tent or vehicle at night"
+    },
+    {
+      "key": "fee",
+      "status": "info",
+      "note": "No pet fee. Day use about $10, up to $20 at peak"
+    }
+  ],
+  "allowed": [
+    {
+      "name": "The campground",
+      "detail": "The park page and the state dog table both say: dogs allowed only in campground. That covers your campsite and the paved campground roads on top of the bluff."
+    },
+    {
+      "name": "Your campsite, day and night",
+      "detail": "Your dog can hang out at the site on a leash. At night the campground map says pets must be kept in a vehicle or tent."
+    }
+  ],
+  "notAllowed": [
+    {
+      "name": "The beach",
+      "detail": "Dogs are not allowed on the beach. The park's alert says dogs are prohibited on South Carlsbad State Beaches, and the campground map says that, except for service animals, dogs are not permitted on the beach."
+    },
+    {
+      "name": "The beach stairways",
+      "detail": "Stairs lead from the campground down to the beach. No state page lists the stairs as open to dogs, and they only go to the beach, where dogs are banned. Keep your dog up on the bluff."
+    },
+    {
+      "name": "North and South Ponto day-use areas",
+      "detail": "These two beach day-use areas sit outside the campground. The state says dogs are allowed only in the campground, so leave the dog out of a Ponto beach day."
+    },
+    {
+      "name": "The bluff edges",
+      "detail": "The posted order says everyone must stay off the cliff bluffs and set up gear at least 10 feet back. The campground map also asks you to keep off the berm and bluff plantings."
+    },
+    {
+      "name": "Batiquitos Lagoon",
+      "detail": "The lagoon next to the park is a no-take marine conservation area. Swimming and wading are prohibited there."
+    },
+    {
+      "name": "Buildings and off leash anywhere",
+      "detail": "State rules keep dogs, except service animals, out of buildings. There is no off-leash area in the park."
+    }
+  ],
+  "hikes": [],
+  "hangouts": [
+    {
+      "name": "Ocean campsites on the bluff",
+      "why": "Most campsites face the ocean from the bluff. You and your dog get the view and the sound of the waves without breaking the beach rule."
+    },
+    {
+      "name": "Pelican Point group site",
+      "why": "A fenced group campsite for up to 40 people, handy for a family trip with dogs. Reserve it on ReserveCalifornia as North Loop (Group Site)."
+    }
+  ],
+  "rules": [
+    "Dogs are allowed only in the campground. No dogs on the beach.",
+    "Keep your dog on a leash no longer than 6 feet and under physical control at all times.",
+    "At night, keep your dog inside your vehicle or tent.",
+    "Never leave your dog unattended.",
+    "Noisy or vicious dogs are not allowed.",
+    "Clean up after your dog.",
+    "Stay off the cliff bluffs and keep gear at least 10 feet from the edge.",
+    "The posted order closes the park to public use from 11 pm to 6 am. Campground quiet hours are 10 pm to 6 am.",
+    "Proof of shots and a valid dog license may be required."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. California State Parks' dog pages list no version of it for South Carlsbad."
+  },
+  "stay": {
+    "camping": [
+      {
+        "name": "South Carlsbad State Beach Campground",
+        "note": "About 220 bluff-top sites. Dogs OK. The campground map lists about $50 inland and $70 ocean for tent sites, more with hookups. Reserve on ReserveCalifornia."
+      },
+      {
+        "name": "San Elijo State Beach Campground",
+        "note": "Another state bluff-top campground about 15 minutes south. The state lists dogs as allowed only in the campground there too."
+      }
+    ],
+    "lodging": [],
+    "boarding": []
+  },
+  "alternatives": [
+    {
+      "name": "Cardiff State Beach",
+      "distance": "About 15 minutes south on Highway 101",
+      "why": "The one nearby state beach where leashed dogs can walk on the sand. The state allows dogs at Cardiff Reef and Seaside on a leash of 6 feet or less.",
+      "url": "https://www.parks.ca.gov/?page_id=656",
+      "maps": "Cardiff State Beach, Cardiff, CA"
+    },
+    {
+      "name": "Palomar Mountain State Park",
+      "distance": "Inland in North San Diego County, roughly 1.5 hours away",
+      "why": "A cool mountain forest. Leashed dogs may use the campgrounds, designated paved park roads and Myers Fire Road. They are not allowed on the hiking trails.",
+      "url": "https://www.parks.ca.gov/?page_id=637",
+      "maps": "Palomar Mountain State Park, Palomar Mountain, CA"
+    }
+  ],
+  "seasons": [
+    {
+      "title": "Peak season crowds",
+      "level": "info",
+      "detail": "The park calls the campground very popular, especially in summer. From March to November stays are limited to 7 nights in a row, and to 14 nights from December to February. Book early."
+    },
+    {
+      "title": "Rough surf and unstaffed towers",
+      "level": "warn",
+      "detail": "The campground map warns the ocean can be dangerous any time of year. Towers are often staffed in summer, lightly in spring and fall, and not in winter. Your dog stays off the beach anyway, but take care on the stairs with kids."
+    },
+    {
+      "title": "Bluff edges",
+      "level": "danger",
+      "detail": "The campground sits on a high bluff. The posted order keeps everyone off the cliff bluffs. Keep a short leash near the edge so your dog cannot pull you toward it."
+    },
+    {
+      "title": "Juvenile curfew in spring",
+      "level": "info",
+      "detail": "From March 1 to May 1 the posted order sets a curfew for anyone under 18 from 8 pm to 6 am. Plan evening dog walks with an adult."
+    }
+  ],
+  "wildlife": [
+    "The campground map warns about squirrels and asks you not to feed wildlife, so keep dog food and treats packed away and do not let your dog chase them.",
+    "Batiquitos Lagoon next door is a no-take marine conservation area where more than sixty-five kinds of fish now live. Keep your dog out of the water.",
+    "The state keeps dogs off most beaches because they often disturb wildlife, especially birds."
+  ],
+  "tips": [
+    "You cannot turn into the campground from Poinsettia Lane. Head north on Carlsbad Boulevard, make the first legal U-turn at Breakwater Road, then drive south to the entrance.",
+    "Check-in is at 2 pm with no early check-in. Check-out is at noon.",
+    "The campground map says products like Ajax, Comet and diatomaceous earth may not be scattered on the ground. That keeps them away from paws and noses too.",
+    "There is drinking water in the park, but the token showers are for registered campers only. Bring a bowl and a towel.",
+    "A second or third car costs about $15 per night and must park inside your campsite. There is no extra parking.",
+    "The Camp Store near the entrance sells ice, firewood and basic supplies, but its parking is limited."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "A crate or a tent your dog can sleep in at night",
+    "Water bowl",
+    "Waste bags",
+    "Proof of rabies shots and your dog license",
+    "A towel and a shade cover for the campsite"
+  ],
+  "vets": [
+    {
+      "name": "Aviara Animal Health Center",
+      "town": "Carlsbad"
+    },
+    {
+      "name": "La Costa Animal Hospital",
+      "town": "Carlsbad"
+    },
+    {
+      "name": "VCA California Veterinary Specialists Carlsbad",
+      "town": "Carlsbad"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California State Parks: South Carlsbad State Beach",
+      "url": "https://www.parks.ca.gov/?page_id=660"
+    },
+    {
+      "label": "California State Parks: Visiting State Parks With Your Dog",
+      "url": "https://www.parks.ca.gov/Dogs"
+    },
+    {
+      "label": "South Carlsbad SB campground map and rules (PDF)",
+      "url": "https://www.parks.ca.gov/pages/660/files/SouthCarlsbadSBCampMap_092825_FINAL.pdf"
+    },
+    {
+      "label": "South Carlsbad SB Posted Order No. 935-652-001 (March 2026, PDF)",
+      "url": "https://www.parks.ca.gov/pages/660/files/2026%20SDCD%20Posted%20Order%20-%20South%20Carlsbad%20SB%20-%20ADA.pdf"
+    },
+    {
+      "label": "California State Parks: Batiquitos Lagoon SMCA",
+      "url": "https://www.parks.ca.gov/?page_id=27932"
+    },
+    {
+      "label": "California State Parks: San Diego Coast brochure (PDF)",
+      "url": "https://www.parks.ca.gov/pages/660/files/SanDiegoCoastWebLayout041509.pdf"
+    },
+    {
+      "label": "California State Parks: Pelican Point",
+      "url": "https://www.parks.ca.gov/?page_id=26145"
+    },
+    {
+      "label": "California State Parks: Cardiff State Beach",
+      "url": "https://www.parks.ca.gov/?page_id=656"
+    },
+    {
+      "label": "California State Parks: Palomar Mountain State Park",
+      "url": "https://www.parks.ca.gov/?page_id=637"
+    }
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=660",
+  "verified": "December 2026"
+}

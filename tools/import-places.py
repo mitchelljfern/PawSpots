@@ -36,6 +36,8 @@ BARS = {
     # Orange County batch 1
     "Green Cheek Beer Co.", "Riip Beer Co.", "Docent Brewing", "OC Local Taproom",
     "Laguna Beach Beer Company",
+    # San Diego batch 1
+    "Mission Brewery", "Societe Brewing Company", "Bagby Beer Company",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",

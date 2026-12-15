@@ -41,6 +41,8 @@ BARS = {
     # Mountains and desert batch 1
     "Big Bear Mountain Brewery", "Big Bear Lake Brewing Company", "Whiskey Dave's",
     "The Tiny Pony Tavern", "Joshua Tree Saloon",
+    # Costa Mesa and Newport Beach batch 1
+    "Salty Bear Brewing", "Woody's Wharf",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",

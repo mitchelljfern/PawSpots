@@ -129,5 +129,29 @@
     "author": "Robb Hannawacker, National Park Service",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Oasis_of_Mara;_Twentynine_Palms,_CA_-_03.jpg"
+  },
+  "balboa-inn": {
+    "file": "balboa-inn.jpg",
+    "place": "Balboa Inn",
+    "alt": "The Spanish Colonial Revival front of the historic Balboa Inn",
+    "author": "Epolk",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Balboa_Inn.JPG"
+  },
+  "balboa-bay-resort": {
+    "file": "balboa-bay-resort.jpg",
+    "place": "Balboa Bay Resort",
+    "alt": "Balboa Bay Resort seen across Newport Harbor",
+    "author": "Don Ramey Logan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Balboa_Bay_Resort_by_Don_Ramey_Logan.jpg"
+  },
+  "upper-newport-bay": {
+    "file": "upper-newport-bay.jpg",
+    "place": "Upper Newport Bay Nature Preserve",
+    "alt": "Wigeons and godwits on the mudflats of Upper Newport Bay",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Upper_Newport_Bay_Ecological_Reserve_02.jpg"
   }
 }

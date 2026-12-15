@@ -441,11 +441,16 @@ const TICON = (t,c='currentColor',s=14)=>({
  hotel:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M3 19v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 19h18M3 19v2M21 19v2M7 10V7h4v3"/><circle cx="7" cy="13.5" r="0.5" fill="${c}"/></svg>`,
  store:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l1.5-4h13L20 8M4 8v12h16V8M4 8h16M9 20v-6h6v6"/></svg>`,
  // A fire hydrant for dog parks — unmistakable at pin size.
- park:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 21h11M9 21v-8h6v8M9 13V9.5a3 3 0 0 1 6 0V13M6.5 14.5h2.5M15 14.5h2.5M10 6.5h4"/></svg>`
+ park:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 21h11M9 21v-8h6v8M9 13V9.5a3 3 0 0 1 6 0V13M6.5 14.5h2.5M15 14.5h2.5M10 6.5h4"/></svg>`,
+ // Two rolling waves for beaches.
+ beach:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5 2.4 1.5 4 1.5 2.4-1.5 3-1.5M2.5 16c1.6 0 2.4-1.5 4-1.5s2.4 1.5 4 1.5 2.4-1.5 4-1.5 2.4 1.5 4 1.5 2.4-1.5 3-1.5"/></svg>`,
+ // A mountain with a summit path for trails.
+ trail:`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 20.5 9.5 8l4 7 2.5-4 5.5 9.5z"/><path d="M8 13.5l1.5 1 1.5-1"/></svg>`
 }[t]);
 const AMEN = {water:'Water bowls', menu:'Dog menu', treats:'Free treats', offleash:'Off-leash area', shade:'Shade', beds:'Dog beds',
               fenced:'Fully fenced', smalldog:'Small-dog area', wash:'Self-serve wash', raw:'Raw & fresh food'};
-const TYPES = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee', hotel:'Hotel', store:'Pet store', park:'Dog park'};
+const TYPES = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee', hotel:'Hotel', store:'Pet store', park:'Dog park',
+               beach:'Beach', trail:'Trail'};
 
 /* ============ sample data — Orange County ============ */
 /* PLACES:START */
@@ -689,12 +694,12 @@ function renderMarkers(list){
       zIndexOffset:p.featured?500:0,
       keyboard:true,
       title:`${p.name} — ${TYPES[p.type]}`,
-      alt:`${p.name}, ${TYPES[p.type]}, ${p.friendly==='full'?'dog-friendly inside and outside':'patio only'}`
+      alt:`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`
     });
     m.on('click',()=>selectPlace(p.id));
     m.addTo(map);
     const el = m.getElement();
-    if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${p.friendly==='full'?'dog-friendly inside and outside':'patio only'}`); }
+    if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`); }
     markers.set(p.id,m);
   });
 }
@@ -723,6 +728,16 @@ const CHECK = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" strok
 function friendlyInfo(p){
   if(p.type==='park') return {cls:'full', icon:ICONS.offleash, label:'Off-leash park',
     title:'Off-leash park', body:'Dogs can run off-leash here.'};
+  // Beaches and trails: off-leash only where the data says so; the blurb carries
+  // the hours and any stretch where dogs must turn back.
+  if(p.type==='beach' || p.type==='trail'){
+    const where = p.type==='beach' ? 'beach' : 'trail';
+    return p.amen.includes('offleash')
+      ? {cls:'full', icon:ICONS.offleash, label:`Off-leash ${where}`,
+         title:`Off-leash ${where}`, body:'Dogs can run off-leash here. Check the notes for hours and limits.'}
+      : {cls:'full', icon:CHECK, label:'Leashed dogs welcome',
+         title:'Leashed dogs welcome', body:'Dogs are welcome on a leash. Check the notes for hours and limits.'};
+  }
   if(p.type==='store') return {cls:'full', icon:CHECK, label:'Dogs welcome inside',
     title:'Dogs welcome inside', body:'Leashed dogs can come in and shop with you.'};
   if(p.friendly==='full') return {cls:'full', icon:CHECK, label:'Inside + outside',
@@ -886,7 +901,7 @@ function chipSet(containerId){
   mk(null,'All');
   // Only offer a type that something in the data actually is — otherwise the
   // chip is a guaranteed empty result. Reappears on its own when data arrives.
-  Object.entries(TYPES).filter(([t])=>PLACES.some(p=>p.type===t)).forEach(([t,l])=>mk(t,l+'s'));
+  Object.entries(TYPES).filter(([t])=>PLACES.some(p=>p.type===t)).forEach(([t,l])=>mk(t,l+(l.endsWith('ch')?'es':'s')));
 }
 function syncChips(){
   document.querySelectorAll('.chip[data-type]').forEach(b=>{

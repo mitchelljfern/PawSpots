@@ -1,0 +1,153 @@
+{
+  "slug": "grand-canyon-national-park",
+  "name": "Grand Canyon National Park",
+  "shortName": "Grand Canyon",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northern Arizona",
+  "states": ["Arizona"],
+  "visits": {
+    "count": 4430653,
+    "year": 2025,
+    "approx": false,
+    "rank": 4,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Tusayan", "Williams", "Flagstaff"],
+  "tagline": "13 miles of rim trail and a kennel. Nothing below the rim.",
+  "summary": "The Grand Canyon is kinder to dogs than most big national parks. On the South Rim, leashed dogs can walk every trail above the rim, including the 13-mile Rim Trail with its famous views. The hard line is the rim itself: no pets on any trail that drops into the canyon. A kennel in the Village and pet rooms at Yavapai Lodge make the trip workable.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring your dog for South Rim views and long rim walks. Book the kennel if you want to hike into the canyon.",
+  "photo": {
+    "id": "HleqO6kuL9c",
+    "raw": "https://images.unsplash.com/photo-1535044243240-144dc3ae56a5?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8R3JhbmQlMjBDYW55b24lMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5MTM5OHwy&ixlib=rb-4.1.0",
+    "alt": "Layered canyon walls and buttes at sundown in Grand Canyon National Park",
+    "author": "Jennifer Rogalla",
+    "authorUrl": "https://unsplash.com/@vioiola",
+    "link": "https://unsplash.com/photos/landscape-of-mountain-HleqO6kuL9c"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "South Rim trails above the rim only; none into the canyon"},
+    {"key": "camping", "status": "yes",  "note": "Mather, Desert View and Trailer Village"},
+    {"key": "lodging", "status": "some", "note": "Yavapai Lodge West pet rooms only"},
+    {"key": "water",   "status": "no",   "note": "No river access; the Colorado is far below the rim"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. $35 per car entry, good for 7 days"}
+  ],
+  "allowed": [
+    {"name": "South Rim trails above the rim", "detail": "The park says leashed pets are allowed on trails above the rim. The main one is the Rim Trail, about 13 miles from the South Kaibab Trailhead to Hermits Rest, mostly paved."},
+    {"name": "South Rim developed areas", "detail": "Grand Canyon Village, viewpoints, parking lots and picnic spots are all fine on a leash."},
+    {"name": "South Rim campgrounds", "detail": "Mather Campground, Desert View Campground and Trailer Village all take leashed pets."},
+    {"name": "Yavapai Lodge pet rooms", "detail": "The only in-park lodge with pet-friendly rooms. They are in Yavapai Lodge West."},
+    {"name": "North Rim: two routes only", "detail": "The bridle trail that links to the North Kaibab Trailhead, and the Arizona Trail north to the park entrance station. Both were listed as closed after the 2025 Dragon Bravo Fire, so check the North Rim status page."},
+    {"name": "Tuweep: roads and campground", "detail": "At this remote area, leashed pets may be on established roads and in the campground, nowhere else."}
+  ],
+  "notAllowed": [
+    {"name": "Anywhere below the rim", "detail": "No pets on Bright Angel, South Kaibab, North Kaibab or any other trail into the canyon. The park says these trails are narrow, steep and shared with mules, and dogs can draw in cougars and coyotes."},
+    {"name": "Park shuttle buses", "detail": "Pets cannot ride any park shuttle. Plan to walk or drive between stops."},
+    {"name": "Most park lodging", "detail": "Pets are not allowed in park lodges, except in a pet-friendly room at Yavapai Lodge."},
+    {"name": "Other North Rim trails", "detail": "Apart from the bridle trail and the Arizona Trail section, the North Rim is closed to pets. There is no kennel there."},
+    {"name": "Left alone", "detail": "Pets may not be left tied up or unattended outside or in a vehicle."}
+  ],
+  "hikes": [
+    {"name": "Rim Trail: Mather Point to Yavapai Geology Museum", "distance": "0.7 mi one way", "difficulty": "Easy", "surface": "Paved", "why": "Short, paved and right on the edge. Water is available at the museum and at the Visitor Center.", "maps": "Mather Point, Grand Canyon"},
+    {"name": "Rim Trail: Mather Point to Grand Canyon Village", "distance": "2.5 mi one way", "difficulty": "Easy", "surface": "Paved", "why": "Mostly downhill heading west, with canyon views most of the way. Hot and sunny in summer, so go early. You must walk back, as dogs cannot ride the shuttle.", "maps": "Rim Trail, Grand Canyon Village"},
+    {"name": "Rim Trail, full length", "distance": "About 13 mi one way, pick any section", "difficulty": "Easy to moderate", "surface": "Mostly paved, some dirt", "why": "Runs from the South Kaibab Trailhead to Hermits Rest. The Hermit Road part mixes dirt and pavement, with some steep grades and steps. No water west of Bright Angel Lodge.", "maps": "Rim Trail, Grand Canyon South Rim"},
+    {"name": "North Rim Bridle Trail", "distance": "1.2 mi one way", "difficulty": "Easy", "surface": "Hard-packed dirt", "why": "The one North Rim path open to dogs, running to the North Kaibab Trailhead. Listed as closed after the 2025 fire, so confirm it has reopened before you drive there.", "maps": "North Kaibab Trailhead"}
+  ],
+  "hangouts": [
+    {"name": "Mather Point", "why": "The classic first view of the canyon, a short walk from the Visitor Center parking lots."},
+    {"name": "Yavapai Geology Museum area", "why": "Wide canyon views on the paved Rim Trail, with water close by."},
+    {"name": "Grand Canyon Village rim walk", "why": "Paved path along the edge past the historic buildings. Several places to fill a water bowl."},
+    {"name": "Desert View", "why": "Developed viewpoint at the east end of the park with its own pet-friendly campground."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet, at all times.",
+    "No pets below the canyon rim, on any trail.",
+    "Do not leave a pet tied up or unattended, outside or in a vehicle.",
+    "Never leave a pet in a closed car in hot weather.",
+    "Pick up waste and put it in the nearest trash can.",
+    "Pets cannot ride park shuttle buses.",
+    "Pets stay out of park lodging, unless you booked a pet-friendly room at Yavapai Lodge.",
+    "Service dogs may go below the rim. The park asks handlers to check in with the Backcountry Information Center first. Emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "The park's pet page says Grand Canyon does not currently have a B.A.R.K. program or tags. It still asks owners to follow the B.A.R.K. rules: bag your poop, always wear a leash, respect wildlife, know where you can go.",
+    "url": "https://www.nps.gov/grca/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Mather Campground", "note": "In Grand Canyon Village at about 7,000 feet. No hookups. Reserve on Recreation.gov up to 6 months ahead. Peak season is March 1 to November 30."},
+      {"name": "Desert View Campground", "note": "East end of the South Rim. Leashed pets allowed. Check Recreation.gov for the season."},
+      {"name": "Trailer Village", "note": "RV park in the Village. Leashed pets allowed."},
+      {"name": "Tusayan-Montane Campground (Kaibab National Forest)", "note": "Formerly Ten-X. About 4 miles south of the park entrance. No hookups or showers. Reserve on Recreation.gov."}
+    ],
+    "lodging": [
+      {"name": "Yavapai Lodge West (in the park)", "note": "The only in-park pet rooms. About $40 per pet, per night, per the lodge website."},
+      {"name": "Holiday Inn Resort Grand Canyon, Tusayan", "note": "BringFido lists up to 2 pets of any size, about $35 per pet per night. Pets cannot be left alone."},
+      {"name": "Canyon Plaza Premier Studio and Apartments, Tusayan", "note": "BringFido lists up to 2 pets, 80 pounds combined, about $50 per stay. Confirm with the hotel."}
+    ],
+    "boarding": [
+      {"name": "Grand Canyon Kennel (South Rim)", "note": "Near Maswik Lodge. Dogs and cats, day or overnight. Open daily 7:30 am to 5 pm. Call 928-638-0534 to reserve. Proof of shots required: rabies, DHLP, bordetella and parvo for dogs. Fees are not posted, so ask when you call."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Kaibab National Forest: Arizona Trail near Tusayan", "distance": "Borders the park on the south; trailheads off Highway 64 north of Tusayan", "why": "Miles of forest trail with no rim rule and far fewer people. The Forest Service lists no dog ban here. The usual national forest rule is a 6-foot leash in developed sites and firm control elsewhere.", "url": "https://fs.usda.gov/r03/kaibab/recreation/trails/arizona-trail-101-tusayan", "maps": "Arizona Trail Tusayan Trailhead"},
+    {"name": "Vishnu Trail at Grandview Lookout Tower", "distance": "About 11 mi east of the Village, just outside the park", "why": "A 1.1-mile scenic loop in the national forest, starting just north of the historic lookout tower. Reach it from Highway 64 near Grandview Point by a short gravel road.", "url": "https://fs.usda.gov/r03/kaibab/recreation/tusayan-ranger-district", "maps": "Grandview Lookout Tower, Kaibab National Forest"},
+    {"name": "Red Butte Trail", "distance": "In the Tusayan Ranger District, outside the park", "why": "A short but fairly steep forest trail of about 1.25 miles. A real climb for a fit dog, which the park cannot offer.", "url": "https://fs.usda.gov/r03/kaibab/recreation/tusayan-ranger-district", "maps": "Red Butte Trailhead, Arizona"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "danger", "detail": "The park warns that pavement, wood, metal and sand can pass 145 degrees. If you cannot hold your bare foot on it for 10 seconds, it is too hot for paws. Avoid walks between 10 am and 4 pm."},
+    {"title": "Hot cars", "level": "danger", "detail": "A car can reach 99 degrees inside within 10 minutes. Leaving a pet in one can bring a fine or a court date."},
+    {"title": "Altitude", "level": "warn", "detail": "The South Rim sits at about 7,000 feet. The park notes that elevation as well as heat can affect pets. Take it slow on day one and carry extra water."},
+    {"title": "Elk calving and rut", "level": "warn", "detail": "Cow elk guard calves in late spring and early summer. Bulls are aggressive from August into early winter. Give every elk a wide berth."},
+    {"title": "North Rim season", "level": "info", "detail": "The North Rim closes for winter. It closed November 30, 2026 and is expected to reopen May 15, 2027. Fire damage from 2025 still limits what is open."}
+  ],
+  "wildlife": [
+    "Elk: the park calls them one of its most dangerous animals. Stay at least 100 feet away, and turn around if one is on the path.",
+    "Rock squirrels cause the most visitor injuries. Keep your dog from chasing them, and stay 20 feet back.",
+    "Rabies, plague and hantavirus are present in park wildlife. Keep your dog away from rodents and any dead animal.",
+    "Mountain lions and coyotes live here. The park says pets can attract them, one reason dogs are banned below the rim.",
+    "Deer, bighorn sheep and California condors: keep at least 75 feet away."
+  ],
+  "tips": [
+    "Dogs cannot ride shuttles, so every Rim Trail walk is out and back. Park at the Visitor Center lots and start from Mather Point.",
+    "Want to hike into the canyon? Book the Grand Canyon Kennel well ahead for summer and holidays, and bring vaccination papers.",
+    "The kennel closes at 5 pm. For a later pickup you must go to Maswik Lodge in person, so plan your hike around it.",
+    "Fill bottles in the Village or at the Visitor Center. There is no water on the Rim Trail west of Bright Angel Lodge.",
+    "Walk at sunrise in summer. The light is best and the pavement is still cool.",
+    "Visitors from outside the US age 16 and up pay an extra $100 each on top of the entry fee, unless they hold an annual pass."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water for you and the dog, plus a bowl",
+    "Booties or paw wax for hot pavement",
+    "Waste bags",
+    "Vaccination records for the kennel",
+    "ID tag with your mobile number",
+    "A warm layer or blanket for cold rim nights"
+  ],
+  "vets": [
+    {"name": "Williams Veterinary Wellness", "town": "Williams"},
+    {"name": "Canyon Pet Hospital", "town": "Flagstaff"},
+    {"name": "Veterinary Emergency and Specialty Center of Northern Arizona", "town": "Flagstaff"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Grand Canyon", "url": "https://www.nps.gov/grca/planyourvisit/pets.htm"},
+    {"label": "NPS: Grand Canyon Kennel", "url": "https://www.nps.gov/places/000/grand-canyon-kennel.htm"},
+    {"label": "NPS: Rim Trail at Mather Point", "url": "https://www.nps.gov/places/rim-trail-mather-point.htm"},
+    {"label": "NPS: Day hiking", "url": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm"},
+    {"label": "NPS: Fees and passes", "url": "https://www.nps.gov/grca/planyourvisit/fees.htm"},
+    {"label": "NPS: North Rim status", "url": "https://www.nps.gov/grca/northrimstatus.htm"},
+    {"label": "NPS: Elk danger", "url": "https://www.nps.gov/grca/learn/nature/elk-danger.htm"},
+    {"label": "NPS: Warnings to pet parents (2017)", "url": "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-issues-warnings-to-pet-parents.htm"},
+    {"label": "Yavapai Lodge: pet-friendly rooms", "url": "https://www.visitgrandcanyon.com/yavapai-lodge/pet-friendly"},
+    {"label": "Kaibab National Forest: Tusayan Ranger District", "url": "https://fs.usda.gov/r03/kaibab/recreation/tusayan-ranger-district"}
+  ],
+  "official": "https://www.nps.gov/grca/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

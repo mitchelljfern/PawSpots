@@ -1,0 +1,150 @@
+{
+  "slug": "capitol-reef-national-park",
+  "name": "Capitol Reef National Park",
+  "shortName": "Capitol Reef",
+  "type": "national",
+  "designation": "National Park",
+  "region": "South-central Utah",
+  "states": ["Utah"],
+  "visits": {
+    "count": 1388476,
+    "year": 2025,
+    "approx": false,
+    "rank": 22,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Torrey", "Hanksville"],
+  "tagline": "Orchards, a river path and red cliffs. Few trails for dogs.",
+  "summary": "Capitol Reef is kinder to dogs than most Utah parks, but only in the green Fruita area. Leashed dogs can walk two short paths by the Fremont River, wander the open fruit orchards, and stay in the campground. Every other hiking trail and all of the backcountry is closed to pets.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a relaxed day or a camping night in Fruita. For long hikes, plan on the national forests and state parks nearby.",
+  "photo": {
+    "id": "5fT0OZ-yxd0",
+    "raw": "https://images.unsplash.com/photo-1646579079898-9dbd8e234078?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8Q2FwaXRvbCUyMFJlZWYlMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5MTUyN3wy&ixlib=rb-4.1.0",
+    "alt": "The Castle, a jagged sandstone rock formation above red cliffs in Capitol Reef National Park, under a blue sky",
+    "author": "Aiden Guinnip",
+    "authorUrl": "https://unsplash.com/@aidenguinnip",
+    "link": "https://unsplash.com/photos/a-mountain-with-a-flag-on-top-of-it-5fT0OZ-yxd0"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "Two short Fruita paths only. No other trails"},
+    {"key": "camping", "status": "yes",  "note": "Fruita Campground. Never leave pets alone there"},
+    {"key": "lodging", "status": "no",   "note": "No lodging in the park. Pet rooms in Torrey"},
+    {"key": "water",   "status": "some", "note": "Fremont River runs beside the legal path"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $20 per car entry"}
+  ],
+  "allowed": [
+    {"name": "Visitor center to Fruita Campground trail", "detail": "A path linking the visitor center and the campground. Leashed pets and bikes may use it."},
+    {"name": "Fremont River Trail, first part", "detail": "From the campground to the south end of Hattie's Field, where there is a gate. This is the flat riverside stroll. Dogs must turn around at the gate, before the trail climbs."},
+    {"name": "Open orchards", "detail": "Dogs may walk in any orchard that is unfenced or unlocked. Fruita has about 2,000 fruit trees, so this is a lot of shady grass."},
+    {"name": "Chesnut and Doc Inglesby picnic areas", "detail": "Two grassy picnic areas on the Scenic Drive, about three quarters of a mile from the visitor center. Drinking water is available."},
+    {"name": "Campgrounds", "detail": "Pets are allowed in campgrounds on leash. They may not be left alone there."},
+    {"name": "Roads and parking areas", "detail": "Dogs may be within 50 feet of the center line of any road open to public vehicles, paved or dirt, and in public parking areas."}
+  ],
+  "notAllowed": [
+    {"name": "All other hiking trails", "detail": "Only the two Fruita paths are open. Every other trail in the park is closed to pets."},
+    {"name": "Fremont River Trail past the gate", "detail": "The upper part, where the trail climbs to the viewpoint, is closed to dogs."},
+    {"name": "Backcountry", "detail": "No pets on backcountry routes, in canyons, or off trail."},
+    {"name": "Fenced or locked orchards", "detail": "If an orchard gate is locked or the orchard is fenced off, keep out."},
+    {"name": "Public buildings", "detail": "No pets inside the visitor center or other public buildings."}
+  ],
+  "hikes": [
+    {"name": "Fremont River Trail (to Hattie's Field gate)", "distance": "Under 1 mi one way; the full trail is 1 mi", "difficulty": "Easy", "surface": "Dirt path", "why": "A flat stroll beside the river and the orchards. Turn around at the gate at the south end of Hattie's Field. The park gives no exact length for the dog-legal part.", "maps": "Fremont River Trailhead, Capitol Reef"},
+    {"name": "Visitor Center to Fruita Campground Trail", "distance": "Short; length not posted", "difficulty": "Easy", "surface": "Path", "why": "Links the visitor center, the picnic areas and the campground with red cliffs on both sides. Join it to the river trail for a longer walk.", "maps": "Capitol Reef Visitor Center"},
+    {"name": "Fruita orchards", "distance": "Wander as you like", "difficulty": "Easy", "surface": "Grass", "why": "Rows of fruit trees with shade and soft ground. Blossoms from about March to May, and fruit from June to October. Open orchards only.", "maps": "Fruita Historic District, Capitol Reef"}
+  ],
+  "hangouts": [
+    {"name": "Chesnut and Doc Inglesby picnic areas", "why": "Grass, shade and drinking water, with cliffs all around. The easiest place in the park to relax with a dog."},
+    {"name": "Fruita Campground", "why": "Next to the Fremont River and ringed by orchards. Green in summer and colorful in fall."},
+    {"name": "Scenic Drive pullouts", "why": "Dogs may get out at parking areas and stay within 50 feet of the road. Good for short leg stretches with big views."},
+    {"name": "Gifford House area", "why": "The historic store sells fresh pies from spring through fall. One person shops while the other waits outside with the dog."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, at all times.",
+    "Dogs may use only two trails: the visitor center to campground trail, and the Fremont River Trail as far as the Hattie's Field gate.",
+    "On roads, stay within 50 feet of the center line. Do not walk off into the desert.",
+    "Orchards are fine only when they are unfenced or unlocked.",
+    "Never leave a pet unattended in the campground.",
+    "Bag pet waste and put it in the trash.",
+    "The park says leaving a pet in a car is dangerous or deadly above 68 degrees, even with windows cracked.",
+    "There are no kennels in the park.",
+    "Service animals may go wherever visitors go. Therapy and comfort animals, and service animals in training, follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "unknown",
+    "detail": "The park's pet page has a section called Be a B.A.R.K. Ranger and lists the four rules: Bag waste, Always leash, Respect wildlife, Know where you can go. It does not say where to take the pledge or whether a tag is sold. Ask at the visitor center.",
+    "url": "https://www.nps.gov/care/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Fruita Campground", "note": "71 sites, about $25 a night, open all year. Reservations only, on Recreation.gov, up to 6 months ahead. Often full from mid-March through October. Flush toilets and drinking water, no showers or hookups."},
+      {"name": "Sandcreek RV Park & Campground, Torrey", "note": "Listed on BringFido as dog friendly. Dogs must be on a leash of 6 feet or less outside your vehicle. Confirm when you book."}
+    ],
+    "lodging": [
+      {"name": "No lodging inside the park", "note": "The nearest rooms are in and around Torrey."},
+      {"name": "Cathedral Valley Inn", "note": "Listed on BringFido under Torrey: 2 pets up to 80 lbs, about $25 per pet per stay. Confirm when you book."},
+      {"name": "Cougar Ridge Resort, Torrey", "note": "Listed on BringFido: pets of any size in select rooms, about $50 per pet per night. Confirm when you book."}
+    ],
+    "boarding": [
+      {"name": "None in the park", "note": "The park states there are no kennels. We could not confirm a boarding kennel in Torrey either, so plan the trip around your dog."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Fishlake National Forest", "distance": "Named by the park as nearby. Ask at the visitor center for the closest trailhead", "why": "The park's own pet page sends dog owners here for hiking. Forest Service rules apply, which are far looser than the park's. Call the forest office at (435) 896-9233 for trail and leash advice.", "url": "https://www.fs.usda.gov/activity/fishlake/recreation/hiking", "maps": "Fishlake National Forest"},
+    {"name": "Dixie National Forest", "distance": "Named by the park as nearby. Ask at the visitor center for the closest trailhead", "why": "Also listed on the park's pet page. Dogs must be leashed in developed areas such as campgrounds and trailheads. High, cool forest for summer days.", "url": "https://www.fs.usda.gov/activity/dixie/recreation/hiking/?recid=24780&actid=50", "maps": "Dixie National Forest, Boulder Mountain"},
+    {"name": "Goblin Valley State Park", "distance": "33 miles north of Hanksville", "why": "Leashed dogs are welcome, on a leash of 6 feet or less. Your dog can wander the Valley of the Goblins with you or walk the 1.5-mile Carmel Canyon loop. A day-use fee applies.", "url": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2025/06/Goblin-Valley-Brochure-2025-1.pdf", "maps": "Goblin Valley State Park"},
+    {"name": "Grand Staircase-Escalante National Monument (BLM)", "distance": "South of the park, toward Boulder and Escalante", "why": "Listed on the park's pet page. Utah's tourism office says dogs can hike most of the monument, with a leash required on the Lower Calf Creek Falls Trail and no dogs in Coyote Gulch.", "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument", "maps": "Lower Calf Creek Falls Trailhead"}
+  ],
+  "seasons": [
+    {"title": "Summer heat (June to August)", "level": "danger", "detail": "Highs in the 90s and 100s are common, and there is little shade outside Fruita. The park warns that a car becomes dangerous for a pet above 68 degrees. Walk early, and rest in the orchards at midday."},
+    {"title": "Flash floods (July to September)", "level": "warn", "detail": "Floods are most common in late summer but can happen any time, even when rain falls outside the park. Keep your dog out of washes and away from the river when storms are near."},
+    {"title": "Harmful algae", "level": "warn", "detail": "The park tests its streams for toxic cyanobacteria and has posted a Health Watch in the past for Halls Creek, in the backcountry. Do not let your dog drink from or play in water with algae mats. Check the park's alerts for current notices."},
+    {"title": "Spring and fall", "level": "info", "detail": "The best time for dogs. Orchards bloom from about March to May, and fall brings color to Fruita. The campground is often fully booked from mid-March through October."},
+    {"title": "Winter", "level": "info", "detail": "Quiet and cold. Snow can hide drop-offs and make dirt roads impassable. Campsites are much easier to get."}
+  ],
+  "wildlife": [
+    "Wild animals use the roads and the orchards. The park asks visitors not to feed, approach or harass wildlife, so keep the leash short.",
+    "Do not let your dog drink untreated stream water or water from the orchard sprinklers. The park says neither is safe to drink.",
+    "Algae mats in desert streams can carry toxins. Keep dogs away from any slimy growth in the water.",
+    "Fallen fruit in the orchards can upset a dog's stomach, and fruit pits are a choking risk. Steer your dog past it."
+  ],
+  "tips": [
+    "Fill water bottles at the visitor center, the picnic area or Fruita Campground. Those are the drinking water stops.",
+    "Link the two legal paths for the longest walk: visitor center to campground, then on along the river to the Hattie's Field gate.",
+    "No kennels in the park and none confirmed nearby. If you want to hike a closed trail, take turns with a travel partner.",
+    "Book Fruita Campground the day sites open, 6 months ahead. Cancellations are released again, even on the same day, so keep checking.",
+    "Cell service is weak or missing in much of the park. Save maps and your lodging details before you arrive.",
+    "The nearest full veterinary clinics we could find are in Richfield, a long drive west. Carry a dog first-aid kit."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "One gallon of water per person per day, plus extra for the dog and a bowl",
+    "Waste bags",
+    "Booties or paw balm for hot roads and parking lots",
+    "A towel for muddy river paws",
+    "A dog first-aid kit, since the nearest vets are far away",
+    "A shade cloth or cooling mat for the campsite",
+    "Offline maps, as cell service is limited"
+  ],
+  "vets": [
+    {"name": "Sevier Valley Animal Clinic", "town": "Richfield"},
+    {"name": "Richfield Veterinary Clinic", "town": "Richfield"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Capitol Reef", "url": "https://www.nps.gov/care/planyourvisit/pets.htm"},
+    {"label": "NPS: Fruita Area Map and Guide", "url": "https://www.nps.gov/care/planyourvisit/upload/Fruita-Area-Map-and-Guide-2024-508a.pdf"},
+    {"label": "NPS: Fruita Campground", "url": "https://www.nps.gov/care/planyourvisit/fruitacampground.htm"},
+    {"label": "NPS: Capitol Reef fees and passes", "url": "https://www.nps.gov/care/planyourvisit/fees.htm"},
+    {"label": "NPS: Capitol Reef safety", "url": "https://www.nps.gov/care/planyourvisit/safety.htm"},
+    {"label": "NPS: Toxic cyanobacteria in Capitol Reef", "url": "https://www.nps.gov/care/planyourvisit/toxic-cyanobacteria.htm"},
+    {"label": "Utah State Parks: Goblin Valley brochure", "url": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2025/06/Goblin-Valley-Brochure-2025-1.pdf"},
+    {"label": "Visit Utah: Dog-Friendly Utah", "url": "https://www.visitutah.com/Articles/dog-friendly-utah-the-road-to-mighty"},
+    {"label": "BringFido: dog-friendly Torrey", "url": "https://www.bringfido.ca/destination/city/torrey_ut_us/"}
+  ],
+  "official": "https://www.nps.gov/care/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

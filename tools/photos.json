@@ -105,5 +105,29 @@
     "author": "hakkun",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dog_Beach_Jetty_-_panoramio.jpg"
+  },
+  "heart-rock-trail": {
+    "file": "heart-rock-trail.jpg",
+    "place": "Heart Rock Trail",
+    "alt": "The waterfall beside the heart-shaped hollow in the rock at Heart Rock, near Crestline",
+    "author": "Tania C. Parra, U.S. Forest Service",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Heart_Rock_Trail_(47280667481).jpg"
+  },
+  "pioneertown-motel": {
+    "file": "pioneertown-motel.jpg",
+    "place": "Pioneertown Motel",
+    "alt": "The log-cabin rooms and shaded courtyard of the Pioneertown Motel",
+    "author": "Don Graham",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Motel,_Pioneertown,_CA_4-13-13a_(8698474293).jpg"
+  },
+  "oasis-of-mara": {
+    "file": "oasis-of-mara.jpg",
+    "place": "Oasis of Mara",
+    "alt": "Fan palms at the Oasis of Mara in Twentynine Palms",
+    "author": "Robb Hannawacker, National Park Service",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oasis_of_Mara;_Twentynine_Palms,_CA_-_03.jpg"
   }
 }

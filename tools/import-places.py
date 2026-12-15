@@ -38,6 +38,9 @@ BARS = {
     "Laguna Beach Beer Company",
     # San Diego batch 1
     "Mission Brewery", "Societe Brewing Company", "Bagby Beer Company",
+    # Mountains and desert batch 1
+    "Big Bear Mountain Brewery", "Big Bear Lake Brewing Company", "Whiskey Dave's",
+    "The Tiny Pony Tavern", "Joshua Tree Saloon",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",

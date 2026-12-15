@@ -216,6 +216,43 @@ svg{flex:none;vertical-align:-2px}
 .d-actions{display:flex;gap:10px;margin:18px 0 8px}
 .d-actions .btn{flex:1;text-align:center;border:1.5px solid var(--line)}
 .d-actions .btn.primary{border-color:var(--green)}
+/* ---------- locate button + you-are-here dot ---------- */
+.locbtn{width:34px;height:34px;display:grid;place-items:center;background:#fff;color:var(--ink-2)}
+.locbtn:hover{color:var(--green-dark);background:#f4f4f4}
+.locbtn.on{color:var(--green)}
+.locbtn.busy svg{animation:locspin 1s linear infinite}
+@keyframes locspin{to{transform:rotate(360deg)}}
+.youdot{width:18px;height:18px;border-radius:50%;background:oklch(0.58 0.17 255);border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.15),0 0 0 8px oklch(0.58 0.17 255 / .18)}
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;top:76px;z-index:1300;transform:translate(-50%,-12px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;font-size:13.5px;padding:10px 16px;border-radius:12px;box-shadow:var(--shadow);max-width:min(440px,calc(100vw - 28px));text-align:center;transition:opacity .2s, transform .2s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- newsletter ---------- */
+.nl-link{display:flex;align-items:center;gap:10px;width:100%;margin:18px 0 8px;padding:13px 14px;border:1.5px dashed oklch(0.85 0.06 150);border-radius:12px;background:var(--green-soft);color:var(--green-dark);font-size:13.5px;text-align:left}
+.nl-link:hover{border-color:var(--green)}
+.nl-link b{font-weight:650}
+.nl-wrap{position:fixed;inset:0;z-index:1250;display:flex;align-items:flex-end;justify-content:center;visibility:hidden;transition:visibility 0s .28s}
+.nl-wrap.show{visibility:visible;transition:visibility 0s}
+.nl-back{position:absolute;inset:0;background:rgba(15,30,20,.4);opacity:0;transition:opacity .25s}
+.nl-wrap.show .nl-back{opacity:1}
+.nl{position:relative;width:100%;background:var(--card);border-radius:20px 20px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .28s var(--ease);box-shadow:0 -8px 40px rgba(15,30,20,.25)}
+.nl-wrap.show .nl{transform:none}
+.nl:focus{outline:none}
+.nl-close{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--ink-3)}
+.nl-close:hover{color:var(--ink);background:var(--bg)}
+.nl-mark{width:46px;height:46px;border-radius:14px;background:var(--amber-soft);display:grid;place-items:center;margin-bottom:12px}
+.nl h2{font-size:22px;letter-spacing:-.02em;padding-right:30px}
+.nl p.lede{margin:6px 0 16px;color:var(--ink-2);font-size:14.5px}
+.nl label{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin:0 0 5px}
+.nl input[type=email],.nl input[type=text]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);margin-bottom:12px}
+.nl input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.nl .opt-l{font-weight:400;color:var(--ink-3)}
+.nl .btn.primary{width:100%;margin-top:4px}
+.nl .btn.primary:disabled{opacity:.6;cursor:default}
+.nl .fine{font-size:12px;color:var(--ink-3);margin:10px 0 0;text-align:center}
+.nl .err{font-size:13px;color:oklch(0.5 0.17 27);margin:8px 0 0;min-height:0}
+.nl .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nl-done{text-align:center;padding:8px 0 4px}
+.nl-done .nl-mark{margin:0 auto 12px;background:var(--green-soft)}
 /* ---------- empty ---------- */
 .empty{text-align:center;padding:40px 20px;color:var(--ink-3)}
 .empty b{display:block;color:var(--ink-2);font-size:15px;margin-bottom:4px}
@@ -244,6 +281,9 @@ svg{flex:none;vertical-align:-2px}
   .detail{left:50%;top:50%;bottom:auto;right:auto;width:min(760px,92vw);max-height:88dvh;transform:translate(-50%,-50%) scale(.97);opacity:0;pointer-events:none;border-radius:20px;box-shadow:0 24px 80px rgba(15,30,20,.4);transition:opacity .2s, transform .2s, visibility 0s .2s}
   .detail.show{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto;transition:opacity .2s, transform .2s, visibility 0s}
   .d-hero{height:250px;border-radius:20px 20px 0 0;overflow:hidden}
+  .nl-wrap{align-items:center}
+  .nl{width:min(420px,92vw);border-radius:20px;padding:28px 26px 24px;transform:scale(.96);opacity:0;transition:opacity .2s, transform .2s var(--ease)}
+  .nl-wrap.show .nl{transform:none;opacity:1}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
@@ -299,6 +339,7 @@ svg{flex:none;vertical-align:-2px}
         All places nearby
       </div>
       <div class="cards" id="cards"></div>
+      <button type="button" class="nl-link" id="nl-open"><span aria-hidden="true">✉️</span><span><b>Get new dog-friendly spots by email.</b> One short note a month, no spam.</span></button>
     </div>
   </aside>
 
@@ -321,6 +362,41 @@ svg{flex:none;vertical-align:-2px}
 
   <div class="detail" id="detail" role="dialog" aria-modal="true" aria-label="Place details" tabindex="-1"></div>
   <p class="sr-only" role="status" aria-live="polite" id="live"></p>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Newsletter signup. Netlify Forms finds this form in the static HTML at
+       deploy time (data-netlify), so it has to stay in the markup rather than
+       being built by the script. Submissions land in the Netlify dashboard
+       under Forms > newsletter. -->
+  <div class="nl-wrap" id="nl-wrap">
+    <div class="nl-back" id="nl-back"></div>
+    <div class="nl" id="nl" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="nl-title" aria-describedby="nl-lede">
+      <button type="button" class="nl-close" id="nl-close" aria-label="Close newsletter signup"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div id="nl-formwrap">
+        <div class="nl-mark" id="nl-mark"></div>
+        <h2 id="nl-title">New dog-friendly spots, monthly</h2>
+        <p class="lede" id="nl-lede">The best new patios, parks and pup-friendly hotels near you, plus seasonal tips. One email a month. Unsubscribe any time.</p>
+        <form name="newsletter" id="nl-form" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="newsletter">
+          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label for="nl-email">Email</label>
+          <input type="email" id="nl-email" name="email" required autocomplete="email" placeholder="you@example.com">
+          <label for="nl-zip">City or ZIP <span class="opt-l">(optional, for local picks)</span></label>
+          <input type="text" id="nl-zip" name="area" autocomplete="postal-code" placeholder="e.g. Irvine or 92618">
+          <input type="hidden" name="source" id="nl-source" value="">
+          <button type="submit" class="btn primary" id="nl-submit">Subscribe</button>
+          <p class="err" id="nl-err" role="alert"></p>
+        </form>
+        <p class="fine">We only use your email for this newsletter.</p>
+      </div>
+      <div class="nl-done" id="nl-done" hidden>
+        <div class="nl-mark" id="nl-donemark"></div>
+        <h2 id="nl-donetitle" style="padding-right:0">You're on the list</h2>
+        <p class="lede">Thanks! Watch for the first email next month.</p>
+        <button type="button" class="btn primary" id="nl-ok">Back to the map</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <noscript>
@@ -787,6 +863,7 @@ function closeDetail(){
   d.classList.remove('show');
   if(lastFocus && document.contains(lastFocus)) lastFocus.focus({preventScroll:true});
   lastFocus = null;
+  if(++detailsViewed === 2) maybeShowNewsletter();
 }
 $('detail').addEventListener('click',e=>{ if(DESKTOP.matches && e.target.id==='detail') closeDetail(); });
 
@@ -858,7 +935,7 @@ function renderFilterPanel(){
   // group rather than offering filters that can only return nothing.
   $('f-rating').closest('.fgroup').style.display = PLACES.some(p=>p.rating!=null) ? '' : 'none';
   optRow('f-dist',[[0,'Any'],[5,'5 mi'],[10,'10 mi'],[25,'25 mi'],[50,'50 mi'],[100,'100 mi']],()=>draft.maxDist,v=>draft.maxDist=v,false);
-  $('distnote').textContent = state.centerLabel ? `Measured from ${state.centerLabel}` : 'Measured from the middle of the map — search an area to refine';
+  $('distnote').textContent = state.centerLabel ? `Measured from ${state.centerLabel==='you'?'your location':state.centerLabel}` : 'Measured from the middle of the map — search an area to refine';
 }
 let filterOpener = null;
 function filtersOpen(){ return $('fpanel').classList.contains('show'); }
@@ -916,6 +993,7 @@ function setActive(i){
   opts[active].scrollIntoView({block:'nearest'});
 }
 function goArea(a){
+  areaPicked = true;
   state.center={lat:a.lat,lng:a.lng}; state.centerLabel=a.q;
   searchEl.value=`${a.q}, CA`;
   closeSuggest();
@@ -1012,6 +1090,7 @@ sheetHead.addEventListener('keydown',e=>{
 /* ============ global keyboard ============ */
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
+    if(nlIsOpen()) return closeNewsletter();
     if($('detail').classList.contains('show')) return closeDetail();
     if(filtersOpen()) return closeFilters();
     if(suggestEl.classList.contains('open')) return closeSuggest();
@@ -1019,7 +1098,8 @@ document.addEventListener('keydown',e=>{
     if(!DESKTOP.matches && sheet.classList.contains('open')) return setSheet(false);
   }
   if(e.key==='Tab'){
-    if($('detail').classList.contains('show')) trap($('detail'),e);
+    if(nlIsOpen()) trap($('nl'),e);
+    else if($('detail').classList.contains('show')) trap($('detail'),e);
     else if(filtersOpen()) trap($('fpanel'),e);
   }
 });
@@ -1042,10 +1122,203 @@ if('ResizeObserver' in window){
   window.addEventListener('resize',()=>map.invalidateSize());
 }
 
+/* ============ toast ============ */
+let toastTimer = 0;
+function toast(msg, ms=4500){
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'), ms);
+}
+
+/* ============ visitor location ============
+   On arrival we ask the browser for the visitor's location and, if they
+   allow it and they're inside the area we cover, zoom to them. If they
+   decline, are far away, or the browser can't tell, the page simply stays
+   on the all-California view. The locate button on the map asks again. */
+const NEAR_MILES = 60;            // further than this from every place = "not covered yet"
+const LOC_KEY = 'pawspots:loc';   // 'off' once the visitor has declined, so we don't nag
+let areaPicked = false, youMarker = null, locBtn = null;
+const store = {
+  get(k){ try{ return localStorage.getItem(k); }catch(_){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k,v); }catch(_){} }
+};
+function milesBetween(a,b){
+  const R=3959, dLat=(b.lat-a.lat)*Math.PI/180, dLng=(b.lng-a.lng)*Math.PI/180;
+  const h=Math.sin(dLat/2)**2+Math.cos(a.lat*Math.PI/180)*Math.cos(b.lat*Math.PI/180)*Math.sin(dLng/2)**2;
+  return R*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));
+}
+function showYou(here){
+  if(!hasLeaflet) return;
+  if(youMarker) youMarker.setLatLng([here.lat,here.lng]);
+  else youMarker = L.marker([here.lat,here.lng],{
+    icon:L.divIcon({className:'',html:'<div class="youdot"></div>',iconSize:[18,18],iconAnchor:[9,9]}),
+    keyboard:false, interactive:false, zIndexOffset:-100, alt:'Your location'
+  }).addTo(map);
+}
+function zoomToVisitor(here, fromButton){
+  // Frame the visitor plus their nearest handful of places, so the first view
+  // always has pins in it even where places are spread out.
+  const near = PLACES.map(p=>({p, d:milesBetween(here,p)})).sort((a,b)=>a.d-b.d);
+  if(!near.length || near[0].d > NEAR_MILES){
+    toast("We don't list places near you yet, so here's everything we cover. We're adding new areas every week.", 6000);
+    if(fromButton) showYou(here);
+    return;
+  }
+  state.center = {lat:here.lat, lng:here.lng};
+  state.centerLabel = 'you';
+  searchEl.value = '';
+  showYou(here);
+  locBtn && locBtn.classList.add('on');
+  if(hasLeaflet){
+    const pts = [[here.lat,here.lng], ...near.filter(n=>n.d<=NEAR_MILES).slice(0,6).map(n=>[n.p.lat,n.p.lng])];
+    const opts = {padding:[48,48], maxZoom:13, animate:!REDUCED.matches, duration:.8};
+    if(REDUCED.matches) map.fitBounds(pts,opts); else map.flyToBounds(pts,opts);
+  }
+  renderList();
+  toast('Showing dog-friendly places near you');
+}
+function locate(fromButton){
+  if(!('geolocation' in navigator)){
+    if(fromButton) toast('Your browser can’t share its location. Search a city or ZIP instead.');
+    return;
+  }
+  locBtn && locBtn.classList.add('busy');
+  navigator.geolocation.getCurrentPosition(pos=>{
+    locBtn && locBtn.classList.remove('busy');
+    store.set(LOC_KEY,'on');
+    // A visitor who already searched an area while the prompt was up has
+    // told us where they want to look; don't yank the map away from it.
+    if(areaPicked && !fromButton) return;
+    zoomToVisitor({lat:pos.coords.latitude, lng:pos.coords.longitude}, fromButton);
+  }, err=>{
+    locBtn && locBtn.classList.remove('busy');
+    if(err.code === 1){ // PERMISSION_DENIED
+      store.set(LOC_KEY,'off');
+      if(fromButton) toast('Location is blocked for this site. Allow it in your browser settings, or search a city or ZIP.', 6000);
+    } else if(fromButton){
+      toast('Couldn’t find your location just now. Try again, or search a city or ZIP.');
+    }
+  }, {enableHighAccuracy:false, timeout:12000, maximumAge:10*60*1000});
+}
+if(hasLeaflet){
+  const LocateControl = L.Control.extend({
+    options:{position:'bottomright'},
+    onAdd(){
+      const wrap = L.DomUtil.create('div','leaflet-bar leaflet-control');
+      locBtn = L.DomUtil.create('button','locbtn',wrap);
+      locBtn.type = 'button';
+      locBtn.title = 'Show places near me';
+      locBtn.setAttribute('aria-label','Show places near me');
+      locBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>';
+      L.DomEvent.disableClickPropagation(wrap);
+      L.DomEvent.on(locBtn,'click',()=>locate(true));
+      return wrap;
+    }
+  });
+  // Added after the zoom control, so it sits just above it.
+  new LocateControl().addTo(map);
+}
+function locateOnArrival(){
+  if(!('geolocation' in navigator)) return;
+  // Where the browser can tell us the permission state, trust it: skip when
+  // blocked, and pick it back up if the visitor later allows it in settings.
+  // Otherwise fall back to remembering a "no" ourselves, so we don't nag.
+  const fallback = ()=>{ if(store.get(LOC_KEY)!=='off') locate(false); };
+  if(navigator.permissions && navigator.permissions.query){
+    navigator.permissions.query({name:'geolocation'})
+      .then(r=>{ if(r.state!=='denied') locate(false); })
+      .catch(fallback);
+  } else fallback();
+}
+
+/* ============ newsletter popup ============
+   Shown once per visitor: after 35 seconds on the page or after they've looked
+   at two places, whichever comes first, and never on top of another panel.
+   Closing it snoozes it for 30 days; subscribing hides it for good. The link
+   at the bottom of the list opens it any time. */
+const NL_KEY = 'pawspots:newsletter';   // 'subscribed' | ISO date it was last dismissed
+const NL_SNOOZE_DAYS = 30, NL_DELAY_MS = 35000;
+let detailsViewed = 0, nlShownThisVisit = false, nlLastFocus = null;
+$('nl-mark').innerHTML = PAW('oklch(0.65 0.13 70)',24);
+$('nl-donemark').innerHTML = PAW('oklch(0.52 0.11 150)',24);
+function nlIsOpen(){ return $('nl-wrap').classList.contains('show'); }
+function nlSuppressed(){
+  const v = store.get(NL_KEY);
+  if(v === 'subscribed') return true;
+  const t = v ? Date.parse(v) : NaN;
+  return !isNaN(t) && Date.now() - t < NL_SNOOZE_DAYS*864e5;
+}
+function openNewsletter(source){
+  if(nlIsOpen()) return;
+  nlShownThisVisit = true;
+  nlLastFocus = document.activeElement;
+  $('nl-source').value = source;
+  $('nl-err').textContent = '';
+  $('nl-wrap').classList.add('show');
+  // When it pops up on its own, focus the dialog rather than the email box so
+  // phones don't throw the keyboard up before the visitor has decided anything.
+  const target = nlDone() ? $('nl-ok') : source==='popup' ? $('nl') : $('nl-email');
+  setTimeout(()=>target.focus({preventScroll:true}), 60);
+}
+const nlDone = () => !$('nl-done').hidden;
+function closeNewsletter(){
+  if(!nlIsOpen()) return;
+  $('nl-wrap').classList.remove('show');
+  if(store.get(NL_KEY) !== 'subscribed') store.set(NL_KEY, new Date().toISOString());
+  if(nlLastFocus && document.contains(nlLastFocus)) nlLastFocus.focus({preventScroll:true});
+  nlLastFocus = null;
+}
+function maybeShowNewsletter(){
+  if(nlShownThisVisit || nlSuppressed()) return;
+  // Wait for a calm moment rather than stacking on a panel the visitor is using.
+  const busy = $('detail').classList.contains('show') || filtersOpen() || suggestEl.classList.contains('open')
+    || document.activeElement === searchEl;
+  if(busy){ setTimeout(maybeShowNewsletter, 8000); return; }
+  openNewsletter('popup');
+}
+if(!nlSuppressed()) setTimeout(maybeShowNewsletter, NL_DELAY_MS);
+$('nl-open').addEventListener('click',()=>openNewsletter('list-link'));
+$('nl-close').addEventListener('click',closeNewsletter);
+$('nl-back').addEventListener('click',closeNewsletter);
+$('nl-ok').addEventListener('click',closeNewsletter);
+$('nl-form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const email = $('nl-email'), err = $('nl-err'), btn = $('nl-submit');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){
+    err.textContent = 'Please enter a valid email address.';
+    email.focus();
+    return;
+  }
+  err.textContent = '';
+  btn.disabled = true; btn.textContent = 'Subscribing…';
+  try{
+    const res = await fetch('/', {
+      method:'POST',
+      headers:{'Content-Type':'application/x-www-form-urlencoded'},
+      body:new URLSearchParams(new FormData(e.target)).toString()
+    });
+    if(!res.ok) throw new Error(res.status);
+    store.set(NL_KEY,'subscribed');
+    $('nl-formwrap').hidden = true;
+    $('nl-done').hidden = false;
+    $('nl').setAttribute('aria-labelledby','nl-donetitle');
+    $('nl-open').hidden = true;
+    $('nl-ok').focus({preventScroll:true});
+  }catch(_){
+    err.textContent = 'Something went wrong. Please try again in a moment.';
+  }finally{
+    btn.disabled = false; btn.textContent = 'Subscribe';
+  }
+});
+if(store.get(NL_KEY) === 'subscribed') $('nl-open').hidden = true;
+
 /* ============ init ============ */
 applyHeadRole();
 syncChips();
 renderList();
+locateOnArrival();
 });
 </script>
 </body>

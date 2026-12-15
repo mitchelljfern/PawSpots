@@ -1,0 +1,139 @@
+{
+  "slug": "gateway-arch-national-park",
+  "name": "Gateway Arch National Park",
+  "shortName": "Gateway Arch",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Downtown St. Louis",
+  "states": ["Missouri"],
+  "visits": {
+    "count": 2209028, "year": 2025,
+    "approx": false,
+    "rank": 15, "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["St. Louis", "East St. Louis"],
+  "tagline": "Dogs welcome on all the grounds. Not inside the Arch.",
+  "summary": "This is a small city park, and it is one of the easiest national parks to visit with a dog. Leashed pets are welcome on all 91 acres of lawns and paved paths under the Arch. The catch: the tram to the top, the museum and the Old Courthouse are all indoors, and pets cannot go inside.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring your dog for a walk and photos under the Arch, but plan to take turns if anyone wants to ride to the top.",
+  "photo": {
+    "id": "vUB7jAQ4jJk",
+    "raw": "https://images.unsplash.com/photo-1729739543933-8fa5ac014645?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8R2F0ZXdheSUyMEFyY2glMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5MTM5OHwy&ixlib=rb-4.1.0",
+    "alt": "The steel Gateway Arch rising over St. Louis, Missouri",
+    "author": "Roger Miesfeld",
+    "authorUrl": "https://unsplash.com/@rbarrettmiesfeld",
+    "link": "https://unsplash.com/photos/the-arch-of-the-st-louis-arch-in-st-louis-missouri-vUB7jAQ4jJk"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "All 5 miles of paved paths on the grounds"},
+    {"key": "camping", "status": "no",   "note": "No campground. This is a downtown city park"},
+    {"key": "lodging", "status": "some", "note": "None in the park. Dog-friendly hotels are a short walk away"},
+    {"key": "water",   "status": "no",   "note": "No swimming in the reflecting ponds"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. The grounds are free to walk"}
+  ],
+  "allowed": [
+    {"name": "The park grounds", "detail": "The park says leashed, well-behaved pets are allowed and encouraged on the grounds. That covers the lawns and the paths right under the Arch."},
+    {"name": "Paved paths", "detail": "About 5 miles of wide concrete paths with gentle slopes and benches loop through the 91-acre park. All of them are open to leashed dogs."},
+    {"name": "B.A.R.K. Ranger events", "detail": "The park runs free dog events during the year. Dogs must be leashed and friendly. Cats are welcome too, on a leash or in a stroller, bag or backpack."},
+    {"name": "Riverfront greenway", "detail": "The paved Mississippi Greenway can be reached from the Arch grounds and runs north along the river. It is run by Great Rivers Greenway, which asks for a fixed leash of 6 feet or less."}
+  ],
+  "notAllowed": [
+    {"name": "Inside the Arch and visitor center", "detail": "No pets in the Gateway Arch Visitor Center. That means no tram ride to the top, no museum and no Arch Store with a dog."},
+    {"name": "The Old Courthouse", "detail": "Pets are not permitted in the Old Courthouse, which is part of the park."},
+    {"name": "Reflecting ponds", "detail": "Dogs may not swim in the two reflecting ponds."},
+    {"name": "Garden beds", "detail": "No digging in the planted beds, including the Explorers' Garden at the north end."},
+    {"name": "Left alone", "detail": "Pets may never be left unattended anywhere in the park. That includes parked cars, and the park warns about summer most of all."}
+  ],
+  "hikes": [
+    {"name": "Arch grounds paths", "distance": "Up to 5 mi, pick any loop", "difficulty": "Easy", "surface": "Paved", "why": "Wide concrete paths with gentle slopes and plenty of benches. Walk right under the Arch and around both ponds. The park says to allow 15 minutes to 2 hours.", "maps": "Gateway Arch National Park"},
+    {"name": "Mississippi Greenway (Riverfront Trail)", "distance": "Up to 16 mi one way, turn around any time", "difficulty": "Easy", "surface": "Paved", "why": "A flat river path that heads north from the Arch area. Good for a longer walk, but it has little shade and floodgates or repairs can close parts. Check the greenway page first.", "maps": "Mississippi Greenway Riverfront Trail St. Louis"}
+  ],
+  "hangouts": [
+    {"name": "The lawn under the Arch", "why": "Lie back on the grass and look straight up at the Arch. The classic dog photo spot."},
+    {"name": "The reflecting ponds", "why": "Two reflecting ponds on the grounds, with paths around them. Look, do not swim."},
+    {"name": "Explorers' Garden", "why": "At the North Gateway. Native plants that Lewis and Clark wrote about. Stay on the path and out of the beds."},
+    {"name": "Malcolm W. Martin Memorial Park overlook", "why": "Across the river in Illinois. A 43-foot overlook with the best full view of the Arch and skyline. Leashed dogs are allowed."}
+  ],
+  "rules": [
+    "Keep your pet on a leash no longer than 6 feet, at all times.",
+    "Pets stay outdoors. Only service animals may enter the visitor center, the Arch and the Old Courthouse.",
+    "Bag all waste and put it in a trash can. Cans are placed throughout the park.",
+    "Never leave a pet unattended anywhere in the park, including in a car.",
+    "No swimming in the reflecting ponds and no digging in garden beds.",
+    "Do not let your dog chase squirrels, rabbits, opossums or other wildlife.",
+    "Cats must be on a leash or in a stroller, bag or backpack.",
+    "Service animals are dogs trained to do a task for a person with a disability. Comfort and emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Yes. Show photos or videos of your pet following the four B.A.R.K. rules at the visitor center entrance desk during open hours, and your pet earns a keepsake. Tags are only given out in person. The park page does not list a cost. The park also holds free B.A.R.K. Ranger events that start at 10 am at the park entrance and are canceled in bad weather. 2027 dates were not posted when we checked.",
+    "url": "https://www.nps.gov/jeff/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping in the park", "note": "This is a 91-acre city park with no campground. Look at state parks and private campgrounds outside the city."}
+    ],
+    "lodging": [
+      {"name": "Hyatt Regency St. Louis at The Arch", "note": "Across the street from the park. Dogs only, up to two per room, 50 lb each or 75 lb combined. About $100 per stay for 1 to 7 nights. Confirm when you book."},
+      {"name": "Four Seasons Hotel St. Louis", "note": "Dogs and cats up to 40 lb. No set pet fee listed, but cleaning charges can apply. Dog beds and bowls provided."}
+    ],
+    "boarding": [
+      {"name": "No kennel at the park", "note": "We could not confirm a day kennel next to the Arch. Search for dog daycare in downtown St. Louis and book ahead if everyone wants to ride the tram."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Forest Park", "distance": "About 5 miles west of the Arch", "why": "A 1,300-acre city park with a 6-mile recreation path and far more grass and shade. Same leash rule: 6 feet or less, held by someone who can control the dog.", "url": "https://www.forestparkforever.org/faqs", "maps": "Forest Park, St. Louis"},
+    {"name": "Tower Grove Park", "distance": "About 5 miles southwest of the Arch", "why": "289 acres of old trees and quiet lanes, open 6 am to 10 pm. Dogs must stay on a leash.", "url": "https://www.towergrovepark.org/faqs-1", "maps": "Tower Grove Park, St. Louis"},
+    {"name": "Laumeier Sculpture Park", "distance": "About 25 minutes southwest by car", "why": "Free outdoor art park where leashed dogs are welcome. Short trails include the 0.77-mile Art Hike Trail through the woods. No pets during some special events.", "url": "https://www.laumeiersculpturepark.org/visit", "maps": "Laumeier Sculpture Park"},
+    {"name": "Malcolm W. Martin Memorial Park", "distance": "Across the river in East St. Louis, Illinois", "why": "Open lawn and a tall overlook facing the Arch. Leashed dogs are allowed. Open daily 7 am to 10 pm.", "url": "https://metroeastrecreation.meprd.org/featured/mmmp.html", "maps": "Malcolm W. Martin Memorial Park"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "warn", "detail": "The paths are open concrete and the riverfront trail has little shade. Walk early or late, test the pavement with your hand, and never leave a dog in the car. The park warns about parked cars in summer."},
+    {"title": "River levels", "level": "info", "detail": "The riverfront sits at the edge of the Mississippi. Parking on the levee depends on the water level, and floodgates on the greenway can be closed."},
+    {"title": "Winter", "level": "info", "detail": "The grounds stay open all year, 5 am to 11 pm. The tram and museum are heated, but you and the dog wait outside. Dress for it."},
+    {"title": "Game days and events", "level": "info", "detail": "Cardinals home games and downtown events bring crowds, noise and higher parking prices. Pick a quiet morning if your dog is nervous."}
+  ],
+  "wildlife": [
+    "Squirrels, rabbits and opossums live on the grounds. The park asks that dogs do not chase them.",
+    "Dog waste can spread parvovirus, giardia and roundworms, the park says. Bag it every time, and keep your dog away from waste others left behind."
+  ],
+  "tips": [
+    "The grounds are open 5 am to 11 pm and you do not go through security to walk them. Security screening is only for the visitor center.",
+    "Want to ride to the top? Take turns. One adult stays outside with the dog while the others go in. The full tram visit takes 45 to 60 minutes.",
+    "The park has no parking lot of its own. Its partner garage is Stadium East at 200 S Broadway: about $11 for 5 hours if you buy ahead online.",
+    "On Cardinals home game days, buy that parking by the night before or you pay event rates.",
+    "Every parking spot is a fair walk from the Arch. Bring water for the walk in, not just for the park.",
+    "Pick up your B.A.R.K. Ranger keepsake at the visitor center entrance desk. One person goes to the desk while another waits outside with the dog."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Waste bags",
+    "Water and a collapsible bowl",
+    "Photos or video of your dog following the B.A.R.K. rules, for the keepsake",
+    "A towel or mat for sitting on the lawn",
+    "Booties or paw balm for hot concrete in summer",
+    "A second adult, if anyone wants to go inside the Arch"
+  ],
+  "vets": [
+    {"name": "Central West End Veterinary Hospital", "town": "St. Louis"},
+    {"name": "UrgentVet Lemay", "town": "St. Louis (Lemay)"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets at Gateway Arch", "url": "https://www.nps.gov/jeff/planyourvisit/pets.htm"},
+    {"label": "NPS: Gateway Arch frequently asked questions", "url": "https://www.nps.gov/jeff/faqs.htm"},
+    {"label": "NPS: Superintendent's Compendium for 2026", "url": "https://www.nps.gov/jeff/learn/management/superintendent-s-compendium-for-2026.htm"},
+    {"label": "NPS: Fees and passes", "url": "https://nps.gov/jeff/planyourvisit/fees.htm"},
+    {"label": "NPS: Parking", "url": "https://www.nps.gov/jeff/planyourvisit/parking.htm"},
+    {"label": "NPS: Carve Your Own Path", "url": "https://www.nps.gov/thingstodo/carve-your-own-path.htm"},
+    {"label": "Gateway Arch: Park grounds", "url": "https://www.gatewayarch.com/gateway-arch-national-park/park-grounds/"},
+    {"label": "Gateway Arch Park Foundation: B.A.R.K. Ranger", "url": "https://www.archpark.org/bark-ranger"},
+    {"label": "Great Rivers Greenway: Mississippi Greenway", "url": "https://greatriversgreenway.org/?p=214"},
+    {"label": "Hyatt Regency St. Louis at The Arch: policies", "url": "https://www.hyatt.com/hyatt-regency/en-US/stlrs-hyatt-regency-st-louis-at-the-arch/policies"}
+  ],
+  "official": "https://www.nps.gov/jeff/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

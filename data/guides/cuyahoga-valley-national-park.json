@@ -1,0 +1,150 @@
+{
+  "slug": "cuyahoga-valley-national-park",
+  "name": "Cuyahoga Valley National Park",
+  "shortName": "Cuyahoga Valley",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northeast Ohio",
+  "states": ["Ohio"],
+  "visits": {
+    "count": 3025325,
+    "year": 2025,
+    "approx": false,
+    "rank": 11,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Peninsula", "Brecksville", "Akron", "Cleveland"],
+  "tagline": "Over 100 miles of trail open to leashed dogs, and no entry fee.",
+  "summary": "Cuyahoga Valley is one of the easiest national parks to visit with a dog. Leashed pets are allowed on more than 100 miles of hiking trails and on the Towpath Trail, including the walks to Brandywine Falls and the Ledges. The main limits are buildings, the scenic train and the mountain bike trails. There is no camping in the park for anyone.",
+  "score": 5,
+  "scoreLabel": "Excellent",
+  "verdict": "Bring the dog. This is a real hiking park for dogs, best as a day trip or a weekend from a nearby hotel or campground.",
+  "photo": {
+    "id": "iq5Hef17d7Y",
+    "raw": "https://images.unsplash.com/photo-1598199279100-babc93ab4828?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8Q3V5YWhvZ2ElMjBWYWxsZXklMjBOYXRpb25hbCUyMFBhcmt8ZW58MHwwfHx8MTc5NzI5MTM5OHwy&ixlib=rb-4.1.0",
+    "alt": "The Cuyahoga River rushing over gray rocks in a long exposure, with dark forest on both banks",
+    "author": "benjamin lehman",
+    "authorUrl": "https://unsplash.com/@abject",
+    "link": "https://unsplash.com/photos/gray-rocks-on-river-during-daytime-iq5Hef17d7Y"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "100+ miles of hiking trail plus the Towpath Trail"},
+    {"key": "camping", "status": "no",   "note": "No camping in the park. Private and city campgrounds nearby"},
+    {"key": "lodging", "status": "some", "note": "Pet-friendly chain hotels in nearby towns"},
+    {"key": "water",   "status": "no",   "note": "River swimming discouraged. Kendall and Indigo lakes closed to swimming"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee and no entrance fee"}
+  ],
+  "allowed": [
+    {"name": "Hiking trails", "detail": "The park says pets are welcome on over 100 miles of hiking trails. That covers the well-known ones, such as the Ledges Trail and the Brandywine Gorge Loop."},
+    {"name": "Towpath Trail", "detail": "The flat, crushed limestone path along the old Ohio and Erie Canal is open to leashed pets. It is a multi-use trail, so expect bikes."},
+    {"name": "Trailheads and picnic areas", "detail": "Pets on a leash are allowed on park lands in general. The leash rule applies everywhere, including parking lots and fields."},
+    {"name": "All kinds of pets", "detail": "The park counts dogs, cats and any domesticated animal as a pet. The same rules apply to all of them."}
+  ],
+  "notAllowed": [
+    {"name": "Park buildings", "detail": "No pets inside visitor centers or other park buildings. Service animals only."},
+    {"name": "Cuyahoga Valley Scenic Railroad", "detail": "Pets cannot ride the train. Service animals only. Plan a loop or an out-and-back walk, not a one-way hike with a train ride back."},
+    {"name": "East Rim mountain bike trails", "detail": "Pets are banned on the East Rim Mountain Bike Trail System to prevent crashes with riders."},
+    {"name": "Virginia Kendall Hills during sledding", "detail": "No pets on the hills while people are sledding."},
+    {"name": "Waterfall closure zones", "detail": "Brandywine Falls and Twin Sisters Falls are closed to everyone for 50 feet upstream and downstream. Stay on the boardwalk and trail."},
+    {"name": "Swimming in Kendall Lake and Indigo Lake", "detail": "Both lakes are closed to swimming all year. The park also strongly discourages swimming in the Cuyahoga River."}
+  ],
+  "hikes": [
+    {"name": "Ledges Trail", "distance": "1.8 mi loop", "difficulty": "Moderate", "surface": "Dirt and rock", "why": "A loop around the park's famous rock ledges. Hilly and rocky in places, so watch your footing. No climbing on the rocks.", "maps": "Ledges Trailhead, Cuyahoga Valley National Park"},
+    {"name": "Brandywine Gorge Loop", "distance": "1.5 mi loop", "difficulty": "Moderate", "surface": "Dirt and rock", "why": "Circles the gorge below the park's best-known waterfall. About 160 feet of climb. Go early or late to miss the crowds.", "maps": "Brandywine Falls Trailhead"},
+    {"name": "Towpath Trail: Ira to Indigo Lake", "distance": "2 mi out and back", "difficulty": "Easy", "surface": "Crushed limestone", "why": "One of the short pet walks the park suggests. Flat and wide, good for older dogs and strollers.", "maps": "Ira Trailhead, Cuyahoga Valley National Park"},
+    {"name": "Lake Trail at Kendall Lake", "distance": "1 mi loop", "difficulty": "Easy", "surface": "Dirt", "why": "A short loop around Kendall Lake. No swimming, but a calm walk with water views.", "maps": "Kendall Lake Trailhead"},
+    {"name": "Oak Hill Trail", "distance": "1.5 mi loop", "difficulty": "Easy", "surface": "Dirt", "why": "A quiet loop the park lists for short walks with a pet. Fewer people than the Ledges or Brandywine.", "maps": "Oak Hill Trailhead, Cuyahoga Valley National Park"},
+    {"name": "Buckeye Trail and Towpath: Boston to Peninsula", "distance": "7.1 mi loop", "difficulty": "Hard", "surface": "Dirt and crushed limestone", "why": "The park's pick for a long dog hike. Out on the Buckeye Trail and back on the Towpath beside the Cuyahoga River.", "maps": "Boston Mill Visitor Center"}
+  ],
+  "hangouts": [
+    {"name": "Brandywine Falls boardwalk", "why": "The upper viewing area is a short walk from the parking lot. The lower deck is about 80 steps down."},
+    {"name": "Ledges Overlook", "why": "Reached across a grassy playfield from the Ledges parking lot. Wide view over the valley. The lot closes at dusk."},
+    {"name": "Kendall Lake", "why": "Open shoreline and the easy Lake Trail. Closes at dusk."},
+    {"name": "Towpath Trail near the Canal Exploration Center", "why": "The 2-mile out-and-back north to Tinkers Creek Aqueduct is another short walk the park suggests for pets."}
+  ],
+  "rules": [
+    "Keep your pet on a leash of 6 feet or shorter at all times, on all park lands. Violations can be fined.",
+    "Do not leave pets unattended.",
+    "Pick up waste and put it in a trash can.",
+    "No pets in park buildings or on the Cuyahoga Valley Scenic Railroad. Service animals only.",
+    "No pets on the East Rim mountain bike trails.",
+    "No pets at Virginia Kendall Hills during sledding.",
+    "Do not leave pets in cars. The park warns that a car can reach 100 degrees fast on a 75 degree day.",
+    "Brandywine Falls, the Ledges, the Octagon and Kendall Lake close at dusk."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "The park's pet page does not list a B.A.R.K. Ranger program of its own. It only suggests looking for the program at other national parks you visit. Ask at Boston Mill Visitor Center in case that has changed.",
+    "url": "https://www.nps.gov/cuva/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Not in the park", "note": "No camping is permitted in the national park. Backcountry camping and overnight parking are also banned."},
+      {"name": "Heritage Farms, Peninsula", "note": "Tent sites on a working farm, listed by the park as within 10 miles. Camper reviews call it dog friendly. Confirm pet rules when you book."},
+      {"name": "Silver Springs Campground, Stow", "note": "City campground, about $22 a night, open about late April to October. Next to the Bow Wow Beach dog park. Check the campground rules for pets."},
+      {"name": "Streetsboro / Cleveland SE KOA, Streetsboro", "note": "Listed by the park as within 10 miles and listed as pet friendly on The Dyrt. Confirm with the campground."}
+    ],
+    "lodging": [
+      {"name": "Red Roof Inn Cleveland, Independence", "note": "North of the park. Up to 2 pets, 80 lb limit. First pet free, about $15 a night for a second."},
+      {"name": "Inn at Brandywine Falls", "note": "The only lodging the park lists inside its boundary. Its pet policy is not stated on the park page, so call before you plan on it."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Bow Wow Beach Dog Park, Stow", "distance": "About 6 miles east of the park", "why": "A 7.5-acre fenced dog park with a 3-acre lake and a sandy beach, so your dog can swim, which it cannot do in the park. Open 8 am to sunset from mid-March to about December 1. Dogs need a license.", "url": "https://stowohio.gov/355/Bow-Wow-Beach-Dog-Park", "maps": "Bow Wow Beach Dog Park, Stow, OH"},
+    {"name": "Cleveland Metroparks: Brecksville Reservation", "distance": "North end of the valley, in Brecksville", "why": "Leashes can be up to 8 feet here. Try the 4-mile Deer Lick Cave Trail, or the dog agility course at Aukerman Park.", "url": "https://www.clevelandmetroparks.com/parks/visit/ten-to-explore/2023/september", "maps": "Brecksville Reservation"},
+    {"name": "Summit Metro Parks", "distance": "Around Akron, at the south end of the valley", "why": "Pets are allowed in most of these parks on a leash up to 8 feet. Not allowed at F.A. Seiberling Nature Realm or Tinkers Creek State Nature Preserve.", "url": "https://www.summitmetroparks.org/plan-your-visit/faqs/", "maps": "Summit Metro Parks"}
+  ],
+  "seasons": [
+    {"title": "Summer heat", "level": "warn", "detail": "Carry extra water in warm months and on long hikes. Not every trailhead has drinking water. Never leave a dog in the car."},
+    {"title": "River water after rain", "level": "warn", "detail": "The park says the Cuyahoga River may carry bacteria from sewer overflows and storm runoff, mostly after rain. Do not let your dog swim in or drink from the river. Daily advisories are posted from May through October."},
+    {"title": "Ticks and poison ivy", "level": "warn", "detail": "The park names both as hazards for pets. Stay on the trail, check your dog after every walk and keep tick prevention up to date."},
+    {"title": "Winter ice and mud", "level": "info", "detail": "Trails are open all year. Use care when they are icy, snowy or muddy. The Ledges is rocky and gets slick. Kendall Hills is off limits to pets when sledding is on."}
+  ],
+  "wildlife": [
+    "Coyotes live in the park. Keep the leash short, mostly at dawn and dusk.",
+    "Skunks are on the park's list too. A leashed dog is much less likely to get sprayed.",
+    "Deer and chipmunks will tempt a dog to bolt. Keep hold of the leash.",
+    "Snakes are on the park's list of animals your pet may meet. Keep your dog on the trail.",
+    "Ticks are active in the woods and tall grass. Check ears, belly and between the toes."
+  ],
+  "tips": [
+    "The park is free and needs no reservation, so you can come and go from several trailheads in one day.",
+    "Parking at Brandywine Falls is limited. Go early or late in the day, or start from Boston Mill Visitor Center, Boston Trailhead or Stanford Trailhead and walk in.",
+    "Before a long hike, note which trailhead restrooms have water. Not all of them do.",
+    "The Towpath is shared with bikes. Keep your dog on one side with a short leash.",
+    "Brandywine Falls, the Ledges and Kendall Lake close at dusk. Plan sunset walks so you are back at the car in time.",
+    "Car break-ins happen at trailheads. Take valuables with you, and never leave the dog behind in the car."
+  ],
+  "checklist": [
+    "A leash of 6 feet or shorter",
+    "Extra water and a bowl, as not every trailhead has water",
+    "Waste bags",
+    "Tick prevention and a tick remover",
+    "A towel for muddy paws",
+    "Treats, which the park suggests bringing",
+    "Your dog's license if you plan to visit Bow Wow Beach"
+  ],
+  "vets": [
+    {"name": "MedVet Akron (24-hour emergency)", "town": "Akron"},
+    {"name": "Sagamore Hills Animal Hospital", "town": "Sagamore Hills"},
+    {"name": "Bath Veterinary Clinic", "town": "Bath"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Cuyahoga Valley", "url": "https://www.nps.gov/cuva/planyourvisit/pets.htm"},
+    {"label": "NPS: Superintendent's Compendium", "url": "https://www.nps.gov/cuva/learn/management/superintendents-compendium.htm"},
+    {"label": "NPS: Camping", "url": "https://www.nps.gov/cuva/planyourvisit/camping.htm"},
+    {"label": "NPS: Hike the Brandywine Gorge Loop", "url": "https://www.nps.gov/thingstodo/hike-the-brandywine-gorge-loop.htm"},
+    {"label": "NPS: Hike the Ledges Trail", "url": "https://home.nps.gov/thingstodo/hike-the-ledges-trail.htm"},
+    {"label": "NPS: Paddling the River (water quality)", "url": "https://www.nps.gov/cuva/planyourvisit/paddling-the-river.htm"},
+    {"label": "NPS: Frequently Asked Questions (fees, hours)", "url": "https://www.nps.gov/cuva/faqs.htm"},
+    {"label": "City of Stow: Bow Wow Beach Dog Park", "url": "https://stowohio.gov/355/Bow-Wow-Beach-Dog-Park"},
+    {"label": "Summit Metro Parks: FAQs", "url": "https://www.summitmetroparks.org/plan-your-visit/faqs/"},
+    {"label": "Red Roof Inn Cleveland, Independence: pet policy", "url": "https://www.redroof.com/property/OH/Independence/RRI028"}
+  ],
+  "official": "https://www.nps.gov/cuva/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

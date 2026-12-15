@@ -1,0 +1,153 @@
+{
+  "slug": "arches-national-park",
+  "name": "Arches National Park",
+  "shortName": "Arches",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Southeast Utah",
+  "states": ["Utah"],
+  "visits": {
+    "count": 1511740,
+    "year": 2025,
+    "approx": false,
+    "rank": 21,
+    "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
+  "nearestTowns": ["Moab"],
+  "tagline": "Red rock from the road. No trails, no overlooks for dogs.",
+  "summary": "Arches is strict. Dogs may only be on roads, in parking lots, in picnic areas and in the campground. Every hiking trail and every overlook is closed to pets, even if you carry them. The good news: Moab is ten minutes away and is surrounded by public land where dogs can hike to arches of their own.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Drive the park road with your dog for the views, then do your real hiking on the dog-friendly trails around Moab.",
+  "photo": {
+    "id": "1XlcJ125MvI",
+    "raw": "https://images.unsplash.com/photo-1698618556222-dd9b71d6a7ae?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8N3x8QXJjaGVzJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTEzOTl8Mg&ixlib=rb-4.1.0",
+    "alt": "Delicate Arch glowing orange in the last light, with desert slickrock and distant mountains behind it",
+    "author": "Joseph Corl",
+    "authorUrl": "https://unsplash.com/@jcorl",
+    "link": "https://unsplash.com/photos/a-large-rock-formation-in-the-middle-of-a-desert-1XlcJ125MvI"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No hiking trails or overlooks. Roads only"},
+    {"key": "camping", "status": "yes",  "note": "Devils Garden Campground, the only one in the park"},
+    {"key": "lodging", "status": "no",   "note": "No lodging in the park. Pet rooms in Moab"},
+    {"key": "water",   "status": "no",   "note": "No swimming spots. Taps at visitor center and campground"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $30 per car entry"}
+  ],
+  "allowed": [
+    {"name": "Established roads", "detail": "Leashed dogs may walk along any established park road, paved or dirt. The park suggests Cache Valley Road and Willow Springs Road, two quiet dirt roads, as places to stretch legs."},
+    {"name": "Parking areas", "detail": "Dogs can get out at any parking lot and pullout. Many lots have a clear view of the rock, so you still see a lot from the pavement."},
+    {"name": "Devils Garden Campground", "detail": "Pets are allowed in the park's established campground, on leash. It is the only campground in the park."},
+    {"name": "Picnic areas", "detail": "Leashed dogs are welcome at the park's picnic areas."}
+  ],
+  "notAllowed": [
+    {"name": "Every hiking trail", "detail": "No pets on any trail, and that includes the short ones. Delicate Arch, Landscape Arch, the Windows and Park Avenue are all off limits."},
+    {"name": "Overlooks", "detail": "The official rules list overlooks as closed to pets. Enjoy the view from the parking lot instead."},
+    {"name": "Anywhere off trail", "detail": "No walking across open desert or slickrock. The living soil crust here is easy to crush and slow to heal."},
+    {"name": "Pet carriers and backpacks", "detail": "Carrying your dog does not change the rule. Pets in carriers are banned from the same places."},
+    {"name": "Visitor center and buildings", "detail": "No pets inside the visitor center or any other building."},
+    {"name": "Backcountry", "detail": "No pets on backpacking routes or in the Fiery Furnace."}
+  ],
+  "hikes": [
+    {"name": "Willow Springs Road", "distance": "Out and back, as far as you like", "difficulty": "Easy", "surface": "Dirt road", "why": "One of two dirt roads the park itself suggests for walking a dog. Quiet, open desert views and very few cars. No shade, so go early.", "maps": "Willow Springs Road, Arches National Park"},
+    {"name": "Cache Valley Road", "distance": "Out and back, as far as you like", "difficulty": "Easy", "surface": "Dirt road", "why": "The other road the park suggests for pets. A road walk, not a trail, but it gets your dog out of the car inside the park.", "maps": "Cache Valley Road, Arches National Park"}
+  ],
+  "hangouts": [
+    {"name": "Devils Garden Campground", "why": "Your dog can relax at your site among the red rock fins. Drinking water is available here."},
+    {"name": "Park picnic areas", "why": "The legal place to sit down with a dog and a sandwich. Check the pavement and tables for heat before you settle in."},
+    {"name": "Roadside pullouts on the scenic drive", "why": "Short leg stretches with big views of towers and fins, all from the parking area."},
+    {"name": "Visitor center parking area", "why": "Water is available at the visitor center. One person fills bottles while the other waits outside with the dog."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, at all times.",
+    "Dogs stay on established roads, in parking areas, in the campground and in picnic areas. Nowhere else.",
+    "No pets on trails, at overlooks or off trail, even in a carrier or backpack.",
+    "Do not tie your dog to a tree, post or table. The only thing you may tie a pet to is your own parked vehicle.",
+    "Do not leave a pet in a vehicle if it could be in danger or become a nuisance. The park warns pets can die in cars when the air is above 65 degrees, even with windows cracked.",
+    "Pick up waste right away and put it in the trash.",
+    "No loud, nonstop barking that bothers visitors or wildlife.",
+    "Do not lead a dog on a leash from a bicycle or a vehicle.",
+    "Service animals are allowed. Therapy, comfort and emotional support animals follow the pet rules. Rangers can cite and fine you."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "We found no BARK Ranger program on any Arches National Park page in December 2026. The park's pet page does not mention one. Do not confuse it with Gateway Arch National Park in St. Louis, which does run one. Ask at the visitor center if you want to be sure."
+  },
+  "stay": {
+    "camping": [
+      {"name": "Devils Garden Campground", "note": "The only campground in the park, 50 sites, about $25 a night. Reserve on Recreation.gov for March 1 to October 31; first-come, first-served November to February. Pets OK on leash."},
+      {"name": "Kayenta Campground, Dead Horse Point State Park", "note": "About 30 miles from Moab. The Moab tourism office suggests it for stays with a pet. Pets are not allowed in the park's yurts."}
+    ],
+    "lodging": [
+      {"name": "No lodging inside Arches", "note": "The park has no hotel or cabins. Moab is about ten minutes from the entrance."},
+      {"name": "Red Stone Inn, Moab", "note": "Listed by Discover Moab: 2 pets of any size, about $15 per pet per night. Confirm when you book."},
+      {"name": "La Quinta Inn & Suites, Moab", "note": "Listed by Discover Moab: 2 pets up to 75 lbs, about $25 a night. Confirm when you book."},
+      {"name": "Hyatt Place Moab", "note": "Listed by Discover Moab: 2 dogs up to 75 lbs, about $100 per stay. Confirm when you book."}
+    ],
+    "boarding": [
+      {"name": "Moab National Bark, Moab", "note": "Kennel listed by Discover Moab. Call (435) 259-7922 for day boarding, prices and vaccine rules. Book ahead in spring and fall."},
+      {"name": "Moab Veterinary Clinic, Moab", "note": "Also listed for boarding by Discover Moab. Call (435) 259-8710."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Corona Arch Trail (BLM)", "distance": "About 14 miles from Moab, on Potash Road (UT-279)", "why": "A real hike to a huge arch, about 3 miles round trip, with no fee. The Moab tourism office lists it as pet friendly and says dogs must be leashed because of bighorn sheep. There are safety cables and a short ladder, so small or nervous dogs may need a lift.", "url": "https://www.blm.gov/visit/corona-arch-trail", "maps": "Corona Arch Trailhead"},
+    {"name": "Grandstaff Canyon Trail", "distance": "A short drive from Moab, along the Colorado River", "why": "About 4.4 miles round trip up a shady canyon with a stream to Morning Glory natural bridge. Listed as pet friendly, on leash. Expect wet paws at the stream crossings.", "url": "https://www.discovermoab.com/hiking", "maps": "Grandstaff Trailhead, Moab"},
+    {"name": "Dead Horse Point State Park", "distance": "About 30 miles from Moab, around 40 minutes", "why": "Utah State Parks allow leashed dogs on all trails, so your dog can walk the rim with canyon views that rival the national parks. About $20 per car. National park passes are not accepted.", "url": "https://www.discovermoab.com/places-to-go/state-parks/dead-horse-point-state-park/", "maps": "Dead Horse Point State Park"},
+    {"name": "La Sal Mountains (Manti-La Sal National Forest)", "distance": "About 30 miles from Moab, roughly an hour", "why": "The park's own pet page points dog owners here. The mountains rise above 9,000 feet, so it is far cooler than the desert in summer. Ask the Moab Ranger District at (435) 259-7155 about leash rules for the trail you pick.", "url": "https://www.fs.usda.gov/r04/manti-lasal/recreation/warner-lake-campground", "maps": "Warner Lake Campground, La Sal Mountains"},
+    {"name": "Moab Bark Park", "distance": "In Moab, about ten minutes from the entrance", "why": "A fenced, off-leash dog park at 100 East 300 South, with separate areas for large and small dogs. Good for burning energy after a morning in the car.", "url": "https://www.discovermoab.com/pet-information/", "maps": "Moab Bark Park"}
+  ],
+  "seasons": [
+    {"title": "Summer heat (June to September)", "level": "danger", "detail": "July and August often pass 100 degrees and there is almost no shade. The park says pets can die in a car once the air is above 65 degrees, even with windows cracked. Since dogs cannot join you on trails, a summer visit means someone stays out of the car with the dog, or the dog goes to a kennel."},
+    {"title": "Hot pavement and rock", "level": "danger", "detail": "Hold the back of your hand on the ground for 7 to 10 seconds. If you cannot keep it there, it is too hot for paws. Walk at sunrise or near sunset."},
+    {"title": "Spring and fall", "level": "info", "detail": "The best seasons for a dog trip, and the busiest. Temperatures can still top 85 degrees from April through September, so carry water even on short stops."},
+    {"title": "Summer storms", "level": "warn", "detail": "Afternoon storms bring lightning and flash floods, even when the sky above you is clear. Stay out of washes and do not drive through flooded road dips."},
+    {"title": "Winter", "level": "info", "detail": "Cold, quiet and easy on paws. Roads can be icy after snow and may close for plowing. Nights in Moab drop below freezing."}
+  ],
+  "wildlife": [
+    "Snakes live in the park. The park asks people to stay 75 feet away, so keep the leash short near rocks and brush.",
+    "Black widow spiders hide in cracks and under ledges. Do not let your dog nose into holes.",
+    "Wild animals here can carry rabies and plague. Keep your dog away from rodents, alive or dead.",
+    "Cactus spines, cheatgrass and foxtails stick in paws, fur and ears. Check your dog after every stop.",
+    "Desert bighorn sheep live in the area. Dogs stress them, which is one reason for the leash and trail rules.",
+    "Ticks and fleas are active around Moab in the warm months."
+  ],
+  "tips": [
+    "No timed-entry ticket was needed in 2026. You can drive in any time the park is open, but check the park site for the year you visit.",
+    "Fill water bottles at the visitor center or at Devils Garden Campground. Those are the only water stops in the park.",
+    "Traveling with two adults? Take turns. One walks a short trail while the other stays with the dog in the parking area, out of the car.",
+    "Want to hike Delicate Arch? Book a Moab kennel for the morning and pick your dog up after lunch.",
+    "Do the scenic drive at sunrise. The rock glows, the lots are empty and the pavement is cool.",
+    "Save your dog's big walk for Corona Arch or Grandstaff Canyon, both outside the park."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "At least a gallon of water for the dog, plus a bowl",
+    "Booties or paw balm for hot pavement and rock",
+    "Waste bags",
+    "Shade for the dog: a sun shelter, a wet towel or a cooling vest",
+    "Tweezers or a comb for cactus spines and grass seeds",
+    "Proof of rabies vaccination, which Utah requires and kennels will ask for",
+    "A printed or offline map. Cell service is spotty in the park"
+  ],
+  "vets": [
+    {"name": "Moab Veterinary Clinic", "town": "Moab"},
+    {"name": "Mill Creek Animal Hospital", "town": "Moab"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Arches", "url": "https://www.nps.gov/arch/planyourvisit/pets.htm"},
+    {"label": "NPS: Pets in Arches (places page)", "url": "https://www.nps.gov/places/pets-in-arches.htm"},
+    {"label": "NPS: Arches safety", "url": "https://www.nps.gov/arch/planyourvisit/safety.htm"},
+    {"label": "NPS: Arches fees and passes", "url": "https://www.nps.gov/arch/planyourvisit/fees.htm"},
+    {"label": "NPS: Camping in Arches", "url": "https://www.nps.gov/arch/planyourvisit/camping.htm"},
+    {"label": "NPS news release: no timed entry in 2026", "url": "https://www.nps.gov/arch/learn/news/news02182026.htm"},
+    {"label": "Discover Moab: pet information, kennels and vets", "url": "https://www.discovermoab.com/pet-information/"},
+    {"label": "Discover Moab: pet-friendly trails and hotels", "url": "https://www.discovermoab.com/blog/post/pet-friendly-moab-trails-hotels-dining-what-you-need-to-know/"},
+    {"label": "Discover Moab: hiking trails", "url": "https://www.discovermoab.com/hiking"},
+    {"label": "BLM: Corona Arch Trail", "url": "https://www.blm.gov/visit/corona-arch-trail"}
+  ],
+  "official": "https://www.nps.gov/arch/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

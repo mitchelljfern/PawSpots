@@ -1,0 +1,158 @@
+{
+  "slug": "grand-teton-national-park",
+  "name": "Grand Teton National Park",
+  "shortName": "Grand Teton",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Northwest Wyoming",
+  "states": ["Wyoming"],
+  "visits": {
+    "count": 3800648,
+    "year": 2025,
+    "approx": false,
+    "rank": 8,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Jackson", "Moose", "Moran", "Wilson"],
+  "tagline": "Dogs go where cars go. No trails, no pathway, no swimming.",
+  "summary": "Grand Teton's rule of thumb is simple: a pet may go anywhere a car may go. That means roads, road shoulders, turnouts, picnic areas and campgrounds, always within 30 feet of the road. Trails, the paved multi-use pathway, beaches and all park waters are off limits, but several in-park cabins take pets and the national forest next door is wide open to dogs.",
+  "score": 2,
+  "scoreLabel": "Limited",
+  "verdict": "Bring your dog for a scenic drive and camping trip with roadside views, and plan your real hikes in Bridger-Teton National Forest next door.",
+  "photo": {
+    "id": "0Q4vVmx_PV8",
+    "raw": "https://images.unsplash.com/photo-1624375147958-678d727cc0c4?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8R3JhbmQlMjBUZXRvbiUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3MjkxMzk4fDI&ixlib=rb-4.1.0",
+    "alt": "The jagged peaks of the Teton Range in Grand Teton National Park, lit by early morning sun under a blue sky",
+    "author": "Brady Stoeltzing",
+    "authorUrl": "https://unsplash.com/@bstoeltz",
+    "link": "https://unsplash.com/photos/brown-and-white-mountains-under-blue-sky-during-daytime-0Q4vVmx_PV8"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No trails and no multi-use pathway. Roads and turnouts only"},
+    {"key": "camping", "status": "yes",  "note": "Developed campgrounds and RV parks, no pet fee at sites"},
+    {"key": "lodging", "status": "some", "note": "Some cabins at Colter Bay, Jackson Lake Lodge and Headwaters"},
+    {"key": "water",   "status": "no",   "note": "No swimming in any park water. Boats on Jackson Lake only"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, and within 30 ft of a road"},
+    {"key": "fee",     "status": "info", "note": "No park pet fee. About $35 per car for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Roads and road shoulders", "detail": "Pets can be walked on any road that cars may use. Yield to traffic and stay within 30 feet of the roadway."},
+    {"name": "Turnouts and parking lots", "detail": "Every scenic turnout and parking area is fine. This is how you get the big Teton views with a dog."},
+    {"name": "Picnic areas", "detail": "Dogs on leash are welcome in the park's picnic areas."},
+    {"name": "Developed campgrounds", "detail": "Pets are allowed in the park's developed campgrounds and RV parks. They cannot be left alone or tied up."},
+    {"name": "A boat on Jackson Lake", "detail": "Jackson Lake is the only park water where a pet may ride in a boat. The dog still may not swim."},
+    {"name": "Closed winter roads (November 1 to April 30)", "detail": "When Teton Park Road and Moose-Wilson Road close to cars for winter, leashed dogs may walk the unplowed road. Use the pet walking lane and stay off the groomed ski track."}
+  ],
+  "notAllowed": [
+    {"name": "Every hiking trail", "detail": "No pets on any park trail or anywhere in the backcountry. That covers Jenny Lake, Taggart Lake, String Lake and every canyon trail."},
+    {"name": "The multi-use pathway", "detail": "The paved bike and walking pathway through the park is closed to pets. This catches a lot of visitors out."},
+    {"name": "Swimming and beaches", "detail": "Pets may not swim in any park waters and are not allowed on swimming beaches."},
+    {"name": "Boats on other waters", "detail": "No pets in boats on park waters other than Jackson Lake. The official page lists no exception for the Snake River."},
+    {"name": "Buildings", "detail": "Visitor centers and other public buildings are closed to pets."},
+    {"name": "More than 30 feet from a road", "detail": "You cannot wander off across the sagebrush flats with a dog, even on leash."},
+    {"name": "Dog sledding and skijoring", "detail": "Both are prohibited in the park."}
+  ],
+  "hikes": [
+    {"name": "Teton Park Road in winter", "distance": "Any length, out and back", "difficulty": "Easy", "surface": "Snow-covered road", "why": "From November 1 to April 30 the road between Taggart Lake Trailhead and Signal Mountain Lodge is closed to cars. Leashed dogs may walk the pet lane right under the peaks. It is groomed only now and then, so expect packed or soft snow.", "maps": "Taggart Lake Trailhead"},
+    {"name": "Moose-Wilson Road in winter", "distance": "Any length, out and back", "difficulty": "Easy", "surface": "Snow-covered road", "why": "The unplowed part of this quiet forest road is also open to leashed dogs in winter. Park at Granite Canyon Trailhead or the Death Canyon Road junction. Watch for moose.", "maps": "Granite Canyon Trailhead, Grand Teton"}
+  ],
+  "hangouts": [
+    {"name": "Scenic turnouts", "why": "Pull over, hop out and enjoy the Teton Range from the road edge. Pets are allowed at every turnout as long as they stay within 30 feet of the road."},
+    {"name": "Park picnic areas", "why": "Good spots for a leashed lunch break. Keep the dog out of the water, even to wade."},
+    {"name": "Your campsite", "why": "Campgrounds are the one place in the park where a dog can settle in for hours. Someone must stay with the dog."},
+    {"name": "Jackson Lake by boat", "why": "If you have or rent a boat, this is the only park water your dog may ride on."}
+  ],
+  "rules": [
+    "Leash of 6 feet or shorter, or a crate or cage, at all times.",
+    "Stay within 30 feet of a roadway. If a car cannot go there, your dog cannot either.",
+    "No trails, no backcountry, no multi-use pathway, no swimming beaches, no public buildings.",
+    "No swimming in any park water. Pets may ride in boats on Jackson Lake only.",
+    "Never leave a pet unattended or tied to an object.",
+    "Pick up all waste and put it in a garbage can. Bring your own bags.",
+    "Do not let your pet bark at or frighten wildlife. Stay 100 yards from bears and wolves and 25 yards from all other animals.",
+    "Pets running loose may be impounded, and the owner pays for their care.",
+    "Service animals are allowed. Comfort and emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "Grand Teton's pet pages do not mention a BARK Ranger program, and we could not find one on the park website. Ask at a visitor center if you collect the tags, as programs can start at any time.",
+    "url": "https://www.nps.gov/grte/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Gros Ventre Campground", "note": "Biggest campground, at the south end near Jackson. Tents and RVs, some electric sites. Reserve on Recreation.gov."},
+      {"name": "Colter Bay Campground and RV Park", "note": "On Jackson Lake. The RV Park is the one place the lodge company lets a quiet pet stay alone in your rig."},
+      {"name": "Signal Mountain and Lizard Creek", "note": "Smaller campgrounds with a 30-foot vehicle limit. Reserve on Recreation.gov."},
+      {"name": "Jenny Lake Campground", "note": "Tents only, 7-day limit. Remember the lake trails and shore next door are closed to dogs."},
+      {"name": "Headwaters Campground (Flagg Ranch)", "note": "North of the park toward Yellowstone. Pets free at sites; camper cabins charge about $10 a night per the lodge company."},
+      {"name": "Booking", "note": "All park campgrounds are by advance reservation only, up to 6 months ahead on Recreation.gov."}
+    ],
+    "lodging": [
+      {"name": "Colter Bay Village cabins", "note": "Pets allowed in all cabin types, about $15.50 a night. Tent cabins are free for pets but the dog cannot be left alone."},
+      {"name": "Jackson Lake Lodge, Classic Cottages", "note": "About $20 a night pet fee. The pet must be crated for housekeeping."},
+      {"name": "Headwaters Lodge, Standard Cabins", "note": "About $20 a night pet fee. Handy if you are also driving to Yellowstone."},
+      {"name": "Hotels in Jackson", "note": "Many take dogs, including the Antler Inn, Elk Country Inn and Cowboy Village Resort. Fees and size limits vary, so confirm when you book."}
+    ],
+    "boarding": [
+      {"name": "Happy Tails Pet Resort, Jackson", "note": "Day care and overnight boarding at Spring Creek Animal Hospital. Book ahead in summer."},
+      {"name": "DogJax, Jackson", "note": "Day care and overnight boarding. The park says kennel reservations are strongly advised."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Bridger-Teton National Forest: Cache Creek", "distance": "In Jackson, about 2 miles from the town center, south of the park", "why": "The main trailhead for the Snow King trail network, with Putt Putt, Hagen and Ferrin's trails. Dogs can hike real dirt trails here. A forest order requires a 6-foot leash in the Cache Creek area, at least from December 1 to May 1, so check the signs.", "url": "https://www.fs.usda.gov/r04/bridger-teton/recreation/cache-creek-trailhead", "maps": "Cache Creek Trailhead, Jackson WY"},
+    {"name": "Bridger-Teton National Forest, east and south of the park", "distance": "Borders the park to the east (Blackrock Ranger District) and south (Jackson Ranger District)", "why": "The park itself sends dog owners here. Pets are allowed on forest trails and in the backcountry unless posted otherwise.", "url": "https://www.fs.usda.gov/r04/bridger-teton/recreation/jackson-ranger-district", "maps": "Bridger-Teton National Forest Jackson Ranger District"},
+    {"name": "Slide Lake, Gros Ventre area", "distance": "East of the park, up the Gros Ventre Road", "why": "A national forest lake where your dog can actually swim, which is banned everywhere inside the park.", "maps": "Lower Slide Lake, Wyoming"},
+    {"name": "Emily's Pond and the Snake River dike", "distance": "Off Highway 22 between Jackson and Wilson, south of the park", "why": "A local favorite for dog walks beside the Snake River with Teton views. Flat and easy.", "maps": "Emily's Pond, Wilson WY"}
+  ],
+  "seasons": [
+    {"title": "Summer (June to September)", "level": "info", "detail": "All roads are open and campgrounds are busy. Afternoon storms are common, so get off open ground and off the lake when thunder starts."},
+    {"title": "Cold water all year", "level": "warn", "detail": "Dogs may not swim in the park. If you take the dog swimming in the national forest, know that local lakes and the Snake River often stay below 60 F even in summer."},
+    {"title": "Elk reduction season (fall)", "level": "warn", "detail": "The park runs a managed elk hunt each fall in parts of the east side. In 2026 it ran November 14 to December 6. The park asks visitors to wear bright colors. Put something bright on the dog too."},
+    {"title": "Winter (November 1 to April 30)", "level": "warn", "detail": "Teton Park Road and Moose-Wilson Road close to cars and open to leashed dogs on foot. Frostbite and hypothermia come on fast. Some areas close to protect wintering moose, elk and bighorn sheep."},
+    {"title": "Spring", "level": "info", "detail": "Snow lingers and bears are out of their dens. Inner park roads stay closed to cars until about May 1 or later, depending on snow."}
+  ],
+  "wildlife": [
+    "Grizzly and black bears live across the park. The park warns that wildlife may be drawn to pets and their owners. Keep dog food in a bear box or a locked car, never out at camp.",
+    "Stay at least 100 yards from bears and wolves and 25 yards from everything else, including moose, elk and bison.",
+    "Moose and elk are common near roads and campgrounds. A barking dog can trigger a charge, so keep the leash short and move away.",
+    "A pet that runs off here may never be found. Keep ID tags on at all times."
+  ],
+  "tips": [
+    "Plan the day as a scenic drive: turnouts and picnic areas are your dog's park. Save the leg-stretching for Cache Creek or other national forest trails before or after.",
+    "The paved pathway beside the road looks perfect for a dog walk. It is not allowed. Walk the road shoulder instead and watch for traffic.",
+    "Want to hike Jenny Lake or Cascade Canyon? Book a day at a Jackson kennel first. The park says reservations are strongly advised in summer.",
+    "Pet cabins at Colter Bay, Jackson Lake Lodge and Headwaters are limited. Tell the lodge you have a pet when you book.",
+    "Winter is the best season for dogs here. From November 1 to April 30 you can walk the closed Teton Park Road from Taggart Lake Trailhead.",
+    "There is no swimming for dogs anywhere in the park. On hot days head to Slide Lake in the national forest."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Waste bags (do not count on park dispensers)",
+    "Water and a bowl for long drives between stops",
+    "Bear spray for the humans, and know how to use it",
+    "A bright vest or bandana for the dog in fall",
+    "A crate, required for housekeeping in pet cabins",
+    "Booties and a coat for winter road walks",
+    "ID tag with your mobile number, and vaccine records for the kennel"
+  ],
+  "vets": [
+    {"name": "VCA Spring Creek Animal Hospital", "town": "Jackson"},
+    {"name": "Jackson Animal Hospital", "town": "Jackson"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Grand Teton", "url": "https://www.nps.gov/grte/planyourvisit/pets.htm"},
+    {"label": "NPS: Grand Teton pets brochure (PDF)", "url": "https://www.nps.gov/grte/planyourvisit/upload/PETS_15-access.pdf"},
+    {"label": "NPS: Winter in Grand Teton", "url": "https://www.nps.gov/grte/planyourvisit/winter.htm"},
+    {"label": "NPS: Grand Teton camping", "url": "https://www.nps.gov/grte/planyourvisit/camping.htm"},
+    {"label": "NPS: Grand Teton safety", "url": "https://www.nps.gov/grte/planyourvisit/safety.htm"},
+    {"label": "NPS: Grand Teton FAQ (fees, road closures)", "url": "https://www.nps.gov/grte/faqs.htm"},
+    {"label": "NPS: 2026 elk reduction program", "url": "https://www.nps.gov/grte/learn/news/2026-elk-reduction-program.htm"},
+    {"label": "Grand Teton Lodge Company: Pets in the park", "url": "https://www.gtlc.com/the-park/national-park-lodging-guide/pets-in-the-park/"},
+    {"label": "US Forest Service: Dog leash order, Jackson Ranger District", "url": "https://www.fs.usda.gov/r04/bridger-teton/alerts/dog-leash-order-jackson-ranger-district"},
+    {"label": "Jackson Hole Traveler: Pet-friendly Jackson Hole", "url": "https://www.jacksonholetraveler.com/article/pet-friendly-jackson-hole/"}
+  ],
+  "official": "https://www.nps.gov/grte/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

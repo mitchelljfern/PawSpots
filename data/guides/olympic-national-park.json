@@ -1,0 +1,163 @@
+{
+  "slug": "olympic-national-park",
+  "name": "Olympic National Park",
+  "shortName": "Olympic",
+  "type": "national",
+  "designation": "National Park",
+  "region": "Olympic Peninsula",
+  "states": ["Washington"],
+  "visits": {
+    "count": 3584187,
+    "year": 2025,
+    "approx": false,
+    "rank": 9,
+    "rankAmong": "national parks",
+    "source": "NPS visitor use statistics",
+    "url": "https://www.nps.gov/orgs/1207/03-13-26-2025-visitation-statsitics.htm"
+  },
+  "nearestTowns": ["Port Angeles", "Forks", "Sequim", "Amanda Park"],
+  "tagline": "Wild Pacific beaches and a lakeside rail trail welcome dogs.",
+  "summary": "Olympic is kinder to dogs than most big national parks. Leashed dogs can walk miles of Pacific beach around Kalaloch, a half mile of Rialto Beach, the long Spruce Railroad Trail on Lake Crescent and three short forest walks. The rain forest trails, Hurricane Ridge trails and the whole wilderness stay off limits.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring your dog for a beach and lake road trip with real walks every day, as long as you can skip the rain forest and alpine trails.",
+  "photo": {
+    "id": "ai-3LxJJyb4",
+    "raw": "https://images.unsplash.com/photo-1718421280242-edb3bcbcfbdd?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8T2x5bXBpYyUyME5hdGlvbmFsJTIwUGFya3xlbnwwfDB8fHwxNzk3MjkxNTM4fDI&ixlib=rb-4.1.0",
+    "alt": "Misty Ruby Beach on the Olympic coast, with sea stacks, driftwood and evergreen trees above the sand",
+    "author": "Brianna Parks",
+    "authorUrl": "https://unsplash.com/@briannaparksphotography",
+    "link": "https://unsplash.com/photos/a-view-of-a-beach-with-a-bunch-of-trees-ai-3LxJJyb4"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "Six named trails and beaches. Everything else is closed"},
+    {"key": "camping", "status": "yes",  "note": "Drive-in campgrounds, on a 6 ft leash"},
+    {"key": "lodging", "status": "some", "note": "Kalaloch Lodge, Sol Duc cabins, some Lake Quinault rooms"},
+    {"key": "water",   "status": "yes",  "note": "Ocean beaches at Kalaloch and Rialto, plus Lake Crescent"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. About $30 per car for 7 days"}
+  ],
+  "allowed": [
+    {"name": "Kalaloch area beaches", "detail": "All the beaches between the Hoh and Quinault Reservations are open to leashed dogs. This is the long sandy stretch along Highway 101 on the park's south coast."},
+    {"name": "Rialto Beach to Ellen Creek", "detail": "Dogs may walk from the Rialto Beach parking lot north to Ellen Creek, about half a mile. Turn around at the creek."},
+    {"name": "Spruce Railroad Trail", "detail": "An old rail line on the north shore of Lake Crescent. Pets and bikes are both allowed."},
+    {"name": "Madison Falls Trail", "detail": "A short paved path to a waterfall in the Elwha Valley, near the Elwha entrance station."},
+    {"name": "Peabody Creek Trail", "detail": "A half-mile forest loop that starts at the Olympic National Park Visitor Center in Port Angeles."},
+    {"name": "July Creek Loop Trail", "detail": "A short loop on the north shore of Lake Quinault."},
+    {"name": "Campgrounds, picnic areas, parking lots and roads", "detail": "Dogs are welcome in drive-in campgrounds and picnic areas and on paved or dirt roads."}
+  ],
+  "notAllowed": [
+    {"name": "Every trail not on the list", "detail": "That means the Hoh Rain Forest trails, Hurricane Ridge trails, Sol Duc Falls, Marymere Falls and all other park trails."},
+    {"name": "Other beaches", "detail": "Rialto Beach north of Ellen Creek (including Hole-in-the-Wall) and the park's other coastal beaches outside the Kalaloch area are closed to pets."},
+    {"name": "Wilderness", "detail": "No pets anywhere in the park wilderness, which is most of the park."},
+    {"name": "Tidal rocks", "detail": "Even on dog-legal beaches, dogs must stay off the tidal rocks. Barnacles and mussels cut paws and the cuts can get infected."},
+    {"name": "Public buildings", "detail": "Visitor centers and other public buildings are closed to pets."},
+    {"name": "Ranger-led walks", "detail": "Pets cannot join interpretive walks."}
+  ],
+  "hikes": [
+    {"name": "Spruce Railroad Trail", "distance": "4 mi one way, with a 6.5 mi paved extension west", "difficulty": "Easy", "surface": "Paved, 8 ft wide with gravel shoulder", "why": "The longest dog walk in the park. It follows the Lake Crescent shore, passes through restored railroad tunnels and is part of the Olympic Discovery Trail. Go as far as you like and turn around.", "maps": "Spruce Railroad Trailhead, Lake Crescent"},
+    {"name": "Kalaloch beaches", "distance": "Miles of sand, pick any length", "difficulty": "Easy", "surface": "Sand", "why": "Big open Pacific beach with driftwood and room to roam on leash. Short paths lead down from Highway 101, about 0.2 miles at Beach 4 and Ruby Beach.", "maps": "Kalaloch Beach, Olympic National Park"},
+    {"name": "Rialto Beach to Ellen Creek", "distance": "About 1 mi out and back", "difficulty": "Easy", "surface": "Sand and cobble", "why": "Sea stacks and giant drift logs right from the parking lot. Dogs must stop at Ellen Creek.", "maps": "Rialto Beach"},
+    {"name": "Peabody Creek Trail", "distance": "0.5 mi loop", "difficulty": "Easy", "surface": "Dirt", "why": "A quick forest loop behind the main visitor center in Port Angeles. Good first stop after a long drive.", "maps": "Olympic National Park Visitor Center, Port Angeles"},
+    {"name": "Madison Falls Trail", "distance": "0.2 mi out and back", "difficulty": "Easy", "surface": "Paved", "why": "A few minutes on a paved, wheelchair-accessible path to a pretty waterfall. Fine for old dogs and small kids.", "maps": "Madison Falls Trailhead"},
+    {"name": "July Creek Loop Trail", "distance": "Short loop (NPS lists no distance)", "difficulty": "Easy", "surface": "Dirt", "why": "The one dog-legal forest walk on the Quinault side of the park, on the north shore of Lake Quinault.", "maps": "July Creek Picnic Area, Lake Quinault"}
+  ],
+  "hangouts": [
+    {"name": "Ruby Beach", "why": "Sea stacks and tide-washed sand a short walk from the Highway 101 parking lot. Keep the dog on the sand and off the rocks."},
+    {"name": "Kalaloch Lodge and bluff", "why": "Dogs can join you on the restaurant patio, and stairs lead to the beach. The lodge notes the beach stairs can close in winter."},
+    {"name": "Lake Crescent shore on the Spruce Railroad Trail", "why": "Clear blue water beside the trail for a cool-down break."},
+    {"name": "Rialto Beach picnic area and lot", "why": "Watch the surf and the drift logs. Mora Campground is two miles away."},
+    {"name": "Drive-in campgrounds and picnic areas", "why": "Open to leashed dogs park-wide, from Heart O' the Hills to the Hoh."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, at all times.",
+    "Dogs may use only the six listed trails and beaches, plus campgrounds, picnic areas, parking lots and roads.",
+    "Pick up and bag waste everywhere, including on trails and beaches.",
+    "Keep dogs off tidal rocks.",
+    "No digging, and no rolling on plants.",
+    "Do not leave pets unattended, especially in a car in summer.",
+    "Do not let your dog bark at, chase or scare wildlife.",
+    "No pets in public buildings, on ranger-led walks or in the wilderness.",
+    "Service dogs may go anywhere. Comfort and emotional support animals follow the pet rules."
+  ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Olympic runs a BARK Ranger program. Well-behaved dogs and their owners can become official BARK Rangers and earn a badge. To take part, stop at the Kalaloch Ranger Station. The park page does not list a cost.",
+    "url": "https://www.nps.gov/olym/planyourvisit/pets.htm"
+  },
+  "stay": {
+    "camping": [
+      {"name": "Kalaloch Campground", "note": "On the ocean, steps from dog-legal beach. About $24. Reservations required in summer on Recreation.gov."},
+      {"name": "South Beach Campground", "note": "On a bluff over the Pacific near Kalaloch. First-come, summer only, about $20. No drinking water."},
+      {"name": "Mora Campground", "note": "Two miles from Rialto Beach. About $24, reservations required in summer."},
+      {"name": "Fairholme Campground", "note": "On Lake Crescent. About $24, reservations required in summer."},
+      {"name": "Heart O' the Hills Campground", "note": "Near Port Angeles, open all year, first-come. About $24."},
+      {"name": "Sol Duc Hot Springs RV Park and Campground", "note": "Run by the resort, which says pets are permitted at its campgrounds. The trails there are closed to dogs."}
+    ],
+    "lodging": [
+      {"name": "Kalaloch Lodge", "note": "The best base for dog owners, right above the beach. About $25 per pet per stay, two pets max. Do not leave the pet alone in the room."},
+      {"name": "Sol Duc Hot Springs Resort", "note": "Dogs allowed in cabins (not the Riverside Suite). About $25 per stay, up to two dogs. Dogs only, no other pets."},
+      {"name": "Lake Quinault Lodge", "note": "Dogs allowed in first-floor Boathouse rooms only. About $25 per stay, up to two dogs."},
+      {"name": "Lake Crescent Lodge and Log Cabin Resort", "note": "We could not confirm their current pet policies. Call before you book."}
+    ],
+    "boarding": [
+      {"name": "Superior Pet Boarding, Port Angeles", "note": "Dog boarding for short and long stays, linked with Olympic Veterinary Clinic. Call ahead for space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Olympic National Forest", "distance": "Wraps around the park on the east, south and northwest sides", "why": "The park itself points dog owners here. Leashed pets are allowed on national forest trails, so this is where you get mountain and river hikes.", "url": "https://www.fs.usda.gov/r06/olympic/safety-ethics", "maps": "Olympic National Forest"},
+    {"name": "Lena Lake Trail, Olympic National Forest", "distance": "East side of the peninsula, above Hood Canal", "why": "A popular forest hike to a lake where dogs are allowed on the trail and you can camp with them.", "maps": "Lena Lake Trailhead, Washington"},
+    {"name": "Dungeness Recreation Area", "distance": "Near Sequim, east of Port Angeles", "why": "A Clallam County park with pet-friendly camping on a bluff above the Strait of Juan de Fuca.", "maps": "Dungeness Recreation Area, Sequim"},
+    {"name": "Fort Townsend State Park", "distance": "Near Port Townsend, on the northeast corner of the peninsula", "why": "Miles of wooded trails and waterfront open to leashed dogs. A good stop if you arrive by way of Port Townsend.", "maps": "Fort Townsend Historical State Park"}
+  ],
+  "seasons": [
+    {"title": "Summer", "level": "warn", "detail": "The busiest season. The park warns that summer heat is a threat to pets left in vehicles, so never leave the dog in the car while you hike a closed trail."},
+    {"title": "Winter storms on the coast", "level": "warn", "detail": "Several coastal campgrounds close for weather, and Kalaloch Lodge has closed its beach stairs for winter. Big surf moves drift logs, so keep well back from the water in storms."},
+    {"title": "Tides and rocks, all year", "level": "warn", "detail": "Tidal rocks are off limits to dogs and will slice paws. Walk the sand, check a tide table and rinse paws after the beach."},
+    {"title": "Rain", "level": "info", "detail": "The west side is rain forest country. Some campsites at Ozette flood in winter. Pack a towel and a dry layer for the dog in any month."},
+    {"title": "Seasonal campgrounds", "level": "info", "detail": "Many campgrounds open only from about May to September and need reservations then. Heart O' the Hills and Ozette stay open all year."}
+  ],
+  "wildlife": [
+    "Roosevelt elk: the park calls elk one of its most dangerous animals. Stay at least 50 yards away and never let a dog bark at them.",
+    "Black bears are active day and night. Keep dog food and bowls in your car trunk or a food locker when not in use.",
+    "Cougars live here. Keep dogs leashed and close, and report any sighting to a ranger.",
+    "Barnacles and mussels on tidal rocks cut paws and can cause infection.",
+    "Seeds stick to fur. Brush your dog off before and after walks to avoid spreading invasive plants."
+  ],
+  "tips": [
+    "Base yourself at Kalaloch. The lodge, the campground and miles of dog-legal beach are all in one place, and the BARK Ranger badge is at the Kalaloch Ranger Station.",
+    "The park is huge and its dog spots are far apart. Pick one area per day: the coast, Lake Crescent or Port Angeles.",
+    "At Rialto Beach, Ellen Creek is the line. It is about half a mile north of the lot. Hole-in-the-Wall is past it and closed to dogs.",
+    "Want the Hoh Rain Forest or Hurricane Ridge trails? Book a day of boarding in Port Angeles, or swap in a national forest hike where leashed dogs are fine.",
+    "Summer campground reservations are on Recreation.gov. First-come campgrounds like Heart O' the Hills and South Beach are the backup."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Waste bags for trails and beaches",
+    "Towels, and fresh water to rinse off salt and sand",
+    "Dog booties or paw balm for cobbles and shell",
+    "A rain jacket or dry blanket for the dog",
+    "A brush to remove seeds and burrs",
+    "A tide table for beach days",
+    "Vaccine records if you plan to board"
+  ],
+  "vets": [
+    {"name": "Olympic Veterinary Clinic", "town": "Port Angeles"},
+    {"name": "Angeles Clinic for Animals", "town": "Port Angeles"},
+    {"name": "Blue Mountain Animal Clinic", "town": "Port Angeles"}
+  ],
+  "sources": [
+    {"label": "NPS: Pets in Olympic", "url": "https://www.nps.gov/olym/planyourvisit/pets.htm"},
+    {"label": "NPS: Take a pet-friendly hike at Olympic", "url": "https://www.nps.gov/thingstodo/olympethike.htm"},
+    {"label": "NPS: Day hiking at Olympic", "url": "https://www.nps.gov/olym/planyourvisit/day-hiking-at-olympic.htm"},
+    {"label": "NPS: Olympic camping", "url": "https://www.nps.gov/olym/planyourvisit/camping.htm"},
+    {"label": "NPS: Olympic wildlife safety", "url": "https://www.nps.gov/olym/planyourvisit/wildlife-safety.htm"},
+    {"label": "NPS: Olympic fees and passes", "url": "https://www.nps.gov/olym/planyourvisit/fees.htm"},
+    {"label": "NPS: Spruce Railroad Trail project", "url": "https://www.nps.gov/olym/learn/news/spruce-railroad-trail-project-at-lake-crescent-complete.htm"},
+    {"label": "Kalaloch Lodge pet policy", "url": "https://thekalalochlodge.com/stay/pet-friendly/pet-policy"},
+    {"label": "Olympic National Park lodges: pets", "url": "https://www.olympicnationalparks.com/plan/pets"},
+    {"label": "Moon Travel Guides: Dog-friendly Olympic Peninsula", "url": "https://www.moontravelguides.com/travel/planning/dog-friendly-travel-olympic-peninsula/"}
+  ],
+  "official": "https://www.nps.gov/olym/planyourvisit/pets.htm",
+  "verified": "December 2026"
+}

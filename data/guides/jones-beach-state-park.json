@@ -1,0 +1,119 @@
+{
+  "slug": "jones-beach-state-park",
+  "name": "Jones Beach State Park",
+  "shortName": "Jones Beach",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Long Island",
+  "states": ["New York"],
+  "visits": {
+    "count": 7913408,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": ["Wantagh", "Seaford", "Bellmore", "Freeport"],
+  "tagline": "No pets allowed, all year. Plan a different beach day.",
+  "summary": "Jones Beach is simple for dog owners, and the news is bad. The state park page says 'No Pets Allowed All Year Round'. That covers the sand, the 2-mile boardwalk, the bike paths and the parking fields, in summer and in winter. The good news is that Long Island has other state parks, county dog runs and a national seashore where a leashed dog is welcome.",
+  "score": 1,
+  "scoreLabel": "Very limited",
+  "verdict": "Leave your dog at home for Jones Beach, or pick one of the nearby dog-legal spots below instead.",
+  "photo": {
+    "id": "TWVqCaW36QY",
+    "raw": "https://images.unsplash.com/photo-1756753959695-594998dfcb7b?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Sm9uZXMlMjBCZWFjaHxlbnwwfDB8fHwxNzk3Mjk5NDk2fDI&ixlib=rb-4.1.0",
+    "alt": "Sunset over calm water at Jones Beach, with a distant silhouette on the horizon",
+    "author": "Adrian Tam",
+    "authorUrl": "https://unsplash.com/@adrianswtam",
+    "link": "https://unsplash.com/photos/sunset-over-a-calm-river-with-distant-silhouette-TWVqCaW36QY"
+  },
+  "glance": [
+    {"key": "trails",  "status": "no",   "note": "No pets on the boardwalk, bike path or multi-use path"},
+    {"key": "camping", "status": "no",   "note": "No camping listed at this park, with or without pets"},
+    {"key": "lodging", "status": "no",   "note": "No lodging listed in the park"},
+    {"key": "water",   "status": "no",   "note": "No pets on any ocean or bay beach here"},
+    {"key": "leash",   "status": "rule", "note": "A leash does not help: pets are banned outright"},
+    {"key": "fee",     "status": "info", "note": "About $8 to $10 per car in season. Pets not admitted"}
+  ],
+  "allowed": [
+    {"name": "Service animals", "detail": "New York State Parks pet rules do not apply to service animals. Pets and emotional support animals fall under the ban."},
+    {"name": "Nothing else", "detail": "The park page gives no pet area, no off-season window and no leashed-dog exception. If you have heard otherwise, call the park before you drive out."}
+  ],
+  "notAllowed": [
+    {"name": "The whole park, all year", "detail": "The official page says 'No Pets Allowed All Year Round' and repeats it under Pet Policy: 'No pets allowed'."},
+    {"name": "Ocean and bay beaches", "detail": "That includes the ocean beachfront and Zach's Bay, in every season."},
+    {"name": "The boardwalk", "detail": "The 2-mile boardwalk is open to walkers and to bikes year-round, but not to pets. Long Island region rules also bar dogs from improved walks and boardwalks."},
+    {"name": "Bike and multi-use paths", "detail": "The 5.4-mile bike path from Cedar Creek Park in Seaford ends inside the park at the East Bathhouse. The park's no-pets rule applies once you are in Jones Beach."},
+    {"name": "West End and the nature center", "detail": "The page lists no exception for the West End, the fishing areas at Field 10 or the Jones Beach Energy and Nature Center."},
+    {"name": "Feeding or leaving cats", "detail": "A separate notice says abandoning or feeding cats in the park is strictly prohibited, with serious penalties."}
+  ],
+  "hikes": [],
+  "hangouts": [],
+  "rules": [
+    "No pets anywhere in Jones Beach State Park, at any time of year.",
+    "There is no off-season exception. Winter counts too.",
+    "A leash, a crate or carrying the dog does not change the rule.",
+    "Service animals are allowed.",
+    "Do not feed or abandon cats in the park. Violators face serious penalties.",
+    "In Long Island state parks that do admit dogs, the leash limit is 6 feet and loose animals may be impounded."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program, and pets are not allowed at Jones Beach at all."
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping at Jones Beach", "note": "The state park page lists no campground. Pets would not be admitted in any case."},
+      {"name": "Watch Hill Campground, Fire Island National Seashore", "note": "Concession-run and reached by ferry from Patchogue. NPS says leashed pets are allowed but cannot be left unattended."}
+    ],
+    "lodging": [
+      {"name": "None confirmed", "note": "The park has no lodging. We could not confirm a current pet policy for a nearby hotel, so check hotel sites directly."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Hempstead Lake State Park", "distance": "Inland Nassau County, a short drive from the Jones Beach causeways", "why": "State Parks allows leashed dogs on the unpaved path in the Field 3 area and next to Schodack Pond and South Pond. Not in picnic areas or buildings.", "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf", "maps": "Hempstead Lake State Park Field 3"},
+    {"name": "Nickerson Beach Park dog runs", "distance": "Lido Beach, on the Nassau County south shore", "why": "A county beach park with off-leash dog runs. Dogs stay leashed outside the runs. A 2026 Dogster guide lists it as free off-season, with about $15 to $37 summer parking. Confirm with the county.", "url": "https://www.dogster.com/lifestyle/dog-friendly-beaches-in-long-island/", "maps": "Nickerson Beach Park dog run"},
+    {"name": "Belmont Lake State Park", "distance": "Western Suffolk County, a drive east and inland", "why": "Leashed dogs may use the undeveloped trail that starts at the northeast corner of the parking lot and ends by the maintenance buildings.", "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf", "maps": "Belmont Lake State Park"},
+    {"name": "Fire Island National Seashore", "distance": "Farther east; most sites are reached by ferry", "why": "Real beach time with a dog. Leashed pets may use NPS boardwalks and bayside beaches all year, and the ocean beaches after Labor Day until March 15.", "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm", "maps": "Fire Island Lighthouse"},
+    {"name": "Heckscher State Park", "distance": "East Islip, farther east on the south shore", "why": "Leashed dogs on the undeveloped trails west of the toll booths. Park in Field 4 and walk to Field 5 in summer; park in Field 5 from Labor Day to Memorial Day.", "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf", "maps": "Heckscher State Park Field 5"}
+  ],
+  "seasons": [
+    {"title": "All year: no pets", "level": "danger", "detail": "The ban does not lift in fall or winter. Do not plan an off-season beach walk here with your dog."},
+    {"title": "Summer", "level": "warn", "detail": "Jones Beach draws almost 8 million visits a year and a parked car heats up fast. Never bring the dog along 'just for the ride' and leave them in the car."},
+    {"title": "Nesting shorebirds", "level": "info", "detail": "The park lists oystercatchers, terns, skimmers and plovers among its birds. Nearby Fire Island closes its ocean beaches to pets from March 15 through Labor Day to protect piping plovers and least terns."},
+    {"title": "A possible change", "level": "info", "detail": "In May 2023, CBS New York reported a state bill that would set aside a dog section at Jones Beach. As of December 2026 the park page still says no pets. Check the official page for news."}
+  ],
+  "wildlife": [
+    "Shorebirds such as oystercatchers, terns, skimmers and plovers use the park. State officials have cited harassment of wildlife as a reason for the beach dog ban.",
+    "Horseshoe crabs are common along the shore, according to the park page.",
+    "Northern harrier hawks, brants and gulls are also on the park's bird list."
+  ],
+  "tips": [
+    "Going with friends who want Jones Beach? Arrange a sitter or daycare at home first. The park page lists no kennel.",
+    "For a dog-legal state park walk, Hempstead Lake's unpaved Field 3 path is the Nassau County option on the state's own list.",
+    "For sand and salt water with a dog, look at the Nickerson Beach dog runs or Fire Island's bayside beaches instead.",
+    "The state list of Long Island dog-walking areas has no date on it. Call the park you choose before a long drive.",
+    "Vehicle fees at Jones Beach were about $8 per car in spring and fall and $10 in summer in 2026."
+  ],
+  "checklist": [
+    "A sitter or daycare booking for the dog on Jones Beach days",
+    "A 6-foot leash for the alternative parks",
+    "Rabies certificate or tag: staff at state parks can ask for proof",
+    "Waste bags",
+    "Water and a bowl: the dog-legal areas are undeveloped paths",
+    "A tide table if you pick Fire Island's bayside beaches, which are best at low tide"
+  ],
+  "vets": [],
+  "sources": [
+    {"label": "NY State Parks: Jones Beach State Park", "url": "https://parks.ny.gov/visit/state-parks/jones-beach-state-park"},
+    {"label": "NY State Parks: Jones Beach (older park page)", "url": "https://parks.ny.gov/parks/JonesBeach"},
+    {"label": "NY State Parks, Long Island Region: Walking Your Dog", "url": "https://www.parks.ny.gov/documents/regions/WalkingyourDog.pdf"},
+    {"label": "NPS: Pets at Fire Island National Seashore", "url": "https://www.nps.gov/fiis/planyourvisit/pets.htm"},
+    {"label": "CBS New York: bill on dog access to state park beaches (May 2023)", "url": "https://www.cbsnews.com/amp/newyork/news/legislation-moving-through-albany-that-would-allow-dogs-to-have-state-park-beach-access"},
+    {"label": "Dogster: dog-friendly beaches on Long Island (2026)", "url": "https://www.dogster.com/lifestyle/dog-friendly-beaches-in-long-island/"},
+    {"label": "NY State Comptroller: state park attendance", "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"}
+  ],
+  "official": "https://parks.ny.gov/visit/state-parks/jones-beach-state-park",
+  "verified": "December 2026"
+}

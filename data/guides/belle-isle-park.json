@@ -1,0 +1,143 @@
+{
+  "slug": "belle-isle-park",
+  "name": "Belle Isle Park",
+  "shortName": "Belle Isle",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Detroit",
+  "states": ["Michigan"],
+  "visits": {
+    "count": 5500000,
+    "year": 2026,
+    "approx": true,
+    "source": "Michigan DNR official, quoted by CBS News (via Islands.com)",
+    "url": "https://www.islands.com/2147133/belle-isle-state-park-most-visited-michigan/"
+  },
+  "nearestTowns": ["Detroit"],
+  "tagline": "An island city park where leashed dogs can walk almost everywhere.",
+  "summary": "Belle Isle is an island in the Detroit River, run as a Michigan state park. Leashed dogs are welcome on the grounds, the loop road, the trails and most of the shoreline. The limits are simple: no pets in buildings like the aquarium and conservatory, and no pets in the buoyed swim beach. There is no camping or lodging on the island, so this is a day trip.",
+  "score": 4,
+  "scoreLabel": "Good",
+  "verdict": "Bring the dog for a half day of flat walks, river views and picnics. Skip it if you want off-leash time or plan to spend the day inside the aquarium and conservatory.",
+  "photo": {
+    "id": "RXcbrWgMzq8",
+    "raw": "https://images.unsplash.com/photo-1653064896376-79f5f1a215b3?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8QmVsbGUlMjBJc2xlJTIwUGFyayUyMERldHJvaXR8ZW58MHwwfHx8MTc5NzI5OTMzNHwy&ixlib=rb-4.1.0",
+    "alt": "A large white fountain in the middle of a park lawn on Belle Isle",
+    "author": "Walter Martin",
+    "authorUrl": "https://unsplash.com/@rise13law",
+    "link": "https://unsplash.com/photos/a-large-white-fountain-sitting-in-the-middle-of-a-park-RXcbrWgMzq8"
+  },
+  "glance": [
+    {"key": "trails",  "status": "yes",  "note": "Loop road, multi-use trail and lagoon paths, all on leash"},
+    {"key": "camping", "status": "no",   "note": "No campground on the island"},
+    {"key": "lodging", "status": "no",   "note": "No overnight lodging in the park"},
+    {"key": "water",   "status": "some", "note": "Shoreline OK on leash; not in the buoyed swim beach"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times, even in the water"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Cars need a Recreation Passport; walking or biking in is free"}
+  ],
+  "allowed": [
+    {"name": "The park grounds", "detail": "The Michigan DNR says pets are welcome in state parks, and the Belle Isle Conservancy says pets are welcome at the park on a leash that is 6 feet or shorter. That covers the lawns, picnic areas, paths and roadsides."},
+    {"name": "The loop road around the island", "detail": "The outer road circles the whole park and is about 6 miles around. It has bike lanes, river views on both sides and plenty of places to pull over."},
+    {"name": "Trails on the east end", "detail": "The Eugene and Elaine C. Driker Trail is a multi-use trail on the east end. Paths also run past the Livingstone Memorial Lighthouse and Blue Heron Lagoon."},
+    {"name": "Most of the shoreline", "detail": "State rules allow pets along the shoreline, except in buoyed swim areas and places posted otherwise. The leash stays on even when the dog is in the water."},
+    {"name": "Outdoor sights", "detail": "You can walk a leashed dog around the outside of the James Scott Memorial Fountain, the lighthouse and the conservatory grounds. Check signs at garden entrances, since posted areas can be closed to pets."},
+    {"name": "Fishing piers and picnic spots", "detail": "There are fishing piers on the north and south sides of the island. Keep the dog close and clear of hooks and bait."}
+  ],
+  "notAllowed": [
+    {"name": "The swim beach", "detail": "Pets are not allowed in designated swim beaches or buoyed swim areas in Michigan state parks. Belle Isle's buoyed swim area is open Memorial Day through Labor Day."},
+    {"name": "Buildings", "detail": "No pets in state park buildings, including restrooms. Plan on the aquarium, conservatory, nature center and Dossin Great Lakes Museum being people-only, and call ahead if you are unsure."},
+    {"name": "Off-leash play", "detail": "There is no off-leash area in the park. The 6-foot leash rule applies everywhere on the island."},
+    {"name": "Posted and sensitive areas", "detail": "The state excludes pets from endangered species habitat and any area with a no-pets sign. Follow the signs on the day."},
+    {"name": "Leaving a dog alone", "detail": "Animals cannot be left unattended anywhere in the park, including inside a vehicle. That makes indoor attractions hard to visit unless someone stays outside with the dog."}
+  ],
+  "hikes": [
+    {"name": "Lighthouse and Blue Heron Lagoon loop", "distance": "About 2.1 mi loop", "difficulty": "Easy", "surface": "Paved, gravel and natural trail", "why": "The quiet east end of the island. The route mixes shoreline path, a stretch of the gravel Driker Trail and a walk past the Livingstone Memorial Lighthouse. Distance is from Expedition Detroit, not the DNR.", "maps": "Ralph Wilson Gateway, Belle Isle Park, Detroit"},
+    {"name": "Island loop road", "distance": "About 6 mi loop, or any part of it", "difficulty": "Easy", "surface": "Paved road with bike lanes", "why": "Flat all the way round, with the Detroit skyline on one side and Canada on the other. Walk one section and turn back when the dog has had enough.", "maps": "Belle Isle Park, Detroit"},
+    {"name": "Eugene and Elaine C. Driker Trail", "distance": "Short, out and back", "difficulty": "Easy", "surface": "Gravel", "why": "A multi-use trail on the east end, away from most of the car traffic. The DNR does not list a length, so treat it as a stroll.", "maps": "Driker Trail, Belle Isle"}
+  ],
+  "hangouts": [
+    {"name": "James Scott Memorial Fountain", "why": "The big marble fountain at the west end, with wide lawns around it. The DNR says the fountain is slated to run again in spring 2027, so it may be dry on your visit."},
+    {"name": "Livingstone Memorial Lighthouse", "why": "A short walk from the east-end trailhead. Grounds are open 5 am to 10 pm."},
+    {"name": "Oudolf Garden", "why": "A planted garden near the west end, open 5 am to 10 pm. Stay on the paths and check for pet signs at the entrance."},
+    {"name": "The quieter shoreline", "why": "Away from the buoyed swim area, a leashed dog can go to the water's edge. Visit Detroit points dog owners to the shore near the spot locals call Hipster Beach. That is a local tip, not an official dog beach."},
+    {"name": "Picnic lawns and shelters", "why": "Lots of grass and shade for a picnic. Shelters can be reserved, and you can only park in marked areas."}
+  ],
+  "rules": [
+    "Keep your dog on a leash no longer than 6 feet and under your control at all times.",
+    "The leash stays on in the water too.",
+    "No pets in the buoyed swim area or any designated swim beach.",
+    "No pets in park buildings, including restrooms.",
+    "Never leave a dog unattended, including in a parked car.",
+    "Pick up after your dog and carry a waste bag with you.",
+    "Keep your dog away from wildlife.",
+    "The park grounds are open 5 am to 10 pm, all year.",
+    "Alcohol is only allowed with a DNR permit."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. We found no Michigan DNR equivalent for Belle Isle."
+  },
+  "stay": {
+    "camping": [
+      {"name": "None on the island", "note": "The DNR page for Belle Isle lists no campground. The park is day use only, 5 am to 10 pm."}
+    ],
+    "lodging": [
+      {"name": "Hotel Indigo Detroit Downtown", "note": "Dogs and cats allowed, up to 2 pets per room, 50 lb limit. About $100 per pet, per stay. Confirm when you book."},
+      {"name": "Michigan state park cabins and lodges", "note": "None at Belle Isle. Several other state parks have pet-friendly cabins for about $10 to $15 per pet, per night."}
+    ],
+    "boarding": [
+      {"name": "Canine to Five, Detroit", "note": "Dog daycare, overnight boarding and grooming, with Midtown and Eastside Detroit locations. Call ahead for vaccine rules and space."}
+    ]
+  },
+  "alternatives": [
+    {"name": "Detroit RiverWalk", "distance": "On the mainland riverfront, a short drive west of the bridge", "why": "A long paved riverfront path. The Detroit Riverfront Conservancy says dogs are welcome on a leash and under control. Open 6 am to 10 pm.", "url": "https://detroitriverfront.org/node/136", "maps": "Detroit RiverWalk"},
+    {"name": "Riverside Park dog park", "distance": "Southwest Detroit riverfront, next to the Ambassador Bridge", "why": "The city calls it the largest dog park in Detroit. A place for the dog to run after a leashed day on the island.", "url": "https://detroitmi.gov/departments/detroit-parks-recreation/parks-and-greenways/riverside-park", "maps": "Riverside Park Dog Park, Detroit"},
+    {"name": "Palmer Park Dog Park", "distance": "North Detroit, at 910 Merrill Plaisance St", "why": "About 1 acre, fully fenced, with separate areas for large and small dogs, according to Visit Detroit.", "url": "https://visitdetroit.com/inside-the-d/dog-friendly-detroit/", "maps": "Palmer Park Dog Park, Detroit"},
+    {"name": "Midtown Dog Park", "distance": "Midtown Detroit, at Cass Ave and W Canfield St", "why": "Fenced and double-gated, with agility equipment and water, according to Visit Detroit.", "url": "https://visitdetroit.com/inside-the-d/dog-friendly-detroit/", "maps": "Midtown Dog Park, Detroit"}
+  ],
+  "seasons": [
+    {"title": "Summer weekends and bridge closures", "level": "warn", "detail": "The bridge can close to incoming cars at busy times: big events, holidays, weekends and warm days, most often from 3 to 8 pm. Closures usually last about two hours. If you leave during one, you cannot drive back in until it lifts."},
+    {"title": "Swim season (Memorial Day to Labor Day)", "level": "info", "detail": "The buoyed swim area is open and closed to pets. Use the shoreline away from the swim area instead, on leash."},
+    {"title": "Hot days", "level": "warn", "detail": "Much of the island is open pavement and lawn with long gaps between shade. Walk early or late and carry water for the dog."},
+    {"title": "Winter (December to March)", "level": "info", "detail": "Central Avenue closes each year from December 1 to March 31. The park stays open. Coyotes are most active from mid-January through March."}
+  ],
+  "wildlife": [
+    "Coyotes live on the island. A DNR supervisor said in 2025 that they have been there a long time and may see a small dog as prey. Keep small dogs leashed and close, most of all in winter.",
+    "Geese and ducks gather on the lawns and along the water. Keep the dog from chasing them. State rules say pets must not interact with wildlife.",
+    "Anglers use the piers and shoreline. Watch for dropped hooks, line and bait."
+  ],
+  "tips": [
+    "Walking or biking across the bridge is free. Only cars need a Recreation Passport, and you can buy one at the booth on the day.",
+    "Passport prices in 2026: about $15 a year for Michigan residents when bought with plate renewal, more at the park. Out-of-state cars pay about $12 for a day or $44 for a year.",
+    "On warm weekends, arrive in the morning. The bridge often closes to incoming cars in the afternoon.",
+    "Text GEM to 80888 for park closure alerts, or check the park's Facebook page before you leave.",
+    "Start at the Ralph Wilson Gateway on the east end for the quietest walking.",
+    "Park only in marked spaces. Parking on the grass needs a permit."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Waste bags, enough for the whole loop",
+    "Water and a bowl; do not count on fountains",
+    "A towel for after a shoreline wade",
+    "Your Recreation Passport, or cash or card for the booth",
+    "A second person if you want to go inside the aquarium or conservatory",
+    "An ID tag with your mobile number"
+  ],
+  "vets": [
+    {"name": "Jefferson Veterinary Center", "town": "Detroit"}
+  ],
+  "sources": [
+    {"label": "Michigan DNR: Pets in state parks", "url": "https://www.michigan.gov/dnr/places/state-parks/pet-friendly"},
+    {"label": "Michigan DNR: Belle Isle Park", "url": "https://www.michigan.gov/recsearch/parks/belleisle"},
+    {"label": "Michigan DNR: State park rules", "url": "https://www.michigan.gov/dnr/places/state-parks/rules"},
+    {"label": "Michigan DNR: General Belle Isle Park info", "url": "https://www.michigan.gov/recsearch/parks/belleisle/general-belle-isle-park-info"},
+    {"label": "Michigan DNR: Recreation Passport", "url": "https://www.michigan.gov/dnr/buy-and-apply/recreation-passport"},
+    {"label": "Belle Isle Conservancy: Recreation", "url": "https://www.belleisleconservancy.org/belle-isle-park-recreation"},
+    {"label": "Belle Isle Conservancy: FAQ", "url": "https://www.belleisleconservancy.org/belle-isle-frequently-asked-questions"},
+    {"label": "Expedition Detroit: Lighthouse and Blue Heron Lagoon trails", "url": "https://expeditiondetroit.com/post/trailtuesday-belle-isle-park-s-lighthouse-and-blue-heron-lagoon-trails"},
+    {"label": "WWJ: Coyote sightings on Belle Isle (2025)", "url": "https://www.audacy.com/wwjnewsradio/news/local/coyote-sightings-are-creating-buzz-on-detroits-belle-isle"},
+    {"label": "Hotel Indigo Detroit Downtown: amenities and pet policy", "url": "https://www.ihg.com/hotelindigo/hotels/us/en/detroit/dttwb/hoteldetail/amenities"}
+  ],
+  "official": "https://www.michigan.gov/dnr/places/state-parks/pet-friendly",
+  "verified": "December 2026"
+}

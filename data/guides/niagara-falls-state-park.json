@@ -1,0 +1,147 @@
+{
+  "slug": "niagara-falls-state-park",
+  "name": "Niagara Falls State Park",
+  "shortName": "Niagara Falls",
+  "type": "state",
+  "designation": "State Park",
+  "region": "Western New York",
+  "states": ["New York"],
+  "visits": {
+    "count": 8905883,
+    "year": 2025,
+    "approx": false,
+    "source": "NY State Parks data via State Comptroller",
+    "url": "https://www.osc.ny.gov/reports/state-parks-growing-attraction"
+  },
+  "nearestTowns": ["Niagara Falls", "Lewiston", "North Tonawanda", "Buffalo"],
+  "tagline": "Leashed dogs can walk to the falls. No rides, no buildings.",
+  "summary": "Leashed dogs are welcome on the lawns and footpaths of America's oldest state park, including spots with a full view of the falls. They cannot go inside any building or paid attraction, so Maid of the Mist and Cave of the Winds are for people only. There is no camping here, but a fenced dog park and wilder gorge trails sit a few minutes north.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Bring your dog for a free walk to the falls and around Goat Island, and plan to take turns or use daycare if you want the boat or the cave tour.",
+  "photo": {
+    "id": "AaS5-JTxX4Y",
+    "raw": "https://images.unsplash.com/photo-1763877506868-636dc8550fb2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8TmlhZ2FyYSUyMEZhbGxzJTIwU3RhdGUlMjBQYXJrfGVufDB8MHx8fDE3OTcyOTkzMzN8Mg&ixlib=rb-4.1.0",
+    "alt": "Niagara Falls with a tour boat on the water below",
+    "author": "Daniel Mainye",
+    "authorUrl": "https://unsplash.com/@dmainyeo",
+    "link": "https://unsplash.com/photos/niagara-falls-with-a-boat-on-the-water-AaS5-JTxX4Y"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "Green space and footpaths, falls views included. No boardwalks"},
+    {"key": "camping", "status": "no",   "note": "No camping or tents in the park at all"},
+    {"key": "lodging", "status": "no",   "note": "No lodging in the park. Pet-friendly hotels are in town"},
+    {"key": "water",   "status": "some", "note": "Pet drinking fountains at 3 plazas. Never the river"},
+    {"key": "leash",   "status": "rule", "note": "6 ft max or crated. Two pets per group"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Free on foot; about $10 to $15 to park"}
+  ],
+  "allowed": [
+    {"name": "Green space and footpaths", "detail": "The park's own pet page says pets are permitted along the green space and footpaths, including within view of the falls."},
+    {"name": "Goat Island strolls", "detail": "Goat Island sits between the American and Horseshoe Falls. The park suggests strolling it in every season. Stay on the footpaths and lawns and obey any sign."},
+    {"name": "Niagara Gorge trailhead walks", "detail": "The easy rim walks that start at the Trailhead Building follow the general state rule: leashed pets are fine in day-use areas unless a sign says no."},
+    {"name": "Pet water fountains", "detail": "Pet-accessible fountains are at Cave of the Winds Plaza, Welcome Center Plaza and the Old Falls Street entrance."},
+    {"name": "DeVeaux Woods dog park", "detail": "Not in this park, but run by the same agency about two miles north. Fenced, with separate small-dog and large-dog sections."}
+  ],
+  "notAllowed": [
+    {"name": "Attractions", "detail": "No pets inside any attraction. That covers the paid experiences such as Maid of the Mist and Cave of the Winds."},
+    {"name": "Buildings", "detail": "No pets in the Welcome Center, shops, restaurants or any other park building."},
+    {"name": "Boardwalks and improved walkways", "detail": "The state lists boardwalks as off limits. The park's own page adds 'improved walkways', while also allowing footpaths. The two lines are hard to square, so follow the signs and ask staff if unsure."},
+    {"name": "Playgrounds", "detail": "Part of the statewide rule for every New York state park."},
+    {"name": "Anywhere signed or directed", "detail": "Staff and signs can close any area to pets, and that overrides everything above."},
+    {"name": "The river", "detail": "Hikers must stay on marked trails and stay out of the water. The current above and below the falls is deadly."}
+  ],
+  "hikes": [
+    {"name": "Goat Island footpaths", "distance": "As long as you like", "difficulty": "Easy", "surface": "Paths and lawn", "why": "Views of the rapids and both falls with plenty of grass for sniff breaks. The park's winter guide points walkers to Stedman's Bluff for the view.", "maps": "Goat Island, Niagara Falls State Park"},
+    {"name": "Great Gorge Scenic Overlook Trail", "distance": "About 1 hour round trip", "difficulty": "Easy", "surface": "Rim trail", "why": "Starts at the Trailhead Building and stays on the rim, away from the busiest plazas. The park gives a time, not a mileage.", "maps": "Niagara Gorge Trailhead Building"},
+    {"name": "Upper Great Gorge Trail", "distance": "About 2 hours round trip", "difficulty": "Easy", "surface": "Old railway grade", "why": "A longer, quieter walk from the same trailhead along the Great Gorge Railway Trail. Good for dogs that need real exercise.", "maps": "Niagara Gorge Trailhead Building"}
+  ],
+  "hangouts": [
+    {"name": "Lawns near the falls", "why": "You can sit on the grass within sight and sound of the falls. That is the main event, and the dog can share it."},
+    {"name": "Welcome Center Plaza", "why": "Outdoor plaza with a pet drinking fountain. Dogs stay outside the building."},
+    {"name": "Cave of the Winds Plaza", "why": "Another pet fountain, on Goat Island. A handy water stop mid-walk."},
+    {"name": "Old Falls Street entrance", "why": "The walk-in entrance from downtown, with the third pet fountain."}
+  ],
+  "rules": [
+    "Leash no longer than 6 feet, or keep your pet in a crate.",
+    "No more than two pets per group in day-use areas.",
+    "Supervise your pet at all times.",
+    "Carry proof of rabies vaccination. Staff can ask to see it.",
+    "No pets in buildings, attractions, playgrounds or on boardwalks.",
+    "Obey every sign and any direction from park staff.",
+    "Clean up after your pet. Trash cans are throughout the park.",
+    "Only household pets may come to the park.",
+    "Service animals are exempt from the area bans. Cleanup rules still apply to them."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "BARK Ranger is a National Park Service program. New York State Parks pages for Niagara Falls show no equivalent."
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping in the park", "note": "The state says no camping or tents are allowed at Niagara Falls State Park."},
+      {"name": "Four Mile Creek State Park, Youngstown", "note": "State campground 15 to 20 minutes north. Up to two pets per campsite, 6 ft leash. Season runs mid-May to early October."}
+    ],
+    "lodging": [
+      {"name": "Hyatt Place Niagara Falls", "note": "Dogs 50 lb and under, or two with a combined 75 lb. About $100 per stay of 1 to 6 nights, per the hotel's policy page."},
+      {"name": "The Giacomo, Niagara Falls", "note": "A 2023 BringFido guide lists two dogs up to 50 lb at about $25 per pet per night. Confirm with the hotel."},
+      {"name": "Niagara Crossing Hotel and Spa, Lewiston", "note": "The same 2023 guide lists two dogs up to 60 lb, about $25 per pet per night plus a refundable deposit. Confirm before booking."}
+    ],
+    "boarding": [
+      {"name": "Fisher's Friends Dog Daycare, Amherst", "note": "Suggested by BringFido for day drop-off while you ride the boat. It is a drive from the falls, so call ahead for space and vaccine rules."}
+    ]
+  },
+  "alternatives": [
+    {"name": "De Veaux Woods State Park", "distance": "About 2 miles north", "why": "Fenced dog park with small-dog and large-dog sections, nature trails through a meadow and old-growth woods, and free parking. Open dawn to dusk all year.", "url": "https://parks.ny.gov/parks/deveauxwoods/amenities.aspx", "maps": "De Veaux Woods State Park"},
+    {"name": "Whirlpool State Park", "distance": "A few minutes north on the Niagara Scenic Parkway", "why": "Free parking and leashed dogs on the gorge trail system, from moderate rim walks to rock scrambles. A path links it to De Veaux Woods.", "url": "https://parks.ny.gov/visit/state-parks/whirlpool-state-park", "maps": "Whirlpool State Park"},
+    {"name": "Devil's Hole State Park", "distance": "A few minutes north of Whirlpool", "why": "Free parking and a stone staircase down to the Devil's Hole Trail at the bottom of the gorge. Same leash rules, far fewer people.", "url": "https://parks.ny.gov/visit/state-parks/devils-hole-state-park", "maps": "Devil's Hole State Park"},
+    {"name": "Four Mile Creek State Park", "distance": "15 to 20 minutes north", "why": "State campground that takes two pets per site, with a wooded nature trail along the bluffs.", "url": "https://parks.ny.gov/visit/state-parks/four-mile-creek-state-park", "maps": "Four Mile Creek State Park"}
+  ],
+  "seasons": [
+    {"title": "Summer crowds", "level": "warn", "detail": "This is the busiest state park in New York, with almost 9 million visits a year. Plazas get packed and parking costs more Friday to Sunday. Walk early or late, and use the pet fountains."},
+    {"title": "Winter ice", "level": "warn", "detail": "The park is open all year, and its winter guide talks about ice-coated trees from the falls' mist. Expect slick footing near the water."},
+    {"title": "Gorge trails", "level": "danger", "detail": "North of the falls, lower gorge trails run beside sheer drops with no barriers, with boulder scrambles and steep stone stairs. Keep the leash short, and skip them with dogs that pull or tire easily."},
+    {"title": "The river", "level": "danger", "detail": "Entering the Niagara River is strictly prohibited. Never let a dog wade or fetch here, at the rapids above the falls or in the gorge below."},
+    {"title": "Seasonal services", "level": "info", "detail": "Attractions keep their own seasonal schedules. Restrooms at Devil's Hole are open mid-April to late October only. The gorge gets dark earlier than the rim, so finish hikes in daylight."}
+  ],
+  "wildlife": [
+    "The park's winter guide tells walkers to watch for wildlife on Goat Island. Keep the leash short so your dog does not chase birds or squirrels.",
+    "Fast water is the real hazard here. A dog that chases something over a bank will not get out of the river.",
+    "On the gorge trails, expect exposed roots and loose rock. Check paws after a scramble."
+  ],
+  "tips": [
+    "Walking in is free. Parking fees are collected at Lot 1 and Lot 2: about $10 a day, or $15 Friday to Sunday from late May to early October.",
+    "The park grounds are open 24 hours, all year. Go at sunrise for cool pavement and empty paths.",
+    "Whirlpool, Devil's Hole and De Veaux Woods all have free parking. Do the long dog walk there, then drive down for the falls.",
+    "Want the boat or the cave tour? Take turns with a travel partner on the lawn. Do not leave the dog in a parked car.",
+    "On gorge hikes, the state says to carry at least one liter of water for every two hours. Carry the same again for the dog.",
+    "The Canadian side has its own pet rules and a border crossing. This guide covers the New York park only."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Rabies certificate or tag, in case staff ask",
+    "Waste bags",
+    "Collapsible bowl for the pet fountains",
+    "Towel: mist and wet grass near the falls",
+    "Booties or paw balm for winter ice and summer pavement",
+    "Closed-toe shoes with grip if you plan a gorge trail"
+  ],
+  "vets": [
+    {"name": "Dr. Mike's Furry Friends Small Animal Hospital", "town": "Niagara Falls"},
+    {"name": "Northtowns Veterinary Emergency Care", "town": "Tonawanda"},
+    {"name": "Killewald Small Animal Hospital", "town": "North Tonawanda"}
+  ],
+  "sources": [
+    {"label": "Niagara Falls State Park: pet-friendly park policies", "url": "https://www.niagarafallsstatepark.com/park-information/pet-friendly-park-policies/"},
+    {"label": "NY State Parks: Niagara Falls State Park", "url": "https://parks.ny.gov/visit/state-parks/niagara-falls-state-park"},
+    {"label": "Niagara Falls State Park: FAQs", "url": "https://www.niagarafallsstatepark.com/park-information/faqs/"},
+    {"label": "Niagara Falls State Park: hiking trails", "url": "https://www.niagarafallsstatepark.com/attractions/hiking-trails/"},
+    {"label": "Niagara Falls State Park: winter itinerary", "url": "https://www.niagarafallsstatepark.com/park-information/itineraries/winter-itinerary/"},
+    {"label": "NY State Parks: De Veaux Woods State Park", "url": "https://parks.ny.gov/parks/deveauxwoods/amenities.aspx"},
+    {"label": "NY State Parks: Whirlpool State Park", "url": "https://parks.ny.gov/visit/state-parks/whirlpool-state-park"},
+    {"label": "NY State Parks: Devil's Hole State Park", "url": "https://parks.ny.gov/visit/state-parks/devils-hole-state-park"},
+    {"label": "Hyatt Place Niagara Falls: policies", "url": "https://www.hyatt.com/hyatt-place/en-US/iagzn-hyatt-place-niagara-falls/policies"},
+    {"label": "BringFido: Niagara Falls pet policy (2023)", "url": "https://www.bringfido.com/blog/niagara-falls-pet-policy/"}
+  ],
+  "official": "https://www.niagarafallsstatepark.com/park-information/pet-friendly-park-policies/",
+  "verified": "December 2026"
+}

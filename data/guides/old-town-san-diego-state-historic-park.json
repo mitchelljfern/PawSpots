@@ -1,0 +1,130 @@
+{
+  "slug": "old-town-san-diego-state-historic-park",
+  "name": "Old Town San Diego State Historic Park",
+  "shortName": "Old Town San Diego",
+  "type": "state",
+  "designation": "State Historic Park",
+  "region": "San Diego",
+  "states": ["California"],
+  "visits": {
+    "count": 2948350,
+    "year": 2023,
+    "approx": false,
+    "source": "California State Parks Statistical Report, fiscal year 2022-23",
+    "url": "https://www.parks.ca.gov/pages/795/files/Official%202022-23%20STAT%20REPORT.pdf"
+  },
+  "nearestTowns": ["San Diego"],
+  "tagline": "Stroll the historic plaza and patios. Museums are off limits.",
+  "summary": "Old Town is seven city blocks of adobe houses, shops and restaurants around a central plaza, in the middle of San Diego. State Parks allows leashed dogs in the outdoor areas, like the plaza and the car-free streets. Dogs cannot go inside any museum or park building, so one person waits outside while the other looks in.",
+  "score": 3,
+  "scoreLabel": "Moderate",
+  "verdict": "Good for an easy hour or two of walking and a patio lunch with your dog. Not the day to see the museums, unless you can take turns.",
+  "photo": {
+    "id": "2KxgbAodaFs",
+    "raw": "https://images.unsplash.com/photo-1642409239700-626f77f89a0d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTB8fE9sZCUyMFRvd24lMjBTYW4lMjBEaWVnb3xlbnwwfDB8fHwxNzk3Mjk5NDk2fDI&ixlib=rb-4.1.0",
+    "alt": "A horse-drawn wagon parked in front of a historic two-story hotel in Old Town San Diego",
+    "author": "Kara Peak",
+    "authorUrl": "https://unsplash.com/@karapeakdesign",
+    "link": "https://unsplash.com/photos/a-horse-drawn-wagon-parked-in-front-of-a-hotel-2KxgbAodaFs"
+  },
+  "glance": [
+    {"key": "trails",  "status": "some", "note": "No trails. Seven blocks of car-free streets and a plaza"},
+    {"key": "camping", "status": "no",   "note": "No campground. This is a historic district in the city"},
+    {"key": "lodging", "status": "some", "note": "Pet-friendly hotels nearby; confirm the policy when you book"},
+    {"key": "water",   "status": "no",   "note": "No beach or river here. Dog beaches are a short drive away"},
+    {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
+    {"key": "fee",     "status": "info", "note": "No pet fee. Free parking lots with a 4-hour limit"}
+  ],
+  "allowed": [
+    {"name": "The historic plaza", "detail": "The State Parks page says dogs are allowed in outdoor areas like the plaza. This is the heart of Old Town and where most events happen."},
+    {"name": "Streets and passages between buildings", "detail": "The park's pedestrian passages are closed to private cars and are generally flat and accessible. You can see every historic building from the outside."},
+    {"name": "Restaurant patios, if the restaurant agrees", "detail": "DogTrekker reports that Fiesta de Reyes welcomes dogs on its outdoor patios. Patio rules belong to each business, so ask the host first."},
+    {"name": "Gardens and outdoor exhibits", "detail": "The park brochure shows a Native Plants Garden and a Kumeyaay Interpretive Area. These are outdoors. Follow any sign that says otherwise."},
+    {"name": "Parking lots", "detail": "Several free lots ring the park. Never leave your dog alone in the car."}
+  ],
+  "notAllowed": [
+    {"name": "Museums and historic buildings", "detail": "The park says dogs are not allowed inside museums or buildings. That covers La Casa de Estudillo, Seeley Stable, the First San Diego Courthouse, the McCoy House and the rest."},
+    {"name": "The visitor center", "detail": "It is a park building, so pets stay outside."},
+    {"name": "Inside shops and restaurants", "detail": "The park rule covers buildings in general. Plan on patios and courtyards only, unless a business tells you otherwise."},
+    {"name": "Left alone", "detail": "State rules say a dog must never be left unattended. Do not tie your dog outside a museum while you go in."}
+  ],
+  "hikes": [
+    {"name": "Old Town plaza and streets", "distance": "Seven city blocks, wander as you like", "difficulty": "Easy", "surface": "Dirt, cobblestone and pavement", "why": "A flat, slow walk past adobe houses, wagons and gardens. Small enough that you will not need to cover much ground.", "maps": "Old Town San Diego State Historic Park"}
+  ],
+  "hangouts": [
+    {"name": "The Historic Plaza", "why": "Open ground in the middle of the park, and the best spot to sit and watch living history demonstrations and free summer events."},
+    {"name": "Fiesta de Reyes patios", "why": "A courtyard of restaurants and shops inside the park. DogTrekker lists its outdoor patios as dog-friendly."},
+    {"name": "Bazaar del Mundo courtyard", "why": "Next to the park. DogTrekker describes a courtyard with some shade and shops you can browse with your dog."},
+    {"name": "Outside Seeley Stable and the Cosmopolitan Hotel", "why": "Good photo stops. Look from outside: the buildings are closed to dogs."}
+  ],
+  "rules": [
+    "Leash of 6 feet or shorter at all times, with the dog under your control.",
+    "Dogs are allowed only in outdoor areas. No dogs in museums or any park building.",
+    "Never leave your dog unattended.",
+    "Vicious or unusually noisy dogs can be removed from the park.",
+    "Rangers may ask for proof of a current license and shots.",
+    "No riding bikes, scooters or skateboards in the park.",
+    "No open containers of alcohol in the park.",
+    "Service animals may go where the public can go. Passing a pet off as a service animal is a misdemeanor."
+  ],
+  "barkRanger": {
+    "status": "no",
+    "detail": "California State Parks' dog pages do not list a B.A.R.K. Ranger or similar program for this park."
+  },
+  "stay": {
+    "camping": [
+      {"name": "No camping in the park", "note": "Old Town is a day-use historic park in the city. The visitor center and select museums are open 10 am to 5 pm."}
+    ],
+    "lodging": [
+      {"name": "Hilton Garden Inn San Diego Old Town/Sea World Area", "note": "On Taylor Street near the park. TripsWithPets lists 2 pets up to 75 lb, about $75 per stay for 1 to 4 nights. Confirm when you book."},
+      {"name": "Ocean Villa Inn, Ocean Beach", "note": "San Diego Tourism lists up to two pets for a per-stay charge. It sits across from the city's off-leash Dog Beach."},
+      {"name": "Town and Country Resort, Mission Valley", "note": "San Diego Tourism lists it as dog-friendly. Ask about the fee and any size limit."}
+    ],
+    "boarding": []
+  },
+  "alternatives": [
+    {"name": "Fiesta Island, Mission Bay Park", "distance": "Short drive north, in Mission Bay Park", "why": "The City of San Diego says licensed dogs may be off leash here at any time. A big change from Old Town's 6-foot leash.", "url": "https://www.sandiego.gov/park-and-recreation/parks/rules/rulesanimals", "maps": "Fiesta Island Off-Leash Dog Park"},
+    {"name": "Dog Beach, Ocean Beach", "distance": "Short drive west, at north Ocean Beach", "why": "The city's other all-day off-leash area: the beach at the west end of the San Diego River channel. Real sand and surf for your dog.", "url": "https://www.sandiego.gov/park-and-recreation/parks/rules/rulesanimals", "maps": "Ocean Beach Dog Beach"},
+    {"name": "Presidio Park", "distance": "Next door, signed from the park toward Presidio Hill", "why": "A city regional park on Presidio Hill, shown on the state park map. City rules allow leashed dogs in parks, with a leash of up to 8 feet.", "url": "https://www.sandiego.gov/park-and-recreation/parks/dogs/index", "maps": "Presidio Park, San Diego"}
+  ],
+  "seasons": [
+    {"title": "Mild all year", "level": "info", "detail": "The park brochure gives temperatures from the mid-60s to the low 80s and about 10 inches of rain a year. Coastal fog usually burns off by afternoon."},
+    {"title": "Weekend and event crowds", "level": "warn", "detail": "Midday on weekends is busy, and the plaza fills for special events. A nervous dog will be happier early in the morning or late in the afternoon."},
+    {"title": "Sun and dusty ground", "level": "warn", "detail": "DogTrekker says the dirt and cobblestone paths get dusty. Carry water for you and your dog."},
+    {"title": "Holiday closures", "level": "info", "detail": "Museums close on Thanksgiving and Christmas. The outdoor areas are what your dog can visit anyway."}
+  ],
+  "wildlife": [
+    "This is a city park, so wildlife is not the worry here. Crowds, food on the ground and other dogs are.",
+    "Keep the leash short near patios and food stalls so your dog does not snack off the ground.",
+    "The park runs living history demonstrations and special events. Give them space if your dog startles easily."
+  ],
+  "tips": [
+    "Park in one of the free lots. There is a 4-hour limit, and Lot B has EV chargers.",
+    "Go early or late on weekends. Midday is the most crowded.",
+    "Bring two people if you want to see inside the museums, and take turns waiting outside with the dog.",
+    "Ask before you sit down at a patio. Each restaurant sets its own dog policy.",
+    "Step outside the park and city rules apply: leash up to 8 feet in city parks, and no dogs on city beaches from 9 am to 6 pm except at the off-leash areas.",
+    "Questions on the day? The park office is at (619) 220-5422."
+  ],
+  "checklist": [
+    "A 6-foot leash, not a retractable one",
+    "Water and a collapsible bowl",
+    "Waste bags",
+    "A mat or towel for under the patio table",
+    "License tag and vaccination records",
+    "A chew or toy to keep your dog settled at lunch"
+  ],
+  "vets": [],
+  "sources": [
+    {"label": "California State Parks: Old Town San Diego State Historic Park", "url": "https://www.parks.ca.gov/?page_id=663"},
+    {"label": "California State Parks: Visiting State Parks With Your Dog", "url": "https://parks.ca.gov/Dogs"},
+    {"label": "California State Parks: Old Town San Diego brochure (PDF)", "url": "https://www.parks.ca.gov/pages/663/files/OldTownSanDiegoSHPWebLayout2019-ADA.pdf"},
+    {"label": "City of San Diego: Animals in parks and beaches", "url": "https://www.sandiego.gov/park-and-recreation/parks/rules/rulesanimals"},
+    {"label": "City of San Diego: Your Dog and City Parks", "url": "https://www.sandiego.gov/park-and-recreation/parks/dogs/index"},
+    {"label": "DogTrekker: Historic Old Town San Diego", "url": "https://dogtrekker.com/directories/historic-old-town-san-diego/"},
+    {"label": "TripsWithPets: Hilton Garden Inn San Diego Old Town", "url": "https://tripswithpets.com/pet-friendly-lodging-ppn/united-states/california/san-diego/hilton-garden-inn-san-diego-old-townsea-world-area/700088181"},
+    {"label": "San Diego Tourism Authority: Pet-friendly hotels", "url": "https://sandiego.org/articles/pets/pet-friendly-hotels.aspx"}
+  ],
+  "official": "https://www.parks.ca.gov/?page_id=663",
+  "verified": "December 2026"
+}

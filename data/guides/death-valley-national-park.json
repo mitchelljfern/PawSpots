@@ -6,6 +6,13 @@
   "designation": "National Park",
   "region": "Desert",
   "states": ["California"],
+  "visits": {
+    "count": 1320134, "year": 2025,
+    "approx": false,
+    "rank": 24, "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
   "nearestTowns": ["Furnace Creek", "Stovepipe Wells", "Pahrump", "Beatty"],
   "tagline": "Hundreds of miles of road for dogs. Zero trails, and brutal heat.",
   "summary": "Death Valley lets leashed dogs go on every road, paved or dirt, and in every campground and picnic area. That is more roadside desert than most parks offer, and dirt roads like Twenty Mule Team Canyon make decent walks. But no trail is open to dogs, not even the paved paths at Zabriskie Point and Badwater, and from late spring to early fall the park itself says not to bring pets at all.",
@@ -22,40 +29,39 @@
   },
   "glance": [
     {"key": "trails",  "status": "no",   "note": "No trails at all, including paved Zabriskie Point and the Badwater boardwalk"},
-    {"key": "camping", "status": "yes",  "note": "All park campgrounds, up to 4 pets per site"},
+    {"key": "camping", "status": "yes",  "note": "Every open park campground, up to 4 pets per site"},
     {"key": "lodging", "status": "some", "note": "Stovepipe Wells and Panamint Springs take dogs; The Inn and The Ranch do not"},
     {"key": "water",   "status": "no",   "note": "Salt Creek and Badwater boardwalks are closed to dogs; no swimming water anywhere"},
     {"key": "leash",   "status": "rule", "note": "6 ft or shorter, at all times"},
     {"key": "fee",     "status": "info", "note": "No pet fee. $30 per car entry, good for 7 days"}
   ],
   "allowed": [
-    {"name": "Every road, paved or dirt", "detail": "The big one. Artists Drive, Twenty Mule Team Canyon, Mustard Canyon, Titus Canyon, Dantes View Road and hundreds of miles of backcountry road. Walk the road on leash and stay close to it."},
-    {"name": "Campgrounds", "detail": "Furnace Creek, Sunset, Texas Springs, Stovepipe Wells, Mesquite Spring, Emigrant and Wildrose, with a limit of 4 pets per site."},
+    {"name": "Every road, paved or dirt", "detail": "The big one. The park's own picks for dog walks include Devil's Golf Course Road, West Side Road, Twenty Mule Team Canyon, Mustard Canyon, Greenwater Valley Road and the Cottonwood-Marble access road by the dunes. Walk the road on leash and stay on it. Flood damage had several roads closed in December 2026, so check conditions first."},
+    {"name": "Campgrounds", "detail": "Furnace Creek, Sunset, Texas Springs, Stovepipe Wells, Mesquite Spring, Emigrant and Wildrose, with a limit of 4 pets per site. Emigrant and Wildrose were closed in December 2026."},
     {"name": "Picnic areas and parking lots", "detail": "Including the lots at Zabriskie Point, Badwater, Dantes View and Mesquite Flat Dunes. One person can watch the dog while the other walks out."},
-    {"name": "Harmony Borax Works bike path", "detail": "The park's pets page says the paved bike path that runs beside Highway 190 to Harmony Borax Works is the one path open to pets. The interpretive loop around the ruins is not. Confirm at the visitor center; the page is old."},
+    {"name": "Mustard Canyon, beside Harmony Borax Works", "detail": "The park's pet page names the Mustard Canyon road as the place to walk a dog when you visit Harmony Borax Works. The loop trail around the ruins is closed to pets. The page no longer mentions a pet-legal bike path here, so ask at the visitor center before using one."},
     {"name": "Developed areas at Furnace Creek and Stovepipe Wells", "detail": "Walkways, the general stores' patios and the campground loops. Not inside buildings."},
     {"name": "Pet rooms at Stovepipe Wells Village and Panamint Springs Resort", "detail": "Both take dogs with a fee. Stovepipe Wells also has a dog run area."}
   ],
   "notAllowed": [
     {"name": "Every trail", "detail": "Including the paved path to Zabriskie Point, the Badwater and Salt Creek boardwalks, Golden Canyon, Mosaic Canyon, Natural Bridge, Darwin Falls and the sand dunes beyond the parking lot. Carrying a dog does not count."},
-    {"name": "Wilderness and anywhere off the road", "detail": "Federal rules keep pets within 50 feet of roads and developed areas here. Do not wander across the salt flats or up a wash."},
+    {"name": "Wilderness and anywhere off the road", "detail": "Pets are welcome only in developed areas, which the park sums up as wherever a car can go. The pet page gives no set distance from the road, so stay on the road itself. Do not wander across the salt flats or up a wash."},
     {"name": "Buildings", "detail": "Visitor center, museum, stores and restaurants."},
     {"name": "The Inn at Death Valley and The Ranch at Death Valley", "detail": "Only service animals are allowed in guest rooms at The Oasis properties. The Ranch allows pets in the RV and camping area only."},
     {"name": "Left in a vehicle in the heat", "detail": "Specifically prohibited. A car at Furnace Creek reaches lethal temperatures in minutes, even in spring."},
-    {"name": "Scotty's Castle grounds", "detail": "Closed to all visitors for flood repairs; check the park site for reopening."}
+    {"name": "Scotty's Castle grounds", "detail": "Closed to all visitors, including people on foot, for flood repairs. No reopening date was set as of December 2026."}
   ],
   "hikes": [
-    {"name": "Twenty Mule Team Canyon Road", "distance": "2.7 mi one-way dirt loop road", "difficulty": "Easy", "surface": "Dirt road", "why": "Walk any stretch of this one-way road through yellow badlands near Zabriskie Point. Light traffic, no shade, best at sunrise. Park at the entrance off Highway 190.", "maps": "Twenty Mule Team Canyon, Death Valley"},
+    {"name": "Twenty Mule Team Canyon Road", "distance": "2.7 mi one-way dirt loop road", "difficulty": "Easy", "surface": "Dirt road", "why": "The park's pick for a dog walk near Zabriskie Point: a one-way road through yellow badlands. Light traffic, no shade, best at sunrise. The road was closed in December 2026, so check park conditions before you go.", "maps": "Twenty Mule Team Canyon, Death Valley"},
     {"name": "Mustard Canyon Road", "distance": "1.5 mi dirt loop", "difficulty": "Easy", "surface": "Dirt road", "why": "Short, pale yellow canyon beside Harmony Borax Works, 2 miles from Furnace Creek. Quiet enough that you can walk the whole loop with a dog.", "maps": "Mustard Canyon Road, Furnace Creek"},
-    {"name": "Harmony Borax Works bike path", "distance": "About 1 mi one-way", "difficulty": "Easy", "surface": "Paved", "why": "The one paved path the park lists as open to pets, running from Furnace Creek toward the borax ruins beside the highway. Stay on the path; the loop around the ruins is closed to dogs.", "maps": "Harmony Borax Works, Death Valley"},
-    {"name": "Titus Canyon narrows (from the mouth)", "distance": "Up to 2 mi out and back", "difficulty": "Easy to moderate", "surface": "Gravel road", "why": "Drive the two-way section in from the Scotty's Castle Road side and walk up the gravel road into the narrows, with 500-foot walls on both sides. Watch for vehicles coming down the one-way route.", "maps": "Titus Canyon Mouth parking, Death Valley"}
+    {"name": "Devil's Golf Course Road", "distance": "Walk any stretch, out and back", "difficulty": "Easy", "surface": "Park road", "why": "The park's pick for a dog walk near Badwater Basin, where the boardwalk and salt flat are closed to pets. No shade at all, so go at sunrise in the cool season.", "maps": "Devils Golf Course, Death Valley"}
   ],
   "hangouts": [
-    {"name": "Artists Drive and Artists Palette", "why": "A 9-mile paved one-way road through pink and green hills. Pull over at the Palette and walk the roadside with the dog; the short trail up to the overlook is closed to pets."},
-    {"name": "Dantes View parking lot", "why": "A 5,500-foot view over Badwater, often 25 degrees cooler than the valley floor. Dogs can take in the view from the lot and the road edge."},
+    {"name": "Artists Drive and Artists Palette", "why": "A 9-mile paved one-way road through pink and green hills. Pull over at the Palette and walk the roadside with the dog; the short trail up to the overlook is closed to pets. Artists Drive was closed for flood damage in December 2026. The park suggests West Side Road for dog walks in this area."},
+    {"name": "Dantes View parking lot", "why": "A 5,500-foot view over Badwater, often 25 degrees cooler than the valley floor. Dogs can take in the view from the lot and the road edge. Dantes View was closed for flood damage in December 2026, so check conditions."},
     {"name": "Furnace Creek Campground and the Ranch lawns", "why": "Date palms, grass and the only real shade for 50 miles. The reservation-only campground is the best winter base with a dog."},
     {"name": "Badwater Basin parking", "why": "The lowest point in North America is a few steps from the lot. The boardwalk and salt flat are closed to pets, so take turns."},
-    {"name": "Mesquite Spring Campground", "why": "Quiet northern campground at 1,800 feet with water and flush toilets, cooler than Furnace Creek and close to the Titus Canyon mouth."}
+    {"name": "Mesquite Spring Campground", "why": "Quiet northern campground at 1,800 feet with water and flush toilets, cooler than Furnace Creek. Access was limited in December 2026 by a closure on the North Highway."}
   ],
   "rules": [
     "Keep your dog on a leash no longer than 6 feet, at all times.",
@@ -67,13 +73,18 @@
     "The park advises not bringing pets at all from late spring to early fall because of the heat.",
     "Service dogs are allowed everywhere; emotional support animals follow the pet rules."
   ],
+  "barkRanger": {
+    "status": "unknown",
+    "detail": "The park's pet page teaches the B.A.R.K. Ranger code (Bag waste, Always leash, Respect wildlife, Know where you can go) and has a video with Bark Ranger Frosty. It does not mention a pledge card, a certificate or a tag, or where to get one. Ask at the Furnace Creek Visitor Center.",
+    "url": "https://www.nps.gov/deva/planyourvisit/pets.htm"
+  },
   "stay": {
     "camping": [
       {"name": "Furnace Creek Campground", "note": "The only campground you can reserve, on Recreation.gov from mid-October to mid-April. Shade trees, water and flush toilets."},
       {"name": "Sunset and Texas Springs Campgrounds", "note": "First come, first served across the road from Furnace Creek, open fall to spring. Pets are allowed per the park; one booking site wrongly lists Texas Springs as no pets."},
       {"name": "Stovepipe Wells Campground", "note": "Open, gravel sites near the dunes and the pet-friendly village hotel. Open fall to spring."},
       {"name": "Mesquite Spring Campground", "note": "40 sites at the north end, open year-round, cooler and quieter."},
-      {"name": "Wildrose and Emigrant", "note": "Free, high-elevation sites in the Panamints. Cold in winter, the only sensible summer camps with a dog."}
+      {"name": "Wildrose and Emigrant", "note": "Free, high-elevation sites in the Panamints. Both were closed in December 2026: Wildrose for flood damage and Emigrant for water system repairs. Check park conditions."}
     ],
     "lodging": [
       {"name": "Stovepipe Wells Village Hotel", "note": "Inside the park. Up to 2 dogs of any size with a per-stay fee; reports put it at $20 to $30. Dogs cannot be left alone in rooms."},
@@ -84,17 +95,40 @@
     ],
     "boarding": []
   },
+  "alternatives": [
+    {
+      "name": "Ash Meadows National Wildlife Refuge (Nevada)",
+      "distance": "44 miles from the Furnace Creek Visitor Center",
+      "why": "Dogs can walk the boardwalks here on a 6-foot leash, past clear desert springs. That is something no boardwalk in Death Valley allows. Crystal Springs is about 0.9 miles round trip, Point of Rocks 0.5 and Longstreet Spring 0.2. Open sunrise to sunset. No swimming in the springs, and some access roads are dirt. Hunting is allowed in parts of the refuge in season.",
+      "url": "https://www.fws.gov/refuge/ash-meadows/visit-us/rules-policies",
+      "maps": "Ash Meadows National Wildlife Refuge Visitor Center"
+    },
+    {
+      "name": "BLM and Forest Service land around the park",
+      "distance": "Outside the park boundary",
+      "why": "The park's pet page says Bureau of Land Management and Forest Service lands around Death Valley may allow pets, and tells visitors to check each area's pet rules first. We could not confirm the dog rules for one named site, so call the local office before you plan a hike.",
+      "url": "https://www.blm.gov/visit",
+      "maps": "BLM Bishop Field Office"
+    }
+  ],
   "seasons": [
     {"title": "Summer (May to September)", "level": "danger", "detail": "Highs of 115 to 125 F. The ground can top 180 F and will burn paws in seconds. The park says do not bring pets. Most campgrounds close."},
     {"title": "Winter (November to March)", "level": "info", "detail": "The season for dogs. Days in the 60s and 70s, cold nights, and every campground open. Furnace Creek fills on holiday weekends."},
     {"title": "Spring (March and April)", "level": "warn", "detail": "Wildflowers and crowds, and highs already in the 90s by April. Walk at dawn and be back at camp by 10 am."},
-    {"title": "Flash floods and road closures", "level": "warn", "detail": "Storms have closed Titus Canyon, Artists Drive and Scotty's Castle Road for months at a time. Check current conditions before you plan a drive."}
+    {"title": "Flash floods and road closures", "level": "warn", "detail": "Storms close roads here for months at a time. On December 10, 2026 the park listed Artists Drive, Twenty Mule Team Canyon Road, Dantes View, the one-way part of Titus Canyon Road and Scotty's Castle as closed, mostly for flood damage. Check current conditions before you plan a drive."}
   ],
   "wildlife": [
     "Coyotes patrol Furnace Creek and Stovepipe Wells campgrounds and have grabbed small dogs left outside. Keep dogs inside the tent or RV at night.",
     "Rattlesnakes and sidewinders are active in spring and fall, especially at dusk near roads and washes.",
     "Scorpions hide under rocks and gear. Shake out dog beds before packing them.",
     "Ravens will take food and small items from an unattended campsite."
+  ],
+  "tips": [
+    "Use the park's pairing list. Each famous stop has a dog-legal road next to it: Badwater and Devil's Golf Course Road, Zabriskie Point and Twenty Mule Team Canyon, the sand dunes and the Cottonwood-Marble access road, Dantes View and Greenwater Valley Road, Harmony Borax Works and Mustard Canyon.",
+    "Farther out, the park pairs Ubehebe Crater with Racetrack Road, the Charcoal Kilns with Upper Wildrose Road, and Father Crowley Vista Point with the road to Padre Point.",
+    "Check the park's conditions page the morning you go. Flood closures change the list of open roads and campgrounds often.",
+    "Traveling with two adults? Take turns at Badwater and Zabriskie Point. One walks out while the other stays with the dog at the parking lot, outside the car.",
+    "Coming from Las Vegas or Pahrump? Stop at Ash Meadows on the way, where leashed dogs can use the boardwalks."
   ],
   "checklist": [
     "At least 1 gallon of water per dog per day, plus extra in the car",
@@ -112,8 +146,11 @@
   "sources": [
     {"label": "NPS: Pets in Death Valley", "url": "https://www.nps.gov/deva/planyourvisit/pets.htm"},
     {"label": "NPS: Hiking and visiting with pets", "url": "https://www.nps.gov/thingstodo/hiking-visiting-with-pets.htm"},
-    {"label": "NPS: Death Valley rules and regulations", "url": "https://www.nps.gov/deva/learn/management/rules-and-regulations.htm"}
+    {"label": "NPS: Death Valley rules and regulations", "url": "https://www.nps.gov/deva/learn/management/rules-and-regulations.htm"},
+    {"label": "NPS: Death Valley current conditions", "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm"},
+    {"label": "US Fish and Wildlife Service: Ash Meadows rules and policies", "url": "https://www.fws.gov/refuge/ash-meadows/visit-us/rules-policies"},
+    {"label": "US Fish and Wildlife Service: visiting Ash Meadows", "url": "https://www.fws.gov/refuge/ash-meadows/visit-us"}
   ],
   "official": "https://www.nps.gov/deva/planyourvisit/pets.htm",
-  "verified": "October 2026"
+  "verified": "December 2026"
 }

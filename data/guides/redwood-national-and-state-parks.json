@@ -6,6 +6,13 @@
   "designation": "National & State Parks",
   "region": "North Coast",
   "states": ["California"],
+  "visits": {
+    "count": 1202480, "year": 2025,
+    "approx": false,
+    "rank": 25, "rankAmong": "national parks",
+    "source": "NPS Annual Park Ranking Report, 2025",
+    "url": "https://www.npshistory.com/publications/visitation/annual-park-ranking/2025.pdf"
+  },
   "nearestTowns": ["Crescent City", "Klamath", "Orick", "Trinidad"],
   "tagline": "Big beaches and two gravel roads through old growth. No trails.",
   "summary": "Redwood is really four parks run together, and the dog rule is the same in all of them: leashed dogs can use campgrounds, picnic areas, roads, parking lots and the drive-up beaches, but no trail at all. The saving grace is Cal-Barrel Road and Walker Road, two quiet gravel roads that take you and your dog right into old-growth redwoods. Add miles of empty sand at Gold Bluffs and Crescent Beach and you have a decent weekend, as long as nobody in the car is set on Fern Canyon or Tall Trees.",
@@ -69,6 +76,11 @@
     "Service dogs are allowed on trails and in buildings. Emotional support animals follow the pet rules.",
     "Ask at any visitor center about the BARK Ranger program. Your dog can earn a tag for following the rules."
   ],
+  "barkRanger": {
+    "status": "yes",
+    "detail": "Redwood runs a BARK! Ranger program. Go to any park visitor center to learn the rules. You and your dog take the pledge and get a stamped certificate. Collar tags are sold at the Redwood Parks Conservancy bookstores in the visitor centers. The park page does not list a price. The park's BARK! Ranger brochure also lists dog-legal walks from north to south.",
+    "url": "https://www.nps.gov/redw/planyourvisit/pets.htm"
+  },
   "stay": {
     "camping": [
       {"name": "Jedediah Smith Campground", "note": "On the Smith River near Hiouchi, open year-round. Walker Road and Howland Hill Road are minutes away. Book on ReserveCalifornia."},
@@ -85,6 +97,36 @@
     ],
     "boarding": []
   },
+  "alternatives": [
+    {
+      "name": "Smith River National Recreation Area: Myrtle Creek Trail",
+      "distance": "About 1 mile east of Hiouchi on Highway 199, next to the park's north end",
+      "why": "The park's own pet page sends dog owners here: pets are allowed in all campgrounds and on all trails, on leash. Myrtle Creek is an easy 2-mile round trip that starts right off Highway 199 near South Fork Road. Craig's Creek Trail is close by.",
+      "url": "https://fs.usda.gov/r05/sixrivers/recreation/trails/myrtle-creek-trail",
+      "maps": "Myrtle Creek Trailhead, Highway 199"
+    },
+    {
+      "name": "Clam Beach County Park",
+      "distance": "South of the parks near McKinleyville, Clam Beach exit off Highway 101",
+      "why": "A beach where your dog can run off leash, on the wave slope and within voice command. Dogs must be leashed elsewhere in the park. From March to September keep to the wave slope to protect nesting snowy plovers. No day-use fee.",
+      "url": "https://dogtrekker.com/humboldt-county-off-leash-dog-beaches/",
+      "maps": "Clam Beach County Park"
+    },
+    {
+      "name": "Moonstone Beach County Park",
+      "distance": "South of Trinidad, Westhaven exit off Highway 101",
+      "why": "Another county beach where dogs may run off leash on the wave slope, within voice command. No fee. Parking is limited, so go early on sunny weekends.",
+      "url": "https://www.visitredwoods.com/listing/pet-friendly-trails-%26-lodging/684/",
+      "maps": "Moonstone Beach County Park"
+    },
+    {
+      "name": "Arcata Community Forest",
+      "distance": "In Arcata, south of the parks on Highway 101",
+      "why": "A real redwood forest walk with your dog on the trail, not the road. Humboldt County's visitor bureau lists dogs as allowed on these redwood trails on a leash. The national park's pet page recommends it too.",
+      "url": "https://www.visitredwoods.com/listing/pet-friendly-trails-%26-lodging/684/",
+      "maps": "Arcata Community Forest"
+    }
+  ],
   "seasons": [
     {"title": "Fog and drizzle all year", "level": "info", "detail": "Expect 50s and 60s even in August, and fog most mornings on the coast. Great for dogs, bad for drying towels. Rain is heavy from November to April."},
     {"title": "Summer permits at Fern Canyon and Gold Bluffs", "level": "warn", "detail": "In recent summers a free day-use permit has been required to drive Davison Road to Gold Bluffs Beach, plus a $12 state park fee. Book ahead on the park website, dog or no dog."},
@@ -96,7 +138,17 @@
     "Black bears and mountain lions are in all four parks. Use the bear lockers and keep small dogs close at dusk.",
     "Ticks are thick in the coastal brush from spring to fall. Check ears and armpits every night.",
     "Banana slugs are everywhere after rain. They are harmless, but do not let your dog eat them.",
-    "Sneaker waves and rip currents hit every beach here. Keep the leash on near the water and never let a dog swim."
+    "Sneaker waves and rip currents hit every beach here. Keep the leash on near the water and never let a dog swim.",
+    "Dead salmon are toxic to dogs, the park warns. Keep your dog away from fish on riverbanks and beaches.",
+    "Poison oak is abundant. The oil rides on fur and ends up on your hands."
+  ],
+  "tips": [
+    "Ask for the BARK! Ranger brochure at a visitor center. It lists the dog-legal walks from north to south, with directions.",
+    "Cal-Barrel Road is easy to miss. Drive 6 miles north of Orick on Highway 101, exit at Newton B. Drury Scenic Parkway and go 1.5 miles.",
+    "The brochure also lists Alder Camp Road near Klamath, the Wilson Creek day use area about 14.5 miles south of Crescent City, and the Redwood Creek picnic area 2 miles south of Orick.",
+    "For Crescent Beach, go about 3 miles south of Crescent City on Highway 101, take Enderts Beach Road and drive three quarters of a mile.",
+    "Take turns at Stout Grove, Lady Bird Johnson Grove and Fern Canyon. Dogs are allowed in those parking lots, so one person can wait outside the car with the dog.",
+    "Want a real trail? Myrtle Creek Trail in the Smith River National Recreation Area is about a mile east of Hiouchi, and leashed dogs are allowed."
   ],
   "checklist": [
     "Rain jacket for you and a towel or two for the dog",
@@ -114,8 +166,13 @@
   "sources": [
     {"label": "NPS: Pets in Redwood National and State Parks", "url": "https://www.nps.gov/redw/planyourvisit/pets.htm"},
     {"label": "NPS: Redwood 2026 visitor guide", "url": "https://home.nps.gov/redw/learn/news/upload/REDW-Visitor-Guide-2026.pdf"},
-    {"label": "Stay in the Redwoods: dog-friendly trails near the park", "url": "https://www.stayintheredwoods.com/dog-friendly-trails-near-redwood-national-park/"}
+    {"label": "Stay in the Redwoods: dog-friendly trails near the park", "url": "https://www.stayintheredwoods.com/dog-friendly-trails-near-redwood-national-park/"},
+    {"label": "NPS: Redwood BARK! Ranger brochure", "url": "https://www.nps.gov/redw/planyourvisit/upload/BARK-Ranger-Brochure-FINAL-508-3.pdf"},
+    {"label": "Forest Service: Myrtle Creek Trail", "url": "https://fs.usda.gov/r05/sixrivers/recreation/trails/myrtle-creek-trail"},
+    {"label": "Forest Service: Smith River National Recreation Area", "url": "https://fs.usda.gov/r05/sixrivers/recreation/smith-river-national-recreation-area-0"},
+    {"label": "DogTrekker: Humboldt County off-leash dog beaches", "url": "https://dogtrekker.com/humboldt-county-off-leash-dog-beaches/"},
+    {"label": "Visit Redwoods: pet-friendly trails and lodging", "url": "https://www.visitredwoods.com/listing/pet-friendly-trails-%26-lodging/684/"}
   ],
   "official": "https://www.nps.gov/redw/planyourvisit/pets.htm",
-  "verified": "October 2026"
+  "verified": "December 2026"
 }

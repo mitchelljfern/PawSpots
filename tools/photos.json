@@ -153,5 +153,13 @@
     "author": "Nandaro",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Upper_Newport_Bay_Ecological_Reserve_02.jpg"
+  },
+  "lake-fulmor": {
+    "file": "lake-fulmor.jpg",
+    "place": "Lake Fulmor",
+    "alt": "Lake Fulmor ringed by pines in the San Jacinto Mountains",
+    "author": "San Bernardino National Forest",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Fulmor_(45623460051).jpg"
   }
 }

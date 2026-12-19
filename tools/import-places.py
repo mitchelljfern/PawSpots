@@ -43,6 +43,10 @@ BARS = {
     "The Tiny Pony Tavern", "Joshua Tree Saloon",
     # Costa Mesa and Newport Beach batch 1
     "Salty Bear Brewing", "Woody's Wharf",
+    # Mammoth, Idyllwild and Orange County batch 2
+    "Idyllwild Brewpub", "The Lumber Mill Bar & Grill", "Middle Ridge Winery",
+    "Simmzy's Huntington Beach", "HQ Gastropub", "Surf City Ale House",
+    "Huntington Beach Beer Co.", "Native Son Alehouse", "Cerveza Cito", "Wursthaus",
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",
@@ -103,7 +107,7 @@ def sentence(text):
 
 def clean(name):
     """Trim the CSV's parenthetical disambiguators from display names."""
-    return re.sub(r"\s*\((cabins|Kimpton Shorebreak|Yorba Park|Huntington Central Park)\)", "", name).strip()
+    return re.sub(r"\s*\((cabins|Kimpton Shorebreak|Yorba Park|Huntington Central Park|Idyllwild)\)", "", name).strip()
 
 
 def js(value):

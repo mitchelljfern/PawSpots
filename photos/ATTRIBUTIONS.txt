@@ -97,3 +97,8 @@ upper-newport-bay.jpg
   Shorebirds at Upper Newport Bay, Newport Beach
   Author: Nandaro | License: CC BY-SA 3.0
   https://commons.wikimedia.org/wiki/File:Upper_Newport_Bay_Ecological_Reserve_02.jpg
+
+lake-fulmor.jpg
+  Lake Fulmor, San Jacinto Mountains near Idyllwild
+  Author: San Bernardino National Forest | License: Public domain
+  https://commons.wikimedia.org/wiki/File:Lake_Fulmor_(45623460051).jpg

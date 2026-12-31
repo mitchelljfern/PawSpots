@@ -71,12 +71,12 @@ To make it real, replace the `db` and `Auth` objects at the top of `account/acco
 
 ## Data
 
-All 1,528 places are real, imported from two CSVs in `data/`:
+All 1,720 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 592 restaurants and bars, 444 hotels and campgrounds
-- `petstores-dogparks.csv` — 206 dog parks, 82 beaches, 176 trails, 28 pet stores
+- `dogfriendly-california.csv` — 672 restaurants and bars, 493 hotels and campgrounds
+- `petstores-dogparks.csv` — 209 dog parks, 98 beaches, 215 trails, 33 pet stores
 
-The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Fort Bragg) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
+The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Fort Bragg, then Lake Tahoe on both the Nevada and California sides) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
 
 Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`. Breweries and bars go in `dogfriendly-california.csv` with Type `Bar`.
 

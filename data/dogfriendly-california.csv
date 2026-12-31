@@ -6,14 +6,12 @@ Restaurant,Pacific Hideaway (Kimpton Shorebreak),SoCal,"500 Pacific Coast Hwy, H
 Restaurant,Sandy's Beach Shack,SoCal,"315 Pacific Coast Hwy, Huntington Beach, CA 92648",4.5,2323,"Inside + outside, beachfront patio",Yes - grilled chicken or ground beef with kibble,Partial - umbrellas,No (Dog Beach nearby),Yes,No,N/A,$1 per dog order donated to HB Dog Beach
 Restaurant,Slater's 50/50,SoCal,"17071 Beach Blvd, Huntington Beach, CA 92647",4.2,1588,"Inside + outside, dogs patio only","Yes - beef/turkey/50-50 patties, bacon, chicken strips",Partial,No,Yes,No,N/A,Turkey/chicken options safe for beef allergy; Rating shown is HB location; varies by location
 Restaurant,Bruxie,SoCal,"292 N Glassell St, Orange, CA 92866",4.6,2286,All outdoor seating,No,Partial,No,Yes,Yes - treat container by counter,N/A,Waffle sandwiches; Rating shown is original Orange location
-Restaurant,Old Vine Kitchen & Bar,SoCal,"2937 Bristol St A103, Costa Mesa, CA 92626",4.4,328,"Inside + outside, expansive patio",No,Yes - trees and canopy structures,No,Yes,No,N/A,Closest standout to home base
 Restaurant,The Cliff Restaurant,SoCal,"577 S Coast Hwy, Laguna Beach, CA 92651",4.4,4515,"Inside + outside, dedicated dog patio with ocean views",Yes - puppy menu,Partial,No,Yes,No,N/A,Sunset views
 Restaurant,Bad to the Bone BBQ,SoCal,"31738 Rancho Viejo Rd, San Juan Capistrano, CA 92675",4.4,1322,"Inside + outside, spacious patio",No,Partial,No,Yes,No,N/A,Horses have shown up too
 Restaurant,Lucille's Smokehouse BBQ,SoCal,"4050 W Chapman Ave, Orange, CA 92868",4.2,2583,"Inside + outside, heated patio",No,Partial,No,Yes,No,N/A,Rating shown is Orange location; varies by location
 Restaurant,Bluewater Grill,SoCal,"26700 Ynez Ct, Temecula, CA 92591",4.4,2565,"Inside + outside, dogs patio only",Yes - House Made Bark Treats and Meat 'Roaff,Partial,No,Yes,Yes - complimentary dog bones,N/A,
 Restaurant,Stone Brewing World Bistro & Gardens,SoCal,"2816 Historic Decatur Rd Unit 116, San Diego, CA 92106",4.4,2446,"Inside + outside, huge garden area",Yes,Yes - garden setting,No,Yes,No,N/A,
 Restaurant,Sally's Fish House & Bar,SoCal,"1 Market Pl, San Diego, CA 92101",4.3,1664,"Inside + outside, patio plus grassy area","Yes - pupcakes, chicken and rice, crab cookies, bones",Partial,No,Yes,No,N/A,Boardwalk location; Now listed on Google as Sally's Waterfront Dining
-Restaurant,The Patio on Lamont,SoCal,"4445 Lamont St, San Diego, CA 92109",4.4,526,"Inside + outside, dogs patio only",Yes - chicken and rice bowls plus frozen treats,Yes,No,Yes,No,N/A,
 Restaurant,Shorehouse Kitchen,SoCal,"2236 Avenida De La Playa, La Jolla, CA 92037",4.5,1819,"Inside + outside, dogs patio only","Yes - grass-fed beef, roasted turkey, bacon bits",Yes,No,Yes - complimentary purified water,No,N/A,Turkey option safe for beef allergy
 Restaurant,The Crack Shack,SoCal,"2266 Kettner Blvd, San Diego, CA 92101",4.5,6403,"Open-air layout, dogs welcome in yard",No - plain chicken on request,Partial,No,Yes,No,N/A,Rating shown is Little Italy original; varies by location
 Restaurant,Jake's,SoCal,"664 N Palm Canyon Dr, Palm Springs, CA 92262",4.4,758,"Inside + outside, dogs patio only",No,"Yes - misters, umbrellas, hedges",No,Yes,Yes,N/A,Named after the owners' Westie
@@ -35,7 +33,7 @@ Hotel,Montage Laguna Beach,SoCal,"30801 Coast Hwy, Laguna Beach, CA 92651",4.7,5
 Hotel,Kimpton Shorebreak,SoCal,"500 Pacific Coast Hwy, Huntington Beach, CA 92648",4.6,1859,"Rooms, lobby, Pacific Hideaway patio",Yes - via Pacific Hideaway,Partial,No (HB Dog Beach ~1.6 km),Yes,Yes,"No fee, no size/number limits",
 Hotel,Kimpton Everly,SoCal,"1800 Argyle Ave, Los Angeles, CA 90028",4.3,1372,"Rooms, lobby, wine hour",No,Partial - rooftop,No (Runyon Canyon nearby),"Yes - plus bed, mat, courtesy bags",Yes,"No fee, no limits",
 Hotel,Kimpton Hotel Palomar,SoCal,"10740 Wilshire Blvd, Los Angeles, CA 90024",4.2,1550,"Rooms, lobby",No,Partial,No,Yes - beds and bowls at check-in,Yes,"No fee, no limits",
-Hotel,Thompson Hollywood,SoCal,"1541 Wilcox Ave, Los Angeles, CA 90028",3.8,415,Rooms + rooftop dog-friendly zones,No,Partial,No,Yes,Yes,Fee applies,Many rooms with balconies/patios; Lowest-rated hotel on the SoCal list
+Hotel,The Hollywood Grande,SoCal,"1541 Wilcox Ave, Los Angeles, CA 90028",,,Rooms + rooftop dog-friendly zones,No,Partial,No,Yes,Yes,About $150 per stay,"Marriott Autograph Collection hotel, formerly the Thompson Hollywood"
 Hotel,1 Hotel West Hollywood,SoCal,"8490 Sunset Blvd, West Hollywood, CA 90069",4.3,1297,Rooms + select areas,No,Partial,No (WeHo Park off-leash parks nearby),Yes,Yes,Fee applies,WeHo dog parks have cool K9 turf
 Hotel,Hotel del Coronado,SoCal,"1500 Orange Ave, Coronado, CA 92118",4.5,20943,Rooms + grounds (K9 Concierge),No,Yes - grounds,No on-site (Coronado Dog Beach nearby),Yes - mats and cleanup stations,Yes,Fee applies,
 Hotel,Loews Coronado Bay Resort,SoCal,"4000 Coronado Bay Rd, Coronado, CA 92118",4.4,5478,Rooms + grounds (Loews Loves Pets),Yes - pet room-service items,Yes - bayside grounds,No on-site (Coronado Dog Beach nearby),Yes - plus bedding,Yes,Fee applies,
@@ -69,7 +67,6 @@ Restaurant,Riip Beer Co.,SoCal,"17236 Pacific Coast Hwy, Huntington Beach, CA 92
 Restaurant,Docent Brewing,SoCal,"123 Avenida Del Mar, San Clemente, CA 92672",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Downtown San Clemente tasting room
 Restaurant,OC Local Taproom,SoCal,"30100 Town Center Dr Suite A, Laguna Niguel, CA 92677",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Large patio
 Restaurant,Laguna Beach Beer Company,SoCal,"859 Laguna Canyon Rd, Laguna Beach, CA 92651",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Taproom and kitchen
-Restaurant,Mission Brewery,SoCal,"1441 L St, San Diego, CA 92101",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Big indoor tasting room with room for dogs
 Restaurant,Societe Brewing Company,SoCal,"8262 Clairemont Mesa Blvd, San Diego, CA 92111",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Narrow patio; Large indoor tasting room
 Restaurant,Bagby Beer Company,SoCal,"601 S Coast Hwy, Oceanside, CA 92054",,,Patio and courtyard,No,N/A,No,N/A,N/A,N/A,"Courtyard, rooftop and patio spaces"
 Restaurant,Oakside Restaurant and Bar,SoCal,"Village Dr, Big Bear Lake, CA 92315",,,Outdoor patio only,No,N/A,No,Yes - water bowls,N/A,N/A,
@@ -180,13 +177,11 @@ Hotel,Lake Hemet Campground,SoCal,"Hwy 74, Mountain Center, CA 92561",,,"Campsit
 Restaurant,Toomey's,Mono,"6085 Minaret Rd, Mammoth Lakes, CA 93546",,,Outdoor tables only (8 tables),Yes,N/A,No,N/A,N/A,N/A,In the Village at Mammoth
 Restaurant,Looney Bean,Mono,"26 Old Mammoth Rd Ste H, Mammoth Lakes, CA 93546",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Coffee roaster; next to Mammoth Pet Shop
 Restaurant,Stellar Brew & Natural Cafe,Mono,"3280 Main St, Mammoth Lakes, CA 93546",,,"Outdoor deck only, order inside",No,N/A,No,N/A,N/A,N/A,"No table service, so your dog waits on the deck while you order"
-Restaurant,Rafters Restaurant and Lounge,Mono,"202 Old Mammoth Rd, Mammoth Lakes, CA 93546",,,"Outdoor patio only, spacious",Yes,Partial,No,Yes,Yes,N/A,Next to Outbound Mammoth
 Restaurant,Petra's Bistro & Wine Bar,Mono,"6080 Minaret Rd, Mammoth Lakes, CA 93546",,,"Outdoor patio only, spacious",No,N/A,No,N/A,Yes - on request,N/A,Inside the Alpenhof Lodge
 Hotel,Mammoth Mountain Inn,Mono,"10400 Minaret Rd, Mammoth Lakes, CA 93546",,,"Rooms, up to 2 dogs",No,N/A,No - trails and gondola next door,N/A,N/A,$50 per dog per night plus $200 refundable deposit,"Across from the Main Lodge and Panorama Gondola; dogs kept out of restaurant, bar and pool areas"
 Hotel,Outbound Mammoth,Mono,"164 Old Mammoth Rd, Mammoth Lakes, CA 93546",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,About $40-50 per dog per night,Dogs can't be left alone in the room; Bar Sierra on site has a big patio
 Restaurant,Simmzy's Huntington Beach,SoCal,"21028 Pacific Coast Hwy E-100, Huntington Beach, CA 92648",,,Outdoor patio and rooftop,No,N/A,No,N/A,N/A,N/A,"Pacific City, with beach views"
 Restaurant,HQ Gastropub,SoCal,"155 5th St, Huntington Beach, CA 92648",,,Sidewalk patio only,No,N/A,No,N/A,N/A,N/A,Steps from Main Street and the pier
-Restaurant,Surf City Ale House,SoCal,"7470 Edinger Ave, Huntington Beach, CA 92647",,,Patio and beer garden,"Yes - Winnie's Paw Menu: beef patty, chicken breast or kibble",N/A,No,N/A,N/A,N/A,At Bella Terra
 Restaurant,Huntington Beach Beer Co.,SoCal,"201 Main St, Huntington Beach, CA 92648",,,Outdoor tables only,No,N/A,No,N/A,N/A,N/A,Brewpub at the foot of Main Street
 Restaurant,4th Street Market,SoCal,"201 E 4th St, Santa Ana, CA 92701",,,Open-air courtyard,No,N/A,No,N/A,N/A,N/A,"Food hall; dogs welcome on the shared patio, including Recess cocktail bar"
 Restaurant,Native Son Alehouse,SoCal,"305 E 4th St, Santa Ana, CA 92701",,,Rooftop patio,No,N/A,No,N/A,N/A,N/A,Downtown Santa Ana
@@ -268,7 +263,7 @@ Restaurant,The Alley Newport Beach,SoCal,"4501 W Coast Hwy, Newport Beach, CA 92
 Restaurant,Mutt Lynch's,SoCal,"2300 W Oceanfront, Newport Beach, CA 92663",,,"Beachfront patio, dogs welcome",Yes,N/A,No,N/A,N/A,N/A,On the Balboa Peninsula boardwalk
 Restaurant,The Cannery,SoCal,"3010 Lafayette Rd, Newport Beach, CA 92663",,,"Inside + waterfront patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tight on weekends with a large dog
 Restaurant,The Bungalow Restaurant,SoCal,"2441 E Coast Hwy, Corona del Mar, CA 92657",,,"Inside + garden patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
-Restaurant,Hopdoddy Burger Bar Tustin,SoCal,"2493 Park Ave, Tustin, CA 92782",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,Yes - housemade dog treats,N/A,At The District
+Restaurant,Hopdoddy Burger Bar Tustin,SoCal,"3030 El Camino Real, Tustin, CA 92782",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,Yes - housemade dog treats,N/A,At The Market Place
 Restaurant,Black Marlin Bar & Grill,SoCal,"560 E 1st St, Tustin, CA 92780",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seafood
 Restaurant,Rock & Brews Tustin,SoCal,"1222 Irvine Blvd, Tustin, CA 92780",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ask about plain chicken or a burger patty for your dog
 Restaurant,Nếp Cafe,SoCal,"10836 Warner Ave, Fountain Valley, CA 92708",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Vietnamese-French brunch; Known for egg coffee
@@ -286,7 +281,6 @@ Restaurant,Nick's Laguna Beach,SoCal,"440 S Coast Hwy, Laguna Beach, CA 92651",,
 Restaurant,Zeytoon Cafe,SoCal,"412 N Coast Hwy, Laguna Beach, CA 92651",,,"Inside + ocean-view patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Persian and Mediterranean
 Restaurant,Active Culture Laguna Beach,SoCal,"1006 S Coast Hwy, Laguna Beach, CA 92651",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Bowls and smoothies
 Restaurant,Kitchen in the Canyon,SoCal,"845 Laguna Canyon Rd, Laguna Beach, CA 92651",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Near the art festival grounds
-Hotel,Pacific Edge Hotel,SoCal,"647 S Coast Hwy, Laguna Beach, CA 92651",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,About $100 per stay; up to 2 dogs,On the beach; Dogs can't be left alone in the room; Premium Suites exclude pets
 Hotel,Laguna Beach House,SoCal,"475 N Coast Hwy, Laguna Beach, CA 92651",,,"Rooms, dogs only, up to 2",No,N/A,No,N/A,N/A,"About $125 per stay; up to 2 dogs, 40 lb",A block from the beach
 Hotel,Casa Laguna Hotel & Spa,SoCal,"2510 S Coast Hwy, Laguna Beach, CA 92651",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $100 per stay; up to 2 dogs, 40 lb",Terraced gardens; Adults-only; Dogs can't be left alone in the room
 Hotel,Surf & Sand Resort,SoCal,"1555 S Coast Hwy, Laguna Beach, CA 92651",,,"Rooms, up to 2 small dogs",No,N/A,No,N/A,N/A,"About $150 per stay; up to 2 dogs, 25 lb",On the sand
@@ -329,3 +323,185 @@ Hotel,The Hills Hotel,SoCal,"25205 La Paz Rd, Laguna Hills, CA 92653",,,"Rooms, 
 Hotel,TownePlace Suites Irvine Lake Forest,SoCal,"23150 Lake Center Dr, Lake Forest, CA 92630",,,"Suites with kitchens, up to 2 pets",No,N/A,No,N/A,N/A,About $150 per stay; up to 2 pets,Free breakfast
 Hotel,Hilton Garden Inn Irvine Spectrum Lake Forest,SoCal,"23131 Lake Center Dr, Lake Forest, CA 92630",,,"Rooms, up to 2 pets",No,N/A,No,N/A,N/A,"About $50 for 1-4 nights, $75 for 5+; up to 2 pets",
 Hotel,Hampton Inn Irvine Spectrum Lake Forest,SoCal,"23021 Lake Center Dr, Lake Forest, CA 92630",,,"Rooms, up to 2 pets",No,N/A,No,N/A,N/A,"About $75 for 1-4 nights, $125 for 5+; up to 2 pets",Free breakfast
+Hotel,Bayside Hotel,SoCal,"2001 Ocean Ave, Santa Monica, CA 90405",,,Rooms,No,N/A,No,N/A,N/A,About $50 per stay; any size,Across from the beach; Dogs are not allowed on the city beach itself
+Hotel,Fairmont Miramar Hotel & Bungalows,SoCal,"101 Wilshire Blvd, Santa Monica, CA 90401",,,Rooms and bungalows,No,N/A,No,N/A,N/A,No pet fee,"Dog bed, bowl and treats on arrival; Near Palisades Park for leashed walks"
+Hotel,Hotel Carmel by the Sea,SoCal,"201 Broadway, Santa Monica, CA 90401",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,About $250 per stay; up to 2 dogs under 40 lb,Two blocks from the ocean
+Hotel,Hotel Casa del Mar,SoCal,"1910 Ocean Way, Santa Monica, CA 90405",,,"Rooms, up to 2 small dogs",No,N/A,No,N/A,N/A,"About $125; up to 2 dogs, 25 lb each","Dog bed, bowls and a toy; Beachfront"
+Hotel,Hyatt Centric Delfina Santa Monica,SoCal,"530 Pico Blvd, Santa Monica, CA 90405",,,Rooms,No,N/A,No,N/A,N/A,About $100; dogs up to 40 lb,Seven blocks from the beach
+Hotel,Ocean View Hotel,SoCal,"1447 Ocean Ave, Santa Monica, CA 90401",,,Rooms,No,N/A,No,N/A,N/A,About $150; a pet package can waive it,Across from Palisades Park; Ask about the pet package when booking
+Hotel,Sandbourne Santa Monica,SoCal,"1740 Ocean Ave, Santa Monica, CA 90401",,,"Rooms, up to 2 dogs, big dogs welcome",No,N/A,No,N/A,N/A,"About $150; up to 2 dogs, 100 lb each",Has its own on-site dog park
+Hotel,Santa Monica Proper Hotel,SoCal,"700 Wilshire Blvd, Santa Monica, CA 90401",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $100 per pet; up to 2 dogs, 45 lb each","Downtown, a short walk to Palisades Park"
+Hotel,Sea Blue Hotel,SoCal,"1670 Ocean Ave, Santa Monica, CA 90401",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $50; dogs up to 25 lb,Close to the pier
+Hotel,Shore Hotel,SoCal,"1515 Ocean Ave, Santa Monica, CA 90401",,,Rooms,No,N/A,No,N/A,N/A,About $150; ask about the pet package,"Shoreside, the hotel's restaurant, has a dog menu; Across from the pier"
+Hotel,Shutters on the Beach,SoCal,"1 Pico Blvd, Santa Monica, CA 90405",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $125; dogs up to 25 lb,"On the sand, though dogs are not allowed on the city beach"
+Hotel,The Georgian Hotel,SoCal,"1415 Ocean Ave, Santa Monica, CA 90401",,,Rooms,No,N/A,No,N/A,N/A,"About $100 up to 24 lb, $150 for 25 to 50 lb",1930s hotel facing Palisades Park
+Hotel,Viceroy Santa Monica,SoCal,"1819 Ocean Ave, Santa Monica, CA 90401",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $50 per dog per night; up to 2 dogs, 50 lb each","Bed, bowl and food provided"
+Hotel,"The Langham Huntington, Pasadena",SoCal,"1401 S Oak Knoll Ave, Pasadena, CA 91106",,,Rooms,No,N/A,No,N/A,N/A,About $135 per stay,Large gardens for leashed walks
+Hotel,Hotel Dena,SoCal,"303 Cordova St, Pasadena, CA 91101",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $35 per night; up to 2 dogs, 40 lb each",Near the convention center
+Hotel,Hyatt Place Pasadena,SoCal,"399 E Green St, Pasadena, CA 91101",,,Rooms,No,N/A,No,N/A,N/A,"About $75 up to 6 nights, $125 for longer stays",Near the Playhouse Village Park dog runs
+Hotel,The Westin Pasadena,SoCal,"191 N Los Robles Ave, Pasadena, CA 91101",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"No pet fee; up to 2 dogs, 40 lb each",Near Old Pasadena
+Hotel,Courtyard Pasadena Old Town,SoCal,"180 N Fair Oaks Ave, Pasadena, CA 91103",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,Walkable to Old Pasadena patios
+Hotel,Residence Inn Pasadena Old Town,SoCal,"21 W Walnut St, Pasadena, CA 91103",,,"Suites with kitchens, up to 2 dogs",No,N/A,No,N/A,N/A,"About $150 per stay; up to 2 dogs, 75 lb",Walkable to Old Pasadena patios
+Hotel,Pasadena Hotel & Pool,SoCal,"928 E Colorado Blvd, Pasadena, CA 91106",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet; up to 75 lb,On Colorado Boulevard
+Hotel,Hotel Le Reve Pasadena,SoCal,"3321 E Colorado Blvd, Pasadena, CA 91107",,,Rooms,No,N/A,No,N/A,N/A,About $37.50 per night,"East Pasadena, close to Alice's Dog Park"
+Hotel,Saga Motor Hotel,SoCal,"1633 E Colorado Blvd, Pasadena, CA 91106",,,"Rooms, 1 dog",No,N/A,No,N/A,N/A,About $35; 1 dog up to 35 lb,Classic Route 66 motel
+Hotel,Hilton Los Angeles Airport,SoCal,"5711 W Century Blvd, Los Angeles, CA 90045",,,Rooms,No,N/A,No,N/A,N/A,About $30 per pet,Near LAX
+Hotel,La Quinta Inn & Suites LAX,SoCal,"5249 W Century Blvd, Los Angeles, CA 90045",,,Rooms,No,N/A,No,N/A,N/A,"About $20 per night, $40 maximum",Near LAX
+Hotel,The Westin Los Angeles Airport,SoCal,"5400 W Century Blvd, Los Angeles, CA 90045",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; dogs up to 40 lb,Near LAX
+Hotel,Hyatt House LAX Century Blvd,SoCal,"5959 W Century Blvd, Los Angeles, CA 90045",,,Suites,No,N/A,No,N/A,N/A,"About $100 for 1 to 6 nights, $200 for longer; up to 40 lb",Near LAX
+Hotel,Hyatt House USC Medical Center,SoCal,"2200 E Trojan Way, Los Angeles, CA 90033",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $100 for 1 to 6 nights; up to 50 lb,"Boyle Heights, near the medical center"
+Hotel,Homewood Suites Los Angeles Airport,SoCal,"6151 W Century Blvd, Los Angeles, CA 90045",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $75 per stay,Near LAX
+Hotel,Four Points by Sheraton LAX,SoCal,"9750 Airport Blvd, Los Angeles, CA 90045",,,Rooms,No,N/A,No,N/A,N/A,About $75; dogs up to 50 lb,Near LAX
+Hotel,Residence Inn LAX Century Blvd,SoCal,"5933 W Century Blvd, Los Angeles, CA 90045",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $100 per stay,Near LAX
+Hotel,Aiden Dragon Gate Inn Downtown,SoCal,"818 N Hill St, Los Angeles, CA 90012",,,Rooms,No,N/A,No,N/A,N/A,About $20 per dog per night,In Chinatown
+Hotel,Hotel Normandie,SoCal,"605 S Normandie Ave, Los Angeles, CA 90005",,,Rooms,No,N/A,No,N/A,N/A,About $50 per pet,In Koreatown
+Hotel,Residence Inn Beverly Hills,SoCal,"1177 S Beverly Dr, Los Angeles, CA 90035",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $100 or more per stay; confirm when booking,Just south of Beverly Hills
+Hotel,Hollywood Volume,SoCal,"6516 Selma Ave, Hollywood, CA 90028",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,About $100 per dog every 7 nights; up to 2 dogs,In central Hollywood
+Hotel,W Hollywood,SoCal,"6250 Hollywood Blvd, Hollywood, CA 90028",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay plus $25 per night per pet,At Hollywood and Vine
+Hotel,Loews Hollywood Hotel,SoCal,"1755 N Highland Ave, Hollywood, CA 90028",,,"Rooms, up to 2 pets",No,N/A,No,N/A,N/A,About $25 per night; up to 2 pets,A short drive from Runyon Canyon
+Hotel,The Prospect Hollywood,SoCal,"1850 N Cherokee Ave, Hollywood, CA 90028",,,"Rooms, up to 2 pets in select rooms",No,N/A,No,N/A,N/A,About $100 per pet; up to 40 lb,"Only a few rooms take pets, so book ahead"
+Hotel,The Hollywood Roosevelt,SoCal,"7000 Hollywood Blvd, Hollywood, CA 90028",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,On the Walk of Fame
+Hotel,Palihotel Hollywood,SoCal,"7023 Sunset Blvd, Hollywood, CA 90028",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $125; dogs up to 30 lb,On Sunset Boulevard
+Hotel,Chateau Marmont,SoCal,"8221 Sunset Blvd, Los Angeles, CA 90046",,,Rooms and bungalows,No,N/A,No,N/A,N/A,About $150 per stay,Landmark hotel at the start of the Sunset Strip
+Hotel,Alsace LA,SoCal,"5170 W Adams Blvd, Los Angeles, CA 90016",,,Rooms,No,N/A,No,N/A,N/A,About $100 per pet,In West Adams
+Hotel,Hotel Figueroa,SoCal,"939 S Figueroa St, Los Angeles, CA 90015",,,Rooms,No,N/A,No,N/A,N/A,About $50; dogs up to 50 lb,"Downtown, near L.A. Live"
+Hotel,Hotel Indigo Los Angeles Downtown,SoCal,"899 Francisco St, Los Angeles, CA 90017",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet,Downtown
+Hotel,Omni Los Angeles Hotel,SoCal,"251 S Olive St, Los Angeles, CA 90012",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $150; dogs up to 25 lb,Next to Grand Avenue's museums
+Hotel,Residence Inn Los Angeles L.A. Live,SoCal,"901 W Olympic Blvd, Los Angeles, CA 90015",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $100 to $150 per stay; confirm when booking,"Downtown, at L.A. Live"
+Hotel,Downtown L.A. Proper Hotel,SoCal,"1100 S Broadway, Los Angeles, CA 90015",,,Rooms,No,N/A,No,N/A,N/A,About $50,Downtown
+Hotel,USC Hotel,SoCal,"3540 S Figueroa St, Los Angeles, CA 90007",,,Rooms,No,N/A,No,N/A,N/A,About $50,Beside USC and Exposition Park
+Hotel,Palihouse West Third,SoCal,"8384 W 3rd St, Los Angeles, CA 90048",,,Rooms,No,N/A,No,N/A,N/A,About $150 per pet,Walkable to West Third Street cafes
+Hotel,Short Stories Hotel,SoCal,"115 S Fairfax Ave, Los Angeles, CA 90036",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $150; dogs up to 25 lb,Across from the Original Farmers Market
+Hotel,Silver Lake Pool & Inn,SoCal,"4141 Santa Monica Blvd, Los Angeles, CA 90029",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $125; dogs up to 25 lb,At Sunset Junction in Silver Lake
+Hotel,Kimpton Hotel Wilshire,SoCal,"6317 Wilshire Blvd, Los Angeles, CA 90048",,,"Rooms, any size",No,N/A,No,N/A,N/A,No pet fee,Near Miracle Mile's museums
+Hotel,W Los Angeles West Beverly Hills,SoCal,"930 Hilgard Ave, Los Angeles, CA 90024",,,Suites,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,"In Westwood, near UCLA"
+Hotel,Luxe Sunset Boulevard Hotel,SoCal,"11461 W Sunset Blvd, Los Angeles, CA 90049",,,Rooms,No,N/A,No,N/A,N/A,About $250 per stay,"In Brentwood, near the Getty Center"
+Hotel,Fairmont Century Plaza,SoCal,"2025 Avenue of the Stars, Los Angeles, CA 90067",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,In Century City
+Hotel,Sofitel Los Angeles at Beverly Hills,SoCal,"8555 Beverly Blvd, Los Angeles, CA 90048",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,No pet fee; dogs up to 25 lb,Across from the Beverly Center
+Hotel,SLS Hotel Beverly Hills,SoCal,"465 S La Cienega Blvd, Los Angeles, CA 90048",,,Rooms,No,N/A,No,N/A,N/A,About $120; dogs up to 40 lb,On the edge of Beverly Hills
+Hotel,Four Seasons Hotel Los Angeles at Beverly Hills,SoCal,"300 S Doheny Dr, Los Angeles, CA 90048",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,No pet fee; dogs up to 15 lb,On a quiet residential street
+Hotel,Avalon Hotel Beverly Hills,SoCal,"9400 W Olympic Blvd, Beverly Hills, CA 90212",,,Rooms,No,N/A,No,N/A,N/A,About $100 per dog; up to 35 lb,Mid-century hotel
+Hotel,The Beverly Hilton,SoCal,"9876 Wilshire Blvd, Beverly Hills, CA 90210",,,Rooms,No,N/A,No,N/A,N/A,About $50; dogs up to 75 lb,Near Beverly Gardens Park for leashed walks
+Hotel,Beverly Wilshire,SoCal,"9500 Wilshire Blvd, Beverly Hills, CA 90212",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,No pet fee; dogs up to 15 lb,At the foot of Rodeo Drive
+Hotel,AKA Beverly Hills,SoCal,"155 N Crescent Dr, Beverly Hills, CA 90210",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $35 per night,Suited to longer stays
+Hotel,The Maybourne Beverly Hills,SoCal,"225 N Canon Dr, Beverly Hills, CA 90210",,,Rooms,No,N/A,No,N/A,N/A,About $50 per night; up to 50 lb,Beside Beverly Canon Gardens
+Hotel,The Peninsula Beverly Hills,SoCal,"9882 S Santa Monica Blvd, Beverly Hills, CA 90212",,,Rooms,No,N/A,No,N/A,N/A,About $35 per night,Near Century City
+Hotel,L'Ermitage Beverly Hills,SoCal,"9291 Burton Way, Beverly Hills, CA 90210",,,"Suites, 1 dog",No,N/A,No,N/A,N/A,About $50; 1 dog up to 50 lb,All-suite hotel
+Hotel,Waldorf Astoria Beverly Hills,SoCal,"9850 Wilshire Blvd, Beverly Hills, CA 90210",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay,Near Beverly Gardens Park
+Hotel,The Beverly Hills Hotel,SoCal,"9641 Sunset Blvd, Beverly Hills, CA 90210",,,Rooms and bungalows,No,N/A,No,N/A,N/A,About $35 per night,Near Will Rogers Memorial Park
+Hotel,Cameo Beverly Hills,SoCal,"1224 S Beverwil Dr, Los Angeles, CA 90035",,,Rooms,No,N/A,No,N/A,N/A,About $200 per stay,Just south of Beverly Hills
+Hotel,Hotel Ziggy,SoCal,"8462 W Sunset Blvd, West Hollywood, CA 90069",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,On the Sunset Strip
+Hotel,Chamberlain West Hollywood,SoCal,"1000 Westmount Dr, West Hollywood, CA 90069",,,"Suites, small dogs",No,N/A,No,N/A,N/A,No pet fee; dogs up to 25 lb,On a residential street
+Hotel,Montrose at Beverly Hills,SoCal,"900 Hammond St, West Hollywood, CA 90069",,,Suites,No,N/A,No,N/A,N/A,No pet fee; dogs up to 50 lb,On a residential street
+Hotel,Le Parc at Melrose,SoCal,"733 N West Knoll Dr, West Hollywood, CA 90069",,,Suites,No,N/A,No,N/A,N/A,No pet fee; dogs up to 40 lb,On a residential street
+Hotel,Andaz West Hollywood,SoCal,"8401 W Sunset Blvd, West Hollywood, CA 90069",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet,On the Sunset Strip
+Hotel,Mondrian Los Angeles,SoCal,"8440 W Sunset Blvd, West Hollywood, CA 90069",,,"Rooms, small dogs",No,N/A,No,N/A,N/A,About $100; dogs up to 25 lb,On the Sunset Strip
+Hotel,Petit Ermitage,SoCal,"8822 Cynthia St, West Hollywood, CA 90069",,,"Suites, small dogs",No,N/A,No,N/A,N/A,About $150; dogs up to 30 lb,On a residential street
+Hotel,The London West Hollywood,SoCal,"1020 N San Vicente Blvd, West Hollywood, CA 90069",,,"Suites, small dogs",No,N/A,No,N/A,N/A,About $100 plus $20 per night; dogs up to 30 lb,Just off the Sunset Strip
+Hotel,The Charlie West Hollywood,SoCal,"819 N Sweetzer Ave, West Hollywood, CA 90069",,,Cottages,No,N/A,No,N/A,N/A,About $250; dogs up to 60 lb,Garden cottages
+Hotel,Kimpton La Peer Hotel,SoCal,"627 N La Peer Dr, West Hollywood, CA 90069",,,"Rooms, any size",No,N/A,No,N/A,N/A,No pet fee,Close to West Hollywood Park's dog park
+Hotel,Sunset Marquis,SoCal,"1200 Alta Loma Rd, West Hollywood, CA 90069",,,"Suites and villas, small dogs",No,N/A,No,N/A,N/A,About $200; dogs up to 17 lb,Garden setting
+Hotel,Hotel 850 SVB,SoCal,"850 N San Vicente Blvd, West Hollywood, CA 90069",,,"Rooms, big dogs welcome",No,N/A,No,N/A,N/A,About $150; dogs up to 90 lb,Close to West Hollywood Park's dog park
+Hotel,Pendry West Hollywood,SoCal,"8430 W Sunset Blvd, West Hollywood, CA 90069",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay,On the Sunset Strip
+Hotel,The West Hollywood EDITION,SoCal,"9040 W Sunset Blvd, West Hollywood, CA 90069",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,About $150; up to 2 dogs,At the west end of the Sunset Strip
+Hotel,Sunset Tower Hotel,SoCal,"8358 W Sunset Blvd, West Hollywood, CA 90069",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,Art Deco landmark
+Hotel,The Westin Long Beach,SoCal,"333 E Ocean Blvd, Long Beach, CA 90802",,,"Rooms, 1 dog",No,N/A,No,N/A,N/A,"About $50 per night, $150 maximum; 1 dog up to 40 lb","Downtown, near the Pike and Seaside dog parks"
+Hotel,Hilton Long Beach,SoCal,"701 W Ocean Blvd, Long Beach, CA 90831",,,Rooms,No,N/A,No,N/A,N/A,About $100; dogs up to 75 lb,Downtown
+Hotel,Hyatt Regency Long Beach,SoCal,"200 S Pine Ave, Long Beach, CA 90802",,,"Rooms, 1 dog",No,N/A,No,N/A,N/A,About $100; 1 dog up to 50 lb,Beside Rainbow Harbor
+Hotel,Hampton Inn Long Beach Airport,SoCal,"3771 N Lakewood Blvd, Long Beach, CA 90808",,,Rooms,No,N/A,No,N/A,N/A,About $75 to $125 depending on length of stay,Near Long Beach Airport
+Hotel,Hotel Maya,SoCal,"700 Queensway Dr, Long Beach, CA 90802",,,Rooms,No,N/A,No,N/A,N/A,About $50 per pet; up to 50 lb,"Waterfront, facing downtown"
+Hotel,Hotel Current,SoCal,"5325 E Pacific Coast Hwy, Long Beach, CA 90804",,,Rooms,No,N/A,No,N/A,N/A,About $50 per pet,A short drive to Rosie's Dog Beach
+Hotel,Residence Inn Long Beach,SoCal,"4111 E Willow St, Long Beach, CA 90815",,,Suites with kitchens,No,N/A,No,N/A,N/A,About $100 per stay,Near Long Beach Airport
+Hotel,Hilton Los Angeles/Universal City,SoCal,"555 Universal Hollywood Dr, Universal City, CA 91608",,,Rooms,No,N/A,No,N/A,N/A,About $250; pets up to 75 lb,Beside Universal Studios
+Hotel,Sheraton Universal Hotel,SoCal,"333 Universal Hollywood Dr, Universal City, CA 91608",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet,Beside Universal Studios
+Hotel,The Garland,SoCal,"4222 Vineland Ave, North Hollywood, CA 91602",,,Rooms,No,N/A,No,N/A,N/A,About $75 per dog every 7 nights; up to 40 lb,Near Studio City and Universal Studios
+Hotel,Los Angeles Marriott Burbank Airport,SoCal,"2500 N Hollywood Way, Burbank, CA 91505",,,"Rooms, up to 2 small dogs",No,N/A,No,N/A,N/A,"About $75 per dog; up to 2 dogs, 25 lb each",Across from the airport
+Hotel,Hotel Amarano Burbank,SoCal,"322 N Pass Ave, Burbank, CA 91505",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,Near the studios
+Hotel,Hampton Inn & Suites Burbank Airport,SoCal,"7501 N Glenoaks Blvd, Burbank, CA 91504",,,"Rooms, up to 2 pets",No,N/A,No,N/A,N/A,About $50 per stay; up to 2 pets,Near I-5
+Hotel,Glenmark Hotel,SoCal,"1100 N Brand Blvd, Glendale, CA 91202",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $100 for the first dog, $50 for the second; up to 60 lb",North Glendale
+Hotel,Hilton Los Angeles North/Glendale,SoCal,"100 W Glenoaks Blvd, Glendale, CA 91203",,,Rooms,No,N/A,No,N/A,N/A,About $75; pets up to 75 lb,Near downtown Glendale
+Hotel,Hyatt Place Glendale,SoCal,"225 W Wilson Ave, Glendale, CA 91203",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $100; up to 2 dogs, 50 lb",Walkable to downtown Glendale
+Hotel,Residence Inn Los Angeles Glendale,SoCal,"199 N Louise St, Glendale, CA 91206",,,"Suites with kitchens, up to 2 pets",No,N/A,No,N/A,N/A,About $150; up to 2 pets,Walkable to downtown Glendale
+Hotel,Cambria Hotel Calabasas,SoCal,"26400 Rondell St, Calabasas, CA 91302",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Near the Santa Monica Mountains trails
+Hotel,TownePlace Suites Agoura Hills,SoCal,"29505 Agoura Rd, Agoura Hills, CA 91301",,,Suites with kitchens,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Near Cheeseboro Canyon and Paramount Ranch
+Hotel,Residence Inn Westlake Village,SoCal,"30950 Russell Ranch Rd, Westlake Village, CA 91362",,,Suites with kitchens,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Off US 101
+Hotel,Holiday Inn Torrance,SoCal,"19800 S Vermont Ave, Torrance, CA 90502",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Near I-405 and I-110
+Hotel,Extended Stay America Torrance Del Amo Circle,SoCal,"3995 Carson St, Torrance, CA 90503",,,Suites with kitchens,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Near Del Amo Fashion Center
+Hotel,Residence Inn Torrance Redondo Beach,SoCal,"3701 Torrance Blvd, Torrance, CA 90503",,,Suites with kitchens,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Near Del Amo Fashion Center
+Restaurant,Pine & Crane DTLA,SoCal,"1120 S Grand Ave, Los Angeles, CA 90015",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Taiwanese cooking; Across from Grand Hope Park
+Restaurant,HomeState Highland Park,SoCal,"5611 N Figueroa St, Los Angeles, CA 90042",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Texas-style breakfast tacos; Hooks for leashes
+Restaurant,HomeState Hollywood,SoCal,"4624 Hollywood Blvd, Los Angeles, CA 90027",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Texas-style breakfast tacos; Hooks for leashes
+Restaurant,Alcove Cafe & Bakery,SoCal,"1929 Hillhurst Ave, Los Angeles, CA 90027",,,"Inside + outside, dogs on the garden patio",No,N/A,No,N/A,N/A,N/A,"In Los Feliz, near Griffith Park"
+Restaurant,Home Restaurant Los Feliz,SoCal,"1760 Hillhurst Ave, Los Angeles, CA 90027",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"In Los Feliz, near Griffith Park"
+Restaurant,Messhall Kitchen,SoCal,"4500 Los Feliz Blvd, Los Angeles, CA 90027",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Near the Griffith Park entrance
+Restaurant,Salazar,SoCal,"2490 Fletcher Dr, Los Angeles, CA 90039",,,"Mostly outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Open-air Sonoran-style barbecue in Frogtown
+Restaurant,Spoke Bicycle Cafe,SoCal,"3050 N Coolidge Ave, Los Angeles, CA 90039",,,"Mostly outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beside the LA River path
+Restaurant,Running Goose,SoCal,"1620 N Cahuenga Blvd, Hollywood, CA 90028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Small neighborhood restaurant
+Restaurant,Black Dog Coffee,SoCal,"5657 Wilshire Blvd, Los Angeles, CA 90036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"In Miracle Mile, near the museums"
+Restaurant,Tail o' the Pup,SoCal,"8512 Santa Monica Blvd, West Hollywood, CA 90069",,,"Outside, dogs on the patio","Yes - the Doggy Pup, a plain bun-free dog with bacon-flavor dog cheese",N/A,No,Yes,N/A,N/A,Landmark hot dog stand; Dog beer has been offered too
+Restaurant,Gracias Madre,SoCal,"8905 Melrose Ave, West Hollywood, CA 90069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plant-based Mexican
+Restaurant,Lillie's at the Culver Hotel,SoCal,"9400 Culver Blvd, Culver City, CA 90232",,,"Inside + outside, dogs on the patio",Yes - a barkuterie board,N/A,No,N/A,N/A,N/A,In a 1924 hotel in downtown Culver City
+Restaurant,Simonette,SoCal,"3927 Van Buren Pl, Culver City, CA 90232",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,French bistro at Palihotel Culver City
+Restaurant,Gjelina,SoCal,"1429 Abbot Kinney Blvd, Venice, CA 90291",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,On Abbot Kinney
+Restaurant,Broad Street Oyster Company,SoCal,"23359 Pacific Coast Hwy, Malibu, CA 90265",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Lobster rolls, across from Malibu Lagoon"
+Restaurant,"Lazy Dog Restaurant & Bar, Torrance",SoCal,"3525 W Carson St, Torrance, CA 90503",,,"Inside + outside, dogs on the patio only",Yes - grilled burger patty or chicken breast with brown rice,N/A,No,Yes,N/A,N/A,"Leashed dogs, off the furniture; At Del Amo Fashion Center"
+Restaurant,"Lazy Dog Restaurant & Bar, Downey",SoCal,"8800 Apollo Way, Downey, CA 90242",,,"Inside + outside, dogs on the patio only",Yes - grilled burger patty or chicken breast with brown rice,N/A,No,Yes,N/A,N/A,"Leashed dogs, off the furniture"
+Restaurant,"Lazy Dog Restaurant & Bar, Cerritos",SoCal,"278 Los Cerritos Center, Cerritos, CA 90703",,,"Inside + outside, dogs on the patio only",Yes - grilled burger patty or chicken breast with brown rice,N/A,No,Yes,N/A,N/A,"Leashed dogs, off the furniture"
+Restaurant,"Lazy Dog Restaurant & Bar, Valencia",SoCal,"24201 Valencia Blvd, Santa Clarita, CA 91355",,,"Inside + outside, dogs on the patio only",Yes - grilled burger patty or chicken breast with brown rice,N/A,No,Yes,N/A,N/A,"Leashed dogs, off the furniture"
+Restaurant,"Lazy Dog Restaurant & Bar, West Covina",SoCal,"1440 Plaza Dr, West Covina, CA 91790",,,"Inside + outside, dogs on the patio only",Yes - grilled burger patty or chicken breast with brown rice,N/A,No,Yes,N/A,N/A,"Leashed dogs, off the furniture"
+Restaurant,Il Forno Trattoria,SoCal,"2901 Ocean Park Blvd, Santa Monica, CA 90405",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Italian
+Restaurant,Shoreside at Shore Hotel,SoCal,"1515 Ocean Ave, Santa Monica, CA 90401",,,"Inside + outside, dogs on the patio",Yes - ask for the dog menu,N/A,No,Yes,N/A,N/A,Across from the pier
+Restaurant,The Surfing Fox,SoCal,"120 Colorado Ave, Santa Monica, CA 90401",,,"Inside + outside, dogs on the patio",Yes - ask for the dog menu,N/A,No,Yes,N/A,N/A,Near the pier
+Restaurant,Rosti,SoCal,"931 Montana Ave, Santa Monica, CA 90403",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Tuscan cooking on Montana Avenue
+Restaurant,The Misfit Restaurant + Bar,SoCal,"225 Santa Monica Blvd, Santa Monica, CA 90401",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,A block from the Promenade
+Restaurant,Ashland Hill,SoCal,"2807 Main St, Santa Monica, CA 90405",,,"Inside + outside, dogs on the patio","Yes - dog menu, including ice cream",N/A,No,Yes,N/A,N/A,Beer garden on Main Street
+Restaurant,Lucky Baldwin's Pub,SoCal,"17 S Raymond Ave, Pasadena, CA 91105",,,"Inside + outside, dogs on the patio",Yes - ask for the dog menu,N/A,No,N/A,N/A,N/A,British pub in Old Pasadena
+Bar,Stone Brewing Tap Room Pasadena,SoCal,"220 S Raymond Ave Ste 103, Pasadena, CA 91105",,,"Taproom + patio, dogs on the patio",No,N/A,No,N/A,Yes,N/A,Beside the Del Mar station
+Restaurant,Mercado Pasadena,SoCal,"140 S Lake Ave Ste 101, Pasadena, CA 91101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican
+Restaurant,Lavender & Honey Espresso Bar,SoCal,"1383 E Washington Blvd, Pasadena, CA 91104",,,"Inside + outside, dogs at outdoor tables",No,N/A,No,N/A,N/A,N/A,Coffee and toast
+Restaurant,Dog Haus Biergarten Pasadena,SoCal,"93 E Green St, Pasadena, CA 91105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sausages and craft beer in Old Pasadena
+Restaurant,My Vegan,SoCal,"633 S Arroyo Pkwy Ste 3, Pasadena, CA 91105",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Vegan Asian cooking
+Restaurant,True Food Kitchen Pasadena,SoCal,"168 W Colorado Blvd, Pasadena, CA 91105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In Old Pasadena
+Restaurant,The Raymond 1886,SoCal,"1250 S Fair Oaks Ave, Pasadena, CA 91105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Craftsman cottage with garden patios
+Restaurant,Plate 38,SoCal,"2361 E Colorado Blvd, Pasadena, CA 91107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Pasadena
+Restaurant,Monty's Dog Beach & Bar,SoCal,"5000 E Ocean Blvd, Long Beach, CA 90803",,,"Outside, dogs welcome",Yes - ask for the dog menu,N/A,No,N/A,N/A,N/A,Agility gear and a sand area; Right by Rosie's Dog Beach
+Bar,Watch Me! Sports Bar,SoCal,"6527 E Pacific Coast Hwy Unit B-2, Long Beach, CA 90803",,,"Inside + patio, dogs on the patio",No,N/A,No,N/A,Yes,N/A,Women's sports bar
+Restaurant,EggBred Long Beach,SoCal,"777 E Ocean Blvd Ste A, Long Beach, CA 90802",,,"Inside + outside, dogs on the patio",Yes - there is a dog item on the menu,N/A,No,N/A,N/A,N/A,Breakfast sandwiches
+Restaurant,Dogz Bar & Grill,SoCal,"5300 E 2nd St, Long Beach, CA 90803",,,"Inside + outside, dogs on the patio",Yes - ask for the dog menu,N/A,No,N/A,N/A,N/A,In Belmont Shore
+Restaurant,George's Greek Cafe Belmont Shore,SoCal,"5316 E 2nd St, Long Beach, CA 90803",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In Belmont Shore
+Restaurant,Roe Seafood,SoCal,"5374 E 2nd St, Long Beach, CA 90803",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In Belmont Shore
+Restaurant,Rasselbock Kitchen & Beer Garden,SoCal,"4020 Atlantic Ave, Long Beach, CA 90807",,,"Inside + beer garden, dogs on the patio",No,N/A,No,N/A,N/A,N/A,German food in Bixby Knolls
+Restaurant,Rock & Brews El Segundo,SoCal,"143 Main St, El Segundo, CA 90245",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Original location
+Restaurant,Beachside Restaurant & Bar,SoCal,"14160 Palawan Way, Marina del Rey, CA 90292",,,"Inside + outside, dogs on the waterfront patio",No,N/A,No,N/A,N/A,N/A,"Overlooks Mother's Beach, where dogs are not allowed on the sand"
+Restaurant,Malibu Brewing Company,SoCal,"30745 Pacific Coast Hwy, Malibu, CA 90265",,,"Inside + outside, dogs on the patio",No,Yes - umbrellas,No,N/A,N/A,N/A,
+Restaurant,Geoffrey's Malibu,SoCal,"27400 Pacific Coast Hwy, Malibu, CA 90265",,,"Inside + outside, dogs on the deck",No,N/A,No,N/A,N/A,N/A,Oceanfront; Call ahead for a dog-friendly table
+Restaurant,Malibu Farm Pier Cafe,SoCal,"23000 Pacific Coast Hwy, Malibu, CA 90265",,,"Inside + outside, dogs at outdoor tables",No,N/A,No,N/A,N/A,N/A,On Malibu Pier
+Restaurant,Malibu Seafood,SoCal,"25653 Pacific Coast Hwy, Malibu, CA 90265",,,"Outside, dogs on one of the patios",No,N/A,No,N/A,N/A,N/A,Fish market and cafe; Ask which patio takes dogs
+Restaurant,Fred 62,SoCal,"1850 N Vermont Ave, Los Angeles, CA 90027",,,"Inside + outside, dogs at sidewalk tables",No,N/A,No,N/A,N/A,N/A,Retro diner in Los Feliz
+Restaurant,Joan's on Third,SoCal,"8350 W 3rd St, Los Angeles, CA 90048",,,"Inside + outside, dogs at sidewalk tables",No,N/A,No,N/A,N/A,N/A,Cafe and marketplace
+Restaurant,Hugo's West Hollywood,SoCal,"8401 Santa Monica Blvd, West Hollywood, CA 90069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,All-day breakfast
+Restaurant,Hugo's Studio City,SoCal,"12851 Riverside Dr, Studio City, CA 91607",,,"Inside + outside, dogs in the garden area",No,N/A,No,N/A,N/A,N/A,Dogs have their own outdoor garden area
+Restaurant,Mel's Drive-In West Hollywood,SoCal,"8585 W Sunset Blvd, West Hollywood, CA 90069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Classic diner on the Sunset Strip
+Restaurant,Eureka! Woodland Hills,SoCal,"6250 Topanga Canyon Blvd Ste 1505, Woodland Hills, CA 91367",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,At The Village at Topanga
+Restaurant,Aroma Coffee & Tea,SoCal,"4360 Tujunga Ave, Studio City, CA 91604",,,"Inside + outside, dogs on the garden patio",No,N/A,No,N/A,N/A,N/A,In a converted cottage
+Restaurant,Employees Only,SoCal,"7953 Santa Monica Blvd, West Hollywood, CA 90046",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dinner and cocktails
+Restaurant,Cafe Metropole,SoCal,"113 Metropole Ave, Avalon, CA 90704",,,"Outside seating, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"On Catalina Island; Dogs are not allowed on parts of the Avalon waterfront or its beaches, and ferries need a muzzle or carrier"
+Restaurant,Bluewater Grill Avalon,SoCal,"306 Crescent Ave, Avalon, CA 90704",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,On Catalina Island's harbor; Check the dog-restricted streets on the waterfront first
+Hotel,Hermosa Hotel & Cottages,SoCal,"131 Metropole St, Avalon, CA 90704",,,Select rooms and cottages,No,N/A,No,N/A,N/A,"Pet fee applies; limited pet rooms, confirm when booking",On Catalina Island; Catalina Express needs dogs muzzled or in a carrier
+Hotel,Catalina Canyon Inn,SoCal,"888 Country Club Dr, Avalon, CA 90704",,,Select rooms,No,N/A,No,N/A,N/A,"About $75 per pet per stay; up to 2 pets, limited pet rooms","On Catalina Island, uphill from the harbor; Catalina Express needs dogs muzzled or in a carrier"
+Hotel,Hotel Bel-Air,SoCal,"701 Stone Canyon Rd, Los Angeles, CA 90077",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Gardens in a wooded canyon
+Hotel,Four Seasons Hotel Westlake Village,SoCal,"2 Dole Dr, Westlake Village, CA 91362",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Off US 101
+Bar,All Season Brewing,SoCal,"800 S La Brea Ave, Los Angeles, CA 90036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In a restored Firestone tire station
+Bar,Boomtown Brewery,SoCal,"700 Jackson St, Los Angeles, CA 90012",,,"Taproom + patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In the Arts District
+Bar,Golden Road Brewing,SoCal,"5410 W San Fernando Rd, Los Angeles, CA 90039",,,"Taproom + patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hosts a dog Puppy Hour
+Bar,Highland Park Brewery Chinatown,SoCal,"1220 N Spring St, Los Angeles, CA 90012",,,Dogs on the patio only,No,N/A,No,N/A,N/A,N/A,Across from Los Angeles State Historic Park
+Bar,Benny Boy Brewing,SoCal,"1821 Daly St, Los Angeles, CA 90031",,,"Taproom + garden, dogs outside",No,N/A,No,N/A,N/A,N/A,Beer and cider in Lincoln Heights
+Bar,Frogtown Brewery,SoCal,"2931 Gilroy St, Los Angeles, CA 90039",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,Near the LA River path
+Bar,MacLeod Ale Brewing,SoCal,"14741 Calvert St, Van Nuys, CA 91411",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,British-style ales and pizza
+Bar,Three Weavers Brewing,SoCal,"1031 W Manchester Blvd, Inglewood, CA 90301",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,
+Bar,Los Angeles Ale Works Hawthorne,SoCal,"12918 Cerise Ave, Hawthorne, CA 90250",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,
+Bar,Smog City Brewing,SoCal,"1901 Del Amo Blvd, Torrance, CA 90501",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,
+Bar,Blue Dog Beer Tavern,SoCal,"4524 Saugus Ave, Sherman Oaks, CA 91403",,,"Inside + outside, dogs on the patio",Yes - plain burger patty,Yes,No,Yes,N/A,N/A,
+Bar,Idle Hour,SoCal,"4824 Vineland Ave, North Hollywood, CA 91601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In a barrel-shaped 1941 building
+Bar,Walt's Bar,SoCal,"4680 Eagle Rock Blvd, Los Angeles, CA 90041",,,"Bar, dogs welcome; confirm inside or out",No,N/A,No,N/A,N/A,N/A,Pinball in Eagle Rock
+Hotel,Leo Carrillo State Park Campground,SoCal,"35000 Pacific Coast Hwy, Malibu, CA 90265",,,"Campsites, dogs on leash",No,N/A,No,N/A,N/A,State park camping fee; confirm any dog fee when booking,"Dogs allowed on North Beach, north of lifeguard tower 3; Not allowed on backcountry trails"

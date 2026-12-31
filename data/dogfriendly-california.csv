@@ -174,7 +174,7 @@ Hotel,Stone Creek Campground,SoCal,"21180 Hwy 243, Pine Cove, CA 92549",,,"Camps
 Hotel,Boulder Basin Campground,SoCal,"Boulder Basin Rd (off Black Mountain Rd), Pine Cove, CA 92549",,,"Primitive campsites, dogs on leash",No,Yes - forest,N/A,No - bring water,N/A,N/A,National Forest camp 8 mi north of town on Hwy 243; dirt road access
 Hotel,Marion Mountain Campground,SoCal,"Marion Mountain Rd, Pine Cove, CA 92549",,,"Campsites, dogs on 6 ft leash",No,Yes - forest,N/A,N/A,N/A,N/A,National Forest camp off Hwy 243
 Hotel,Lake Hemet Campground,SoCal,"Hwy 74, Mountain Center, CA 92561",,,"Campsites, dogs on leash outside your vehicle",No,Partial,N/A,N/A,N/A,N/A,Lakeside camping and fishing south of Idyllwild
-Restaurant,Toomey's,Mono,"6085 Minaret Rd, Mammoth Lakes, CA 93546",,,Outdoor tables only (8 tables),Yes,N/A,No,N/A,N/A,N/A,In the Village at Mammoth
+Restaurant,Toomey's,Mono,"6085 Minaret Rd, Mammoth Lakes, CA 93546",,,Outdoor tables only (8 tables),Yes,N/A,No,N/A,N/A,N/A,"In the Village at Mammoth; One visitor has been let inside with a dog, so ask first"
 Restaurant,Looney Bean,Mono,"26 Old Mammoth Rd Ste H, Mammoth Lakes, CA 93546",,,Outdoor patio only,No,N/A,No,N/A,N/A,N/A,Coffee roaster; next to Mammoth Pet Shop
 Restaurant,Stellar Brew & Natural Cafe,Mono,"3280 Main St, Mammoth Lakes, CA 93546",,,"Outdoor deck only, order inside",No,N/A,No,N/A,N/A,N/A,"No table service, so your dog waits on the deck while you order"
 Restaurant,Petra's Bistro & Wine Bar,Mono,"6080 Minaret Rd, Mammoth Lakes, CA 93546",,,"Outdoor patio only, spacious",No,N/A,No,N/A,Yes - on request,N/A,Inside the Alpenhof Lodge
@@ -203,7 +203,7 @@ Restaurant,Citrus City Grille,SoCal,"122 N Glassell St, Orange, CA 92866",,,"Ins
 Restaurant,Francoli Gourmet,SoCal,"100 S Glassell St, Orange, CA 92866",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Northern Italian food on the Orange Circle
 Restaurant,Byblos Mediterranean Cafe,SoCal,"129 W Chapman Ave, Orange, CA 92866",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Mediterranean food in Old Towne Orange
 Restaurant,Rutabegorz,SoCal,"264 N Glassell St, Orange, CA 92866",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,"Soups, salads and sandwiches in an Old Towne bungalow"
-Bar,Chapman Crafted Beer,SoCal,"123 N Cypress St, Orange, CA 90631",,,"Tasting room with outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,Cornhole and ping pong; near the Orange Metrolink station
+Bar,Chapman Crafted Beer,SoCal,"123 N Cypress St, Orange, CA 90631",,,"Dogs welcome INDOORS in the tasting room and outside, on leash",No,N/A,No,N/A,N/A,N/A,Cornhole and ping pong; near the Orange Metrolink station
 Bar,Everywhere Beer Co.,SoCal,"1501 W Orangewood Ave Ste 101, Orange, CA 92868",,,"Taproom + large outdoor patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rotating food trucks; Easy parking
 Bar,Golden Road Brewing Anaheim,SoCal,"2210 E Orangewood Ave, Anaheim, CA 92806",,,"Huge outdoor beer garden, dogs welcome outside",No,Yes - umbrellas over the benches,No,N/A,N/A,N/A,Kitchen on site; Very crowded before Angels games
 Bar,Brewery X,SoCal,"3191 E La Palma Ave, Anaheim, CA 92807",,,"Large biergarten, dogs welcome outside",No,N/A,No,N/A,N/A,N/A,Restaurant on site; Fills up on weekends
@@ -492,11 +492,11 @@ Hotel,Catalina Canyon Inn,SoCal,"888 Country Club Dr, Avalon, CA 90704",,,Select
 Hotel,Hotel Bel-Air,SoCal,"701 Stone Canyon Rd, Los Angeles, CA 90077",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Gardens in a wooded canyon
 Hotel,Four Seasons Hotel Westlake Village,SoCal,"2 Dole Dr, Westlake Village, CA 91362",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies; confirm when booking,Off US 101
 Bar,All Season Brewing,SoCal,"800 S La Brea Ave, Los Angeles, CA 90036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In a restored Firestone tire station
-Bar,Boomtown Brewery,SoCal,"700 Jackson St, Los Angeles, CA 90012",,,"Taproom + patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In the Arts District
+Bar,Boomtown Brewery,SoCal,"700 Jackson St, Los Angeles, CA 90012",,,Dogs welcome INDOORS in the taproom and on the patio,No,N/A,No,N/A,N/A,N/A,In the Arts District
 Bar,Golden Road Brewing,SoCal,"5410 W San Fernando Rd, Los Angeles, CA 90039",,,"Taproom + patio, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hosts a dog Puppy Hour
 Bar,Highland Park Brewery Chinatown,SoCal,"1220 N Spring St, Los Angeles, CA 90012",,,Dogs on the patio only,No,N/A,No,N/A,N/A,N/A,Across from Los Angeles State Historic Park
 Bar,Benny Boy Brewing,SoCal,"1821 Daly St, Los Angeles, CA 90031",,,"Taproom + garden, dogs outside",No,N/A,No,N/A,N/A,N/A,Beer and cider in Lincoln Heights
-Bar,Frogtown Brewery,SoCal,"2931 Gilroy St, Los Angeles, CA 90039",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,Near the LA River path
+Bar,Frogtown Brewery,SoCal,"2931 Gilroy St, Los Angeles, CA 90039",,,Dogs welcome INDOORS in the taproom and outside,No,N/A,No,N/A,N/A,N/A,Near the LA River path
 Bar,MacLeod Ale Brewing,SoCal,"14741 Calvert St, Van Nuys, CA 91411",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,British-style ales and pizza
 Bar,Three Weavers Brewing,SoCal,"1031 W Manchester Blvd, Inglewood, CA 90301",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,
 Bar,Los Angeles Ale Works Hawthorne,SoCal,"12918 Cerise Ave, Hawthorne, CA 90250",,,"Taproom + outdoor seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,
@@ -557,17 +557,17 @@ Restaurant,Vessel Restaurant + Bar,SoCal,"1551 Shelter Island Dr, San Diego, CA 
 Restaurant,Cafe 222,SoCal,"222 Island Ave, San Diego, CA 92101",,,"Inside + outside, dogs at sidewalk tables",No,N/A,No,N/A,N/A,N/A,Downtown breakfast spot open since 1991
 Restaurant,Landini's Pizza,SoCal,"1827 India St, San Diego, CA 92101",,,"Inside + outside, dogs at outdoor tables",No,N/A,No,N/A,N/A,N/A,Pizza by the slice in Little Italy
 Restaurant,Board & Brew Del Mar,SoCal,"1212 Camino Del Mar, Del Mar, CA 92014",,,"Inside + outside, dogs at outdoor seating",No,N/A,No,N/A,N/A,N/A,"The original sandwich shop, open since 1979"
-Restaurant,En Fuego Cantina & Grill,SoCal,"1342 Camino Del Mar, Del Mar, CA 92014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican food and seafood
+Restaurant,En Fuego Cantina & Grill,SoCal,"1342 Camino Del Mar, Del Mar, CA 92014",,,Dogs welcome INDOORS in the bar area and at the sidewalk tables,No,N/A,No,N/A,N/A,N/A,Mexican food and seafood
 Restaurant,Stratford Court Cafe,SoCal,"1307 Stratford Ct, Del Mar, CA 92014",,,"Outdoor garden seating, dogs welcome",No,N/A,No,N/A,N/A,N/A,In an early 1900s cottage
 Restaurant,Craft Coast Beer & Tacos,SoCal,"275 Mission Ave, Oceanside, CA 92054",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Two blocks from the pier
 Bar,Coronado Brewing Company Coronado Pub,SoCal,"170 Orange Ave, Coronado, CA 92118",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,A short walk from the ferry landing
-Bar,AleSmith Brewing Company,SoCal,"9990 AleSmith Ct, San Diego, CA 92126",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,Large tasting room in Miramar
+Bar,AleSmith Brewing Company,SoCal,"9990 AleSmith Ct, San Diego, CA 92126",,,"Dogs welcome INDOORS in the tasting room and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,Large tasting room in Miramar
 Bar,Ballast Point Little Italy,SoCal,"2215 India St, San Diego, CA 92101",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,
 Bar,Belching Beaver Pub 980,SoCal,"980 Park Center Dr, Vista, CA 92081",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,
-Bar,Culture Brewing Solana Beach,SoCal,"111 S Cedros Ave Ste 200, Solana Beach, CA 92075",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,In the Cedros Design District
+Bar,Culture Brewing Solana Beach,SoCal,"111 S Cedros Ave Ste 200, Solana Beach, CA 92075",,,"Dogs welcome INDOORS in the tasting room, on leash",No,N/A,No,N/A,N/A,N/A,In the Cedros Design District
 Bar,Nickel Beer Company,SoCal,"1485 Hollow Glen Rd, Julian, CA 92036",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,Mountain brewery in Julian
 Bar,Pure Project Balboa Park,SoCal,"2865 Fifth Ave, San Diego, CA 92103",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,Two blocks from Balboa Park
-Bar,Fall Brewing Company,SoCal,"4542 30th St, San Diego, CA 92116",,,"Tasting room, dogs welcome on leash",No,N/A,No,N/A,N/A,N/A,North Park
+Bar,Fall Brewing Company,SoCal,"4542 30th St, San Diego, CA 92116",,,"Dogs welcome INDOORS in the tasting room and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,North Park
 Hotel,Catamaran Resort Hotel and Spa,SoCal,"3999 Mission Blvd, San Diego, CA 92109",,,"Rooms, up to 2 dogs",No,N/A,No,N/A,N/A,"About $125 per stay; 1 dog up to 50 lb, or 2 dogs up to 75 lb combined","Leashed dogs can use the bayside boardwalk after 4pm November to March, 6pm the rest of the year"
 Hotel,Handlery Hotel San Diego,SoCal,"950 Hotel Circle N, San Diego, CA 92108",,,"Rooms, 1 pet",No,N/A,No,N/A,N/A,About $25 per night; 1 pet up to 40 lb,Mission Valley
 Hotel,La Quinta Inn & Suites San Diego Mission Bay,SoCal,"4610 De Soto St, San Diego, CA 92109",,,Rooms,No,N/A,No,N/A,N/A,"About $20 per night, $40 maximum; dogs up to 60 lb",Short drive to Fiesta Island
@@ -643,12 +643,12 @@ Restaurant,Tony's Pizzaria,Central Coast,"186 E Thompson Blvd, Ventura, CA 93001
 Bar,Anacapa Brewing Co.,Central Coast,"472 E Main St, Ventura, CA 93001",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Brewpub on Main Street
 Bar,Transmission Brewing,Central Coast,"1098 E Front St, Ventura, CA 93001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beer and pizza
 Bar,Topa Topa Brewing Company,Central Coast,"104 E Thompson Blvd, Ventura, CA 93001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Often has a food truck
-Bar,MadeWest Brewing Company,Central Coast,"1744 Donlon St, Ventura, CA 93003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Often has a food truck
+Bar,MadeWest Brewing Company,Central Coast,"1744 Donlon St, Ventura, CA 93003",,,Dogs welcome INDOORS in the tasting room and on the patio,No,N/A,No,N/A,N/A,N/A,Often has a food truck
 Bar,Ventura Coast Brewing Company,Central Coast,"76 S Oak St, Ventura, CA 93001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown taproom
 Bar,Rincon Brewery,Central Coast,"4100 Telegraph Rd, Ventura, CA 93003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Named a beer after Haole the surf dog
 Bar,Lama Dog Tap Room,Central Coast,"116 Santa Barbara St, Santa Barbara, CA 93101",,,"Inside + outside, dogs welcome, patio best",No,N/A,No,Yes,Yes,N/A,Funk Zone taproom named after the owner's rescue Tibetan mastiff; 20 rotating taps and a bottle shop
 Bar,Brass Bear Brewing & Bistro,Central Coast,"28 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, fenced turf patio where dogs can be off-leash",No,N/A,No,Yes,Yes,N/A,Dog beds provided; Funk Zone
-Restaurant,The Cruisery,Central Coast,"501 State St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio","Yes - rice bowls with beef patty, chicken or steak",N/A,No,Yes,Yes,N/A,Dog beds provided; Downtown
+Restaurant,The Cruisery,Central Coast,"501 State St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS and on the patio,"Yes - rice bowls with beef patty, chicken or steak",N/A,No,Yes,Yes,N/A,Dog beds provided; Downtown
 Restaurant,Helena Avenue Bakery,Central Coast,"131 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",Yes - housemade dog biscuits for sale,N/A,No,Yes - on request,N/A,N/A,Shares its patio with Santa Barbara Wine Collective in the Funk Zone
 Restaurant,Scarlett Begonia,Central Coast,"11 W Victoria St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on two patios","Yes - biscuits, burger, steak, chicken and scrambled eggs",N/A,No,N/A,N/A,N/A,Call ahead to say you are bringing a dog
 Restaurant,Shalhoob's Funk Zone Patio,Central Coast,"220 Gray Ave, Santa Barbara, CA 93101",,,"Inside + outside, leashed dogs on the patio",Yes - hamburger patties,N/A,No,Yes,N/A,N/A,Barbecue and burgers from a 40-year-old local meat company
@@ -657,7 +657,7 @@ Restaurant,Gracie,Central Coast,"107 Harbor Way, Santa Barbara, CA 93109",,,"Ins
 Restaurant,"Reunion Kitchen + Drink, Santa Barbara",Central Coast,"1118 E Cabrillo Blvd, Santa Barbara, CA 93103",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes - on request,N/A,N/A,Right on East Beach
 Restaurant,Paloma,Central Coast,"702 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes - on request,Yes - crispy fish skin treats,N/A,Old California and Spanish cooking
 Restaurant,The Brewhouse,Central Coast,"229 W Montecito St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Steps from the waterfront
-Bar,Validation Ale,Central Coast,"102 E Yanonali St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Funk Zone brewery
+Bar,Validation Ale,Central Coast,"102 E Yanonali St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Funk Zone brewery
 Bar,Figueroa Mountain Brewing Company,Central Coast,"137 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Funk Zone taproom
 Restaurant,Finney's Crafthouse,Central Coast,"35 State St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Burgers and craft beer near the Amtrak station
 Restaurant,Convivo Restaurant & Bar,Central Coast,"901 E Cabrillo Blvd, Santa Barbara, CA 93103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Italian, across from East Beach"
@@ -667,7 +667,7 @@ Restaurant,Andersen's Danish Bakery & Restaurant,Central Coast,"1106 State St, S
 Restaurant,The Lark,Central Coast,"131 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Shared plates in the Funk Zone
 Restaurant,Santo Mezcal,Central Coast,"119 State St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Mexican, near Stearns Wharf"
 Restaurant,Savoy Cafe,Central Coast,"24 W Figueroa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Salad bar, breakfast and lunch"
-Restaurant,Crushcakes Cafe,Central Coast,"1315 Anacapa St, Santa Barbara, CA 93101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Breakfast, lunch and cupcakes"
+Restaurant,Crushcakes Cafe,Central Coast,"1315 Anacapa St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,"Breakfast, lunch and cupcakes"
 Restaurant,On the Alley,Central Coast,"117 Harbor Way, Santa Barbara, CA 93109",,,"Outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,Breakfast burritos and fish and chips at the harbor
 Restaurant,Sea Shanty,Central Coast,"296 S Ocean Ave, Cayucos, CA 93430",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Known for its pies; Two blocks from Cayucos beach
 Restaurant,Gardens of Avila,Central Coast,"1215 Avila Beach Dr, San Luis Obispo, CA 93405",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,"At Sycamore Mineral Springs, beside the Bob Jones Trail"
@@ -690,7 +690,7 @@ Restaurant,From Scratch,Central Coast,"3626 The Barnyard, Carmel, CA 93923",,,"I
 Restaurant,Hog's Breath Inn,Central Coast,"San Carlos St and 5th Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs on the courtyard patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,San Carlos Street between 5th and 6th; Once owned by Clint Eastwood
 Restaurant,Carmel Belle,Central Coast,"San Carlos St and Ocean Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Breakfast and lunch from local ingredients
 Restaurant,PortaBella,Central Coast,"Ocean Ave and Monte Verde St, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs on the garden patio",No,N/A,No,N/A,N/A,N/A,Ocean Avenue between Lincoln and Monte Verde
-Restaurant,Terry's Lounge at Cypress Inn,Central Coast,"Lincoln St and 7th Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs in the lounge and courtyard",Yes - dog menu,N/A,No,N/A,N/A,N/A,Hosts Yappy Hour; Inside the hotel Doris Day co-owned
+Restaurant,Terry's Lounge at Cypress Inn,Central Coast,"Lincoln St and 7th Ave, Carmel-by-the-Sea, CA 93921",,,Dogs welcome INDOORS in the lounge and in the courtyard,Yes - dog menu,N/A,No,N/A,N/A,N/A,Hosts Yappy Hour; Inside the hotel Doris Day co-owned
 Restaurant,Little Napoli,Central Coast,"Dolores St and 7th Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs at the outdoor tables",No,N/A,No,N/A,N/A,N/A,"Italian, on Dolores Street"
 Restaurant,Anton & Michel,Central Coast,"Mission St and 7th Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs on the courtyard patio",No,N/A,No,N/A,N/A,N/A,Fountain courtyard on Mission Street
 Restaurant,Grasing's,Central Coast,"Mission St and 6th Ave, Carmel-by-the-Sea, CA 93921",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Ask for dog-friendly patio seating when you book
@@ -886,15 +886,15 @@ Restaurant,Rose's Cafe,North Coast,"2298 Union St, San Francisco, CA 94123",,,"I
 Restaurant,Zazie,North Coast,"941 Cole St, San Francisco, CA 94117",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Doggy meet-and-greet on Monday evenings, with $10 off a bottle of wine"
 Restaurant,Casements,North Coast,"2351 Mission St, San Francisco, CA 94110",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Irish bar with a fenced patio in the Mission
 Restaurant,Bodega,North Coast,"700 Columbus Ave, San Francisco, CA 94133",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,North Beach; Ask about the chicken nuggets
-Bar,Finnegans Wake,North Coast,"937 Cole St, San Francisco, CA 94117",,,Dogs welcome inside and on the patio,No,N/A,No,N/A,Yes,N/A,Cole Valley bar with a patio
+Bar,Finnegans Wake,North Coast,"937 Cole St, San Francisco, CA 94117",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,Yes,N/A,Cole Valley bar with a patio
 Bar,Fable,North Coast,"558 Castro St, San Francisco, CA 94114",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large garden patio in the Castro
-Bar,Fireside,North Coast,"603 Irving St, San Francisco, CA 94122",,,Dogs welcome inside,No,N/A,No,N/A,Yes,N/A,Inner Sunset bar with a fireplace
-Bar,Brass Tacks,North Coast,"488a Hayes St, San Francisco, CA 94102",,,Dogs welcome inside,No,N/A,No,N/A,N/A,N/A,Hayes Valley cocktail bar
-Bar,Holy Water,North Coast,"309 Cortland Ave, San Francisco, CA 94110",,,Dogs welcome inside,No,N/A,No,N/A,N/A,N/A,Cocktail bar on Cortland Avenue in Bernal Heights
-Bar,540 Rogues,North Coast,"540 Clement St, San Francisco, CA 94118",,,Dogs welcome inside,No,N/A,No,N/A,N/A,N/A,Inner Richmond bar
-Bar,Lucky Horseshoe,North Coast,"453 Cortland Ave, San Francisco, CA 94110",,,Dogs welcome inside,No,N/A,No,N/A,N/A,N/A,Bernal Heights bar; The owner runs the neighborhood's Halloween dog parade
+Bar,Fireside,North Coast,"603 Irving St, San Francisco, CA 94122",,,Dogs welcome INDOORS,No,N/A,No,N/A,Yes,N/A,Inner Sunset bar with a fireplace
+Bar,Brass Tacks,North Coast,"488a Hayes St, San Francisco, CA 94102",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Hayes Valley cocktail bar
+Bar,Holy Water,North Coast,"309 Cortland Ave, San Francisco, CA 94110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Cocktail bar on Cortland Avenue in Bernal Heights
+Bar,540 Rogues,North Coast,"540 Clement St, San Francisco, CA 94118",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Inner Richmond bar
+Bar,Lucky Horseshoe,North Coast,"453 Cortland Ave, San Francisco, CA 94110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Bernal Heights bar; The owner runs the neighborhood's Halloween dog parade
 Bar,Toronado,North Coast,"547 Haight St, San Francisco, CA 94117",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beer bar in the Lower Haight
-Bar,Elixir,North Coast,"3200 16th St, San Francisco, CA 94103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Historic saloon in the Mission
+Bar,Elixir,North Coast,"3200 16th St, San Francisco, CA 94103",,,"Dogs welcome INDOORS, no outdoor seating",No,N/A,No,N/A,N/A,N/A,Historic saloon in the Mission
 Restaurant,Poggio Trattoria,North Coast,"777 Bridgeway, Sausalito, CA 94965",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian on Bridgeway
 Restaurant,Fish.,North Coast,"350 Harbor Dr, Sausalito, CA 94965",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dockside seafood with picnic tables
 Restaurant,Sartaj India Cafe,North Coast,"43 Caledonia St, Sausalito, CA 94965",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
@@ -947,7 +947,7 @@ Restaurant,Taqueria La Gloria,North Coast,"500 S Main St, Fort Bragg, CA 95437",
 Restaurant,Silver's at the Wharf,North Coast,"32260 N Harbor Dr, Fort Bragg, CA 95437",,,"Inside + outside, dogs on the patio","Yes - dog menu with a prime rib bone, burger patty and chicken",N/A,No,N/A,N/A,N/A,On Noyo Harbor
 Restaurant,La Playa,North Coast,"760 S Main St, Fort Bragg, CA 95437",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican
 Restaurant,Cucina Verona,North Coast,"124 E Laurel St, Fort Bragg, CA 95437",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian
-Bar,Tall Guy Brewing,North Coast,"362 N Franklin St, Fort Bragg, CA 95437",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Taproom downtown
+Bar,Tall Guy Brewing,North Coast,"362 N Franklin St, Fort Bragg, CA 95437",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Taproom downtown
 Restaurant,Anchor Bay Thai Kitchen,North Coast,"35516 S Highway 1, Gualala, CA 95445",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Black Door,North Coast,"38411 Robinson Reef Dr, Gualala, CA 95445",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Taqueria Del Sol,North Coast,"39150 S Highway 1, Gualala, CA 95445",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
@@ -960,7 +960,7 @@ Restaurant,GoodLife Cafe & Bakery,North Coast,"10483 Lansing St, Mendocino, CA 9
 Restaurant,Luna Trattoria,North Coast,"955 Ukiah St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian
 Restaurant,Mendocino Cafe,North Coast,"10451 Lansing St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Patterson's Pub,North Coast,"10485 Lansing St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes - water bowls,N/A,N/A,Irish-style pub; Toys and dog beds to borrow
-Restaurant,The Ravens,North Coast,"44850 Comptche Ukiah Rd, Mendocino, CA 95460",,,Dogs welcome inside in a designated area,No,N/A,No,N/A,N/A,N/A,Vegetarian and vegan restaurant at the Stanford Inn
+Restaurant,The Ravens,North Coast,"44850 Comptche Ukiah Rd, Mendocino, CA 95460",,,Dogs welcome INDOORS in a designated area,No,N/A,No,N/A,N/A,N/A,Vegetarian and vegan restaurant at the Stanford Inn
 Restaurant,Trillium Cafe,North Coast,"10390 Kasten St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Fog Eater Cafe,North Coast,"45104 Main St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Vegetarian Southern-style food
 Restaurant,Flow Restaurant & Lounge,North Coast,"45040 Main St, Mendocino, CA 95460",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Upstairs on Main Street, with bay views"
@@ -1062,7 +1062,7 @@ Restaurant,Elements Eatery & Bar,Tahoe,"3310 Lake Tahoe Boulevard, South Lake Ta
 Bar,Tipsy Putt,Tahoe,"4101 Lake Tahoe Blvd, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bar with mini golf
 Restaurant,Free Bird,Tahoe,"2753 Lake Tahoe Blvd, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cafe
 Restaurant,Kalani's,Tahoe,"1001 Heavenly Village Way #26, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,In Heavenly Village
-Bar,South Lake Brewing Company,Tahoe,"1920 Lake Tahoe Blvd, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery
+Bar,South Lake Brewing Company,Tahoe,"1920 Lake Tahoe Blvd, South Lake Tahoe, CA 96150",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Brewery
 Restaurant,Blue Angel Cafe,Tahoe,"1132 Ski Run Blvd, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Maggie's,Tahoe,"933 Poplar St, South Lake Tahoe, CA 96150",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Heated, enclosed patio on the third floor of the Desolation Hotel"
 Restaurant,The Dam Cafe,Tahoe,"55 W Lake Blvd, Tahoe City, CA 96145",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beside the Truckee River outlet; Coffee and breakfast
@@ -1091,7 +1091,7 @@ Restaurant,Char-Pit,Tahoe,"8734 N Lake Blvd, Kings Beach, CA 96143",,,"Inside + 
 Restaurant,Jason's Beachside Grille,Tahoe,"8338 N Lake Blvd, Kings Beach, CA 96143",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deck by the beach
 Restaurant,Lanza's,Tahoe,"7739 N Lake Blvd, Tahoe Vista, CA 96148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian
 Restaurant,Spindleshanks,Tahoe,"400 Brassie Ave, Tahoe Vista, CA 96148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,At the Old Brockway golf course
-Restaurant,Tree House Cafe,Tahoe,"8160 N Lake Blvd, Kings Beach, CA 96143",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
+Restaurant,Tree House Cafe,Tahoe,"8160 N Lake Blvd, Kings Beach, CA 96143",,,"Dogs welcome INDOORS and on the patio, well behaved",No,N/A,No,N/A,N/A,N/A,
 Restaurant,CB's Bistro,Tahoe,"5075 N Lake Blvd, Carnelian Bay, CA 96140",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,
 Restaurant,Waterman's Landing,Tahoe,"5166 N Lake Blvd, Carnelian Bay, CA 96140",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeside cafe at a paddle shop
 Bar,FiftyFifty Brewing Co.,Tahoe,"10242 Church St Ste 100, Truckee, CA 96161",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewpub
@@ -1164,3 +1164,122 @@ Hotel,Coachland RV Park,Tahoe,"10100 Pioneer Trl, Truckee, CA 96161",,,RV sites,
 Hotel,Donner Memorial State Park Campground,Tahoe,"12593 Donner Pass Rd, Truckee, CA 96161",,,"Campsites, dogs on leash",No,N/A,No,N/A,N/A,Campsite fee only,"Leashed dogs are allowed at the campground, trails and East Beach"
 Hotel,PlumpJack Inn,Tahoe,"1920 Olympic Valley Rd, Olympic Valley, CA 96146",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay; Dogs only; Confirm when booking,At the base of Palisades Tahoe; Rooms in the Village itself do not take pets
 Hotel,Fireside Lodge South Lake Tahoe,Tahoe,"515 Emerald Bay Rd, South Lake Tahoe, CA 96150",,,Rooms,No,N/A,No,N/A,N/A,About $35 per pet per night; Confirm when booking,
+Bar,Culver Beer Co.,SoCal,"2719 Loker Ave W Ste D, Carlsbad, CA 92010",,,"Dogs welcome INDOORS at taproom tables, on leash",No,N/A,No,N/A,N/A,N/A,Brewery
+Bar,Border X Brewing,SoCal,"2181 Logan Ave, San Diego, CA 92113",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Barrio Logan brewery
+Restaurant,Offshore Tavern & Grill,SoCal,"2253 Morena Blvd, San Diego, CA 92110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Bay Park restaurant and bar
+Bar,The Hop Stop,SoCal,"14055 Midland Rd, Poway, CA 92064",,,Dogs welcome INDOORS,Yes,N/A,No,N/A,N/A,N/A,Craft beer bar in Poway
+Bar,Five Suits Brewing,SoCal,"2575 Pioneer Ave Ste 104, Vista, CA 92081",,,Dogs welcome INDOORS at the bar and outside,No,N/A,No,N/A,N/A,N/A,Vista brewery with a Peruvian kitchen
+Bar,Dogleg Brewing Company,SoCal,"1347 Keystone Way, Vista, CA 92081",,,Dogs welcome INDOORS in the tasting room and outside,No,N/A,No,N/A,N/A,N/A,Vista brewery
+Bar,Ebullition Brew Works,SoCal,"2449 Cades Way, Vista, CA 92081",,,Dogs welcome INDOORS and outside,No,N/A,No,N/A,N/A,N/A,Vista tasting room with live music
+Bar,South O Brewing Company,SoCal,"1575 S Coast Hwy, Oceanside, CA 92054",,,"Dogs welcome INDOORS and outside, on leash",No,N/A,No,N/A,N/A,N/A,Oceanside taproom
+Bar,Bay City Brewing Co.,SoCal,"3760 Hancock St, San Diego, CA 92110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Brewery in the Midway area
+Bar,Witch Creek Winery,SoCal,"2906 Carlsbad Blvd, Carlsbad, CA 92008",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Carlsbad Village tasting room
+Bar,Coomber Craft Wines,SoCal,"611 Mission Ave, Oceanside, CA 92054",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Oceanside
+Bar,Gianni Buonomo Vintners,SoCal,"3492 Pickett St, San Diego, CA 92110",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Urban winery
+Bar,Blue Door Winery,SoCal,"2608 B St, Julian, CA 92036",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Tasting room in Julian
+Bar,Milagro Winery,SoCal,"18750 Littlepage Rd, Ramona, CA 92065",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Ramona winery
+Bar,Cheval Winery,SoCal,"2919 Hill Valley Dr, Escondido, CA 92029",,,"Dogs welcome INDOORS in the tasting room and on the grounds, on leash",No,N/A,No,N/A,N/A,N/A,Escondido winery
+Bar,California Wild Ales Ocean Beach,SoCal,"4896 Newport Ave, San Diego, CA 92107",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Sour beer specialists
+Bar,Helix Brewing Co.,SoCal,"8101 Commercial St, La Mesa, CA 91942",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,La Mesa brewery
+Bar,710 Beach Club,SoCal,"710 Garnet Ave, San Diego, CA 92109",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Pacific Beach bar with live music
+Bar,Lucy's Tavern,SoCal,"4906 Voltaire St, San Diego, CA 92107",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Ocean Beach neighborhood bar
+Restaurant,Nolita Hall,SoCal,"2305 India St, San Diego, CA 92101",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Little Italy beer hall and pizza
+Bar,Happy Medium,SoCal,"4002 30th St, San Diego, CA 92104",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,North Park bar
+Bar,Fairplay,SoCal,"4026 30th St, San Diego, CA 92104",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,North Park bar
+Bar,Bock,SoCal,"1521 30th St, San Diego, CA 92102",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,South Park beer bar
+Restaurant,Santos Coffee House,SoCal,"3191 Thorn St, San Diego, CA 92104",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,North Park coffee house
+Restaurant,Honney Doffee,SoCal,"310 E 8th St, National City, CA 91950",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,National City coffee shop
+Bar,Taste & Thirst,SoCal,"715 Fourth Ave, San Diego, CA 92101",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Gaslamp Quarter bar
+Bar,The Brewers Tap Room,SoCal,"1456 Encinitas Blvd, Encinitas, CA 92024",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Encinitas craft beer bar
+Bar,Duck Foot Brewing Miramar,SoCal,"8920 Kenamar Dr, San Diego, CA 92121",,,Dogs welcome INDOORS and outside,No,N/A,No,N/A,N/A,N/A,Gluten-reduced beer
+Bar,Tiny's Hi-Dive,SoCal,"12012 W Pico Blvd, Los Angeles, CA 90064",,,"Dogs welcome INDOORS, no outdoor seating",No,N/A,No,N/A,N/A,N/A,Midwestern-style bar in West LA
+Restaurant,Clutch,SoCal,"427 Lincoln Blvd, Venice, CA 90291",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Bar and restaurant in Venice
+Bar,Angel City Brewery,SoCal,"216 S Alameda St, Los Angeles, CA 90012",,,"Dogs welcome INDOORS and outside, on leash",No,N/A,No,N/A,N/A,N/A,Arts District brewery
+Bar,Trademark Brewing,SoCal,"233 E Anaheim St, Long Beach, CA 90813",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Long Beach brewery
+Bar,Brouwerij West,SoCal,"110 E 22nd St, San Pedro, CA 90731",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Brewery in a San Pedro waterfront warehouse
+Bar,Lawless Brewing Co.,SoCal,"5275 Craner Ave, Los Angeles, CA 91601",,,Dogs welcome INDOORS in the taproom and on the patio,No,N/A,No,N/A,N/A,N/A,North Hollywood brewery
+Bar,Old Stump Brewing Co.,SoCal,"2896 Metropolitan Pl, Pomona, CA 91767",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Pomona brewery
+Bar,Hermosa Brewing Company Torrance,SoCal,"1855 Del Amo Blvd, Torrance, CA 90501",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Torrance taproom
+Bar,La Jara Brewing Company,SoCal,"13423 Excelsior Dr, Norwalk, CA 90650",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Norwalk brewery
+Bar,Culture Brewing Manhattan Beach,SoCal,"327 Manhattan Beach Blvd, Manhattan Beach, CA 90266",,,Dogs welcome INDOORS at taproom tables,No,N/A,No,N/A,N/A,N/A,Water bowls on request
+Bar,Five Point Five Brewing Company,SoCal,"137 Nevada St, El Segundo, CA 90245",,,Dogs welcome INDOORS in the taproom and on the patio,No,N/A,No,N/A,N/A,N/A,El Segundo brewery
+Restaurant,The Stalking Horse Brewery & Freehouse,SoCal,"10543 W Pico Blvd, Los Angeles, CA 90064",,,"Dogs welcome INDOORS, dining room included, and outside",No,N/A,No,N/A,N/A,N/A,British-style pub and brewery in West LA
+Bar,Shim Sham,SoCal,"3123 Beverly Blvd, Los Angeles, CA 90057",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Los Angeles bar
+Restaurant,Smalls LA Cafe & Market,SoCal,"4149 W Pico Blvd #103, Los Angeles, CA 90019",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Cafe and market on Pico
+Restaurant,Stella Coffee Westwood,SoCal,"10990 Wilshire Blvd, Los Angeles, CA 90024",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Coffee shop
+Bar,V Wine Room,SoCal,"903 Westbourne Dr, West Hollywood, CA 90069",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,West Hollywood wine bar
+Restaurant,Aharon Coffee & Roasting Co.,SoCal,"9467 Charleville Blvd, Beverly Hills, CA 90212",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Beverly Hills coffee shop
+Restaurant,Continental Kitchen,SoCal,"8300 Wilshire Blvd, Beverly Hills, CA 90211",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Beverly Hills restaurant
+Restaurant,Jones Coffee Roasters,SoCal,"693 S Raymond Ave, Pasadena, CA 91105",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Pasadena coffee roaster
+Restaurant,Recreational Coffee,SoCal,"237 Long Beach Blvd Ste A, Long Beach, CA 90802",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Downtown Long Beach
+Restaurant,Kin Long Beach,SoCal,"740 E Broadway, Long Beach, CA 90802",,,Quiet dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Long Beach restaurant
+Bar,Malarky's Irish Pub,SoCal,"3011 Newport Blvd, Newport Beach, CA 92663",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Newport Beach pub
+Bar,Helmsman Ale House,SoCal,"2920 Newport Blvd, Newport Beach, CA 92663",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Newport Beach brewpub
+Restaurant,Beachwood Pizza & Beer,SoCal,"5205 Warner Ave, Huntington Beach, CA 92649",,,Dogs welcome INDOORS in a designated section,Yes,N/A,No,N/A,N/A,N/A,Huntington Beach brewpub
+Bar,Stereo Brewing,SoCal,"950 S Via Rodeo, Placentia, CA 92870",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Placentia brewery
+Restaurant,C'est La Vie,SoCal,"373 S Coast Hwy, Laguna Beach, CA 92651",,,Dogs welcome INDOORS in a designated section and outside,No,N/A,No,N/A,N/A,N/A,French restaurant in Laguna Beach
+Restaurant,Yummy Dogs,SoCal,"381 Forest Ave Ste 100, Laguna Beach, CA 92651",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Hot dogs and arcade games in Laguna Beach
+Bar,The Red Dog Saloon,SoCal,"53539 Mane St, Pioneertown, CA 92268",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Old West saloon in Pioneertown
+Bar,Oak Mountain Winery,SoCal,"36522 Via Verde, Temecula, CA 92592",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Temecula winery
+Bar,Halter Ranch Temecula,SoCal,"41300 Ave Biona, Temecula, CA 92591",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Temecula tasting room
+Bar,Baily Vineyard & Winery,SoCal,"33440 La Serena Way, Temecula, CA 92591",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Temecula winery
+Bar,Falkner Winery,SoCal,"40620 Calle Contento, Temecula, CA 92591",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Temecula winery
+Restaurant,Montague Brothers Coffee,SoCal,"21545 Palomar St, Wildomar, CA 92595",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Wildomar coffee roaster
+Bar,Sandahl Cellars,Central Coast,"111 Poindexter Ave # D, Moorpark, CA 93021",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Moorpark urban winery
+Bar,Topa Topa Brewing Ojai,Central Coast,"345 E Ojai Ave, Ojai, CA 93023",,,Dogs welcome INDOORS and on the patio,No,N/A,No,N/A,N/A,N/A,Mountain views from the patio
+Bar,Topa Topa Brewing Santa Barbara,Central Coast,"120 Santa Barbara St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Funk Zone taproom
+Restaurant,Cafe Zoomies,Central Coast,"1410 E Main St, Ventura, CA 93001",,,Dogs welcome INDOORS in the cafe and play space,Yes,N/A,No,N/A,N/A,N/A,Built for dogs; pup cups
+Bar,brewLAB,Central Coast,"4191 Carpinteria Ave, Carpinteria, CA 93013",,,Dogs welcome INDOORS in the taproom and in the beer garden,No,N/A,No,N/A,N/A,N/A,Carpinteria brewery
+Bar,Break Time,Central Coast,"5977 Encina Rd, Goleta, CA 93117",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Goleta bar
+Bar,Night Lizard Brewing Company,Central Coast,"607 State St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,State Street brewery
+Bar,The Valley Project,Central Coast,"116 E Yanonali St, Santa Barbara, CA 93101",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Funk Zone tasting room
+Bar,Grassini Family Vineyards Santa Barbara,Central Coast,"24 El Paseo, Santa Barbara, CA 93101",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Tasting room in El Paseo
+Bar,Happy Canyon Vineyard,Central Coast,"30 El Paseo, Santa Barbara, CA 93101",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Tasting room in El Paseo
+Bar,Melville Winery Tasting Lounge,Central Coast,"120 State St Ste C, Santa Barbara, CA 93101",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,State Street
+Bar,High Roller Tiki Lounge,Central Coast,"433 Alisal Rd, Solvang, CA 93463",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Solvang tiki bar
+Bar,Buttonwood Farm Winery,Central Coast,"1500 Alamo Pintado Rd, Solvang, CA 93463",,,Dogs welcome INDOORS in the tasting room and in the gardens,No,N/A,No,N/A,N/A,N/A,Working farm with resident dogs roaming
+Bar,Saarloos and Sons,Central Coast,"2971 Grand Ave, Los Olivos, CA 93441",,,"Dogs welcome INDOORS in the tasting room and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,Los Olivos winery
+Bar,The Boardroom Beer Pub,Central Coast,"160 Hinds Ave Ste 101, Pismo Beach, CA 93449",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Pismo Beach beer bar
+Bar,Ragtag Wine Co.,Central Coast,"779 Higuera St, San Luis Obispo, CA 93401",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown San Luis Obispo
+Bar,Ancient Owl Beer Garden,Central Coast,"3197 Duncan Rd Ste A, San Luis Obispo, CA 93401",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,San Luis Obispo beer bar and bottle shop
+Bar,KROBAR Craft Distillery,Central Coast,"1701 Monterey St, San Luis Obispo, CA 93401",,,Dogs welcome INDOORS and outside,No,N/A,No,N/A,N/A,N/A,Brewery and distillery with food and games
+Restaurant,Kicker's,Central Coast,"885 Embarcadero, Morro Bay, CA 93442",,,"Dogs welcome INDOORS, no patio",No,N/A,No,N/A,N/A,N/A,On the Morro Bay waterfront
+Bar,Moonstone Cellars,Central Coast,"812 Cornwall St, Cambria, CA 93428",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Cambria tasting room
+Bar,Alamar Wines,Central Coast,"823 13th St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Stilson Cellars,Central Coast,"1005 Railroad St Ste 2, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Bushong Vintage Company,Central Coast,"565 12th St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Diablo Paso,Central Coast,"1220 Park St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Dracaena Wines,Central Coast,"1244 Pine St Ste 101 B, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Hayseed and Housdon,Central Coast,"1122 Railroad St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Indigené Cellars,Central Coast,"815 12th St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Sea Shell Cellars,Central Coast,"840 13th St Ste G, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,High Camp Wines,Central Coast,"1005 Railroad St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Wine Boss,Central Coast,"1317 Park St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Cloak & Dagger Wines,Central Coast,"840 11th St #1, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Rockbound Cellars,Central Coast,"1102 Railroad St, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Downtown Paso Robles
+Bar,Barr Estate Winery,Central Coast,"6950 Union Rd, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Paso Robles winery
+Bar,Bianchi Winery,Central Coast,"3380 Branch Rd, Paso Robles, CA 93446",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Paso Robles winery
+Bar,De Tierra Vineyards,Central Coast,"Mission St and 5th Ave, Carmel-by-the-Sea, CA 93921",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Carmel-by-the-Sea tasting room
+Bar,Caraccioli Cellars,Central Coast,"7393 Dolores St, Carmel-by-the-Sea, CA 93921",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Carmel-by-the-Sea tasting room
+Bar,Galante Vineyards,Central Coast,"Dolores St, Carmel-by-the-Sea, CA 93921",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Carmel-by-the-Sea tasting room
+Bar,Windy Oaks Carmel Valley,Central Coast,"19 E Carmel Valley Rd, Carmel Valley, CA 93924",,,"Dogs welcome INDOORS in the tasting room, up to 2",No,N/A,No,N/A,N/A,N/A,Call ahead
+Bar,Joyce Wine Company,Central Coast,"1 E Carmel Valley Rd, Carmel Valley, CA 93924",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Carmel Valley Village tasting room
+Restaurant,The Creperie Cafe,Central Coast,"1123 Fremont Blvd, Seaside, CA 93955",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,"Crepes, paninis and coffee in Seaside"
+Bar,Santa Cruz Mountain Brewing,Central Coast,"402 Ingalls St #27, Santa Cruz, CA 95060",,,Dogs welcome INDOORS in the taproom and in the beer garden,No,N/A,No,N/A,N/A,N/A,Westside Santa Cruz
+Bar,Navarro Vineyards,North Coast,"5601 CA-128, Philo, CA 95466",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Anderson Valley winery
+Bar,Lula Cellars,North Coast,"2800 Guntly Rd, Philo, CA 95466",,,Dogs welcome INDOORS in the tasting room,No,N/A,No,N/A,N/A,N/A,Anderson Valley winery
+Bar,Madrone Art Bar,North Coast,"500 Divisadero St, San Francisco, CA 94117",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Art bar with music on Divisadero
+Bar,Emperor Norton's BoozeLand,North Coast,"510 Larkin St, San Francisco, CA 94102",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Tenderloin bar
+Bar,The Rumpus Room,North Coast,"10 6th St, San Francisco, CA 94103",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Bar on 6th Street near Market
+Bar,Danny Coyle's,North Coast,"668 Haight St, San Francisco, CA 94117",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Irish pub in the Lower Haight
+Restaurant,Kells Irish Restaurant & Bar,North Coast,"530 Jackson St, San Francisco, CA 94133",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Irish food in Jackson Square
+Bar,Mini Bar SF,North Coast,"837 Divisadero St, San Francisco, CA 94117",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Divisadero bar with local art
+Bar,St. Mary's Pub,North Coast,"3845 Mission St, San Francisco, CA 94110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Bernal Heights neighborhood pub
+Bar,Twin Peaks Tavern,North Coast,"401 Castro St, San Francisco, CA 94114",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Historic gay bar in the Castro
+Bar,El Rio,North Coast,"3158 Mission St, San Francisco, CA 94110",,,Dogs welcome INDOORS and on the back patio,No,N/A,No,N/A,N/A,N/A,Mission bar with a big back patio
+Bar,Connecticut Yankee,North Coast,"100 Connecticut St, San Francisco, CA 94107",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Potrero Hill sports bar
+Bar,Bender's Bar & Grill,North Coast,"806 S Van Ness Ave, San Francisco, CA 94110",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Mission rock bar with food
+Bar,The Homestead,North Coast,"2301 Folsom St, San Francisco, CA 94110",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Old Mission saloon
+Bar,Black Hammer Brewing,North Coast,"544 Bryant St, San Francisco, CA 94107",,,Dogs welcome INDOORS at the bar,No,N/A,No,N/A,N/A,N/A,SoMa brewery; bring your own food
+Restaurant,Tahoe Bagel Company,Tahoe,"1018 Al Tahoe Blvd, South Lake Tahoe, CA 96150",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Bagels in South Lake Tahoe
+Restaurant,Early 90's Coffee,Tahoe,"900 Ski Run Blvd Ste 118, South Lake Tahoe, CA 96150",,,Dogs welcome INDOORS,No,N/A,No,N/A,N/A,N/A,Coffee shop on Ski Run Blvd

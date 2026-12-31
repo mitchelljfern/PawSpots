@@ -73,9 +73,9 @@ To make it real, replace the `db` and `Auth` objects at the top of `account/acco
 
 ## Data
 
-All 1,720 places are real, imported from two CSVs in `data/`:
+All 1,839 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 672 restaurants and bars, 493 hotels and campgrounds
+- `dogfriendly-california.csv` — 791 restaurants and bars, 493 hotels and campgrounds
 - `petstores-dogparks.csv` — 209 dog parks, 98 beaches, 215 trails, 33 pet stores
 
 The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Fort Bragg, then Lake Tahoe on both the Nevada and California sides) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
@@ -93,7 +93,7 @@ python3 tools/import-places.py
 The importer holds every mapping decision from CSV column to app field, so the reasoning is reviewable rather than buried in the data. Worth knowing:
 
 - **Coordinates come from `tools/coordinates.json`, and they are approximate.** No geocoder was reachable from the build environment, so they were derived from the CSV street addresses by hand — close for well-known venues and identifiable streets, town-centre for the rest. Replace that file wholesale with real geocoder output before anyone navigates by this; the importer reads nothing else for position.
-- **Friendliness is inferred.** California restricts dogs to outdoor areas in food-service venues, so restaurants and bars are patio-only unless the row says dogs go inside (Distant Brewing). Hotels, parks and shops are marked dogs-allowed-throughout.
+- **Friendliness is inferred.** California and Nevada food-safety rules keep pet dogs out of most indoor dining rooms (tasting rooms that serve no real food are exempt in California), so restaurants and bars are patio-only unless a source says dogs go inside. Those rows must contain the word `INDOORS` in capitals in the seating column; the importer looks for exactly that. Most of these come from BringFido listings, so the site tells people to ask first. Hotels, parks and shops are marked dogs-allowed-throughout.
 - **"Partial" is not "Yes".** A partially shaded patio doesn't earn the shade badge — only an explicit Yes does.
 - **Featured** — the amber paw list — means a real dog menu, or a dog park with the full kit: fenced, separate small-dog area, shade and water.
 - **Notes are filtered.** Fragments where the spreadsheet talks about itself ("Rating shown is the Irvine location", "Listed on Google as…") are dropped; caveats a visitor would want ("verify before visiting", "seasonal") are kept.

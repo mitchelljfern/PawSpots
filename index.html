@@ -33,6 +33,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+<!-- Groups nearby pins into numbered circles. Needs Leaflet above it. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
 <style>
 :root{
   --green:oklch(0.52 0.11 150); --green-dark:oklch(0.40 0.09 150); --green-soft:oklch(0.95 0.02 150);
@@ -98,6 +101,11 @@ svg{flex:none;vertical-align:-2px}
 .pin{filter:drop-shadow(0 2px 3px rgba(0,0,0,.3));transition:transform .12s}
 .pin:hover{transform:scale(1.12)}
 .pin.sel{transform:scale(1.18)}
+/* numbered circles standing in for pins too close together to tell apart */
+.cluster{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;border:2.5px solid #fff;box-shadow:0 0 0 4px oklch(0.52 0.11 150 / .28), 0 2px 6px rgba(20,40,25,.3);font:700 14px/1 var(--font-display);font-variant-numeric:tabular-nums;transition:transform .12s, background-color .12s}
+.cluster:hover{transform:scale(1.08);background:var(--green-dark)}
+.cluster.lg{font-size:16px}
+.leaflet-marker-icon:has(>.cluster):focus-visible{border-radius:50%;outline-offset:5px}
 /* ---------- sheet / sidebar ---------- */
 .sheet{position:absolute;left:0;right:0;bottom:0;z-index:900;background:var(--card);border-radius:18px 18px 0 0;box-shadow:0 -4px 24px rgba(20,40,25,.18);transform:translateY(calc(100% - 56px));transition:transform .3s var(--ease);display:flex;flex-direction:column;max-height:78%}
 .sheet.open{transform:translateY(0)}
@@ -322,7 +330,7 @@ svg{flex:none;vertical-align:-2px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
-  .pin:hover,.pin.sel{transform:none}
+  .pin:hover,.pin.sel,.cluster:hover{transform:none}
   .detail.show .d-hero img,.detail.show .d-body>*{animation:none}
 }
 </style>
@@ -4025,11 +4033,40 @@ function iconFor(p, sel){
   const s = pinSize(p);
   return L.divIcon({className:'', html:pinHtml(p, sel), iconSize:[s,s], iconAnchor:[s/2,s]});
 }
+/* Nearby pins merge into a circle showing how many places it holds. Tapping one
+   zooms to the area it covers, which splits it into smaller circles and finally
+   into single pins. Places at the same spot can't be split by zooming, so those
+   fan out around the point instead. */
+function clusterIcon(c){
+  const n = c.getChildCount(), s = n<10 ? 36 : n<100 ? 42 : 50;
+  return L.divIcon({className:'', iconSize:[s,s],
+    html:`<div class="cluster${n<100?'':' lg'}"><span aria-hidden="true">${n.toLocaleString()}</span><span class="sr-only">${n.toLocaleString()} places, zoom in</span></div>`});
+}
+function makePinLayer(){
+  // If only the grouping plugin fails to load, show every pin ungrouped.
+  if(!L.markerClusterGroup) return L.layerGroup();
+  // The plugin fits the group edge to edge; leave room for whole pins, the
+  // zoom buttons and, on phones, the collapsed list along the bottom.
+  const zoomToBounds = L.MarkerCluster.prototype.zoomToBounds;
+  L.MarkerCluster.include({zoomToBounds(){
+    return zoomToBounds.call(this,{paddingTopLeft:[56,64], paddingBottomRight:[56,DESKTOP.matches?40:80]});
+  }});
+  return L.markerClusterGroup({
+    // Group tightly once zoomed in to streets, so single spots appear sooner.
+    maxClusterRadius:z => z<14 ? 60 : z<16 ? 44 : 30,
+    iconCreateFunction:clusterIcon,
+    showCoverageOnHover:false,
+    animate:!REDUCED.matches,
+    spiderLegPolylineOptions:{weight:2, color:'#2f6b46', opacity:.6}
+  });
+}
+const pinLayer = hasLeaflet ? makePinLayer().addTo(map) : null;
 /* Reconcile markers with the filtered list instead of tearing them all down. */
 function renderMarkers(list){
   if(!hasLeaflet) return;
   const keep = new Set(list.map(p=>p.id));
-  markers.forEach((m,id)=>{ if(!keep.has(id)){ m.remove(); markers.delete(id); } });
+  const gone = [], added = [];
+  markers.forEach((m,id)=>{ if(!keep.has(id)){ gone.push(m); markers.delete(id); } });
   list.forEach(p=>{
     if(markers.has(p.id)) return;
     const m = L.marker([p.lat,p.lng],{
@@ -4040,11 +4077,22 @@ function renderMarkers(list){
       alt:`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`
     });
     m.on('click',()=>selectPlace(p.id));
-    m.addTo(map);
-    const el = m.getElement();
-    if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`); }
+    // The element is rebuilt each time the pin comes out of a group.
+    m.on('add',()=>{
+      const el = m.getElement();
+      if(el){ el.setAttribute('role','button'); el.setAttribute('aria-label',`${p.name}, ${TYPES[p.type]}, ${friendlyInfo(p).label}`); }
+    });
+    added.push(m);
     markers.set(p.id,m);
   });
+  if(pinLayer.addLayers){
+    // In bulk, so the groups are recounted once rather than once per pin.
+    if(gone.length) pinLayer.removeLayers(gone);
+    if(added.length) pinLayer.addLayers(added);
+  } else {
+    gone.forEach(m=>pinLayer.removeLayer(m));
+    added.forEach(m=>pinLayer.addLayer(m));
+  }
 }
 
 /* ============ helpers ============ */
@@ -4115,7 +4163,7 @@ function renderList(){
   const feats = list.filter(p=>p.featured);
   const rest = list.filter(p=>!p.featured);
 
-  // The map still shows every featured pin; only the list is capped.
+  // The map still includes every featured place; only the list is capped.
   const featShown = state.allFeat ? feats : feats.slice(0,FEAT_CAP);
   $('featwrap').innerHTML = feats.length ? `
     <div class="feat-h">${PAW('oklch(0.65 0.13 70)',15)}Most dog-friendly — the amber paw list</div>

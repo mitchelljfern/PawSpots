@@ -10,9 +10,10 @@ Live at **https://mitchelljfern.github.io/PawSpots/**, served from `main` by Git
 
 Locally, open `index.html` in a browser. There is no build step and no dependencies to install.
 
-It loads three things from CDNs at runtime, so the first load needs a network connection:
+It loads four things from CDNs at runtime, so the first load needs a network connection:
 
 - [Leaflet](https://leafletjs.com/) 1.9.4 for the map (subresource-integrity pinned)
+- [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) 1.5.3 to group nearby pins (subresource-integrity pinned)
 - OpenStreetMap raster tiles
 - Bricolage Grotesque from Google Fonts
 
@@ -21,9 +22,10 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 ## What's in it
 
 - **Map** — pannable Leaflet map of California. Pins are colour- and icon-coded: green fill for fully dog-friendly, white with a green outline for patio-only, and a larger amber paw for featured places. Each type has its own glyph (fork & knife, beer mug, coffee cup, hotel bed, storefront, fire hydrant for dog parks, waves for beaches, a mountain for trails) on pins, filter chips, list cards and the detail view.
+- **Grouped pins** — places close together merge into a circle with the number of places in it. Tapping a circle zooms to that area and splits it into smaller circles, down to single pins. Places at the same address fan out around the point. The counts follow the filters. If the grouping plugin can't load, every pin shows on its own.
 - **Search** — autosuggest over 30 California cities and ZIP codes. Selecting an area flies the map there and recalculates every distance. Keyboard-navigable (arrow keys, Enter, Escape).
 - **Filters** — business type chips plus a panel for friendliness level, amenities, minimum rating and distance. The options are derived from the data, so a type or amenity nothing has is not offered, and the rating group stays hidden while nothing is rated. The active-filter count shows on the Filters button.
-- **Most dog-friendly** — the amber-paw list of featured places, pinned above the main results. It shows the five nearest, with a "Show all" toggle for the rest; the map always shows every featured pin.
+- **Most dog-friendly** — the amber-paw list of featured places, pinned above the main results. It shows the five nearest, with a "Show all" toggle for the rest; on the map, featured places keep their amber pin once zoomed in far enough to stand alone.
 - **Amenity icons** — each amenity has its own colour and icon: water bowls blue, dog menu green, shade red, treats orange, off-leash teal, dog beds violet, fencing indigo, small-dog area pink, self-serve wash cyan, raw food amber. Each `.am-*` class sets three custom properties (`--am-fg`, `--am-bg`, `--am-br`) and every surface reads them, so a new amenity needs one CSS rule and one icon.
 - **Detail view** — amenities grid, photo gallery, pet fee and limits for hotels, and a banner spelling out the dog policy. The wording follows the place type: patio-only for restaurants, off-leash for parks, dogs-welcome-inside for shops.
 - **Photos** — 33 places have at least one real photo (53 in all). The first is the card thumbnail and the detail hero; places with several get a gallery, and tapping a thumbnail swaps the hero, its caption and its credit. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.

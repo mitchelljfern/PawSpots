@@ -1,6 +1,5 @@
 {
   "_comment": "Photo credits, keyed by slug. `place` must match a Name in data/*.csv exactly — tools/import-places.py matches on it and will fail loudly if it doesn't. Licence and author are not optional metadata: the CC BY and CC BY-SA images may only be published with the author credited, so the app renders `author`, `license` and `source` under every photo. Public-domain images need no credit but are shown the same way.",
-
   "hotel-del-coronado": {
     "file": "hotel-del-coronado.jpg",
     "place": "Hotel del Coronado",
@@ -161,5 +160,269 @@
     "author": "San Bernardino National Forest",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Lake_Fulmor_(45623460051).jpg"
+  },
+  "park-bench-cafe": {
+    "file": "park-bench-cafe.jpg",
+    "place": "Park Bench Cafe",
+    "alt": "The Park Bench Cafe and its umbrella-shaded tables in Huntington Central Park",
+    "author": "Tracie Hall",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Park_Bench_Cafe_(51808792279).jpg"
+  },
+  "pelican-hill": {
+    "file": "pelican-hill.jpg",
+    "place": "The Resort at Pelican Hill",
+    "alt": "The Resort at Pelican Hill with the ocean behind it",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Resort_at_Pelican_Hill_(8505608505).jpg"
+  },
+  "pelican-hill-2": {
+    "file": "pelican-hill-2.jpg",
+    "place": "The Resort at Pelican Hill",
+    "alt": "The resort lit up at dusk",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Resort_at_Pelican_Hill_(8468342892).jpg"
+  },
+  "pelican-hill-3": {
+    "file": "pelican-hill-3.jpg",
+    "place": "The Resort at Pelican Hill",
+    "alt": "The Coliseum Pool and its colonnade",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coliseum_Pool_(8462715107).jpg"
+  },
+  "pelican-hill-4": {
+    "file": "pelican-hill-4.jpg",
+    "place": "The Resort at Pelican Hill",
+    "alt": "The lobby",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lobby_of_Resort_at_Pelican_Hill_(8459537945).jpg"
+  },
+  "pelican-hill-5": {
+    "file": "pelican-hill-5.jpg",
+    "place": "The Resort at Pelican Hill",
+    "alt": "The rotunda overlooking the golf course and ocean",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rotuna_with_beautiful_ocean_view_(8464310290).jpg"
+  },
+  "westin-south-coast-plaza": {
+    "file": "westin-south-coast-plaza.jpg",
+    "place": "The Westin South Coast Plaza",
+    "alt": "The Westin South Coast Plaza tower and entrance sign",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_14.JPG"
+  },
+  "westin-south-coast-plaza-2": {
+    "file": "westin-south-coast-plaza-2.jpg",
+    "place": "The Westin South Coast Plaza",
+    "alt": "The hotel seen from Anton Boulevard",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_10.JPG"
+  },
+  "westin-south-coast-plaza-3": {
+    "file": "westin-south-coast-plaza-3.jpg",
+    "place": "The Westin South Coast Plaza",
+    "alt": "The hotel at night behind the South Coast Plaza Christmas tree",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_06.JPG"
+  },
+  "orange-county-great-park": {
+    "file": "orange-county-great-park.jpg",
+    "place": "Orange County Great Park",
+    "alt": "The Great Park Balloon taking off in 2007",
+    "author": "Ganeshk",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:OC_Great_Park_Balloon_Ride_070714.jpg"
+  },
+  "orange-county-great-park-2": {
+    "file": "orange-county-great-park-2.jpg",
+    "place": "Orange County Great Park",
+    "alt": "The park from the balloon in 2018",
+    "author": "CanO27sprite",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Park_Aerial_View.jpg"
+  },
+  "orange-county-great-park-3": {
+    "file": "orange-county-great-park-3.jpg",
+    "place": "Orange County Great Park",
+    "alt": "The carousel seen from the balloon",
+    "author": "Ryan Friesen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carousel_as_seen_from_the_Great_Park_Balloon.jpg"
+  },
+  "orange-county-great-park-4": {
+    "file": "orange-county-great-park-4.jpg",
+    "place": "Orange County Great Park",
+    "alt": "The balloon lit up at night",
+    "author": "Azusa Tarn",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_Balloon_at_Orange_County_Great_Park.jpg"
+  },
+  "orange-county-great-park-5": {
+    "file": "orange-county-great-park-5.jpg",
+    "place": "Orange County Great Park",
+    "alt": "The balloon behind a palm tree",
+    "author": "Carol M. Highsmith",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_County_Great_Park,_California_LCCN2013633161.tif"
+  },
+  "mile-square-regional-park": {
+    "file": "mile-square-regional-park.jpg",
+    "place": "Mile Square Regional Park",
+    "alt": "A lake at Mile Square Regional Park",
+    "author": "Dns0702",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mile_Square_Park.jpg"
+  },
+  "peters-canyon": {
+    "file": "peters-canyon.jpg",
+    "place": "Peters Canyon Regional Park",
+    "alt": "The upper reservoir at Peters Canyon",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_06.JPG"
+  },
+  "peters-canyon-2": {
+    "file": "peters-canyon-2.jpg",
+    "place": "Peters Canyon Regional Park",
+    "alt": "A horse and rider on a Peters Canyon trail",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_05.JPG"
+  },
+  "peters-canyon-3": {
+    "file": "peters-canyon-3.jpg",
+    "place": "Peters Canyon Regional Park",
+    "alt": "A steep trail up a ridge",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_02.JPG"
+  },
+  "peters-canyon-4": {
+    "file": "peters-canyon-4.jpg",
+    "place": "Peters Canyon Regional Park",
+    "alt": "The dam and reservoir",
+    "author": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_03.JPG"
+  },
+  "yorba-regional-park": {
+    "file": "yorba-regional-park.jpg",
+    "place": "Yorba Regional Park Off-Leash Area",
+    "alt": "Ducks on the lake at Yorba Regional Park at dusk",
+    "author": "David Lofink",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ducks_at_Yorba_Regional_Park.jpg"
+  },
+  "yorba-regional-park-2": {
+    "file": "yorba-regional-park-2.jpg",
+    "place": "Yorba Regional Park Off-Leash Area",
+    "alt": "A mandarin duck at Yorba Regional Park",
+    "author": "Mike's Birds",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Duck_(10440821363).jpg"
+  },
+  "fairview-park": {
+    "file": "fairview-park.jpg",
+    "place": "Fairview Park",
+    "alt": "A dirt path across the mesa at Fairview Park",
+    "author": "Sergei Gussev",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Fairview_Park_2017.jpg"
+  },
+  "quail-hill": {
+    "file": "quail-hill.jpg",
+    "place": "Quail Hill Loop Trail",
+    "alt": "The trail climbing a green hillside at Quail Hill",
+    "author": "Kinney",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Irvine_Quail_Hill_Trail_Loop_-_panoramio.jpg"
+  },
+  "quail-hill-2": {
+    "file": "quail-hill-2.jpg",
+    "place": "Quail Hill Loop Trail",
+    "alt": "The stone sign at the Quail Hill trailhead",
+    "author": "Kinney",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quail_Hill_Trailhead_-_panoramio.jpg"
+  },
+  "laguna-beach-city-beaches": {
+    "file": "laguna-beach-city-beaches.jpg",
+    "place": "Laguna Beach city beaches",
+    "alt": "The sand and boardwalk at Main Beach, Laguna Beach",
+    "author": "Jo.jo1996",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laguna_Beach_-_Central_Bluffs.jpg"
+  },
+  "laguna-beach-city-beaches-2": {
+    "file": "laguna-beach-city-beaches-2.jpg",
+    "place": "Laguna Beach city beaches",
+    "alt": "Heisler Park above the beaches",
+    "author": "NorbertNagel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heisler_Park_-_Laguna_Beach_-_California_-_01.jpg"
+  },
+  "laguna-beach-city-beaches-3": {
+    "file": "laguna-beach-city-beaches-3.jpg",
+    "place": "Laguna Beach city beaches",
+    "alt": "Beach volleyball beside a lifeguard tower",
+    "author": "NorbertNagel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_volleyball_at_Laguna_Beach.jpg"
+  },
+  "laguna-beach-city-beaches-4": {
+    "file": "laguna-beach-city-beaches-4.jpg",
+    "place": "Laguna Beach city beaches",
+    "alt": "The coast seen from Heisler Park",
+    "author": "NorbertNagel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heisler_Park_-_Laguna_Beach_-_California_-_03.jpg"
+  },
+  "laguna-beach-city-beaches-5": {
+    "file": "laguna-beach-city-beaches-5.jpg",
+    "place": "Laguna Beach city beaches",
+    "alt": "Mermaid Beach with the sun low over the bluff",
+    "author": "NorbertNagel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_-_Heisler_Park_-_Laguna_Beach_-_California.jpg"
+  },
+  "newport-beach-city-beaches": {
+    "file": "newport-beach-city-beaches.jpg",
+    "place": "Newport Beach city beaches",
+    "alt": "The sand running up to Newport Pier, from the air",
+    "author": "Pumaphotog",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Views_02.jpg"
+  },
+  "newport-beach-city-beaches-2": {
+    "file": "newport-beach-city-beaches-2.jpg",
+    "place": "Newport Beach city beaches",
+    "alt": "Newport Pier seen from the water",
+    "author": "Don Ramey Logan",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Pier_photo_Don_Ramey_Logan.jpg"
+  },
+  "silver-trumpet": {
+    "file": "silver-trumpet.jpg",
+    "place": "Silver Trumpet Restaurant & Bar",
+    "alt": "The Silver Trumpet's umbrella-shaded patio beside the lawn",
+    "author": "Jack CameraMan",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_the_Arts_Wyndham_Hotel_Address,_3350_Avenue_of_the_Arts,_Costa_Mesa,_CA_92626_Phone-(714)_751-5100_-_panoramio_(7).jpg"
+  },
+  "las-brisas": {
+    "file": "las-brisas.jpg",
+    "place": "Las Brisas",
+    "alt": "The view over Main Beach from the clifftop beside Las Brisas",
+    "author": "Sergei Gussev",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_County_(25640871993).jpg"
   }
 }

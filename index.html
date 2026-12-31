@@ -212,6 +212,7 @@ svg{flex:none;vertical-align:-2px}
 /* One real photo fills the hero; the striped placeholder grid is the fallback. */
 .d-hero.one{grid-template-columns:1fr;grid-template-rows:1fr;gap:0}
 .d-credit{max-width:720px;margin:0 auto;padding:8px 18px 0;font-size:11.5px;color:var(--ink-3)}
+.d-cap{display:block;font-size:13px;color:var(--ink-2);margin-bottom:1px}
 .d-credit a{color:var(--ink-3);text-decoration:underline;text-underline-offset:2px}
 .d-credit a:hover{color:var(--green-dark)}
 .d-close{position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:var(--shadow);display:grid;place-items:center;z-index:2}
@@ -234,6 +235,8 @@ svg{flex:none;vertical-align:-2px}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
 .photos .ph,.photos img{height:96px;border-radius:10px}
 .photos img{width:100%;object-fit:cover;display:block}
+.photos button{padding:0;border:0;background:none;border-radius:10px;cursor:pointer}
+.photos button[aria-pressed="true"] img{outline:3px solid var(--green);outline-offset:-3px}
 .srcnote{font-size:12px;color:var(--ink-3);margin-top:8px}
 .review{padding:13px 0;border-top:1px solid var(--line)}
 .review:first-of-type{border-top:none}
@@ -500,7 +503,7 @@ const PLACES = [
   blurb:"Dog menu: grilled burger patty or chicken breast with brown rice. Inside + outside, dogs patio only (heated). Chicken option safe for beef allergy."},
  {id:2,name:"The Attic",type:"restaurant",city:"Long Beach",addr:"3441 E Broadway, Long Beach, CA 90803",lat:33.76458,lng:-118.15152,rating:4.5,reviews:3536,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu. Inside + outside, large patio. Southern food in a 19th-century house."},
- {id:3,name:"Park Bench Cafe",type:"restaurant",city:"Huntington Beach",addr:"17732 Goldenwest St, Huntington Beach, CA 92647",lat:33.7015,lng:-118.006,rating:4.6,reviews:1226,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
+ {id:3,name:"Park Bench Cafe",type:"restaurant",city:"Huntington Beach",addr:"17732 Goldenwest St, Huntington Beach, CA 92647",lat:33.7015,lng:-118.006,rating:4.6,reviews:1226,friendly:"patio",amen:["water", "menu", "shade"],featured:true,photo:"park-bench-cafe",alt:"The Park Bench Cafe and its umbrella-shaded tables in Huntington Central Park",credit:{"a": "Tracie Hall", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:The_Park_Bench_Cafe_(51808792279).jpg"},
   blurb:"Dog menu: full canine menu (Rover Easy, Hot Diggity Dog, Peanut Butter Bone). Outdoor-focused, dedicated doggie dining area. Best full dog-date spot in OC."},
  {id:4,name:"Pacific Hideaway",type:"restaurant",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.6583,lng:-118.0028,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: chicken and rice, fish and sweet potato, or beef and veg. Inside + outside, dogs patio only. Pairs with Kimpton Shorebreak stay."},
@@ -606,7 +609,7 @@ const PLACES = [
   blurb:"Outdoor patio only. In Huntington Central Park."},
  {id:55,name:"Fred's Mexican Cafe",type:"restaurant",city:"Huntington Beach",addr:"300 Pacific Coast Hwy Suite 201, Huntington Beach, CA 92648",lat:33.6572,lng:-118.0011,friendly:"patio",amen:[],featured:false,
   blurb:"Outdoor patio only. Upstairs at Pier Plaza."},
- {id:56,name:"Las Brisas",type:"restaurant",city:"Laguna Beach",addr:"361 Cliff Dr, Laguna Beach, CA 92651",lat:33.5433,lng:-117.7884,friendly:"patio",amen:[],featured:false,
+ {id:56,name:"Las Brisas",type:"restaurant",city:"Laguna Beach",addr:"361 Cliff Dr, Laguna Beach, CA 92651",lat:33.5433,lng:-117.7884,friendly:"patio",amen:[],featured:false,photo:"las-brisas",alt:"The view over Main Beach from the clifftop beside Las Brisas",credit:{"a": "Sergei Gussev", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Orange_County_(25640871993).jpg"},
   blurb:"Outdoor patio only. Ocean-view open-air patio."},
  {id:57,name:"Urth Caffe Laguna Beach",type:"restaurant",city:"Laguna Beach",addr:"308 N Pacific Coast Hwy, Laguna Beach, CA 92651",lat:33.5442,lng:-117.7885,friendly:"patio",amen:[],featured:false,
   blurb:"Outdoor patio only. About 20 patio tables."},
@@ -736,7 +739,7 @@ const PLACES = [
   blurb:"Outdoor patio only. Dog treats at the counter."},
  {id:120,name:"Folks Pizzeria",type:"restaurant",city:"Costa Mesa",addr:"2937 Bristol St, Costa Mesa, CA 92626",lat:33.6782,lng:-117.8866,friendly:"patio",amen:[],featured:false,
   blurb:"Outdoor patio only. At The CAMP."},
- {id:121,name:"Silver Trumpet Restaurant & Bar",type:"restaurant",city:"Costa Mesa",addr:"3350 Avenue of the Arts, Costa Mesa, CA 92626",lat:33.6914,lng:-117.8806,friendly:"patio",amen:[],featured:false,
+ {id:121,name:"Silver Trumpet Restaurant & Bar",type:"restaurant",city:"Costa Mesa",addr:"3350 Avenue of the Arts, Costa Mesa, CA 92626",lat:33.6914,lng:-117.8806,friendly:"patio",amen:[],featured:false,photo:"silver-trumpet",alt:"The Silver Trumpet's umbrella-shaded patio beside the lawn",credit:{"a": "Jack CameraMan", "l": "CC BY 3.0", "u": "https://commons.wikimedia.org/wiki/File:Avenue_of_the_Arts_Wyndham_Hotel_Address,_3350_Avenue_of_the_Arts,_Costa_Mesa,_CA_92626_Phone-(714)_751-5100_-_panoramio_(7).jpg"},
   blurb:"Outdoor patio only. Inside the Avenue of the Arts hotel."},
  {id:122,name:"Vitaly",type:"restaurant",city:"Costa Mesa",addr:"2937 Bristol St, Costa Mesa, CA 92626",lat:33.6784,lng:-117.8868,friendly:"patio",amen:[],featured:false,
   blurb:"Outdoor patio only. Outdoor tables."},
@@ -754,7 +757,7 @@ const PLACES = [
   blurb:"Outdoor patio only. About 10 outdoor tables. Order inside while your dog waits outside."},
  {id:129,name:"Salty Bear Brewing",type:"bar",city:"Costa Mesa",addr:"2948 Randolph Ave, Costa Mesa, CA 92626",lat:33.6783,lng:-117.8873,friendly:"patio",amen:[],featured:false,
   blurb:"Outdoor patio only. No kitchen. Food delivered from neighbors."},
- {id:130,name:"The Westin South Coast Plaza",type:"hotel",city:"Costa Mesa",addr:"686 Anton Blvd, Costa Mesa, CA 92626",lat:33.6908,lng:-117.8841,friendly:"full",amen:[],featured:false,fee:"$100 per stay; max 2 pets, 40 lb each",
+ {id:130,name:"The Westin South Coast Plaza",type:"hotel",city:"Costa Mesa",addr:"686 Anton Blvd, Costa Mesa, CA 92626",lat:33.6908,lng:-117.8841,friendly:"full",amen:[],featured:false,fee:"$100 per stay; max 2 pets, 40 lb each",photo:"westin-south-coast-plaza",alt:"The Westin South Coast Plaza tower and entrance sign",credit:{"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_14.JPG"},more:[{"p": "westin-south-coast-plaza-2", "alt": "The hotel seen from Anton Boulevard", "credit": {"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_10.JPG"}}, {"p": "westin-south-coast-plaza-3", "alt": "The hotel at night behind the South Coast Plaza Christmas tree", "credit": {"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:South_Coast_Plaza_Town_Center_06.JPG"}}],
   blurb:"Rooms. Pet package with dog bed, bowls and treats."},
  {id:131,name:"Ayres Hotel Costa Mesa Newport Beach",type:"hotel",city:"Costa Mesa",addr:"325 Bristol St, Costa Mesa, CA 92626",lat:33.6655,lng:-117.8819,friendly:"full",amen:[],featured:false,fee:"Call to confirm the pet fee",
   blurb:"Pet-friendly rooms. Pet package. Dog-walk area with bags."},
@@ -802,7 +805,7 @@ const PLACES = [
   blurb:"Pet-friendly rooms."},
  {id:153,name:"Renaissance Newport Beach Hotel",type:"hotel",city:"Newport Beach",addr:"4500 MacArthur Blvd, Newport Beach, CA 92660",lat:33.6676,lng:-117.8626,friendly:"full",amen:[],featured:false,fee:"About $50 per pet per night, 50 lb max (2019 figure; confirm)",
   blurb:"Pet-friendly rooms."},
- {id:154,name:"The Resort at Pelican Hill",type:"hotel",city:"Newport Beach",addr:"22701 Pelican Hill Rd S, Newport Beach, CA 92657",lat:33.5881,lng:-117.8436,friendly:"full",amen:[],featured:false,fee:"Up to 2 dogs; about $250 cleaning fee (2019 figure; confirm)",
+ {id:154,name:"The Resort at Pelican Hill",type:"hotel",city:"Newport Beach",addr:"22701 Pelican Hill Rd S, Newport Beach, CA 92657",lat:33.5881,lng:-117.8436,friendly:"full",amen:[],featured:false,fee:"Up to 2 dogs; about $250 cleaning fee (2019 figure; confirm)",photo:"pelican-hill",alt:"The Resort at Pelican Hill with the ocean behind it",credit:{"a": "Prayitno", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Resort_at_Pelican_Hill_(8505608505).jpg"},more:[{"p": "pelican-hill-2", "alt": "The resort lit up at dusk", "credit": {"a": "Prayitno", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:The_Resort_at_Pelican_Hill_(8468342892).jpg"}}, {"p": "pelican-hill-3", "alt": "The Coliseum Pool and its colonnade", "credit": {"a": "Prayitno", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Coliseum_Pool_(8462715107).jpg"}}, {"p": "pelican-hill-4", "alt": "The lobby", "credit": {"a": "Prayitno", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Lobby_of_Resort_at_Pelican_Hill_(8459537945).jpg"}}, {"p": "pelican-hill-5", "alt": "The rotunda overlooking the golf course and ocean", "credit": {"a": "Prayitno", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Rotuna_with_beautiful_ocean_view_(8464310290).jpg"}}],
   blurb:"Pet-friendly rooms."},
  {id:155,name:"Pendry Newport Beach",type:"hotel",city:"Newport Beach",addr:"690 Newport Center Dr, Newport Beach, CA 92660",lat:33.62,lng:-117.8756,friendly:"full",amen:[],featured:false,fee:"$150 per stay",
   blurb:"Dogs and cats of any size. Food and water bowls provided."},
@@ -2584,7 +2587,7 @@ const PLACES = [
   blurb:"Surface: Natural turf and dirt. Dog exercise equipment on site."},
  {id:1044,name:"Irvine Central Bark",type:"park",city:"Irvine",addr:"6405 Oak Canyon, Irvine, CA 92618",lat:33.682,lng:-117.742,rating:4.5,reviews:1003,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Grass. ~3 acres of open field, opened 2000."},
- {id:1045,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,rating:4.7,reviews:4175,friendly:"full",amen:["offleash"],featured:false,
+ {id:1045,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,rating:4.7,reviews:4175,friendly:"full",amen:["offleash"],featured:false,photo:"yorba-regional-park",alt:"Ducks on the lake at Yorba Regional Park at dusk",credit:{"a": "David Lofink", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Ducks_at_Yorba_Regional_Park.jpg"},more:[{"p": "yorba-regional-park-2", "alt": "A mandarin duck at Yorba Regional Park", "credit": {"a": "Mike's Birds", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:Mandarin_Duck_(10440821363).jpg"}}],
   blurb:"Surface: Packed dirt and grass. Bring your own water. Biggest off-leash space in the county, recall-reliable dogs only, $5-7 vehicle fee."},
  {id:1046,name:"Recreation Park Dog Park",type:"park",city:"Long Beach",addr:"5201 E 7th St, Long Beach, CA 90804",lat:33.774,lng:-118.142,rating:4.5,reviews:825,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Grass. 2 acres, may close Monday mornings for maintenance."},
@@ -2656,9 +2659,9 @@ const PLACES = [
   blurb:""},
  {id:1080,name:"Checkers Dog Park",type:"park",city:"Yorba Linda",addr:"5411 Eastside Cir, Yorba Linda, CA 92887",lat:33.8817,lng:-117.7481,friendly:"full",amen:["offleash", "fenced"],featured:false,
   blurb:"At Eastside Community Park."},
- {id:1081,name:"Newport Beach city beaches",type:"beach",city:"Newport Beach",addr:"Oceanfront, Newport Beach, CA 92661",lat:33.6044,lng:-117.916,friendly:"full",amen:[],featured:false,
+ {id:1081,name:"Newport Beach city beaches",type:"beach",city:"Newport Beach",addr:"Oceanfront, Newport Beach, CA 92661",lat:33.6044,lng:-117.916,friendly:"full",amen:[],featured:false,photo:"newport-beach-city-beaches",alt:"The sand running up to Newport Pier, from the air",credit:{"a": "Pumaphotog", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Views_02.jpg"},more:[{"p": "newport-beach-city-beaches-2", "alt": "Newport Pier seen from the water", "credit": {"a": "Don Ramey Logan", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Pier_photo_Don_Ramey_Logan.jpg"}}],
   blurb:"Surface: Sand. On leash (6 ft max). No dogs on ocean or bay beaches or beachfront sidewalks 10am-4:30pm, year-round. Crystal Cove is separate (paths only)."},
- {id:1082,name:"Laguna Beach city beaches",type:"beach",city:"Laguna Beach",addr:"Main Beach, Laguna Beach, CA 92651",lat:33.5405,lng:-117.7833,friendly:"full",amen:[],featured:false,
+ {id:1082,name:"Laguna Beach city beaches",type:"beach",city:"Laguna Beach",addr:"Main Beach, Laguna Beach, CA 92651",lat:33.5405,lng:-117.7833,friendly:"full",amen:[],featured:false,photo:"laguna-beach-city-beaches",alt:"The sand and boardwalk at Main Beach, Laguna Beach",credit:{"a": "Jo.jo1996", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Laguna_Beach_-_Central_Bluffs.jpg"},more:[{"p": "laguna-beach-city-beaches-2", "alt": "Heisler Park above the beaches", "credit": {"a": "NorbertNagel", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Heisler_Park_-_Laguna_Beach_-_California_-_01.jpg"}}, {"p": "laguna-beach-city-beaches-3", "alt": "Beach volleyball beside a lifeguard tower", "credit": {"a": "NorbertNagel", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Beach_volleyball_at_Laguna_Beach.jpg"}}, {"p": "laguna-beach-city-beaches-4", "alt": "The coast seen from Heisler Park", "credit": {"a": "NorbertNagel", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Heisler_Park_-_Laguna_Beach_-_California_-_03.jpg"}}, {"p": "laguna-beach-city-beaches-5", "alt": "Mermaid Beach with the sun low over the bluff", "credit": {"a": "NorbertNagel", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_-_Heisler_Park_-_Laguna_Beach_-_California.jpg"}}],
   blurb:"Surface: Sand. On leash at all times. Jun 15-Sep 10 dogs only before 9am and after 6pm. Any time the rest of the year. No dogs at Thousand Steps Beach."},
  {id:1083,name:"Encinitas Viewpoint Park Dog Park",type:"park",city:"Encinitas",addr:"56 E D St, Encinitas, CA 92024",lat:33.0469,lng:-117.2907,friendly:"full",amen:["offleash"],featured:false,
   blurb:""},
@@ -2834,7 +2837,7 @@ const PLACES = [
   blurb:"On leash. Short paved loop. One of the few Joshua Tree NP trails open to dogs. 6 ft leash max."},
  {id:1169,name:"Rick Barker Dog Park",type:"park",city:"Idyllwild",addr:"Pine Crest Ave, Idyllwild, CA 92549",lat:33.7419,lng:-116.7194,friendly:"full",amen:["offleash", "water", "shade"],featured:false,
   blurb:"Open daylight hours. Free."},
- {id:1170,name:"Fairview Park",type:"trail",city:"Costa Mesa",addr:"2525 Placentia Ave, Costa Mesa, CA 92627",lat:33.6629,lng:-117.9392,friendly:"full",amen:[],featured:false,
+ {id:1170,name:"Fairview Park",type:"trail",city:"Costa Mesa",addr:"2525 Placentia Ave, Costa Mesa, CA 92627",lat:33.6629,lng:-117.9392,friendly:"full",amen:[],featured:false,photo:"fairview-park",alt:"A dirt path across the mesa at Fairview Park",credit:{"a": "Sergei Gussev", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Newport_Beach_Fairview_Park_2017.jpg"},
   blurb:"On leash. Trails on the bluffs over the Santa Ana River."},
  {id:1171,name:"TeWinkle Park",type:"trail",city:"Costa Mesa",addr:"970 Arlington Dr, Costa Mesa, CA 92626",lat:33.6704,lng:-117.8964,friendly:"full",amen:[],featured:false,
   blurb:"On leash. Park paths. Next to Costa Mesa Bark Park."},
@@ -2876,13 +2879,13 @@ const PLACES = [
   blurb:"Surface: Dirt and rock. On leash. One big steep climb to a small lake."},
  {id:1190,name:"Gull Lake Park",type:"trail",city:"June Lake",addr:"Gull Lake Rd, June Lake, CA 93529",lat:37.7779,lng:-119.0808,friendly:"full",amen:["water"],featured:false,
   blurb:"Surface: Grass. On leash. Open grass by the lake in the middle of June Lake village."},
- {id:1191,name:"Mile Square Regional Park",type:"trail",city:"Fountain Valley",addr:"16801 Euclid St, Fountain Valley, CA 92708",lat:33.7246,lng:-117.9458,friendly:"full",amen:["water"],featured:false,
+ {id:1191,name:"Mile Square Regional Park",type:"trail",city:"Fountain Valley",addr:"16801 Euclid St, Fountain Valley, CA 92708",lat:33.7246,lng:-117.9458,friendly:"full",amen:["water"],featured:false,photo:"mile-square-regional-park",alt:"A lake at Mile Square Regional Park",credit:{"a": "Dns0702", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Mile_Square_Park.jpg"},
   blurb:"Surface: Paved and grass. On leash (6 ft). Paths around two lakes. No pets in the Nature Area."},
- {id:1192,name:"Quail Hill Loop Trail",type:"trail",city:"Irvine",addr:"34 Shady Canyon Dr, Irvine, CA 92603",lat:33.654,lng:-117.7832,friendly:"full",amen:[],featured:false,
+ {id:1192,name:"Quail Hill Loop Trail",type:"trail",city:"Irvine",addr:"34 Shady Canyon Dr, Irvine, CA 92603",lat:33.654,lng:-117.7832,friendly:"full",amen:[],featured:false,photo:"quail-hill",alt:"The trail climbing a green hillside at Quail Hill",credit:{"a": "Kinney", "l": "CC BY 3.0", "u": "https://commons.wikimedia.org/wiki/File:Irvine_Quail_Hill_Trail_Loop_-_panoramio.jpg"},more:[{"p": "quail-hill-2", "alt": "The stone sign at the Quail Hill trailhead", "credit": {"a": "Kinney", "l": "CC BY 3.0", "u": "https://commons.wikimedia.org/wiki/File:Quail_Hill_Trailhead_-_panoramio.jpg"}}],
   blurb:"Surface: Dirt. Bring your own water. On leash. 2 mi loop. The one Irvine Ranch wilderness trail open to dogs (not Bommer Canyon)."},
- {id:1193,name:"Peters Canyon Regional Park",type:"trail",city:"Orange",addr:"8548 E Canyon View Ave, Orange, CA 92869",lat:33.7713,lng:-117.7635,friendly:"full",amen:[],featured:false,
+ {id:1193,name:"Peters Canyon Regional Park",type:"trail",city:"Orange",addr:"8548 E Canyon View Ave, Orange, CA 92869",lat:33.7713,lng:-117.7635,friendly:"full",amen:[],featured:false,photo:"peters-canyon",alt:"The upper reservoir at Peters Canyon",credit:{"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_06.JPG"},more:[{"p": "peters-canyon-2", "alt": "A horse and rider on a Peters Canyon trail", "credit": {"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_05.JPG"}}, {"p": "peters-canyon-3", "alt": "A steep trail up a ridge", "credit": {"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_02.JPG"}}, {"p": "peters-canyon-4", "alt": "The dam and reservoir", "credit": {"a": "Nandaro", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Peters_Canyon_Regional_Park_03.JPG"}}],
   blurb:"Surface: Dirt. Bring your own water. On leash (6 ft). Lake View and East Ridge trails. 7 am to sunset. Closed up to 3 days after rain."},
- {id:1194,name:"Orange County Great Park",type:"trail",city:"Irvine",addr:"8000 Great Park Blvd, Irvine, CA 92618",lat:33.6735,lng:-117.73,friendly:"full",amen:[],featured:false,
+ {id:1194,name:"Orange County Great Park",type:"trail",city:"Irvine",addr:"8000 Great Park Blvd, Irvine, CA 92618",lat:33.6735,lng:-117.73,friendly:"full",amen:[],featured:false,photo:"orange-county-great-park",alt:"The Great Park Balloon taking off in 2007",credit:{"a": "Ganeshk", "l": "CC BY-SA 2.5", "u": "https://commons.wikimedia.org/wiki/File:OC_Great_Park_Balloon_Ride_070714.jpg"},more:[{"p": "orange-county-great-park-2", "alt": "The park from the balloon in 2018", "credit": {"a": "CanO27sprite", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Great_Park_Aerial_View.jpg"}}, {"p": "orange-county-great-park-3", "alt": "The carousel seen from the balloon", "credit": {"a": "Ryan Friesen", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Carousel_as_seen_from_the_Great_Park_Balloon.jpg"}}, {"p": "orange-county-great-park-4", "alt": "The balloon lit up at night", "credit": {"a": "Azusa Tarn", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Orange_Balloon_at_Orange_County_Great_Park.jpg"}}, {"p": "orange-county-great-park-5", "alt": "The balloon behind a palm tree", "credit": {"a": "Carol M. Highsmith", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Orange_County_Great_Park,_California_LCCN2013633161.tif"}}],
   blurb:"Surface: Grass and paved. On leash. Keep dogs leashed even on the big meadow."},
  {id:1195,name:"Splash N Dash DIY Dog Wash",type:"store",city:"Orange",addr:"883 S Tustin St, Orange, CA 92866",lat:33.77365,lng:-117.83481,friendly:"full",amen:["wash"],featured:false,
   blurb:"Raised tubs with ramps, heated water and shampoo. Full-service baths too."},
@@ -3841,6 +3844,9 @@ areaBtn.addEventListener('click', searchThisArea);
 $('areaclear').addEventListener('click', clearArea);
 
 /* ============ detail ============ */
+// Every photo travels with its credit: most licences require the author named.
+const placePhotos = p => p.photo ? [{p:p.photo, alt:p.alt, credit:p.credit}, ...(p.more || [])] : [];
+const creditHtml = x => `<span class="d-cap">${esc(x.alt)}</span>Photo: ${esc(x.credit.a)} · ${esc(x.credit.l)} · <a href="${esc(x.credit.u)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
 let lastFocus = null;
 function detailHtml(p){
   // Every place is a real business now, so there are no reviews to show until a
@@ -3850,10 +3856,10 @@ function detailHtml(p){
       <span class="d-grab" aria-hidden="true"></span>
       <button class="d-close" id="dclose" aria-label="Close place details"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       ${p.photo
-        ? `<img src="photos/${p.photo}.jpg" alt="${esc(p.alt)}" decoding="async">`
+        ? `<img id="dheroimg" src="photos/${p.photo}.jpg" alt="${esc(p.alt)}" decoding="async">`
         : `<div class="ph tall">photo — exterior</div><div class="ph">photo — patio</div><div class="ph">user photo — pup visit</div>`}
     </div>
-    ${p.credit ? `<div class="d-credit">Photo: ${esc(p.credit.a)} · ${esc(p.credit.l)} · <a href="${esc(p.credit.u)}" target="_blank" rel="noopener">Wikimedia Commons</a></div>` : ''}
+    ${p.credit ? `<div class="d-credit" id="dcredit" aria-live="polite">${creditHtml(placePhotos(p)[0])}</div>` : ''}
     <div class="d-body">
       <div class="d-title"><h2>${esc(p.name)}</h2>${p.featured?`<span class="featpill">${PAW('oklch(0.30 0.05 75)',12)}Featured</span>`:''}</div>
       <div class="d-meta">${p.rating != null
@@ -3867,8 +3873,10 @@ function detailHtml(p){
       ${p.fee ? `<div class="d-sec"><h3>Pet fee &amp; limits</h3><div class="amitem" style="display:inline-flex"><span class="am am-beds">${ICONS.beds}</span>${esc(p.fee)}</div></div>` : ''}
       ${p.amen.length ? `<div class="d-sec"><h3>Dog amenities</h3><div class="amgrid">${p.amen.map(a=>`<div class="amitem"><span class="am am-${a}">${ICONS[a]}</span>${AMEN[a]}</div>`).join('')}</div></div>` : ''}
       <div class="d-sec"><h3>Photos</h3>
-        <div class="photos">${p.photo ? `<img src="photos/${p.photo}-thumb.jpg" alt="${esc(p.alt)}" loading="lazy" decoding="async">` : ''}<div class="ph">user photo</div><div class="ph">user photo</div><div class="ph">google photo</div></div>
-        <div class="srcnote">${p.credit ? 'Photo via Wikimedia Commons. ' : ''}User uploads and Google Maps photos will appear here too.</div>
+        <div class="photos">${placePhotos(p).length > 1
+          ? placePhotos(p).map((x,i)=>`<button type="button" data-photo="${i}" aria-pressed="${i===0}" aria-label="Show photo: ${esc(x.alt)}"><img src="photos/${x.p}-thumb.jpg" alt="" width="240" height="240" loading="lazy" decoding="async"></button>`).join('')
+          : `${p.photo ? `<img src="photos/${p.photo}-thumb.jpg" alt="${esc(p.alt)}" loading="lazy" decoding="async">` : ''}<div class="ph">user photo</div><div class="ph">user photo</div><div class="ph">google photo</div>`}</div>
+        <div class="srcnote">${p.credit ? `Photo${p.more ? 's' : ''} via Wikimedia Commons. ` : ''}User uploads and Google Maps photos will appear here too.</div>
       </div>
       <div class="d-sec" id="d-reviews"><h3>Reviews</h3>
         <div class="empty" style="padding:20px 12px"><b>No reviews yet</b>Reviews will appear here once a reviews source is connected.</div>
@@ -3893,6 +3901,15 @@ function openDetail(id){
   $('dscrim').classList.add('show');
   d.scrollTop = 0;
   $('dclose').addEventListener('click',closeDetail);
+  d.querySelectorAll('[data-photo]').forEach(b => b.addEventListener('click', () => {
+    const x = placePhotos(p)[+b.dataset.photo];
+    const hero = $('dheroimg');
+    hero.src = `photos/${x.p}.jpg`;
+    hero.alt = x.alt;
+    $('dcredit').innerHTML = creditHtml(x);
+    d.querySelectorAll('[data-photo]').forEach(o => o.setAttribute('aria-pressed', o === b));
+    d.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  }));
   $('dclose').focus({preventScroll:true});
   document.dispatchEvent(new CustomEvent('pawspots:detail',{detail:{place:p}}));
 }

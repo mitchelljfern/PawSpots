@@ -71,14 +71,14 @@ To make it real, replace the `db` and `Auth` objects at the top of `account/acco
 
 ## Data
 
-All 361 places are real, imported from two CSVs in `data/`:
+All 1,230 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 141 restaurants and bars, 62 hotels and campgrounds
-- `petstores-dogparks.csv` — 93 dog parks, 11 beaches, 45 trails, 9 pet stores
+- `dogfriendly-california.csv` — 464 restaurants and bars, 373 hotels and campgrounds
+- `petstores-dogparks.csv` — 172 dog parks, 45 beaches, 152 trails, 24 pet stores
 
-The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa) have no Google rating and show "Not rated yet"; each was geocoded with OpenStreetMap Nominatim.
+The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Santa Cruz) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
 
-Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`.
+Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`. Breweries and bars go in `dogfriendly-california.csv` with Type `Bar`.
 
 ### Rebuilding the data
 

@@ -49,7 +49,7 @@ BARS = {
     "Huntington Beach Beer Co.", "Native Son Alehouse", "Cerveza Cito", "Wursthaus",
 }
 
-TYPE_FROM_CSV = {"Restaurant": "restaurant", "Hotel": "hotel",
+TYPE_FROM_CSV = {"Restaurant": "restaurant", "Bar": "bar", "Hotel": "hotel",
                  "Dog Park": "park", "Pet Store": "store",
                  "Beach": "beach", "Trail": "trail"}
 

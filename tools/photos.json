@@ -768,5 +768,165 @@
     "author": "Mike Tilley",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:San_Clemente_Pier_Looking_North_-_panoramio.jpg"
+  },
+  "hotel-casa-del-mar": {
+    "file": "hotel-casa-del-mar.jpg",
+    "place": "Hotel Casa del Mar",
+    "alt": "Hotel Casa del Mar from the beach in Santa Monica",
+    "author": "User2004",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_del_Mar_Santa_Monica.jpg"
+  },
+  "the-beverly-hilton": {
+    "file": "the-beverly-hilton.jpg",
+    "place": "The Beverly Hilton",
+    "alt": "The Beverly Hilton from Wilshire and Santa Monica boulevards",
+    "author": "Jesse Weinstein (JesseW)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Hilton_sign_from_SM_Blvd_and_Wilshire_Blvd.jpg"
+  },
+  "fairmont-century-plaza": {
+    "file": "fairmont-century-plaza.jpg",
+    "place": "Fairmont Century Plaza",
+    "alt": "The curved front of the Fairmont Century Plaza",
+    "author": "Alexis Doine",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Century_Plaza,_Century_City,_Los_Angeles.jpg"
+  },
+  "andaz-west-hollywood": {
+    "file": "andaz-west-hollywood.jpg",
+    "place": "Andaz West Hollywood",
+    "alt": "Andaz West Hollywood on the Sunset Strip in 2009",
+    "author": "Minnaert",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Andaz_WestHollywood2.JPG"
+  },
+  "hilton-universal-city": {
+    "file": "hilton-universal-city.jpg",
+    "place": "Hilton Los Angeles/Universal City",
+    "alt": "The Hilton Los Angeles/Universal City tower above the palms",
+    "author": "Benoît Prieur",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hilton_Los_Angeles-Universal_City_July_2023.jpg"
+  },
+  "sheraton-universal": {
+    "file": "sheraton-universal.jpg",
+    "place": "Sheraton Universal Hotel",
+    "alt": "The Sheraton Universal Hotel in the evening",
+    "author": "Chris Yarzab",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheraton_Universal_(51618048193).jpg"
+  },
+  "joans-on-third": {
+    "file": "joans-on-third.jpg",
+    "place": "Joan's on Third",
+    "alt": "Sidewalk tables at Joan's on Third",
+    "author": "ChildofMidnight",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joan%27s_on_Third_exterior.jpg"
+  },
+  "fred-62": {
+    "file": "fred-62.jpg",
+    "place": "Fred 62",
+    "alt": "Fred 62 on its corner in Los Feliz in 2007",
+    "author": "Carl Lammi (uploaded by Rmalcome)",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Fred_62.jpg"
+  },
+  "hotel-bel-air": {
+    "file": "hotel-bel-air.jpg",
+    "place": "Hotel Bel-Air",
+    "alt": "The covered bridge at the entrance to the Hotel Bel-Air in 2004",
+    "author": "Alan Light",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Bel_Air,_Entrance.jpg"
+  },
+  "four-seasons-westlake-village": {
+    "file": "four-seasons-westlake-village.jpg",
+    "place": "Four Seasons Hotel Westlake Village",
+    "alt": "The main entrance of the Four Seasons Hotel Westlake Village",
+    "author": "Patrick Pelletier",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Westlake_Village_2013_Front.jpg"
+  },
+  "sepulveda-basin-dog-park": {
+    "file": "sepulveda-basin-dog-park.jpg",
+    "place": "Sepulveda Basin Dog Park",
+    "alt": "Dogs playing at the Sepulveda Basin off-leash dog park",
+    "author": "Cbl62",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sepulveda_Off-Leash_Dog_Park.JPG"
+  },
+  "el-dorado-dog-park": {
+    "file": "el-dorado-dog-park.jpg",
+    "place": "El Dorado Dog Park",
+    "alt": "The El Dorado Dog Park sign at the park entrance in Long Beach",
+    "author": "Northwalker",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_El_Dorado_Park,_Long_Beach,_California.jpg"
+  },
+  "franklin-canyon-park": {
+    "file": "franklin-canyon-park.jpg",
+    "place": "Franklin Canyon Park",
+    "alt": "Heavenly Pond in Franklin Canyon Park",
+    "author": "Zigzig20s",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heavenly_Pond_in_Franklin_Canyon_Park,_Los_Angeles,_California.JPG"
+  },
+  "old-zoo-loop": {
+    "file": "old-zoo-loop.jpg",
+    "place": "Old Zoo Loop",
+    "alt": "Old cages at the abandoned Griffith Park Zoo",
+    "author": "Junkyardsparkle",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cages_at_griffith_park_zoo.jpg"
+  },
+  "rocky-oaks": {
+    "file": "rocky-oaks.jpg",
+    "place": "Rocky Oaks",
+    "alt": "Frost on the grass beside the pond at Rocky Oaks",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocky_Oaks_Pond_(31980564174).jpg"
+  },
+  "san-vicente-mountain-park": {
+    "file": "san-vicente-mountain-park.jpg",
+    "place": "San Vicente Mountain Park",
+    "alt": "The old Nike missile site and its tower at San Vicente Mountain Park",
+    "author": "JeremyaGreene",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_LA96C_Nike_Missile_site_in_the_Santa_Monica_Mountains.JPG"
+  },
+  "west-observatory-trail-ferndell": {
+    "file": "west-observatory-trail-ferndell.jpg",
+    "place": "West Observatory Trail from Ferndell",
+    "alt": "The shaded path through Fern Dell in Griffith Park",
+    "author": "Afpeach",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fern_Dell_Area_of_Griffith_Park.jpg"
+  },
+  "zuma-canyon-loop": {
+    "file": "zuma-canyon-loop.jpg",
+    "place": "Zuma Canyon Loop",
+    "alt": "Zuma Canyon from the Ocean View Trail",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuma_Canyon_(20109497828).jpg"
+  },
+  "switzer-falls": {
+    "file": "switzer-falls.jpg",
+    "place": "Switzer Falls",
+    "alt": "Switzer Falls in the San Gabriel Mountains",
+    "author": "Engineerjohn",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Switzer_Falls.jpg"
+  },
+  "upper-las-virgenes-canyon": {
+    "file": "upper-las-virgenes-canyon.jpg",
+    "place": "Upper Las Virgenes Canyon Open Space",
+    "alt": "Green hills at Upper Las Virgenes Canyon",
+    "author": "Cbl62",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_at_Upper_Las_Virgenes_Canyon.JPG"
   }
 }

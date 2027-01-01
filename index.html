@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PawSpots — Dog-friendly places near you</title>
-<meta name="description" content="Find dog-friendly restaurants, bars, hotels, dog parks and pet shops across California and Lake Tahoe — with clear inside or patio-only indicators, dog amenities and ratings.">
+<meta name="description" content="Find dog-friendly restaurants, bars, hotels, dog parks and pet shops — with clear inside or patio-only indicators, dog amenities and ratings.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#317a45">
 
@@ -18,14 +18,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PawSpots">
 <meta property="og:url" content="https://pawspots.netlify.app/">
-<meta property="og:title" content="PawSpots — Dog-friendly places across California and Lake Tahoe">
+<meta property="og:title" content="PawSpots — Dog-friendly places near you">
 <meta property="og:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and ratings.">
 <meta property="og:image" content="https://pawspots.netlify.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PawSpots — dog-friendly places across California and Lake Tahoe">
+<meta property="og:image:alt" content="PawSpots — dog-friendly places near you">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PawSpots — Dog-friendly places across California and Lake Tahoe">
+<meta name="twitter:title" content="PawSpots — Dog-friendly places near you">
 <meta name="twitter:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and ratings.">
 <meta name="twitter:image" content="https://pawspots.netlify.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -144,6 +144,7 @@ svg{flex:none;vertical-align:-2px}
 .fb{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px}
 .fb.full{background:var(--green-soft);color:var(--green-dark)}
 .fb.patio{background:var(--amber-soft);color:var(--amber-text)}
+.fb.covered,.d-banner.covered{background:oklch(0.95 0.025 240);color:oklch(0.42 0.1 245)}
 .amset{display:flex;gap:4px}
 /* Amenity chips are colour-coded per amenity. Each .am-* sets the trio of
    custom properties; everything else reads them, so the list, the detail grid
@@ -4265,10 +4266,14 @@ const AREAS = [
  {q:'Lake Tahoe',zip:'',lat:39.0900,lng:-120.0400,z:10},{q:'Palisades Tahoe',zip:'96146',lat:39.1970,lng:-120.2350,z:13},
  {q:'Sierra-at-Tahoe',zip:'95735',lat:38.8100,lng:-120.0550,z:11}
 ];
+/* 'IL' from '…, Chicago, IL 60614'. Towns are matched on name and state, so
+   same-named towns in two states stay apart. Entries above without st are CA. */
+const stateOf = p => (p.addr.match(/, ([A-Z]{2})(?: \d{5})?$/)||[,'CA'])[1];
+const STATE_COUNT = new Set(PLACES.map(stateOf)).size;
 /* Any other town with a listing is searchable too, centred on its places. */
 for(const p of PLACES){
-  const a = AREAS.find(a=>a.q===p.city);
-  if(!a) AREAS.push({q:p.city,zip:(p.addr.match(/\d{5}$/)||[''])[0],lat:p.lat,lng:p.lng,z:13,n:1,st:/, NV\b/.test(p.addr)?'NV':'CA'});
+  const a = AREAS.find(a=>a.q===p.city && (a.st||'CA')===stateOf(p));
+  if(!a) AREAS.push({q:p.city,zip:(p.addr.match(/\d{5}$/)||[''])[0],lat:p.lat,lng:p.lng,z:13,n:1,st:stateOf(p)});
   else if(a.n){ a.lat += (p.lat-a.lat)/++a.n; a.lng += (p.lng-a.lng)/a.n; a.zip = a.zip || (p.addr.match(/\d{5}$/)||[''])[0]; }
 }
 const byId = new Map(PLACES.map(p=>[p.id,p]));
@@ -4283,7 +4288,8 @@ window.PawSpots = {places:PLACES, byId, extraFilter:null,
 const FEAT_CAP = 5;
 const state = {
   types:new Set(), friendly:'any', amen:new Set(), minRating:0, maxDist:0, allFeat:false,
-  // Default view spans the whole dataset — San Diego up to Fort Bragg and Lake Tahoe.
+  // Distances are measured from here until the visitor picks an area or shares
+  // a location; the map itself opens on every place we list (see below).
   center:{lat:36.10,lng:-119.60}, centerLabel:null, selected:null,
   // {s,w,n,e} once the visitor presses "Search this area"; the list is then
   // limited to that box. Map pins stay everywhere so other areas stay findable.
@@ -4302,6 +4308,7 @@ const map = hasLeaflet
   ? L.map('map',{zoomControl:false}).setView([state.center.lat,state.center.lng],6)
   : {on(){},flyTo(){},setView(){},invalidateSize(){}};
 if(hasLeaflet){
+  map.fitBounds(L.latLngBounds(PLACES.map(p=>[p.lat,p.lng])),{padding:[36,36],animate:false});
   L.control.zoom({position:'bottomright'}).addTo(map);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:19}).addTo(map);
 } else {
@@ -4313,10 +4320,10 @@ const markers = new Map();
 const pinSize = p => p.featured ? 40 : 32;
 function pinHtml(p, sel){
   const feat = p.featured;
-  const bg = feat ? 'oklch(0.75 0.14 75)' : (p.friendly==='full' ? 'oklch(0.52 0.11 150)' : '#fff');
+  const bg = feat ? 'oklch(0.75 0.14 75)' : (p.friendly==='full' ? 'oklch(0.52 0.11 150)' : p.friendly==='covered' ? 'oklch(0.90 0.05 240)' : '#fff');
   const fg = feat ? 'oklch(0.30 0.05 75)' : (p.friendly==='full' ? '#fff' : 'oklch(0.52 0.11 150)');
   const size = pinSize(p);
-  const border = p.friendly==='patio' && !feat ? 'border:2.5px solid oklch(0.52 0.11 150);' : '';
+  const border = p.friendly!=='full' && !feat ? 'border:2.5px solid oklch(0.52 0.11 150);' : '';
   const glyph = feat ? PAW(fg,20) : TICON(p.type,fg,15);
   return `<div class="pin ${sel?'sel':''}" style="width:${size}px;height:${size}px;border-radius:50% 50% 50% 4px;transform-origin:bottom left;background:${bg};${border}display:grid;place-items:center;rotate:0deg">${glyph}</div>`;
 }
@@ -4398,7 +4405,9 @@ function filtered(ignoreArea){
   return PLACES.filter(p=>
     (ignoreArea || inArea(p)) &&
     (!state.types.size || state.types.has(p.type)) &&
-    (state.friendly==='any' || p.friendly===state.friendly) &&
+    (state.friendly==='any' || p.friendly===state.friendly ||
+      // A covered, heated patio is still a patio, and it also counts as "feels indoors".
+      (p.friendly==='covered' && state.friendly!=='full') || (p.friendly==='full' && state.friendly==='covered')) &&
     [...state.amen].every(a=>p.amen.includes(a)) &&
     // Unrated places can't satisfy a minimum rating, but must survive "Any".
     (!state.minRating || (p.rating != null && p.rating >= state.minRating)) &&
@@ -4431,6 +4440,8 @@ function friendlyInfo(p){
     title:'Dogs OK inside', body:'Dogs have been welcomed indoors here. Rules can change, so ask the staff before you walk in.'};
   if(p.friendly==='full') return {cls:'full', icon:CHECK, label:'Inside + outside',
     title:'Fully dog-friendly', body:'Dogs are welcome inside and outside.'};
+  if(p.friendly==='covered') return {cls:'covered', icon:ICONS.shade, label:'Heated, covered patio',
+    title:'Feels like indoors', body:'Dogs are welcome on a covered or enclosed patio with heat, but not in the main room. Ask if it is open and heated today.'};
   return {cls:'patio', icon:ICONS.shade, label:'Patio only',
     title:'Patio only', body:'Dogs are welcome on the outdoor patio, but not inside.'};
 }
@@ -4470,7 +4481,7 @@ function renderList(){
       : '<div class="empty"><b>No places match</b>Try widening your filters or searching a different area.</div>');
   $('areabar').hidden = !state.area;
 
-  const countText = `${list.length} place${list.length===1?'':'s'}${state.area?' in this map area':state.centerLabel?` near ${state.centerLabel}`:' across California and Lake Tahoe'}`;
+  const countText = `${list.length} place${list.length===1?'':'s'}${state.area?' in this map area':state.centerLabel?` near ${state.centerLabel}`:` in ${STATE_COUNT} states`}`;
   $('listcount').textContent = countText;
   $('live').textContent = countText;
 
@@ -4595,7 +4606,7 @@ function detailHtml(p){
         ? `<span class="rate" aria-label="Rated ${p.rating} out of 5">${STAR(1,14)}<b>${p.rating}</b></span><span class="gdot">${p.reviews.toLocaleString()} Google reviews</span>`
         : `<span class="unrated">Not rated yet</span>`}<span aria-hidden="true">·</span><span class="rate" style="font-weight:500;color:var(--ink-2)">${TICON(p.type,'currentColor',14)}${TYPES[p.type]}</span><span aria-hidden="true">·</span><span>${esc(p.city)} — ${fmtDist(dist(p))}</span></div>
       <div class="d-banner ${friendlyInfo(p).cls}">
-        <span class="ic" style="color:${friendlyInfo(p).cls==='full'?'oklch(0.45 0.1 150)':'oklch(0.55 0.12 70)'}">${friendlyInfo(p).icon}</span>
+        <span class="ic" style="color:${friendlyInfo(p).cls==='full'?'oklch(0.45 0.1 150)':friendlyInfo(p).cls==='covered'?'oklch(0.42 0.1 245)':'oklch(0.55 0.12 70)'}">${friendlyInfo(p).icon}</span>
         <div><b>${friendlyInfo(p).title}</b>${friendlyInfo(p).body}</div>
       </div>
       <p style="margin:0;color:var(--ink-2)">${esc(p.blurb)}</p>
@@ -4753,7 +4764,7 @@ function optRow(containerId, options, get, set, multi){
   });
 }
 function renderFilterPanel(){
-  optRow('f-friendly',[['any','Any'],['full','Dogs OK inside'],['patio','Patio OK']],()=>draft.friendly,v=>draft.friendly=v,false);
+  optRow('f-friendly',[['any','Any'],['full','Dogs OK inside'],['covered','Inside or heated, covered patio'],['patio','Patio OK']],()=>draft.friendly,v=>draft.friendly=v,false);
   optRow('f-amen',Object.entries(AMEN).filter(([a])=>PLACES.some(p=>p.amen.includes(a))),()=>draft.amen,v=>draft.amen.has(v)?draft.amen.delete(v):draft.amen.add(v),true);
   optRow('f-rating',[[0,'Any'],[4,'4.0+'],[4.5,'4.5+']],()=>draft.minRating,v=>draft.minRating=v,false);
   // Nothing is rated until a reviews source is connected, so hide the whole

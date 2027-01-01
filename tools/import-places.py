@@ -54,7 +54,7 @@ BARS = {
 }
 
 TYPE_FROM_CSV = {"Restaurant": "restaurant", "Bar": "bar", "Hotel": "hotel",
-                 "Dog Park": "park", "Pet Store": "store",
+                 "Dog Park": "park", "Pet Store": "store", "Mall": "mall",
                  "Beach": "beach", "Trail": "trail"}
 
 # Beaches and trails say in their Notes whether dogs may be off-leash, as a
@@ -82,6 +82,10 @@ def yes(value):
     'No', 'Varies' and 'N/A' do not — a half-shaded patio should not show the
     same badge as a fully shaded one."""
     return (value or "").strip().lower().startswith("yes")
+
+
+# A way to cool a patio down in summer, mentioned anywhere in the seating or notes.
+MIST = re.compile(r"\bmisters\b|\b(?:with|and|ceiling) fans\b", re.I)
 
 
 def num(value):
@@ -148,6 +152,8 @@ def food_and_lodging():
                 amen.append("shade")
             if yes(r["Off-Leash Area"]):
                 amen.append("offleash")
+            if kind != "hotel" and MIST.search(seating + ";" + r["Notes"]):
+                amen.append("mist")
             # Hotel rows put bedding in the Water Bowls column ("Yes - plus bed,
             # mat, courtesy bags"), which is where the dog-bed signal lives.
             if kind == "hotel" and re.search(r"bed|mat\b|bedding", r["Water Bowls"], re.I):
@@ -171,6 +177,10 @@ def food_and_lodging():
                 reviews=num(r["Google Reviews"]),
                 fee=None if fee in ("", "N/A") else fee,
                 blurb=" ".join(b for b in blurb if b),
+                # Out of the heat: food places that let dogs in, and hotel rooms,
+                # but not the campgrounds that share the Hotel type.
+                indoor="INDOORS" in seating or (
+                    kind == "hotel" and not re.search(r"camp|\bRV\b|tent|yurt", seating, re.I)),
                 featured=yes(menu), key=name,
             ))
     return rows
@@ -204,15 +214,22 @@ def parks_and_stores():
                     amen.append("fenced")
                 if yes(r["Separate Small/Large Areas"]):
                     amen.append("smalldog")
-            else:
+            elif kind == "store":
                 if yes(r["Self-Serve Dog Wash"]):
                     amen.append("wash")
                 if yes(r["Raw Food / Fresh Treats"]):
                     amen.append("raw")
 
             blurb = []
-            if kind in ("park", "beach", "trail"):
-                surface = r["Surface"].strip()
+            surface = r["Surface"].strip()
+            # INDOORS in capitals marks an indoor dog park, or a mall or big
+            # store where dogs walk around inside. Malls keep "INDOORS" or
+            # "Open-air" in the Surface column. Pet stores are always indoors.
+            indoor = kind == "store" or "INDOORS" in surface
+            surface = surface.replace("INDOORS", "indoors")
+            if kind == "mall":
+                blurb.append(sentence(surface))
+            elif kind in ("park", "beach", "trail"):
                 if surface and surface != "N/A":
                     blurb.append(sentence(f"Surface: {surface}"))
                 if no(r["Water"]):
@@ -235,7 +252,7 @@ def parks_and_stores():
                 addr=r["Location"].strip(), rating=num(r["Google Rating"]),
                 reviews=num(r["Google Reviews"]), fee=None,
                 blurb=" ".join(b for b in blurb if b),
-                featured=featured, key=name,
+                indoor=indoor, featured=featured, key=name,
             ))
     return rows
 
@@ -263,6 +280,8 @@ def render(places):
             fields.append(f"reviews:{int(p['reviews'] or 0)}")
         fields += [f"friendly:{js(p['friendly'])}", f"amen:{js(p['amen'])}",
                    f"featured:{js(p['featured'])}"]
+        if p["indoor"]:
+            fields.append("indoor:true")
         if p["fee"]:
             fields.append(f"fee:{js(p['fee'])}")
         photos = BY_PLACE.get(p["key"], [])

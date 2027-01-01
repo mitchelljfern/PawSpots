@@ -295,6 +295,19 @@ svg{flex:none;vertical-align:-2px}
 .nl .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .nl-done{text-align:center;padding:8px 0 4px}
 .nl-done .nl-mark{margin:0 auto 12px;background:var(--green-soft)}
+/* ---------- add photos ---------- */
+#ap{max-height:min(92dvh,760px);overflow-y:auto;overscroll-behavior:contain}
+#ap select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);margin-bottom:12px}
+#ap select:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+#ap .ap-pick{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px;border:1.5px dashed oklch(0.75 0.08 150);border-radius:12px;background:var(--green-soft);color:var(--green-dark);font-size:14px;cursor:pointer;margin-bottom:12px;text-align:center}
+#ap .ap-pick:focus-within{outline:3px solid var(--green);outline-offset:2px}
+#ap .ap-pick input{position:absolute;opacity:0;width:1px;height:1px}
+.ap-prev{display:flex;gap:8px;margin-bottom:12px}
+.ap-prev:empty{display:none}
+.ap-prev img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+#ap .ap-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.45;margin:2px 0 10px;cursor:pointer}
+#ap .ap-ok input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--green)}
+.ap-cta{display:block;margin-top:10px;padding:11px 0;color:var(--green-dark);font-size:14px;text-align:left;text-decoration:underline;text-underline-offset:3px}
 /* ---------- empty ---------- */
 .empty{text-align:center;padding:40px 20px;color:var(--ink-3)}
 .empty b{display:block;color:var(--ink-2);font-size:15px;margin-bottom:4px}
@@ -415,6 +428,46 @@ svg{flex:none;vertical-align:-2px}
   <div class="detail" id="detail" role="dialog" aria-modal="true" aria-label="Place details" tabindex="-1"></div>
   <p class="sr-only" role="status" aria-live="polite" id="live"></p>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Photo submissions from owners and photographers. Also a Netlify form, so
+       it stays in the static markup too; each file needs its own named field.
+       Submissions land under Forms > place-photos and nothing is published
+       until someone has checked it. -->
+  <div class="nl-wrap" id="ap-wrap">
+    <div class="nl-back" id="ap-back"></div>
+    <div class="nl" id="ap" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="ap-title">
+      <button type="button" class="nl-close" id="ap-close" aria-label="Close photo form"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div id="ap-formwrap">
+        <h2 id="ap-title">Add photos</h2>
+        <p class="lede">Free for every listing. We check each photo before it goes up.</p>
+        <form name="place-photos" id="ap-form" method="POST" action="/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="place-photos">
+          <input type="hidden" name="place" id="ap-place">
+          <input type="hidden" name="address" id="ap-address">
+          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div hidden><input type="file" name="photo1"><input type="file" name="photo2"><input type="file" name="photo3"></div>
+          <label class="ap-pick"><span id="ap-picktext">Choose up to 3 photos</span><input type="file" id="ap-files" accept="image/jpeg,image/png,image/webp" multiple></label>
+          <div class="ap-prev" id="ap-prev"></div>
+          <label for="ap-role">You are</label>
+          <select id="ap-role" name="role"><option>The owner or manager</option><option>The photographer</option></select>
+          <label for="ap-credit">Photo credit</label>
+          <input type="text" id="ap-credit" name="credit" autocomplete="organization" placeholder="Business or photographer name">
+          <label for="ap-email">Email</label>
+          <input type="email" id="ap-email" name="email" required autocomplete="email" placeholder="you@example.com">
+          <label class="ap-ok"><input type="checkbox" id="ap-consent" name="permission" value="I own these photos or have the right to share them. PawSpots may show, crop and resize them on its site, with credit, free of charge, until I ask for them to be removed."><span>I own these photos or have the right to share them. PawSpots may show, crop and resize them on its site, with credit, free of charge, until I ask for them to be removed.</span></label>
+          <button type="submit" class="btn primary" id="ap-submit">Send photos</button>
+          <p class="err" id="ap-err" role="alert"></p>
+        </form>
+        <p class="fine">We only use your email to ask about these photos.</p>
+      </div>
+      <div class="nl-done" id="ap-done" hidden>
+        <div class="nl-mark" id="ap-donemark"></div>
+        <h2 id="ap-donetitle" style="padding-right:0">Thanks, we got them</h2>
+        <p class="lede">We’ll check your photos and add them to the listing.</p>
+        <button type="button" class="btn primary" id="ap-ok">Done</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Newsletter signup. Netlify Forms finds this form in the static HTML at
        deploy time (data-netlify), so it has to stay in the markup rather than
@@ -4551,8 +4604,9 @@ function detailHtml(p){
       <div class="d-sec"><h3>Photos</h3>
         <div class="photos">${placePhotos(p).length > 1
           ? placePhotos(p).map((x,i)=>`<button type="button" data-photo="${i}" aria-pressed="${i===0}" aria-label="Show photo: ${esc(x.alt)}"><img src="photos/${x.p}-thumb.jpg" alt="" width="240" height="240" loading="lazy" decoding="async"></button>`).join('')
-          : `${p.photo ? `<img src="photos/${p.photo}-thumb.jpg" alt="${esc(p.alt)}" loading="lazy" decoding="async">` : ''}<div class="ph">user photo</div><div class="ph">user photo</div><div class="ph">google photo</div>`}</div>
-        <div class="srcnote">${p.credit ? `Photo${p.more ? 's' : ''} via Wikimedia Commons. ` : ''}User uploads and Google Maps photos will appear here too.</div>
+          : `${p.photo ? `<img src="photos/${p.photo}-thumb.jpg" alt="${esc(p.alt)}" loading="lazy" decoding="async">` : ''}<div class="ph">photo</div><div class="ph">photo</div><div class="ph">photo</div>`}</div>
+        ${p.credit ? `<div class="srcnote">Photo${p.more ? 's' : ''} via Wikimedia Commons.</div>` : ''}
+        <button type="button" class="ap-cta" data-addphoto>${['park','beach','trail'].includes(p.type) ? 'Have a photo of this place? Add it' : 'Own this business? Add your photos'}</button>
       </div>
       <div class="d-sec" id="d-reviews"><h3>Reviews</h3>
         <div class="empty" style="padding:20px 12px"><b>No reviews yet</b>Reviews will appear here once a reviews source is connected.</div>
@@ -4560,7 +4614,7 @@ function detailHtml(p){
       <div class="d-actions">
         <button class="btn primary" style="background:var(--green);color:#fff">Directions</button>
         <button class="btn">Website</button>
-        <button class="btn">Add photo</button>
+        <button class="btn" data-addphoto>Add photo</button>
       </div>
       <div class="srcnote" style="text-align:center;padding-bottom:10px">${esc(p.addr)}</div>
     </div>`;
@@ -4586,6 +4640,7 @@ function openDetail(id){
     d.querySelectorAll('[data-photo]').forEach(o => o.setAttribute('aria-pressed', o === b));
     d.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
   }));
+  d.querySelectorAll('[data-addphoto]').forEach(b => b.addEventListener('click', () => openAddPhotos(p)));
   $('dclose').focus({preventScroll:true});
   document.dispatchEvent(new CustomEvent('pawspots:detail',{detail:{place:p}}));
 }
@@ -4861,6 +4916,7 @@ sheetHead.addEventListener('keydown',e=>{
 /* ============ global keyboard ============ */
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
+    if(apIsOpen()) return closeAddPhotos();
     if(nlIsOpen()) return closeNewsletter();
     if($('detail').classList.contains('show')) return closeDetail();
     if(filtersOpen()) return closeFilters();
@@ -4869,7 +4925,8 @@ document.addEventListener('keydown',e=>{
     if(!DESKTOP.matches && sheet.classList.contains('open')) return setSheet(false);
   }
   if(e.key==='Tab'){
-    if(nlIsOpen()) trap($('nl'),e);
+    if(apIsOpen()) trap($('ap'),e);
+    else if(nlIsOpen()) trap($('nl'),e);
     else if($('detail').classList.contains('show')) trap($('detail'),e);
     else if(filtersOpen()) trap($('fpanel'),e);
   }
@@ -5086,6 +5143,98 @@ $('nl-form').addEventListener('submit',async e=>{
   }
 });
 if(store.get(NL_KEY) === 'subscribed') $('nl-open').hidden = true;
+
+/* ============ add photos ============
+   Photos are shrunk in the browser to 1600px JPEGs, which keeps three of them
+   well under Netlify's 8 MB request limit and drops location metadata. */
+const AP_MAX = 3;
+let apPhotos = [], apLastFocus = null, apBusy = false, apRun = 0;
+$('ap-donemark').innerHTML = PAW('oklch(0.52 0.11 150)',24);
+function apIsOpen(){ return $('ap-wrap').classList.contains('show'); }
+function apClearPhotos(){
+  apRun++;
+  apPhotos = [];
+  $('ap-prev').querySelectorAll('img').forEach(i=>URL.revokeObjectURL(i.src));
+  $('ap-prev').innerHTML = '';
+  $('ap-files').value = '';
+  $('ap-picktext').textContent = `Choose up to ${AP_MAX} photos`;
+}
+function openAddPhotos(p){
+  apLastFocus = document.activeElement;
+  if($('ap-place').value !== p.name || $('ap-address').value !== p.addr || !$('ap-done').hidden){
+    $('ap-form').reset(); apClearPhotos();
+  }
+  $('ap-title').textContent = `Add photos of ${p.name}`;
+  $('ap-place').value = p.name; $('ap-address').value = p.addr;
+  $('ap-err').textContent = '';
+  $('ap-formwrap').hidden = false; $('ap-done').hidden = true;
+  $('ap').setAttribute('aria-labelledby','ap-title');
+  $('ap').scrollTop = 0;
+  $('ap-wrap').classList.add('show');
+  setTimeout(()=>$('ap').focus({preventScroll:true}), 60);
+}
+function closeAddPhotos(){
+  if(apBusy) return;
+  $('ap-wrap').classList.remove('show');
+  if(apLastFocus && document.contains(apLastFocus)) apLastFocus.focus({preventScroll:true});
+  apLastFocus = null;
+}
+function apShrink(file){
+  return new Promise((ok, no)=>{
+    if(!/^image\/(jpeg|png|webp)$/.test(file.type)) return no(new Error('Please choose JPEG, PNG or WebP photos.'));
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = ()=>{
+      const k = Math.min(1, 1600/Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth*k); c.height = Math.round(img.naturalHeight*k);
+      const x = c.getContext('2d');
+      x.fillStyle = '#fff'; x.fillRect(0,0,c.width,c.height); x.drawImage(img,0,0,c.width,c.height);
+      URL.revokeObjectURL(url);
+      c.toBlob(b=>b ? ok(b) : no(new Error('That photo could not be read.')), 'image/jpeg', .85);
+    };
+    img.onerror = ()=>{ URL.revokeObjectURL(url); no(new Error('That photo could not be read.')); };
+    img.src = url;
+  });
+}
+$('ap-files').addEventListener('change',async e=>{
+  const files = [...e.target.files], err = $('ap-err');
+  if(!files.length) return;
+  apClearPhotos(); err.textContent = '';
+  const run = apRun;
+  try{
+    const out = await Promise.all(files.slice(0,AP_MAX).map(apShrink));
+    if(run !== apRun) return;
+    apPhotos = out;
+    out.forEach((b,i)=>{ const im = new Image(); im.alt = `Photo ${i+1} to send`; im.src = URL.createObjectURL(b); $('ap-prev').appendChild(im); });
+    $('ap-picktext').textContent = `${out.length} photo${out.length>1?'s':''} ready. Tap to change`;
+    if(files.length > AP_MAX) err.textContent = `You can send ${AP_MAX} at a time, so we kept the first ${AP_MAX}.`;
+  }catch(x){ if(run === apRun) err.textContent = x.message; }
+});
+$('ap-close').addEventListener('click',closeAddPhotos);
+$('ap-back').addEventListener('click',closeAddPhotos);
+$('ap-ok').addEventListener('click',closeAddPhotos);
+$('ap-form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(apBusy) return;
+  const err = $('ap-err'), btn = $('ap-submit'), bad = (m,el)=>{ err.textContent = m; el.focus(); };
+  if(!apPhotos.length) return bad('Please choose at least one photo.', $('ap-files'));
+  if(!$('ap-credit').value.trim()) return bad('Please add a name for the photo credit.', $('ap-credit'));
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('ap-email').value.trim())) return bad('Please enter a valid email address.', $('ap-email'));
+  if(!$('ap-consent').checked) return bad('Please tick the box so we’re allowed to use your photos.', $('ap-consent'));
+  err.textContent = ''; apBusy = true; btn.disabled = true; btn.textContent = 'Sending…';
+  try{
+    const fd = new FormData(e.target);
+    for(let i=1;i<=AP_MAX;i++){ fd.delete('photo'+i); if(apPhotos[i-1]) fd.append('photo'+i, apPhotos[i-1], `photo${i}.jpg`); }
+    const res = await fetch('/', {method:'POST', body:fd});
+    if(!res.ok) throw new Error(res.status);
+    $('ap-formwrap').hidden = true; $('ap-done').hidden = false;
+    $('ap').setAttribute('aria-labelledby','ap-donetitle');
+    $('ap-ok').focus({preventScroll:true});
+  }catch(_){
+    err.textContent = 'Something went wrong. Please try again in a moment.';
+  }finally{
+    apBusy = false; btn.disabled = false; btn.textContent = 'Send photos';
+  }
+});
 
 /* ============ init ============ */
 applyHeadRole();

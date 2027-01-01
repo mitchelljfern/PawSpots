@@ -1000,5 +1000,13 @@
     "author": "Tony Hisgett",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Chateau_Marmont_Hollywood_(15061611393).jpg"
+  },
+  "georgian-hotel": {
+    "file": "georgian-hotel.jpg",
+    "place": "The Georgian Hotel",
+    "alt": "The turquoise front and rooftop sign of The Georgian Hotel, 2019",
+    "author": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Facade_of_The_Georgian_Hotel_-_Santa_Monica_-_California_-_USA_-_01_(47130376062).jpg"
   }
 }

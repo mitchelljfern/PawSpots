@@ -2026,7 +2026,7 @@ Restaurant,Rivers and Roads Coffee,Colorado,"2539 Bruce Randolph Ave, Denver, CO
 Restaurant,Huckleberry Roasters Sunnyside,Colorado,"4301 Pecos St, Denver, CO 80211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee roaster
 Restaurant,The Weathervane Cafe,Colorado,"1725 E 17th Ave, Denver, CO 80218",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cafe near City Park
 Restaurant,Snooze Ballpark,Colorado,"2262 Larimer St, Denver, CO 80205",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Breakfast and brunch
-Restaurant,Bacon Social House South Broadway,Colorado,"2100 S Broadway, Denver, CO 80205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brunch
+Restaurant,Bacon Social House South Broadway,Colorado,"2160 S Broadway, Denver, CO 80210",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brunch
 Restaurant,Olive & Finch,Colorado,"1552 E 17th Ave, Denver, CO 80218",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,All-day cafe
 Restaurant,Wash Perk,Colorado,"853 E Ohio Ave, Denver, CO 80209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee shop near Washington Park
 Restaurant,Mezcal,Colorado,"3230 E Colfax Ave, Denver, CO 80206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican restaurant
@@ -2445,3 +2445,44 @@ Hotel,Fletcher View Campground,Las Vegas,"Kyle Canyon Rd, Mount Charleston, NV",
 Hotel,Hilltop Campground Mount Charleston,Las Vegas,"Deer Creek Rd, Mount Charleston, NV",,,Campsites,No,N/A,No,N/A,N/A,Campsite fee only; Keep dogs leashed,"Seasonal, usually open in the warm months; Up on Mount Charleston, often 20 to 30 degrees cooler than Las Vegas in summer"
 Hotel,McWilliams Campground,Las Vegas,"Lee Canyon Rd, Mount Charleston, NV",,,Campsites,No,N/A,No,N/A,N/A,Campsite fee only; Keep dogs leashed,"Seasonal, usually open in the warm months; Up on Mount Charleston, often 20 to 30 degrees cooler than Las Vegas in summer"
 Hotel,Red Rock Canyon Campground,Las Vegas,"Moenkopi Rd, Las Vegas, NV",,,Campsites,No,N/A,No,N/A,N/A,"About $20 per site, no pet fee","Closest campground to Red Rock Canyon; Very little shade; Has closed in summer, so check first"
+Bar,Fraser River Beer Co,Colorado,"218 E Eisenhower Dr, Fraser, CO 80442",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Brewery with a food truck; Policy is from a dog travel listing, so ask the staff before going in"
+Bar,Camber Brewing,Colorado,"365 N Zerex St, Fraser, CO 80442",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Brewery; Back patio; Policy is from a dog travel listing, so ask the staff before going in"
+Bar,Vicious Cycle Brewing,Colorado,"751 S Zerex St, Fraser, CO 80442",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery
+Bar,Fraser Valley Distilling,Colorado,"410 N Zerex St, Fraser, CO 80442",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Distillery; Covered sidewalk patio
+Bar,Hideaway Park Brewery,Colorado,"78927 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery downtown
+Restaurant,Randi's Grill & Pub,Colorado,"78521 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Irish-style pub
+Restaurant,Hernando's Pizza Pub,Colorado,"78199 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pizza; Patio is uncovered and open in the warm months
+Restaurant,The Ditch on 40,Colorado,"78941 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Upstairs patio, open in the warm months"
+Restaurant,Rudi's Deli,Colorado,"78737 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deli; Two tables on a covered patio
+Restaurant,Goodys Mountain Creperie,Colorado,"125 Parry Peak Way, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Sweet and savory crepes and coffee; Order inside, so someone has to wait outside with your dog"
+Restaurant,Lime - An American Cantina Winter Park,Colorado,"135 Parry Peak Way, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican food in the resort village
+Bar,Idlewild Spirits,Colorado,"78737 US-40, Winter Park, CO 80482",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Distillery and restaurant; Call to check the patio is open for the season
+Restaurant,Sagebrush BBQ & Grill,Colorado,"1101 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Barbecue; Big shaded patio
+Bar,The World's End Brewpub,Colorado,"813 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewpub
+Restaurant,Not-Cho Mama's,Colorado,"828 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican food; Patio tables with umbrellas; Open for the season only
+Restaurant,Firefly Pizzeria,Colorado,"826 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pizza
+Restaurant,Cy's Deli,Colorado,"717 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deli
+Restaurant,Charlie's Sports Bar & Grill,Colorado,"1120 Lake Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deck by the lake
+Restaurant,One Love Rum Kitchen,Colorado,"928 Grand Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Caribbean food
+Restaurant,The Wake Coffee Shop,Colorado,"1246 Lake Ave, Grand Lake, CO 80447",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee by the lake
+Restaurant,Brickhouse 40,Colorado,"320 E Agate Ave, Granby, CO 80446",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Small patio with umbrellas
+Restaurant,Maverick's Grille,Colorado,"15 E Agate Ave, Granby, CO 80446",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large patio with hill views
+Restaurant,Grand Elk Grille,Colorado,"1300 Ten Mile Dr, Granby, CO 80446",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"At the golf club; Patio is at the staff's discretion, so call first"
+Hotel,Gravity Haus Winter Park,Colorado,"78869 US-40, Winter Park, CO 80482",,,Rooms,No,N/A,No,N/A,N/A,"About $35 to $50 per pet per night, listings disagree; Up to 3 pets; Confirm when booking","Downtown, across from Hideaway Park"
+Hotel,Winter Park Mountain Lodge,Colorado,"81699 US-40, Winter Park, CO 80482",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night, plus a $150 deposit; Up to 2 dogs, 80 pounds max; Confirm when booking",Across the highway from Winter Park Resort
+Hotel,Best Western Alpenglo Lodge,Colorado,"78665 US-40, Winter Park, CO 80482",,,Rooms,No,N/A,No,N/A,N/A,"About $20 per pet per night, plus a $100 deposit; Up to 2 dogs; Confirm when booking",
+Hotel,Winter Park Chateau,Colorado,"405 Lions Gate Dr, Winter Park, CO 80482",,,Rooms,No,N/A,No,N/A,N/A,"About $100 per stay, plus a $250 deposit; 1 dog, 75 pounds max; Confirm when booking",Bed and breakfast
+Hotel,Holiday Inn Express Fraser Winter Park,Colorado,"108 Zerex St, Fraser, CO 80442",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for one pet or $100 for two per stay; Up to 2 pets; Weight limit is 80 pounds on the hotel's site, lower on some listings; Confirm when booking",Pets need a crate
+Hotel,Devil's Thumb Ranch Resort & Spa,Colorado,"3530 County Rd 83, Tabernash, CO 80478",,,Select cabins and the Peak-to-Peak Ranch house only,No,N/A,No,N/A,N/A,About $50 per pet per night; Up to 2 dogs; Confirm when booking,No dogs in the main lodges; Dogs can't be left alone; Leashed dogs are welcome on the ranch's dog-friendly trails
+Hotel,YMCA Snow Mountain Ranch,Colorado,"1101 County Rd 53, Granby, CO 80446",,,"Some Indian Peaks Lodge rooms, some cabins, yurts and campsites",No,N/A,No,N/A,N/A,"About $25 per day, no pet fee at the campground; Up to 2 pets; Confirm when booking",Dogs stay on leash and out of public buildings; Ask for a pet-friendly unit
+Hotel,Homestead Motel Granby,Colorado,"851 W Agate Ave, Granby, CO 80446",,,Rooms,No,N/A,No,N/A,N/A,"Small pet fee, amount not listed; Confirm when booking",Downtown motel
+Hotel,The Inn at SilverCreek,Colorado,"62927 US-40, Granby, CO 80446",,,"Some units only, so ask for a pet-friendly one",No,N/A,No,N/A,N/A,About $35 pet fee; Up to 2 pets; Confirm when booking,
+Hotel,Sun Outdoors Rocky Mountains,Colorado,"1051 Summit Trail, Granby, CO 80446",,,RV sites and cabins,No,N/A,No,N/A,N/A,About $50 per pet; Up to 2 pets; Confirm when booking,Near the Bark Park dog park
+Hotel,Arapaho Valley Ranch,Colorado,"8992 County Rd 6, Granby, CO 80446",,,Cabins and campsites,No,N/A,No,N/A,N/A,About $25 per night; Confirm when booking,Near Lake Granby and Monarch Lake
+Hotel,Spirit Lake Lodge,Colorado,"829 Grand Ave, Grand Lake, CO 80447",,,Rooms,No,N/A,No,N/A,N/A,About $30 per pet per night; Up to 2 dogs; Confirm when booking,On the Grand Avenue boardwalk
+Hotel,Timberline Inn of Grand Lake,Colorado,"30 River Dr, Grand Lake, CO 80447",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night, listings disagree; Confirm when booking",
+Hotel,Grand Lake Lodge,Colorado,"15500 US-34, Grand Lake, CO 80447",,,Cabins only,No,N/A,No,N/A,N/A,About $50 per pet per stay; Up to 2 dogs; Confirm when booking,"Above the lake, beside Rocky Mountain National Park, where dogs aren't allowed on trails"
+Hotel,Stillwater Campground,Colorado,"8590 US-34, Granby, CO 80446",,,Campsites,No,N/A,No,N/A,N/A,No pet fee listed; Confirm when booking,129 sites on Lake Granby; Dogs on a hand-held leash
+Hotel,Green Ridge Campground,Colorado,"66 County Rd 66, Grand Lake, CO 80447",,,Campsites,No,N/A,No,N/A,N/A,No pet fee listed; Confirm when booking,79 sites on Shadow Mountain Reservoir; Dogs on a hand-held leash
+Hotel,Sunset Point Campground,Colorado,"Arapaho Bay Rd, Granby, CO 80446",,,Campsites,No,N/A,No,N/A,N/A,No pet fee listed,25 first-come sites on Lake Granby; Dogs on a hand-held leash
+Hotel,Willow Creek Campground,Colorado,"County Rd 40, Granby, CO 80446",,,Campsites,No,N/A,No,N/A,N/A,No pet fee listed; Confirm when booking,32 sites on Willow Creek Reservoir; Dogs on a hand-held leash

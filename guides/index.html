@@ -5,11 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dog-friendly guides to US national and state parks | PawSpots</title>
 <meta name="description" content="Where dogs can and cannot go in 31 national parks and 41 state parks across 26 states, including the most visited parks in the country: trails, beaches, campgrounds, lodging and the rules, in plain words.">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#317a45">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="canonical" href="https://pawspots.netlify.app/guides/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PawSpots">
@@ -24,48 +19,55 @@
 <meta name="twitter:title" content="Dog-friendly guides to US national and state parks | PawSpots">
 <meta name="twitter:description" content="Where dogs can and cannot go in 31 national parks and 41 state parks across 26 states, including the most visited parks in the country: trails, beaches, campgrounds, lodging and the rules, in plain words.">
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1791190292222-a7441b987266?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8ZG9nJTIwaGlraW5nJTIwbW91bnRhaW4lMjB0cmFpbHxlbnwwfDB8fHwxNzkxNzY4NDI5fDI&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=80&amp;h=630">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://upload.wikimedia.org">
+<!-- site:head -->
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#317a45">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site/site.css">
+<link rel="stylesheet" href="../account/account.css">
+<script src="../site/site.js" defer></script>
+<script src="../account/account.js" defer></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":".nav a:not([data-tab=map]), .gcard"},"eagerness":"moderate"},{"source":"document","where":{"selector_matches":".nav a[data-tab=map], .logo"},"eagerness":"conservative"}]}</script>
+<!-- /site:head -->
 <link rel="stylesheet" href="../guides/guides.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<!-- site:header guides -->
 <header class="topbar">
-  <a class="logo" href="../"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span>PawSpots</span></a>
+  <a class="logo" href="../" aria-label="PawSpots home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span class="word">PawSpots</span></a>
   <nav class="nav" aria-label="Site">
-    <a href="../"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
-    <a href="../guides/" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
+    <a href="../" data-tab="map"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
+    <a href="../guides/" data-tab="guides" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
+    <a href="../community/" data-tab="community"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Community</a>
   </nav>
-  <button class="textsize" id="textsize" type="button" aria-pressed="false" aria-label="Text size. Tap to change.">Aa</button>
+  <form class="searchwrap" role="search" action="../guides/"><div class="searchbox"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="q">Search parks by name, state or town</label><input id="q" placeholder="Park, state or town" autocomplete="off" autocorrect="off" spellcheck="false" name="q" type="search"><button class="clear" id="qclear" type="button" aria-label="Clear search" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div></form>
+  <div class="pa-acct"><button type="button" class="pa-acctbtn" aria-haspopup="menu" aria-expanded="false" aria-label="Account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></button></div>
 </header>
-<main id="main" class="hub">
-<section class="hub-hero">
-  <div class="wrap">
-    <h1>Park guides for dog owners</h1>
-    <p>Every park has its own rules, and most of them are confusing. These guides say where your dog can go, where they cannot, and what to do about it. One park per page, written for a phone.</p>
-    <form class="searchbox" role="search" onsubmit="return false">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <label class="sr-only" for="q">Search parks by name, state, region or town</label>
-      <input id="q" type="search" placeholder="Search a park, state or town" autocomplete="off" autocorrect="off" spellcheck="false">
-      <button class="clear" id="qclear" type="button" aria-label="Clear search" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </form>
-  </div>
-</section>
-<div class="filters">
-  <div class="wrap" role="group" aria-label="Filter guides">
-    <button class="chip" type="button" data-type="all" aria-pressed="true">All <span class="n">72</span></button>
-    <button class="chip" type="button" data-type="national" aria-pressed="false">National parks <span class="n">31</span></button>
-    <button class="chip" type="button" data-type="state" aria-pressed="false">State parks <span class="n">41</span></button>
-    <div class="sortwrap"><label for="state">State</label><select id="state"><option value="">All states</option><option value="Alabama">Alabama</option><option value="Arizona">Arizona</option><option value="Arkansas">Arkansas</option><option value="California">California</option><option value="Colorado">Colorado</option><option value="Hawaii">Hawaii</option><option value="Idaho">Idaho</option><option value="Illinois">Illinois</option><option value="Indiana">Indiana</option><option value="Maine">Maine</option><option value="Michigan">Michigan</option><option value="Missouri">Missouri</option><option value="Montana">Montana</option><option value="New Jersey">New Jersey</option><option value="New York">New York</option><option value="North Carolina">North Carolina</option><option value="Ohio">Ohio</option><option value="Pennsylvania">Pennsylvania</option><option value="South Dakota">South Dakota</option><option value="Tennessee">Tennessee</option><option value="Utah">Utah</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option><option value="West Virginia">West Virginia</option><option value="Wisconsin">Wisconsin</option><option value="Wyoming">Wyoming</option></select>
-    <label for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option><option value="visits">Most visited</option></select></div>
-  </div>
+<!-- /site:header -->
+<div class="sitebar" role="group" aria-label="Filter guides">
+  <button class="chip" type="button" data-type="all" aria-pressed="true">All <span class="n">72</span></button>
+  <button class="chip" type="button" data-type="national" aria-pressed="false">National parks <span class="n">31</span></button>
+  <button class="chip" type="button" data-type="state" aria-pressed="false">State parks <span class="n">41</span></button>
+  <div class="barend"><label class="sr-only" for="state">State</label><select id="state"><option value="">All states</option><option value="Alabama">Alabama</option><option value="Arizona">Arizona</option><option value="Arkansas">Arkansas</option><option value="California">California</option><option value="Colorado">Colorado</option><option value="Hawaii">Hawaii</option><option value="Idaho">Idaho</option><option value="Illinois">Illinois</option><option value="Indiana">Indiana</option><option value="Maine">Maine</option><option value="Michigan">Michigan</option><option value="Missouri">Missouri</option><option value="Montana">Montana</option><option value="New Jersey">New Jersey</option><option value="New York">New York</option><option value="North Carolina">North Carolina</option><option value="Ohio">Ohio</option><option value="Pennsylvania">Pennsylvania</option><option value="South Dakota">South Dakota</option><option value="Tennessee">Tennessee</option><option value="Utah">Utah</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option><option value="West Virginia">West Virginia</option><option value="Wisconsin">Wisconsin</option><option value="Wyoming">Wyoming</option></select>
+  <label class="sr-only" for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option><option value="visits">Most visited</option></select></div>
 </div>
+<main id="main" class="hub">
 <div class="wrap">
-  <section class="card explain" aria-labelledby="explain-h">
-    <h2 id="explain-h">The short version of park rules</h2>
+  <div class="pagehead">
+    <h1>Park guides</h1>
+    <p>Where your dog can go, where they can't, and the rules in plain words.</p>
+  </div>
+  <details class="card explain">
+    <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>The short version of park rules<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <ul>
       <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>National parks:</b> dogs stay on paved roads, in campgrounds and picnic areas. Trails are almost always off limits.</span></li>
       <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>State parks:</b> every state writes its own rules, and they are usually friendlier. Many allow leashed dogs on most trails; swimming beaches and buildings are the common exceptions. California is the strict one and treats its state parks much like national parks.</span></li>
@@ -73,7 +75,7 @@
       <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>BARK Ranger:</b> many national parks run this program. Your dog learns four rules (Bag waste, Always leash, Respect wildlife, Know where to go) and can earn a tag. Each guide says if the park has one.</span></li>
       <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>The paw score</b> on each card rates how much of the park your dog can actually enjoy, from 1 (banned) to 5 (most trails and beaches).</span></li>
     </ul>
-  </section>
+  </details>
   <p class="count" id="count" aria-live="polite"></p>
   <ul class="grid" id="grid">
     <li><a class="gcard" href="acadia-national-park/" data-type="national" data-score="4" data-name="Acadia National Park" data-states="Maine" data-visits="4079318" data-hay="Acadia National Park Acadia National Park Downeast Maine 100 miles of trails and 45 miles of carriage roads open to dogs. Bar Harbor Northeast Harbor Trenton Ellsworth Maine ME">

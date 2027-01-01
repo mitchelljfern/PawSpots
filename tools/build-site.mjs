@@ -2,6 +2,9 @@
 // function source are not published as pages. Everything else is copied as is,
 // so a new top-level folder ships without touching this file.
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { syncShell } from './site-shell.mjs';
+
+syncShell(); // header, menu and shared <head> lines on every page
 const SKIP = new Set(['node_modules', 'netlify', 'dist', 'tests', 'tools', 'package.json', 'package-lock.json', 'netlify.toml']);
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist');

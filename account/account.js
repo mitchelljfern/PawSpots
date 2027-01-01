@@ -5,7 +5,7 @@
  * below is this page's copy of the signed-in member, filled from /api/me, so
  * the drawing code can stay synchronous.
  *
- * Shared by the map (index.html), /community/ and /admin/.
+ * Shared by every page.
  */
 (function(){
 'use strict';
@@ -465,16 +465,13 @@ function drawAccountButton(){
   menuBtn.setAttribute('aria-label', u ? `Account menu for ${u.name}` : 'Sign in or create an account');
   menuBtn.classList.toggle('in', !!u);
   const favN = Favs.all().length, pend = Subs.all().filter(s=>s.status==='pending').length;
-  const onMap = !!window.PawSpots;
   menuEl.innerHTML = (u
     ? `<div class="pa-menu-head"><b>${esc(u.name)}</b>${u.dogName ? ` &amp; ${esc(u.dogName)}` : ''}<span>${points().level} · ${points().total} paw points</span></div>
        <button type="button" role="menuitem" data-act="saved">${I.heart(false,16)} Saved spots${favN ? `<span class="pa-n">${favN}</span>` : ''}</button>
        <button type="button" role="menuitem" data-act="subs">${I.edit} Your submissions${pend ? `<span class="pa-n">${pend}</span>` : ''}</button>`
     : `<button type="button" role="menuitem" data-act="signin" class="strong">${I.user} Sign in</button>
        <button type="button" role="menuitem" data-act="signup">${I.paw()} Create an account</button>`)
-    + `<button type="button" role="menuitem" data-act="add">${I.plus} Add a spot</button>
-       <a role="menuitem" href="${ROOT}community/">${I.chat} Community</a>`
-    + (onMap ? '' : `<a role="menuitem" href="${ROOT}">${I.paw()} Map</a>`)
+    + `<button type="button" role="menuitem" data-act="add">${I.plus} Add a spot</button>`
     + (u ? `<hr><button type="button" role="menuitem" data-act="profile">${I.paw()} Profile and badges</button>
             ${u.staff ? `<a role="menuitem" href="${ROOT}admin/">${I.edit} Review queue</a>` : ''}
             <button type="button" role="menuitem" data-act="signout">Sign out</button>` : '');
@@ -482,10 +479,9 @@ function drawAccountButton(){
 function mountAccountButton(){
   const bar = document.querySelector('.topbar');
   if(!bar || menuBtn) return;
-  const holder = document.createElement('div');
-  holder.className = 'pa-acct';
+  // The button is already in the header markup, so nothing shifts when this runs.
+  const holder = bar.querySelector('.pa-acct') || bar.appendChild(Object.assign(document.createElement('div'), {className:'pa-acct'}));
   holder.innerHTML = `<button type="button" class="pa-acctbtn" aria-haspopup="menu" aria-expanded="false"></button><div class="pa-menu" role="menu"></div>`;
-  bar.appendChild(holder);
   menuBtn = holder.firstChild; menuEl = holder.lastChild;
   menuBtn.addEventListener('click', ()=>{
     const open = !menuOpen();

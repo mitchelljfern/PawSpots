@@ -3,15 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- site:head -->
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#317a45">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../community/community.css">
+<link rel="stylesheet" href="../site/site.css">
 <link rel="stylesheet" href="../account/account.css">
+<script src="../site/site.js" defer></script>
 <script src="../account/account.js" defer></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":".nav a:not([data-tab=map]), .gcard"},"eagerness":"moderate"},{"source":"document","where":{"selector_matches":".nav a[data-tab=map], .logo"},"eagerness":"conservative"}]}</script>
+<!-- /site:head -->
+<link rel="stylesheet" href="../community/community.css">
 <title>PawSpots Community: talk dogs with local owners</title>
 <meta name="description" content="Share photos, ask questions, plan meetups and swap tips with other dog owners on the PawSpots community board.">
 <link rel="canonical" href="https://pawspots.netlify.app/community/">
@@ -22,21 +30,35 @@
 <script src="community.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- site:header community -->
 <header class="topbar">
-  <a class="logo" href="../"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span>PawSpots</span></a>
+  <a class="logo" href="../" aria-label="PawSpots home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span class="word">PawSpots</span></a>
   <nav class="nav" aria-label="Site">
-    <a href="../">Map</a>
-    <a href="../guides/">Guides</a>
-    <a href="../community/" aria-current="page">Community</a>
+    <a href="../" data-tab="map"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
+    <a href="../guides/" data-tab="guides"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
+    <a href="../community/" data-tab="community" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Community</a>
   </nav>
+  <form class="searchwrap" role="search" action="../community/"><div class="searchbox"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="q">Search community posts</label><input id="q" placeholder="Search posts" autocomplete="off" autocorrect="off" spellcheck="false" name="q" type="search"><button class="clear" id="qclear" type="button" aria-label="Clear search" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div></form>
+  <div class="pa-acct"><button type="button" class="pa-acctbtn" aria-haspopup="menu" aria-expanded="false" aria-label="Account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></button></div>
 </header>
+<!-- /site:header -->
+<div class="sitebar" id="filters">
+  <button type="button" class="chip" data-t="all" aria-pressed="true">All</button>
+  <button type="button" class="chip" data-t="photos" aria-pressed="false">Photos</button>
+  <button type="button" class="chip" data-t="questions" aria-pressed="false">Questions</button>
+  <button type="button" class="chip" data-t="tips" aria-pressed="false">Tips</button>
+  <button type="button" class="chip" data-t="meetups" aria-pressed="false">Meetups</button>
+  <button type="button" class="chip" data-t="spots" aria-pressed="false">Spot finds</button>
+  <button type="button" class="chip" data-t="lostfound" aria-pressed="false">Lost &amp; found</button>
+  <div class="barend"><label class="sr-only" for="sort">Sort</label><select id="sort"><option value="new">Newest</option><option value="top">Most pawed</option></select></div>
+</div>
 <div class="wrap">
+  <div class="pagehead">
+    <h1>Community</h1>
+    <p>Share photos, ask questions, and swap tips with other dog owners.</p>
+  </div>
   <main id="main">
-    <div class="hero">
-      <h1>The dog park, online</h1>
-      <p>Share photos, ask questions, plan meetups and swap tips with other dog owners.</p>
-    </div>
-
     <form class="composer" id="composer" novalidate>
       <div class="composer-row">
         <span class="avatar" id="c-avatar" aria-hidden="true">?</span>
@@ -54,15 +76,15 @@
       <p class="cerr" id="c-err" role="alert"></p>
     </form>
 
-    <div class="filters" id="filters" role="group" aria-label="Topics"></div>
-    <div class="sortrow"><span id="count" role="status" aria-live="polite"></span>
-      <span><button type="button" id="sort-new" aria-pressed="true">Newest</button><button type="button" id="sort-top" aria-pressed="false">Most pawed</button></span></div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
     <div class="feed" id="feed"></div>
   </main>
 
-  <aside class="side" aria-label="Community extras">
+  <aside class="side lead" aria-label="Prompt and points">
     <section class="panel prompt"><h2>This week's prompt</h2><p id="prompt-text"></p><button type="button" class="pa-btn" id="prompt-go">Answer the prompt</button></section>
     <section class="panel points" id="points"></section>
+  </aside>
+  <aside class="side" aria-label="Map and guidelines">
     <section class="panel"><h2>Help grow the map</h2><p>Know a dog-friendly place we're missing? Add it and our team will check it.</p><button type="button" class="pa-btn" id="side-add">Add a spot</button></section>
     <section class="panel"><h2>Community guidelines</h2>
       <ul><li>Be kind. Every dog is somebody's best friend.</li><li>Post your own photos, and only ones you're happy to share.</li><li>No ads, sales or links to other sites.</li><li>Don't share anyone's private details.</li><li>For a sick or injured dog, call a vet. Advice here isn't medical care.</li><li>See something off? Use Report and our team will review it.</li></ul>

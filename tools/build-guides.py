@@ -57,6 +57,7 @@ LOGO_PAW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hid
 def ic(name, size=20, sw=2.1):
     paths = {
         "map": '<path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+        "down": '<path d="m6 9 6 6 6-6"/>',
         "book": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/>',
         "search": '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
         "x": '<path d="M6 6l12 12M18 6 6 18"/>',
@@ -195,11 +196,6 @@ def head(title, desc, url, image, image_alt, rel, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{attr(desc)}">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#317a45">
-<link rel="icon" href="{rel}favicon.svg" type="image/svg+xml">
-<link rel="icon" href="{rel}favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="{rel}apple-touch-icon.png">
 <link rel="canonical" href="{attr(url)}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PawSpots">
@@ -214,29 +210,18 @@ def head(title, desc, url, image, image_alt, rel, extra=""):
 <meta name="twitter:title" content="{attr(title)}">
 <meta name="twitter:description" content="{attr(desc)}">
 <meta name="twitter:image" content="{attr(image)}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://upload.wikimedia.org">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<!-- site:head --><!-- /site:head -->
 <link rel="stylesheet" href="{rel}guides/guides.css">
 {extra}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 """
 
-def topbar(rel, current):
-    cur_map = ' aria-current="page"' if current == "map" else ""
-    cur_g = ' aria-current="page"' if current == "guides" else ""
-    return f"""<header class="topbar">
-  <a class="logo" href="{rel}"><span class="mark">{LOGO_PAW}</span><span>PawSpots</span></a>
-  <nav class="nav" aria-label="Site">
-    <a href="{rel}"{cur_map}>{ic('map', 16)}Map</a>
-    <a href="{rel}guides/"{cur_g}>{ic('book', 16)}Guides</a>
-  </nav>
-  <button class="textsize" id="textsize" type="button" aria-pressed="false" aria-label="Text size. Tap to change.">Aa</button>
-</header>
-"""
+# The header, menu and search box are filled in by tools/site-shell.mjs (npm run build).
+TOPBAR = "<!-- site:header guides --><!-- /site:header -->\n"
+TEXTSIZE = '<button class="textsize" id="textsize" type="button" aria-pressed="false" aria-label="Text size. Tap to change.">Aa</button>'
 
 def foot(rel):
     return f"""<footer class="sitefoot">
@@ -293,7 +278,20 @@ def guide_page(g):
     v = g.get("visits")
     visits_line = (f'\n    <p class="towns">{ic("flag", 15)} <span>{esc(visits_text(v))}. '
                    f'<a href="{attr(v["url"])}" target="_blank" rel="noopener">{esc(v["source"])}</a></span></p>') if v else ""
-    h = [head(title + " | PawSpots Guides", desc, url, og, p["alt"], rel, extra), topbar(rel, "guides")]
+    h = [head(title + " | PawSpots Guides", desc, url, og, p["alt"], rel, extra), TOPBAR]
+    # section links, in the bar under the header
+    jumps = [("go", "Where dogs can go"), ("no", "Not allowed"), ("walks", "Walks"), ("hangout", "Hang out"),
+             ("rules", "Rules")]
+    if g.get("barkRanger"):
+        jumps.append(("bark", "BARK Ranger"))
+    jumps.append(("stay", "Camping & stay"))
+    if g.get("alternatives"):
+        jumps.append(("nearby", "Nearby alternatives"))
+    jumps += [("seasons", "Seasons"), ("wildlife", "Wildlife")]
+    if g.get("tips"):
+        jumps.append(("tips", "Tips"))
+    jumps += [("pack", "Packing list"), ("vets", "Vets"), ("sources", "Sources")]
+    h.append('<nav class="sitebar jump" aria-label="Sections">' + "".join(f'<a class="chip" href="#{i}">{esc(t)}</a>' for i, t in jumps) + "</nav>\n")
     h.append(f"""<main id="main">
 <div class="hero">
   <img src="{attr(img(p['raw'], 1400, 788))}" srcset="{attr(srcset)}" sizes="100vw" alt="{attr(p['alt'])}" fetchpriority="high" decoding="async">
@@ -304,7 +302,7 @@ def guide_page(g):
   </div>
 </div>
 <div class="wrap">
-  {photo_credit(p)}
+  <div class="creditrow">{photo_credit(p)}{TEXTSIZE}</div>
 
   <section class="card verdict" aria-labelledby="verdict-h">
     <h2 id="verdict-h" class="sr-only">Dog-friendliness</h2>
@@ -328,19 +326,6 @@ def guide_page(g):
   </section>
 </div>
 """)
-    # jump nav
-    jumps = [("go", "Where dogs can go"), ("no", "Not allowed"), ("walks", "Walks"), ("hangout", "Hang out"),
-             ("rules", "Rules")]
-    if g.get("barkRanger"):
-        jumps.append(("bark", "BARK Ranger"))
-    jumps.append(("stay", "Camping & stay"))
-    if g.get("alternatives"):
-        jumps.append(("nearby", "Nearby alternatives"))
-    jumps += [("seasons", "Seasons"), ("wildlife", "Wildlife")]
-    if g.get("tips"):
-        jumps.append(("tips", "Tips"))
-    jumps += [("pack", "Packing list"), ("vets", "Vets"), ("sources", "Sources")]
-    h.append('<nav class="jump" aria-label="Sections"><ul>' + "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in jumps) + "</ul></nav>\n")
     h.append('<div class="wrap cols">\n')
 
     # summary + allowed
@@ -502,32 +487,22 @@ def hub_page(guides):
     hp = HUB_PHOTO
     og = img(hp["raw"], 1200, 630) if hp else f"{SITE}/og.png"
     og_alt = hp["alt"] if hp else "PawSpots park guides"
-    h = [head(title, desc, url, og, og_alt, rel), topbar(rel, "guides")]
-    h.append(f"""<main id="main" class="hub">
-<section class="hub-hero">
-  <div class="wrap">
-    <h1>Park guides for dog owners</h1>
-    <p>Every park has its own rules, and most of them are confusing. These guides say where your dog can go, where they cannot, and what to do about it. One park per page, written for a phone.</p>
-    <form class="searchbox" role="search" onsubmit="return false">
-      {ic('search', 20)}
-      <label class="sr-only" for="q">Search parks by name, state, region or town</label>
-      <input id="q" type="search" placeholder="Search a park, state or town" autocomplete="off" autocorrect="off" spellcheck="false">
-      <button class="clear" id="qclear" type="button" aria-label="Clear search" hidden>{ic('x', 18)}</button>
-    </form>
-  </div>
-</section>
-<div class="filters">
-  <div class="wrap" role="group" aria-label="Filter guides">
-    <button class="chip" type="button" data-type="all" aria-pressed="true">All <span class="n">{len(guides)}</span></button>
-    <button class="chip" type="button" data-type="national" aria-pressed="false">National parks <span class="n">{n_nat}</span></button>
-    <button class="chip" type="button" data-type="state" aria-pressed="false">State parks <span class="n">{n_st}</span></button>
-    <div class="sortwrap"><label for="state">State</label><select id="state"><option value="">All states</option>{"".join(f'<option value="{attr(s)}">{esc(s)}</option>' for s in all_states)}</select>
-    <label for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option><option value="visits">Most visited</option></select></div>
-  </div>
+    h = [head(title, desc, url, og, og_alt, rel), TOPBAR]
+    h.append(f"""<div class="sitebar" role="group" aria-label="Filter guides">
+  <button class="chip" type="button" data-type="all" aria-pressed="true">All <span class="n">{len(guides)}</span></button>
+  <button class="chip" type="button" data-type="national" aria-pressed="false">National parks <span class="n">{n_nat}</span></button>
+  <button class="chip" type="button" data-type="state" aria-pressed="false">State parks <span class="n">{n_st}</span></button>
+  <div class="barend"><label class="sr-only" for="state">State</label><select id="state"><option value="">All states</option>{"".join(f'<option value="{attr(s)}">{esc(s)}</option>' for s in all_states)}</select>
+  <label class="sr-only" for="sort">Sort</label><select id="sort"><option value="name">A to Z</option><option value="score">Most dog-friendly</option><option value="visits">Most visited</option></select></div>
 </div>
+<main id="main" class="hub">
 <div class="wrap">
-  <section class="card explain" aria-labelledby="explain-h">
-    <h2 id="explain-h">The short version of park rules</h2>
+  <div class="pagehead">
+    <h1>Park guides</h1>
+    <p>Where your dog can go, where they can't, and the rules in plain words.</p>
+  </div>
+  <details class="card explain">
+    <summary>{ic('book', 18)}The short version of park rules{ic('down', 18)}</summary>
     <ul>
       <li>{ic('check', 18, 2.6)}<span><b>National parks:</b> dogs stay on paved roads, in campgrounds and picnic areas. Trails are almost always off limits.</span></li>
       <li>{ic('check', 18, 2.6)}<span><b>State parks:</b> every state writes its own rules, and they are usually friendlier. Many allow leashed dogs on most trails; swimming beaches and buildings are the common exceptions. California is the strict one and treats its state parks much like national parks.</span></li>
@@ -535,7 +510,7 @@ def hub_page(guides):
       <li>{ic('check', 18, 2.6)}<span><b>BARK Ranger:</b> many national parks run this program. Your dog learns four rules (Bag waste, Always leash, Respect wildlife, Know where to go) and can earn a tag. Each guide says if the park has one.</span></li>
       <li>{ic('check', 18, 2.6)}<span><b>The paw score</b> on each card rates how much of the park your dog can actually enjoy, from 1 (banned) to 5 (most trails and beaches).</span></li>
     </ul>
-  </section>
+  </details>
   <p class="count" id="count" aria-live="polite"></p>
   <ul class="grid" id="grid">""")
     for g in sorted(guides, key=lambda x: x["name"]):

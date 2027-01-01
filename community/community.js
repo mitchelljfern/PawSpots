@@ -77,10 +77,14 @@ function postHtml(p){
   </article>`;
 }
 function render(){
-  let list = allPosts().filter(p => topic === 'all' || p.topic === topic);
+  const words = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const hay = p => [p.title, p.body, p.name, p.dog, p.city].concat((feed.comments[p.id] || []).map(c=>c.body)).join(' ').toLowerCase();
+  let list = allPosts().filter(p => (topic === 'all' || p.topic === topic) && (!words.length || (h => words.every(w => h.includes(w)))(hay(p))));
+  $('qclear').hidden = !words.length;
   list.sort((a,b)=> (b.pinned?1:0)-(a.pinned?1:0) ||
     (sort === 'top' ? pawCount(b.id)-pawCount(a.id) : 0) || new Date(b.at)-new Date(a.at));
   $('feed').innerHTML = list.length ? list.map(postHtml).join('')
+    : words.length ? '<div class="empty"><b>No posts match</b>Try another word or topic.</div>'
     : '<div class="empty"><b>Nothing here yet</b>Be the first to post in this topic.</div>';
   $('count').textContent = state === 'loading' ? 'Loading posts…' : state === 'failed' ? 'Member posts didn’t load. Refresh to try again.' : `${list.length} post${list.length===1?'':'s'}`;
   const u = A.user();
@@ -98,16 +102,18 @@ function drawPoints(){
 }
 
 /* ---------- chips, sort ---------- */
-$('filters').innerHTML = [['all','All']].concat(Object.entries(TOPICS)).map(([k,l])=>`<button type="button" class="chip${k==='all'?' on':''}" data-t="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+const showTopic = t => { topic = t; $('filters').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed', String(c.dataset.t === t))); };
 $('filters').addEventListener('click', e=>{
   const b = e.target.closest('[data-t]'); if(!b) return;
-  topic = b.dataset.t;
-  $('filters').querySelectorAll('.chip').forEach(c=>{ const on = c===b; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+  showTopic(b.dataset.t);
   render();
 });
-[['sort-new','new'],['sort-top','top']].forEach(([id,v])=>$(id).addEventListener('click', ()=>{
-  sort = v; $('sort-new').setAttribute('aria-pressed', String(v==='new')); $('sort-top').setAttribute('aria-pressed', String(v==='top')); render();
-}));
+$('sort').addEventListener('change', e=>{ sort = e.target.value; render(); });
+const q = $('q');
+q.value = new URLSearchParams(location.search).get('q') || '';
+q.addEventListener('input', render);
+q.form.addEventListener('submit', e=>{ e.preventDefault(); q.blur(); });
+$('qclear').addEventListener('click', ()=>{ q.value = ''; q.focus(); render(); });
 $('c-topic').innerHTML = Object.entries(TOPICS).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');
 
 /* ---------- composer ---------- */
@@ -151,7 +157,7 @@ $('composer').addEventListener('submit', e=>{
     try{
       const {post} = await api('POST', 'posts', {topic:$('c-topic').value, body, img:photo});
       $('c-text').value = ''; photo = null; $('c-file').value = ''; drawPreview();
-      topic = 'all'; $('filters').querySelectorAll('.chip').forEach(c=>{ const on = c.dataset.t==='all'; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+      showTopic('all'); q.value = '';
       await load(); A.reload();
       A.toast(post.status === 'held' ? 'Posted. Our team will check it before everyone can see it.' : 'Posted! +5 paw points');
     }catch(x){ err.textContent = x.message; }

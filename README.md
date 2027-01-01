@@ -8,7 +8,7 @@ Built mobile-first: a full-screen map with a slide-up list sheet on phones, and 
 
 Live at **https://mitchelljfern.github.io/PawSpots/**, served from `main` by GitHub Pages.
 
-Locally, open `index.html` in a browser. There is no build step and no dependencies to install.
+Locally, `npm ci && npm run build`, then `node tests/preview-server.mjs` and open http://localhost:8899. Opening `index.html` directly also works.
 
 It loads four things from CDNs at runtime, so the first load needs a network connection:
 
@@ -18,6 +18,15 @@ It loads four things from CDNs at runtime, so the first load needs a network con
 - Bricolage Grotesque from Google Fonts
 
 If the Leaflet CDN is unreachable, the map pane says so and the list view keeps working.
+
+## One header for every page
+
+The map, the guides, the community and the staff page share one header, menu, search box, account button and look:
+
+- `tools/site-shell.mjs` holds the name, logo, menu and shared `<head>` lines. Pages carry `<!-- site:head -->` and `<!-- site:header map -->` marker pairs, and `npm run build` fills them in. **To change the name, logo or menu, edit that file and run the build**; never edit between the markers. (Page titles, link-preview tags and body copy still name the site themselves.)
+- `site/site.css` holds the colours, type, header, chips, page headings and page-to-page transitions. Page stylesheets only add what is theirs.
+- From 1024px the menu is tabs in the header; below that it floats at the bottom of the screen. `--navspace` is the room it needs, so anything pinned to the bottom should add it.
+- The bar under the header (`.sitebar`) holds filters on the map and guides, topics in the community, and section links on a guide.
 
 ## What's in it
 
@@ -31,7 +40,7 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 - **Detail view** — amenities grid, photo gallery, pet fee and limits for hotels, and a banner spelling out the dog policy. The wording follows the place type: patio-only for restaurants, off-leash for parks, dogs-welcome-inside for shops.
 - **Photos** — 80 places have at least one real photo (126 in all). The first is the card thumbnail and the detail hero; places with several get a gallery, and tapping a thumbnail swaps the hero, its caption and its credit. Every photo carries its author and licence in the page, because most are CC BY or CC BY-SA and may only be published with the author credited. The striped placeholders remain everywhere else.
 - **Link previews** — favicon, Apple touch icon and a 1200x630 social card, so links unfurl properly in iMessage, Slack, Facebook and X.
-- **Park guides** — a Guides tab in the top bar leads to per-park dog guides for the 25 most visited US national parks, the 25 most visited state parks and more of California's parks. See [Park guides](#park-guides).
+- **Park guides** — the Guides tab leads to per-park dog guides for the 25 most visited US national parks, the 25 most visited state parks and more of California's parks. See [Park guides](#park-guides).
 - **Near me** — on arrival the page asks for the visitor's location. If they allow it and are within 60 miles of a listed place, the map frames them and their nearest places, and distances are measured from them. If they decline or are further away, the page stays on the whole-map view (with a short note when they're out of range). The locate button above the zoom control asks again.
 - **Add photos** — every place page has an "Add photos" form for owners and photographers. Up to three photos are shrunk to 1600px JPEGs in the browser, then sent to **Netlify Forms** (form name `place-photos`) with the place, a credit name, an email and the permission they agreed to. Nothing is published automatically: check a submission, then add it like any other photo.
 - **Newsletter** — a signup popup appears once per visitor, after 35 seconds or after they've opened two places, and never on top of another panel. Closing it snoozes it for 30 days; subscribing hides it for good. A link at the bottom of the list opens it any time. Signups go to **Netlify Forms** (form name `newsletter`: email, optional city/ZIP, and where they signed up). Form detection must be switched on under Forms in the Netlify dashboard for submissions to be accepted.
@@ -39,7 +48,7 @@ If the Leaflet CDN is unreachable, the map pane says so and the list view keeps 
 
 ## Park guides
 
-`guides/` is a second surface: one page per national or state park saying where dogs can and cannot go, dog-legal walks, places to hang out, the rules in plain words, camping and lodging, seasons, wildlife, a packing checklist, nearby vets and the official source. The hub at `guides/index.html` has search, a national/state filter and a dog-friendliness sort. Both the map and the guides carry a Map | Guides tab in the top bar.
+`guides/` is a second surface: one page per national or state park saying where dogs can and cannot go, dog-legal walks, places to hang out, the rules in plain words, camping and lodging, seasons, wildlife, a packing checklist, nearby vets and the official source. The hub at `guides/index.html` has search, a national/state filter and a dog-friendliness sort. The header, menu and search box are the shared ones.
 
 The pages are built for phones first: 17px base text with an "Aa" button that steps it up two sizes (remembered per device), 44px tap targets, a sticky jump bar between sections, status words next to every colour so nothing relies on colour alone, a packing checklist that remembers ticks, native share sheet, print styles, and `prefers-reduced-motion` support.
 
@@ -49,6 +58,7 @@ Each guide is one JSON file in `data/guides/`; the format is documented in `data
 
 ```
 python3 tools/build-guides.py
+npm run build          # fills in the shared header
 ```
 
 The builder validates every file (required fields, the six at-a-glance keys in order, a photo with credit) and fails loudly on a bad one. `guides/guides.css` and `guides/guides.js` are hand-written and shared by every page.

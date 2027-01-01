@@ -75,12 +75,12 @@ To make it real, replace the `db` and `Auth` objects at the top of `account/acco
 
 ## Data
 
-All 3,034 places are real, imported from two CSVs in `data/`:
+All 3,436 places are real, imported from two CSVs in `data/`:
 
-- `dogfriendly-california.csv` — 1,402 restaurants and bars, 774 hotels and campgrounds
-- `petstores-dogparks.csv` — 325 dog parks, 105 beaches, 328 trails, 88 pet stores, 12 malls and big shops
+- `dogfriendly-california.csv` — 1,613 restaurants and bars, 833 hotels and campgrounds
+- `petstores-dogparks.csv` — 369 dog parks, 106 beaches, 403 trails, 100 pet stores, 12 malls and big shops
 
-The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Fort Bragg, then Lake Tahoe on both the Nevada and California sides, then Tahoma and the west shore, then Yosemite with the drives to it from Los Angeles and San Francisco, Oakland and Hayward included, then Chicago from Bridgeport to Wrigleyville and west to Humboldt Park, then Las Vegas with Summerlin, Henderson, North Las Vegas, Boulder City, Red Rock Canyon and Mount Charleston) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
+The original 79 carry Google ratings from the source spreadsheet, apart from a few not yet rated on Google. Places added from regional research batches (Orange County, San Diego, the mountains and high desert, then Costa Mesa and Newport Beach, then Mammoth Lakes, Idyllwild and the Orange County cities around Costa Mesa, then the rest of Orange County, then Los Angeles County, then the rest of San Diego County, then Highway 1 from Ventura to Fort Bragg, then Lake Tahoe on both the Nevada and California sides, then Tahoma and the west shore, then Yosemite with the drives to it from Los Angeles and San Francisco, Oakland and Hayward included, then Chicago from Bridgeport to Wrigleyville and west to Humboldt Park, then Denver, Boulder, Longmont and Lyons, then Las Vegas with Summerlin, Henderson, North Las Vegas, Boulder City, Red Rock Canyon and Mount Charleston) have no Google rating and show "Not rated yet". Batches up to Orange County were geocoded with OpenStreetMap Nominatim; from Los Angeles County on, positions come from the open Overture Maps address and place data, which also flags businesses that have closed.
 
 Beaches and trails go in `petstores-dogparks.csv` with Type `Beach` or `Trail`. They are on-leash unless the first Notes fragment is `Leash: off-leash`. Malls and big shops that take dogs use Type `Mall`, with `INDOORS…` or `Open-air…` in the Surface column; an indoor dog park also gets `INDOORS` there. Breweries and bars go in `dogfriendly-california.csv` with Type `Bar`.
 

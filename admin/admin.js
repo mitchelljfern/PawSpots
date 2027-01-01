@@ -1,33 +1,34 @@
-/* PawSpots review queue — DEMO BUILD.
- * Reads the submissions, held posts and reports stored in this browser by
- * account/account.js and lets "staff" approve or reject them, to show the
- * moderation flow end to end. There is no staff sign-in in the demo.
+/* PawSpots review queue, for staff only. The server checks the "admin" role on
+ * every call; hiding the page here is just manners.
  */
 document.addEventListener('DOMContentLoaded', function(){
 'use strict';
 const A = window.PawAccount;
 if(!A) return;
-const {db, esc, ago} = A;
+const {api, esc, ago} = A;
 const $ = id => document.getElementById(id);
-const NS = 'pawspots:demo:';
-let tab = 'subs';
+let tab = 'subs', data = null, err = '', loadedFor;
 
-// Submissions are stored per member, so gather every member's list.
-function subKeys(){ try{ return Object.keys(localStorage).filter(k=>k.startsWith(NS+'submissions:')).map(k=>k.slice(NS.length)); }catch(e){ return []; } }
-function allSubs(){
-  const names = Object.values(db.get('accounts', {})).reduce((m,u)=>(m[u.id]=u.name,m), {});
-  return subKeys().flatMap(k=>db.get(k, []).map(s=>Object.assign({_k:k, by:names[k.split(':')[1]] || 'Member'}, s)))
-    .sort((a,b)=>new Date(b.at)-new Date(a.at));
-}
-function setSub(k, id, status){ const list = db.get(k, []); const s = list.find(x=>x.id===id); if(s){ s.status = status; db.set(k, list); } }
+function load(){ return api('GET', 'admin').then(d=>{ data = d; err = ''; }).catch(e=>{ err = e.message; }).then(render); }
 const POLICY = {patio:'Patio or outdoor area only', full:'Inside and outside', offleash:'Off-leash area', unsure:'Not sure'};
 const WHAT = {policy:'Dog policy changed', amenities:'Amenities wrong or missing', details:'Name, address or details', closed:'Permanently closed', notfriendly:'No longer dog-friendly', other:'Something else'};
 const REASON = {spam:'Spam or advertising', harassment:'Harassment or hate', inappropriate:'Inappropriate photo or text', wrong_info:'Wrong or unsafe information', other:'Something else'};
 
+const heldHtml = (kind, key, title, x, why) => `<div class="qitem">
+      <h3>${esc(title)}</h3><dl><dt>When</dt><dd>${ago(x.at)}</dd><dt>Why held</dt><dd>${why}</dd>${x.body ? `<dt>Text</dt><dd>${esc(x.body)}</dd>` : ''}</dl>
+      ${x.img ? `<img class="qimg" src="${esc(x.img)}" alt="Photo waiting for review">` : ''}
+      <div class="qbtns"><button type="button" class="yes" data-kind="${kind}" data-key="${esc(key)}" data-ok="1">Publish</button><button type="button" class="no" data-kind="${kind}" data-key="${esc(key)}">Remove</button></div></div>`;
+
 function render(){
-  const subs = allSubs(), reports = db.get('reports', []), held = db.get('posts', []).filter(p=>p.status==='held');
-  const n = {subs:subs.filter(s=>s.status==='pending').length, reports:reports.filter(r=>r.status==='open').length, held:held.length};
-  $('tabs').innerHTML = [['subs','Spots and edits'],['held','Held posts'],['reports','Reports']]
+  const u = A.user();
+  if(!u || !u.staff || !data){
+    $('tabs').innerHTML = '';
+    $('queue').innerHTML = `<div class="empty"><b>${!A.booted ? 'Loading…' : !u ? 'Staff sign-in' : !u.staff ? 'This page is for PawSpots staff' : err || 'Loading…'}</b>${A.booted && !u ? '<button type="button" class="pa-btn primary" data-signin>Sign in</button>' : ''}</div>`;
+    return;
+  }
+  const {subs, reports, posts, reviews} = data, held = posts.length + reviews.length;
+  const n = {subs:subs.filter(s=>s.status==='pending').length, reports:reports.filter(r=>r.status==='open').length, held};
+  $('tabs').innerHTML = [['subs','Spots and edits'],['held','Photos and held posts'],['reports','Reports']]
     .map(([k,l])=>`<button type="button" class="chip${tab===k?' on':''}" data-tab="${k}" aria-pressed="${tab===k}">${l}${n[k] ? ` (${n[k]})` : ''}</button>`).join('');
   let html = '';
   if(tab === 'subs') html = subs.map(s=>`<div class="qitem">
@@ -41,31 +42,28 @@ function render(){
           ${s.amen && s.amen.length ? `<dt>Amenities</dt><dd>${esc(s.amen.join(', '))}</dd>` : ''}`
         : `<dt>Issue</dt><dd>${esc(WHAT[s.what] || '')}</dd>`}
         ${s.notes ? `<dt>Notes</dt><dd>${esc(s.notes)}</dd>` : ''}</dl>
-      ${s.status==='pending' ? `<div class="qbtns"><button type="button" class="yes" data-sub="${esc(s._k)}|${esc(s.id)}|approved">Approve</button><button type="button" class="no" data-sub="${esc(s._k)}|${esc(s.id)}|rejected">Reject</button></div>` : ''}
+      ${s.status==='pending' ? `<div class="qbtns"><button type="button" class="yes" data-kind="sub" data-key="${esc(s.key)}" data-ok="1">Approve</button><button type="button" class="no" data-kind="sub" data-key="${esc(s.key)}">Reject</button></div>` : ''}
     </div>`).join('');
-  else if(tab === 'held') html = held.map(p=>`<div class="qitem">
-      <h3>Post by ${esc(p.name)}</h3><dl><dt>When</dt><dd>${ago(p.at)}</dd><dt>Why held</dt><dd>Contains a link</dd><dt>Text</dt><dd>${esc(p.body)}</dd></dl>
-      <div class="qbtns"><button type="button" class="yes" data-post="${esc(p.id)}|published">Publish</button><button type="button" class="no" data-post="${esc(p.id)}|removed">Remove</button></div></div>`).join('');
+  else if(tab === 'held') html = posts.map(p=>heldHtml('post', p.id, `Post by ${p.name}`, p, p.why === 'photo' ? 'Has a photo' : 'Contains a link'))
+    .concat(reviews.map(r=>heldHtml('review', r.key, `Review of ${r.placeName} by ${r.name}`, r, 'Contains a link'))).join('');
   else html = reports.map(r=>`<div class="qitem">
       <h3>Report on ${esc(r.targetType)} <span class="pa-pill ${r.status==='open'?'pending':'ok'}">${r.status==='open'?'Open':'Resolved'}</span></h3>
-      <dl><dt>About</dt><dd>${esc(r.label)}</dd><dt>Reason</dt><dd>${esc(REASON[r.reason] || r.reason)}</dd>${r.notes ? `<dt>Notes</dt><dd>${esc(r.notes)}</dd>` : ''}<dt>When</dt><dd>${ago(r.at)}</dd></dl>
-      ${r.status==='open' ? `<div class="qbtns"><button type="button" class="no" data-rep="${esc(r.id)}|remove">Remove content</button><button type="button" data-rep="${esc(r.id)}|dismiss">Dismiss report</button></div>` : ''}</div>`).join('');
-  $('queue').innerHTML = html || `<div class="empty"><b>Nothing in this queue</b>${tab==='subs' ? 'Use "Add a spot" in the account menu, or "Suggest an edit" on any place, and it will land here.' : tab==='held' ? 'Posts with links are held here before anyone else can see them.' : 'Reports filed on posts show up here.'}</div>`;
+      <dl><dt>About</dt><dd>${esc(r.label)}</dd>${r.content ? `<dt>What it says</dt><dd>${esc(r.content)}</dd>` : ''}<dt>Reason</dt><dd>${esc(REASON[r.reason] || r.reason)}</dd>${r.notes ? `<dt>Notes</dt><dd>${esc(r.notes)}</dd>` : ''}<dt>When</dt><dd>${ago(r.at)}</dd></dl>
+      ${r.img ? `<img class="qimg" src="${esc(r.img)}" alt="Reported photo">` : ''}
+      ${r.status==='open' ? `<div class="qbtns"><button type="button" class="no" data-kind="report" data-key="${esc(r.id)}" data-ok="1">Remove content</button><button type="button" data-kind="report" data-key="${esc(r.id)}">Dismiss report</button></div>` : ''}</div>`).join('');
+  $('queue').innerHTML = html || `<div class="empty"><b>Nothing in this queue</b>${tab==='subs' ? 'Use "Add a spot" in the account menu, or "Suggest an edit" on any place, and it will land here.' : tab==='held' ? 'Posts with photos or links, and reviews with links, wait here before anyone else can see them.' : 'Reports on posts, comments and reviews show up here.'}</div>`;
 }
 $('tabs').addEventListener('click', e=>{ const b = e.target.closest('[data-tab]'); if(b){ tab = b.dataset.tab; render(); } });
+const DONE = {sub:['Approved. The member gets their points; the map is updated separately.','Rejected'], post:['Published','Removed'], review:['Published','Removed'], report:['Content removed and report resolved','Report dismissed']};
 $('queue').addEventListener('click', e=>{
   const b = e.target.closest('button'); if(!b) return;
-  if(b.dataset.sub){ const [k,id,st] = b.dataset.sub.split('|'); setSub(k,id,st); A.toast(st==='approved' ? 'Approved. On the live system this adds it to the catalog.' : 'Rejected'); }
-  else if(b.dataset.post){ const [id,st] = b.dataset.post.split('|'); const list = db.get('posts', []); const p = list.find(x=>x.id===id); if(p){ p.status = st; db.set('posts', list); } A.toast(st==='published' ? 'Published' : 'Removed'); }
-  else if(b.dataset.rep){
-    const [id,act] = b.dataset.rep.split('|'); const list = db.get('reports', []); const r = list.find(x=>x.id===id);
-    if(r){ r.status = 'resolved';
-      if(act==='remove' && r.targetType==='post'){ const ps = db.get('posts', []); const p = ps.find(x=>x.id===r.targetId); if(p){ p.status = 'removed'; db.set('posts', ps); } }
-      db.set('reports', list); }
-    A.toast(act==='remove' ? 'Content removed and report resolved' : 'Report dismissed');
-  }
-  A.refresh();
+  if('signin' in b.dataset){ A.openAuth({mode:'signin'}); return; }
+  if(!b.dataset.kind) return;
+  const ok = 'ok' in b.dataset;
+  b.disabled = true;
+  api('POST', 'admin', {kind:b.dataset.kind, key:b.dataset.key, ok}).then(load).then(()=>A.toast(DONE[b.dataset.kind][ok ? 0 : 1]))
+    .catch(x=>{ b.disabled = false; A.toast(x.message); });
 });
-A.onChange(render);
+A.onChange(u=>{ const id = u && u.staff ? u.id : null; if(id !== loadedFor){ loadedFor = id; data = null; if(id) load(); } render(); });
 render();
 });

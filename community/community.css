@@ -1,4 +1,4 @@
-/* PawSpots community board and the demo review queue. Tokens match the map. */
+/* PawSpots community board and the staff review queue. Tokens match the map. */
 :root{
   --green:oklch(0.52 0.11 150); --green-dark:oklch(0.40 0.09 150); --green-soft:oklch(0.95 0.02 150);
   --amber:oklch(0.75 0.14 75); --amber-soft:oklch(0.95 0.04 80); --amber-text:oklch(0.55 0.12 70);
@@ -29,8 +29,6 @@ svg{flex:none;vertical-align:-2px}
 @media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) 300px;align-items:start;padding-top:26px}}
 .hero h1{font-size:28px;line-height:1.15}
 .hero p{margin:6px 0 0;color:var(--ink-2)}
-.demo-banner{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:var(--amber-soft);color:var(--ink-2);font-size:13.5px;line-height:1.4}
-.demo-banner b{color:var(--amber-text)}
 
 .composer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:18px}
 .composer-row{display:flex;gap:10px;align-items:flex-start}
@@ -114,3 +112,5 @@ svg{flex:none;vertical-align:-2px}
 .qbtns .yes{background:var(--green);border-color:var(--green);color:#fff}
 .qbtns .no{color:oklch(0.45 0.14 27)}
 .tabs{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.qimg{display:block;max-width:100%;max-height:340px;border-radius:10px;margin:8px 0}
+.bubble .act.more{font-size:12px;padding:0;min-height:24px;margin-left:0}

@@ -1,8 +1,11 @@
 [build]
-  # Static page — nothing to compile. Publish the repo root, which is where
-  # index.html lives.
-  publish = "."
-  command = ""
+  # The pages need no compiling. The build copies them to dist/ so the function
+  # source and node_modules stay out of the published files.
+  publish = "dist"
+  command = "npm run build"
+
+[functions]
+  directory = "netlify/functions"
 
 [[headers]]
   for = "/*"

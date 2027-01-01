@@ -173,9 +173,7 @@ def food_and_lodging():
             fee = r["Pet Fee / Limits"].strip()
             rows.append(dict(
                 name=clean(name), type=kind, friendly=friendly, amen=amen,
-                addr=r["Location"].strip(), rating=num(r["Google Rating"]),
-                reviews=num(r["Google Reviews"]),
-                fee=None if fee in ("", "N/A") else fee,
+                addr=r["Location"].strip(), fee=None if fee in ("", "N/A") else fee,
                 blurb=" ".join(b for b in blurb if b),
                 # Out of the heat: food places that let dogs in, and hotel rooms,
                 # but not the campgrounds that share the Hotel type.
@@ -249,8 +247,7 @@ def parks_and_stores():
             featured = kind == "park" and {"fenced", "smalldog", "shade", "water"} <= set(amen)
             rows.append(dict(
                 name=clean(name), type=kind, friendly="full", amen=amen,
-                addr=r["Location"].strip(), rating=num(r["Google Rating"]),
-                reviews=num(r["Google Reviews"]), fee=None,
+                addr=r["Location"].strip(), fee=None,
                 blurb=" ".join(b for b in blurb if b),
                 indoor=indoor, featured=featured, key=name,
             ))
@@ -275,9 +272,6 @@ def render(places):
             f"city:{js(city_of(p['addr']))}", f"addr:{js(p['addr'])}",
             f"lat:{lat}", f"lng:{lng}",
         ]
-        if p["rating"] is not None:
-            fields.append(f"rating:{p['rating']:g}")
-            fields.append(f"reviews:{int(p['reviews'] or 0)}")
         fields += [f"friendly:{js(p['friendly'])}", f"amen:{js(p['amen'])}",
                    f"featured:{js(p['featured'])}"]
         if p["indoor"]:
@@ -306,13 +300,12 @@ def main():
     a, b = src.index(start), src.index(end)
     page.write_text(src[:a] + start + "\n" + block + "\n" + src[b:])
 
-    rated = sum(1 for p in places if p["rating"] is not None)
     by_type = {}
     for p in places:
         by_type[p["type"]] = by_type.get(p["type"], 0) + 1
     print(f"{len(places)} places -> index.html")
     print(f"  with photos: {sum(1 for p in places if p['key'] in BY_PLACE)} ({len(PHOTOS)} photos)")
-    print(f"  rated: {rated}   featured: {sum(1 for p in places if p['featured'])}")
+    print(f"  featured: {sum(1 for p in places if p['featured'])}")
     print("  " + "  ".join(f"{k}: {v}" for k, v in sorted(by_type.items())))
 
 

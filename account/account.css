@@ -1,4 +1,4 @@
-/* PawSpots accounts (demo build). Every class is prefixed pa- so nothing here
+/* PawSpots accounts. Every class is prefixed pa- so nothing here
    can collide with the map or guide styles. Colours come from the page's own
    custom properties, with fallbacks for pages that do not define them. */
 .pa-acct{position:relative;order:5;flex:none}
@@ -54,8 +54,6 @@
 .pa-switch{text-align:center;font-size:14px;color:var(--ink-2,#55635a);margin:14px 0 0}
 .pa-link{font:inherit;font-weight:650;color:var(--green-dark,#1f5c38);background:none;border:none;padding:4px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .pa-link.danger{color:oklch(0.48 0.16 27);font-weight:500}
-.pa-demo{margin:16px 0 0;padding:10px 12px;border-radius:10px;background:var(--amber-soft,#fbf3df);color:var(--ink-2,#55635a);font-size:12.5px;line-height:1.4}
-.pa-demo b{color:var(--amber-text,#8a5a10)}
 .pa-flash{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:var(--green-soft,#eef6f0);color:var(--green-dark,#1f5c38);font-weight:600;font-size:14px}
 .pa-sub{font-size:12.5px;color:var(--ink-3,#7c8a80);font-weight:400}
 .pa-points{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:var(--green-soft,#eef6f0);margin:6px 0 16px;font-size:14.5px}
@@ -69,7 +67,7 @@
 .pa-empty{text-align:center;padding:22px 14px;color:var(--ink-3,#7c8a80);font-size:14px;border:1.5px dashed var(--line,#e2e8e3);border-radius:12px;margin-bottom:14px}
 .pa-empty b{display:block;color:var(--ink-2,#55635a);font-size:15px;margin-bottom:4px}
 .pa-empty.tight{margin-bottom:0}
-.pa-empty .pa-btn{margin-top:12px;width:auto}
+.pa-empty .pa-btn{display:flex;width:max-content;margin:12px auto 0}
 
 /* ---------- toast ---------- */
 .pa-toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:1600;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink,#1d2a21);color:#fff;font:400 13.5px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 16px;border-radius:12px;box-shadow:0 4px 18px rgba(20,40,25,.25);max-width:min(440px,calc(100vw - 28px));text-align:center;transition:opacity .2s,transform .2s}
@@ -100,3 +98,21 @@
 .pa-addspot:hover{border-color:var(--green,#2f7d4f)}
 .pa-addspot>span:first-child{width:28px;height:28px;border-radius:50%;background:var(--green,#2f7d4f);color:#fff;display:grid;place-items:center;flex:none}
 .pa-addspot b{font-weight:650}
+
+/* ---------- paw reviews, badges ---------- */
+.pa-paw{display:inline-flex;color:oklch(0.87 0.015 150)}
+.pa-paw.on{color:oklch(0.68 0.15 65)}
+.pa-review+.pa-review,.pa-tags+.pa-review,.pa-review+.pa-btn{margin-top:10px}
+.pa-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pa-tags span{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--green-soft,#eef6f0);color:var(--green-dark,#1f5c38)}
+.pa-link.pa-quiet{font-size:12.5px;font-weight:500;color:var(--ink-3,#7c8a80)}
+.pa-h3{font-size:15px;margin:0 0 8px}
+.pa-badges{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.pa-badge{display:grid;justify-items:center;text-align:center;gap:2px;padding:10px 6px;border:1px solid var(--line,#e2e8e3);border-radius:12px;color:var(--ink-3,#7c8a80);font-size:13px}
+.pa-badge b{color:var(--ink-2,#55635a)}
+.pa-badge small{font-size:11.5px;line-height:1.3}
+.pa-badge.got{background:var(--amber-soft,#fbf3df);border-color:transparent;color:var(--amber-text,#8a5a10)}
+.pa-badge.got b{color:var(--ink,#1d2a21)}
+#pa-profform{margin-top:16px}
+.pa-or{text-align:center;font-size:12.5px;color:var(--ink-3,#7c8a80);margin:10px 0}
+.pa-btn:disabled{opacity:.6;cursor:default}

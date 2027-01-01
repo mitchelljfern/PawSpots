@@ -1,13 +1,12 @@
-/* PawSpots community board — DEMO BUILD.
- * Starter posts from the PawSpots team are defined below. Posts, comments and
- * paw reactions a visitor adds are kept in their own browser through
- * PawAccount.db (see account/account.js) and are visible to nobody else.
+/* PawSpots community board.
+ * Starter posts from the PawSpots team are defined below. Everything members
+ * add comes from and goes to /api/* (netlify/functions/api.mjs).
  */
 document.addEventListener('DOMContentLoaded', function(){
 'use strict';
 const A = window.PawAccount;
 if(!A) return;
-const {db, esc, ago, uid, icons:I} = A;
+const {api, esc, ago, icons:I} = A;
 const $ = id => document.getElementById(id);
 
 const TOPICS = {photos:'Photos', questions:'Questions', tips:'Tips', meetups:'Meetups', spots:'Spot finds', lostfound:'Lost & found'};
@@ -41,23 +40,19 @@ let topic = 'all', sort = 'new', photo = null;
 const openComments = new Set();
 
 /* ---------- data ---------- */
-const posts = () => db.get('posts', []);
-const reactions = () => db.get('reactions', {});
-const comments = () => db.get('comments', {});
-const hidden = () => A.mine.get('hidden', []);
-function allPosts(){
-  const u = A.user(), hid = new Set(u ? hidden() : []);
-  return STARTERS.concat(posts())
-    // A held post is visible to its author only, until staff clear it.
-    .filter(p => (p.status !== 'held' || (u && p.userId === u.id)) && p.status !== 'removed' && !hid.has(p.id));
+let feed = {posts:[], comments:{}, paws:{}, mine:[]}, state = 'loading', fedFor;
+function load(){
+  return api('GET', 'feed').then(d=>{ feed = d; state = 'ready'; }).catch(()=>{ if(state === 'loading') state = 'failed'; }).then(render);
 }
-const pawCount = id => (reactions()[id] || []).length;
+const allPosts = () => { const hid = A.hidden(); return STARTERS.concat(feed.posts).filter(p => !hid.has(p.id)); };
+const pawCount = id => feed.paws[id] || 0;
+const HELD = {photo:'Our team checks photos before everyone can see them. Only you can see this for now.', link:'Held for a quick check by our team because it contains a link. Only you can see it for now.'};
 
 /* ---------- render ---------- */
 function postHtml(p){
   const u = A.user();
-  const paws = reactions()[p.id] || [], mineOn = !!u && paws.includes(u.id);
-  const cs = comments()[p.id] || [];
+  const paws = pawCount(p.id), mineOn = !!u && feed.mine.includes(p.id);
+  const cs = feed.comments[p.id] || [];
   const open = openComments.has(p.id);
   return `<article class="post" data-id="${esc(p.id)}">
     <div class="post-head">
@@ -68,15 +63,15 @@ function postHtml(p){
     ${p.title ? `<h3>${esc(p.title)}</h3>` : ''}
     ${p.body ? `<p class="post-body">${esc(p.body)}</p>` : ''}
     ${p.img ? `<figure class="post-img"><img src="${esc(p.img)}" alt="${esc(p.alt || 'Photo shared by ' + p.name)}" loading="lazy" decoding="async">${p.credit ? `<figcaption><a href="${esc(p.creditUrl)}" target="_blank" rel="noopener">${esc(p.credit)}</a></figcaption>` : ''}</figure>` : ''}
-    ${p.status === 'held' ? '<p class="held">Held for a quick check by our team because it contains a link. Only you can see it for now.</p>' : ''}
+    ${p.status === 'held' ? `<p class="held">${HELD[p.why] || HELD.link}</p>` : ''}
     <div class="actions">
-      <button type="button" class="act${mineOn?' on':''}" data-a="paw" aria-pressed="${mineOn}" aria-label="Give a paw. ${paws.length} so far">${I.paw(16)}<span>${paws.length || 'Paw'}</span></button>
+      <button type="button" class="act${mineOn?' on':''}" data-a="paw" aria-pressed="${mineOn}" aria-label="Give a paw. ${paws} so far">${I.paw(16)}<span>${paws || 'Paw'}</span></button>
       <button type="button" class="act" data-a="comments" aria-expanded="${open}">${I.chat}<span>${cs.length ? cs.length + (cs.length===1?' comment':' comments') : 'Comment'}</span></button>
       ${u && p.userId === u.id ? '<button type="button" class="act more" data-a="delete">Delete</button>'
         : p.team ? '' : '<button type="button" class="act more" data-a="report">Report</button>'}
     </div>
     ${open ? `<div class="comments">
-      ${cs.map(c=>`<div class="comment"><span class="avatar" aria-hidden="true">${esc(c.name[0].toUpperCase())}</span><div class="bubble"><b>${esc(c.name)}</b><span>${ago(c.at)}</span><p>${esc(c.body)}</p></div></div>`).join('')}
+      ${cs.map(c=>`<div class="comment"><span class="avatar" aria-hidden="true">${esc(c.name[0].toUpperCase())}</span><div class="bubble"><b>${esc(c.name)}</b><span>${ago(c.at)}</span><p>${esc(c.body)}</p>${u && c.userId === u.id ? '' : `<button type="button" class="act more" data-a="creport" data-c="${esc(c.id)}" data-name="${esc(c.name)}">Report</button>`}</div></div>`).join('')}
       <form class="cform" data-a="cform"><label class="sr-only" for="cm-${esc(p.id)}">Add a comment</label><input id="cm-${esc(p.id)}" type="text" maxlength="500" placeholder="Add a comment…" autocomplete="off"><button type="submit">Send</button></form>
     </div>` : ''}
   </article>`;
@@ -87,18 +82,17 @@ function render(){
     (sort === 'top' ? pawCount(b.id)-pawCount(a.id) : 0) || new Date(b.at)-new Date(a.at));
   $('feed').innerHTML = list.length ? list.map(postHtml).join('')
     : '<div class="empty"><b>Nothing here yet</b>Be the first to post in this topic.</div>';
-  $('count').textContent = `${list.length} post${list.length===1?'':'s'}`;
+  $('count').textContent = state === 'loading' ? 'Loading posts…' : state === 'failed' ? 'Member posts didn’t load. Refresh to try again.' : `${list.length} post${list.length===1?'':'s'}`;
   const u = A.user();
   $('c-avatar').textContent = u ? u.name[0].toUpperCase() : '?';
   drawPoints();
 }
 function drawPoints(){
-  const u = A.user(), pt = A.points();
-  const next = pt.total >= 150 ? null : pt.total >= 60 ? [150,'Top dog'] : pt.total >= 15 ? [60,'Trail buddy'] : [15,'Good dog'];
+  const u = A.user(), pt = A.points(), next = pt.next;
   $('points').innerHTML = u
     ? `<h2>Your paw points</h2><p><b>${pt.total}</b> · ${esc(pt.level)}</p>
-       <div class="bar" role="img" aria-label="${next ? `${pt.total} of ${next[0]} points to ${next[1]}` : 'Top level reached'}"><i style="width:${next ? Math.min(100, pt.total/next[0]*100) : 100}%"></i></div>
-       <p style="font-size:13px;margin:0">${next ? `${next[0]-pt.total} more to reach ${next[1]}. ` : 'You’re a top dog. '}Reviews earn 10, new spots 15, posts 5, comments 2.</p>`
+       <div class="bar" role="img" aria-label="${next ? `${pt.total} of ${next.at} points to ${esc(next.name)}` : 'Top level reached'}"><i style="width:${next ? Math.min(100, pt.total/next.at*100) : 100}%"></i></div>
+       <p style="font-size:13px;margin:0">${next ? `${next.at-pt.total} more to reach ${esc(next.name)}. ` : 'You’re a top dog. '}${A.EARN}</p>`
     : `<h2>Earn paw points</h2><p>Post, comment, review places and add spots to level up from New pup to Top dog.</p><button type="button" class="pa-btn primary" id="pts-join">Join the community</button>`;
   const j = $('pts-join'); if(j) j.addEventListener('click', ()=>A.openAuth({mode:'signup'}));
 }
@@ -150,16 +144,18 @@ $('composer').addEventListener('submit', e=>{
   const body = $('c-text').value.trim(), err = $('c-err');
   err.textContent = '';
   if(body.length < 3 && !photo){ err.textContent = 'Write something or add a photo first.'; $('c-text').focus(); return; }
-  A.requireUser('Sign in to post on the community board.', u=>{
-    const list = posts();
-    if(list.filter(p=>p.userId===u.id && Date.now()-new Date(p.at) < 86400000).length >= 10){ err.textContent = 'You have reached today’s limit of 10 posts. See you tomorrow!'; return; }
-    const held = A.hasLink(body);
-    list.push({id:uid(), userId:u.id, name:u.name, dog:u.dogName, city:u.city, topic:$('c-topic').value, body, img:photo, at:new Date().toISOString(), status:held?'held':'published'});
-    if(!db.set('posts', list)){ err.textContent = 'Your browser ran out of room to save this. Try a post without the photo.'; return; }
-    $('c-text').value = ''; photo = null; $('c-file').value = ''; drawPreview();
-    topic = 'all'; $('filters').querySelectorAll('.chip').forEach(c=>{ const on = c.dataset.t==='all'; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
-    A.refresh();
-    A.toast(held ? 'Posted, but held for a quick check because it has a link.' : 'Posted! +5 paw points');
+  A.requireUser('Sign in to post on the community board.', async ()=>{
+    const btn = $('composer').querySelector('[type=submit]');
+    if(btn.disabled) return;
+    btn.disabled = true;
+    try{
+      const {post} = await api('POST', 'posts', {topic:$('c-topic').value, body, img:photo});
+      $('c-text').value = ''; photo = null; $('c-file').value = ''; drawPreview();
+      topic = 'all'; $('filters').querySelectorAll('.chip').forEach(c=>{ const on = c.dataset.t==='all'; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+      await load(); A.reload();
+      A.toast(post.status === 'held' ? 'Posted. Our team will check it before everyone can see it.' : 'Posted! +5 paw points');
+    }catch(x){ err.textContent = x.message; }
+    finally{ btn.disabled = false; }
   });
 });
 
@@ -169,16 +165,18 @@ $('feed').addEventListener('click', e=>{
   const id = b.closest('.post').dataset.id, a = b.dataset.a;
   const p = allPosts().find(x=>x.id===id); if(!p) return;
   if(a === 'comments'){ openComments.has(id) ? openComments.delete(id) : openComments.add(id); render(); if(openComments.has(id)){ const i = $('cm-'+id); if(i) i.focus(); } }
-  else if(a === 'paw') A.requireUser('Sign in to give this post a paw.', u=>{
-    const r = reactions(), list = r[id] || [], i = list.indexOf(u.id);
-    if(i >= 0) list.splice(i,1); else list.push(u.id);
-    r[id] = list; db.set('reactions', r); render();
+  else if(a === 'paw') A.requireUser('Sign in to give this post a paw.', ()=>{
+    const on = !feed.mine.includes(id);
+    const set = v=>{ feed.mine = feed.mine.filter(x=>x!==id).concat(v ? [id] : []); feed.paws[id] = Math.max(0, pawCount(id) + (v ? 1 : -1)); render(); };
+    set(on);
     const again = document.querySelector(`.post[data-id="${CSS.escape(id)}"] [data-a=paw]`); if(again) again.focus();
+    api('POST', 'paw', {id, on}).catch(x=>{ set(!on); A.toast(x.message); });
   });
   else if(a === 'delete'){
-    if(b.dataset.armed){ db.set('posts', posts().filter(x=>x.id!==id)); A.refresh(); A.toast('Post deleted'); }
+    if(b.dataset.armed){ b.disabled = true; api('DELETE', 'posts?id=' + id).then(load).then(()=>{ A.reload(); A.toast('Post deleted'); }).catch(x=>{ b.disabled = false; A.toast(x.message); }); }
     else { b.dataset.armed = '1'; b.textContent = 'Tap again to delete'; }
   }
+  else if(a === 'creport') A.report('comment', id + '/' + b.dataset.c, `this comment by ${b.dataset.name}`);
   else if(a === 'report') A.report('post', id, `this post by ${p.name}`);
 });
 $('feed').addEventListener('submit', e=>{
@@ -186,11 +184,10 @@ $('feed').addEventListener('submit', e=>{
   e.preventDefault();
   const id = f.closest('.post').dataset.id, input = f.querySelector('input'), body = input.value.trim();
   if(body.length < 2) return;
-  A.requireUser('Sign in to comment.', u=>{
+  A.requireUser('Sign in to comment.', async ()=>{
     if(A.hasLink(body)){ A.toast('Links aren’t allowed in comments.'); return; }
-    const c = comments(); (c[id] = c[id] || []).push({id:uid(), userId:u.id, name:u.name, body, at:new Date().toISOString()});
-    if(!db.set('comments', c)){ A.toast('Your browser would not save that comment.'); return; }
-    openComments.add(id); A.refresh();
+    try{ await api('POST', 'comments', {post:id, body}); }catch(x){ A.toast(x.message); return; }
+    openComments.add(id); await load(); A.reload();
     const i = $('cm-'+id); if(i) i.focus();
   });
 });
@@ -199,6 +196,7 @@ $('prompt-text').textContent = prompt;
 $('prompt-go').addEventListener('click', ()=>{ const t = $('c-text'); if(!t.value) t.value = prompt + '\n\n'; t.focus(); t.scrollIntoView({block:'center', behavior:'smooth'}); });
 $('side-add').addEventListener('click', A.openAddSpot);
 
-A.onChange(render);
+// The feed marks your own paws and held posts, so it is fetched again when you sign in or out.
+A.onChange(u=>{ const id = u ? u.id : null; if(A.booted && id !== fedFor){ fedFor = id; load(); } else render(); });
 render();
 });

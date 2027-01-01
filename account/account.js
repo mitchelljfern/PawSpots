@@ -1,35 +1,39 @@
-/* PawSpots accounts — DEMO BUILD.
+/* PawSpots accounts.
  *
- * There is no server behind this yet. A "member" is a record in this browser's
- * localStorage, and so are their saved spots, reviews, submissions and
- * community posts. Nothing is sent anywhere, and the password field is never
- * read or stored. Every surface says so.
- *
- * Everything that touches storage goes through `db` below. Moving to a real
- * backend means replacing `db` and `Auth`; the UI code calls nothing else.
+ * Sign-in is Netlify Identity (account/identity.js, loaded only when needed).
+ * Everything a member saves goes to /api/* (netlify/functions/api.mjs). `me`
+ * below is this page's copy of the signed-in member, filled from /api/me, so
+ * the drawing code can stay synchronous.
  *
  * Shared by the map (index.html), /community/ and /admin/.
  */
 (function(){
 'use strict';
 
-const NS = 'pawspots:demo:';
 const ROOT = document.currentScript ? new URL('..', document.currentScript.src).pathname : '/';
 
-/* ---------------------------------------------------------------- storage */
-const db = {
-  get(k, fallback){
-    try{ const v = localStorage.getItem(NS+k); return v == null ? fallback : JSON.parse(v); }
-    catch(e){ return fallback; }
-  },
-  // Returns false when the browser refuses (private mode, or quota hit by photos).
-  set(k, v){
-    try{ localStorage.setItem(NS+k, JSON.stringify(v)); return true; }
-    catch(e){ return false; }
-  },
-  del(k){ try{ localStorage.removeItem(NS+k); }catch(e){} }
-};
-const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,8);
+/* ---------------------------------------------------------------- server */
+let me = null;      // {user, favs:Set, hidden:Set, reviews:{}, submissions:[], points} or null
+async function api(method, path, body){
+  let res;
+  try{
+    res = await fetch('/api/' + path, {method, credentials:'same-origin',
+      headers: body ? {'Content-Type':'application/json'} : {}, body: body ? JSON.stringify(body) : undefined});
+  }catch(e){ throw new Error('We could not reach PawSpots. Check your connection and try again.'); }
+  const data = await res.json().catch(()=>null);
+  if(res.status === 401 && me){ me = null; emit(); }
+  if(res.status === 429 && !(data && data.error)) throw new Error('That was a lot at once. Wait a minute and try again.');
+  if(!res.ok || !data) throw new Error((data && data.error) || 'Something went wrong. Please try again.');
+  return data;
+}
+let idLib = null;
+const identity = () => idLib || (idLib = import(ROOT + 'account/identity.js').catch(e=>{ idLib = null; throw e; }));
+async function loadMe(){
+  const d = await api('GET', 'me');
+  me = Object.assign(d, {favs:new Set(d.favs), hidden:new Set(d.hidden)});
+  emit();
+  return me.user;
+}
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 /* A place has no stable id (the importer numbers rows in CSV order), so saved
@@ -56,6 +60,7 @@ const I = {
   close:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   star:(on,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${on?'oklch(0.75 0.14 75)':'none'}" stroke="oklch(0.75 0.14 75)" stroke-width="2" aria-hidden="true"><path d="m12 2.5 2.900 6 6.600.900-4.800 4.600 1.200 6.500L12 17.400 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg>`,
   paw:(s=16)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.800" rx="5.100" ry="4.300"/><circle cx="5.900" cy="10.800" r="2.100"/><circle cx="9.900" cy="7.600" r="2.250"/><circle cx="14.100" cy="7.600" r="2.250"/><circle cx="18.100" cy="10.800" r="2.100"/></svg>`,
+  rate:(on,s=16)=>`<span class="pa-paw${on?' on':''}">${I.paw(s)}</span>`,
   plus:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
   chat:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>',
   edit:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4"/></svg>'
@@ -64,44 +69,37 @@ const I = {
 /* ---------------------------------------------------------------- auth */
 const listeners = new Set();
 const Auth = {
-  user(){ return db.get('user', null); },
-  // Demo: any name and email makes an account on this device.
-  signIn({name, email}){
-    const prev = db.get('accounts', {});
-    const key = email.trim().toLowerCase();
-    const u = prev[key] || {id:uid(), email:key, name:name || key.split('@')[0], dogName:'', dogBreed:'', city:'', bio:'', joined:new Date().toISOString()};
-    if(name) u.name = name;
-    prev[key] = u;
-    db.set('accounts', prev);
-    db.set('user', u);
-    emit();
-    return u;
+  user(){ return me && me.user; },
+  async signIn(email, password){ const id = await identity(); await id.login(email, password); return loadMe(); },
+  // Resolves to the member, or null when they must confirm their email first.
+  async signUp({name, dog, email, password}){
+    const id = await identity();
+    await id.signup(email, password, {full_name:name, dog_name:dog});
+    return await id.getUser() ? loadMe() : null;
   },
-  known(email){ return !!db.get('accounts', {})[String(email).trim().toLowerCase()]; },
-  update(fields){
-    const u = Auth.user(); if(!u) return;
-    Object.assign(u, fields);
-    const all = db.get('accounts', {}); all[u.email] = u;
-    db.set('accounts', all); db.set('user', u);
-    emit();
-  },
-  signOut(){ db.del('user'); emit(); },
-  // Wipes every trace of the demo from this browser.
-  erase(){
-    try{ Object.keys(localStorage).filter(k=>k.startsWith(NS)).forEach(k=>localStorage.removeItem(k)); }catch(e){}
-    emit();
-  }
+  async signOut(){ me = null; emit(); try{ await (await identity()).logout(); }catch(e){} },
+  async erase(){ await api('DELETE', 'me'); await Auth.signOut(); }
 };
 function emit(){ listeners.forEach(fn=>{ try{ fn(Auth.user()); }catch(e){ console.error(e); } }); }
-// Keep several open tabs in step.
-window.addEventListener('storage', e=>{ if(e.key && e.key.startsWith(NS)) emit(); });
-
-/* Per-member data lives under the member's id so two demo accounts on one
-   device do not share saved spots. */
-const mine = {
-  get(k, fb){ const u = Auth.user(); return u ? db.get(k+':'+u.id, fb) : fb; },
-  set(k, v){ const u = Auth.user(); return u ? db.set(k+':'+u.id, v) : false; }
-};
+// The sign-in service answers in its own words; these are the ones people hit.
+function authError(e){
+  const m = String(e && e.message || '');
+  if(/not confirmed/i.test(m)) return 'Confirm your email first. We sent you a link when you signed up.';
+  if(/invalid|no user found|incorrect|grant/i.test(m)) return 'That email and password don’t match.';
+  if(/already|registered/i.test(m)) return 'There is already an account with that email. Sign in instead.';
+  if(/rate limit|429/i.test(m)) return 'We just sent an email to that address. Check your inbox, or try again in 15 minutes.';
+  if(/404|not configured|settings|import|module/i.test(m)) return 'Sign-in isn’t available right now. Please try again later.';
+  return m || 'Something went wrong. Please try again.';
+}
+/* Runs `fn` with the submit button off, and shows a failure in the form. */
+async function submitting(form, errEl, fn, say){
+  const b = form.querySelector('[type=submit]');
+  if(b.disabled) return;
+  b.disabled = true; if(errEl) errEl.textContent = '';
+  try{ await fn(); }
+  catch(e){ const m = (say || (x=>x.message))(e); if(errEl) errEl.textContent = m; else toast(m); }
+  finally{ b.disabled = false; }
+}
 
 /* ---------------------------------------------------------------- toast */
 let toastEl = null, toastTimer = 0;
@@ -163,7 +161,6 @@ window.addEventListener('keydown', e=>{
   }
 }, true);
 
-const DEMO_NOTE = `<p class="pa-demo"><b>Demo preview.</b> Accounts aren't live yet. Anything you add is saved in this browser only and nothing is sent to PawSpots.</p>`;
 
 /* ---------------------------------------------------------------- sign in */
 let afterAuth = null;
@@ -176,37 +173,85 @@ function openAuth(opts={}){
     box.querySelector('#pa-title').textContent = up ? 'Create your PawSpots account' : 'Sign in to PawSpots';
     box.querySelector('.pa-body').innerHTML = `
       ${opts.reason ? `<p class="pa-lede">${esc(opts.reason)}</p>` : `<p class="pa-lede">${up ? 'Save your favorite spots, leave reviews, add places and join the community.' : 'Welcome back. Pick up where you and your dog left off.'}</p>`}
+      <div id="pa-social"></div>
       <form class="pa-form" id="pa-authform" novalidate>
-        ${up ? `<label for="pa-name">Your name</label><input id="pa-name" type="text" autocomplete="name" maxlength="40" placeholder="e.g. Sam">` : ''}
+        ${up ? `<label for="pa-name">Your name <span class="pa-opt">(shown on your reviews)</span></label><input id="pa-name" type="text" autocomplete="nickname" maxlength="40" placeholder="e.g. Sam">` : ''}
         <label for="pa-email">Email</label>
         <input id="pa-email" type="email" autocomplete="email" placeholder="you@example.com" required>
         <label for="pa-pass">Password</label>
-        <input id="pa-pass" type="password" autocomplete="off" placeholder="Not checked in the demo">
+        <input id="pa-pass" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" placeholder="${up ? 'At least 8 characters' : ''}">
         ${up ? `<label for="pa-dog">Your dog's name <span class="pa-opt">(optional)</span></label><input id="pa-dog" type="text" maxlength="40" placeholder="e.g. Biscuit">` : ''}
         <p class="pa-err" id="pa-err" role="alert"></p>
         <button type="submit" class="pa-btn primary">${up ? 'Create account' : 'Sign in'}</button>
       </form>
-      <p class="pa-switch">${up ? 'Already have an account?' : 'New to PawSpots?'} <button type="button" class="pa-link" id="pa-swap">${up ? 'Sign in' : 'Create an account'}</button></p>
-      ${DEMO_NOTE}`;
+      ${up ? '<p class="pa-sub">We never show your email to other members. You must be 13 or older to join.</p>' : '<p class="pa-switch"><button type="button" class="pa-link" id="pa-forgot">Forgot your password?</button></p>'}
+      <p class="pa-switch">${up ? 'Already have an account?' : 'New to PawSpots?'} <button type="button" class="pa-link" id="pa-swap">${up ? 'Sign in' : 'Create an account'}</button></p>`;
+    const err = box.querySelector('#pa-err'), val = id => box.querySelector(id).value.trim();
+    const goodEmail = ()=>{
+      if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('#pa-email'))) return true;
+      err.textContent = 'Enter a valid email address.'; box.querySelector('#pa-email').focus(); return false;
+    };
+    identity().then(id=>id.getSettings()).then(st=>{
+      const el = box.querySelector('#pa-social');
+      if(!st.providers.google || !el) return;
+      el.innerHTML = '<button type="button" class="pa-btn pa-google">Continue with Google</button><p class="pa-or">or use your email</p>';
+      el.firstChild.addEventListener('click', ()=>identity().then(id=>id.oauthLogin('google')));
+    }).catch(()=>{});
     box.querySelector('#pa-swap').addEventListener('click', ()=>{ mode = up ? 'signin' : 'signup'; draw(); box.querySelector('input').focus(); });
+    if(!up) box.querySelector('#pa-forgot').addEventListener('click', async ()=>{
+      if(!goodEmail()) return;
+      try{ await (await identity()).requestPasswordRecovery(val('#pa-email')); notice('Check your email', 'If there is an account for that address, we sent a link to choose a new password.'); }
+      catch(e){ err.textContent = /404|not found/i.test(e.message) ? 'We could not send that email. Check the address.' : authError(e); }
+    });
     box.querySelector('#pa-authform').addEventListener('submit', e=>{
       e.preventDefault();
-      const email = box.querySelector('#pa-email').value.trim();
-      const err = box.querySelector('#pa-err');
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ err.textContent = 'Enter a valid email address.'; box.querySelector('#pa-email').focus(); return; }
-      const name = up ? box.querySelector('#pa-name').value.trim() : '';
-      if(up && name.length < 2){ err.textContent = 'Tell us your name (at least 2 characters).'; box.querySelector('#pa-name').focus(); return; }
-      const isNew = !Auth.known(email);
-      // The password input is deliberately never read.
-      const u = Auth.signIn({name, email});
-      if(up){ const dog = box.querySelector('#pa-dog').value.trim(); if(dog) Auth.update({dogName:dog}); }
-      const next = afterAuth; afterAuth = null;
-      closeModal();
-      toast(isNew ? `Welcome to PawSpots, ${u.name}!` : `Welcome back, ${u.name}!`);
-      if(next) next(u);
+      if(!goodEmail()) return;
+      const email = val('#pa-email'), password = box.querySelector('#pa-pass').value;
+      if(up && val('#pa-name').length < 2){ err.textContent = 'Tell us your name (at least 2 characters).'; box.querySelector('#pa-name').focus(); return; }
+      if(password.length < (up ? 8 : 1)){ err.textContent = up ? 'Use at least 8 characters for your password.' : 'Enter your password.'; box.querySelector('#pa-pass').focus(); return; }
+      submitting(e.currentTarget, err, async ()=>{
+        const u = up ? await Auth.signUp({name:val('#pa-name'), dog:val('#pa-dog'), email, password}) : await Auth.signIn(email, password);
+        if(!u){ notice('Check your email', `We sent a link to ${email}. Tap it to finish creating your account.`); return; }
+        const next = afterAuth; afterAuth = null;
+        closeModal();
+        toast(up ? `Welcome to PawSpots, ${u.name}!` : `Welcome back, ${u.name}!`);
+        if(next) next(u);
+      }, authError);
     });
   }
   draw();
+}
+function notice(title, msg){
+  openModal({title, html:`<p class="pa-lede">${esc(msg)}</p><button type="button" class="pa-btn primary" id="pa-ok">OK</button>`,
+    onMount(b){ b.querySelector('#pa-ok').addEventListener('click', closeModal); }});
+}
+function openNewPassword(save){
+  const box = openModal({title:'Choose a new password', html:`<form class="pa-form" id="pa-newpass" novalidate>
+      <label for="np-pass">New password</label><input id="np-pass" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+      <p class="pa-err" id="np-err" role="alert"></p><button type="submit" class="pa-btn primary">Save password</button></form>`});
+  box.querySelector('#pa-newpass').addEventListener('submit', e=>{
+    e.preventDefault();
+    const pass = box.querySelector('#np-pass').value, err = box.querySelector('#np-err');
+    if(pass.length < 8){ err.textContent = 'Use at least 8 characters for your password.'; return; }
+    submitting(e.currentTarget, err, async ()=>{ await save(pass); await loadMe(); closeModal(); toast('Password saved. You’re signed in.'); }, authError);
+  });
+}
+/* Email links come back here with a token after the #. */
+async function restoreSession(){
+  const back = /(confirmation|recovery|invite|email_change|access)_token=|error=/.test(location.hash);
+  if(!back && !/(^|; )nf_jwt=/.test(document.cookie)) return;
+  const id = await identity();
+  if(back){
+    const from = location.hash;
+    try{
+      const r = await id.handleAuthCallback();
+      if(location.hash === from) history.replaceState(null, '', location.pathname + location.search);
+      if(r && r.type === 'invite'){ openNewPassword(p=>id.acceptInvite(r.token, p)); return; }
+      if(r && r.type === 'recovery') openNewPassword(p=>id.updateUser({password:p}));
+      if(r && r.type === 'confirmation') toast('Email confirmed. Welcome to PawSpots!');
+    }catch(e){ history.replaceState(null, '', location.pathname + location.search); notice('That link didn’t work', 'It may have expired or been used already. Try signing in, or ask for a new link.'); return; }
+  }
+  if(await id.getUser()) await loadMe();
 }
 /* Run `fn` now if signed in, otherwise after the visitor signs in. */
 function requireUser(reason, fn){
@@ -216,17 +261,12 @@ function requireUser(reason, fn){
 }
 
 /* ---------------------------------------------------------------- points */
-/* A small reason to come back: every contribution earns paw points. */
-function points(){
-  const u = Auth.user(); if(!u) return {total:0, level:'New pup', parts:{}};
-  const reviews = Object.keys(mine.get('reviews', {})).length;
-  const subs = mine.get('submissions', []).length;
-  const posts = db.get('posts', []).filter(p=>p.userId===u.id).length;
-  const comments = Object.values(db.get('comments', {})).reduce((n,list)=>n+list.filter(c=>c.userId===u.id).length, 0);
-  const total = reviews*10 + subs*15 + posts*5 + comments*2;
-  const level = total >= 150 ? 'Top dog' : total >= 60 ? 'Trail buddy' : total >= 15 ? 'Good dog' : 'New pup';
-  return {total, level, parts:{reviews, subs, posts, comments}};
-}
+/* Worked out by the server from approved contributions: see standing() there. */
+const NO_POINTS = {total:0, level:'New pup', next:{at:25, name:'Good dog'}, parts:{reviews:0, subs:0, posts:0, comments:0}, badges:[]};
+const points = () => (me && me.points) || NO_POINTS;
+const EARN = 'Written reviews earn 10, dog details add 5, being first doubles it. Approved spots earn 20, approved edits 10, posts 5, comments 2.';
+const badgeHtml = b => { const got = b.have >= b.need;
+  return `<li class="pa-badge${got?' got':''}"><span aria-hidden="true">${I.paw(20)}</span><b>${esc(b.name)}</b><small>${got ? 'Earned' : `${b.have} of ${b.need} ${esc(b.what)}`}</small></li>`; };
 
 /* ---------------------------------------------------------------- profile */
 function openProfile(){
@@ -236,6 +276,9 @@ function openProfile(){
     <div class="pa-points"><span class="pa-avatar big">${esc(u.name[0].toUpperCase())}</span>
       <div><b>${esc(pt.level)}</b> · ${pt.total} paw points
         <div class="pa-sub">${pt.parts.reviews} review${pt.parts.reviews===1?'':'s'} · ${pt.parts.subs} spot suggestion${pt.parts.subs===1?'':'s'} · ${pt.parts.posts} post${pt.parts.posts===1?'':'s'} · ${pt.parts.comments} comment${pt.parts.comments===1?'':'s'}</div></div></div>
+    <h3 class="pa-h3">${u.dogName ? esc(u.dogName) + '’s' : 'Your dog’s'} badges</h3>
+    <ul class="pa-badges">${pt.badges.map(badgeHtml).join('')}</ul>
+    <p class="pa-sub">${EARN}</p>
     <form class="pa-form" id="pa-profform" novalidate>
       <label for="pf-name">Your name</label><input id="pf-name" type="text" maxlength="40" value="${esc(u.name)}" required>
       <div class="pa-two">
@@ -247,59 +290,66 @@ function openProfile(){
       <p class="pa-err" id="pf-err" role="alert"></p>
       <button type="submit" class="pa-btn primary">Save profile</button>
     </form>
-    <p class="pa-switch"><button type="button" class="pa-link danger" id="pf-erase">Erase my demo data from this browser</button></p>
-    ${DEMO_NOTE}`});
+    <p class="pa-switch"><button type="button" class="pa-link danger" id="pf-erase">Delete my account</button></p>
+    `});
   box.querySelector('#pa-profform').addEventListener('submit', e=>{
     e.preventDefault();
     const name = box.querySelector('#pf-name').value.trim();
     if(name.length < 2){ box.querySelector('#pf-err').textContent = 'Your name needs at least 2 characters.'; return; }
-    Auth.update({name, dogName:box.querySelector('#pf-dog').value.trim(), dogBreed:box.querySelector('#pf-breed').value.trim(),
-                 city:box.querySelector('#pf-city').value.trim(), bio:box.querySelector('#pf-bio').value.trim()});
-    closeModal(); toast('Profile saved');
+    const v = id => box.querySelector(id).value.trim();
+    submitting(e.currentTarget, box.querySelector('#pf-err'), async ()=>{
+      const d = await api('PUT', 'me', {name, dogName:v('#pf-dog'), dogBreed:v('#pf-breed'), city:v('#pf-city'), bio:v('#pf-bio')});
+      Object.assign(me.user, d.user); emit(); closeModal(); toast('Profile saved');
+    });
   });
   let armed = false;
   box.querySelector('#pf-erase').addEventListener('click', e=>{
-    if(!armed){ armed = true; e.currentTarget.textContent = 'Tap again to erase your account, saved spots, reviews and posts'; return; }
-    Auth.erase(); closeModal(); toast('Demo data erased from this browser');
+    const b = e.currentTarget;
+    if(!armed){ armed = true; b.textContent = 'Tap again to delete your account, saved spots, reviews and posts for good'; return; }
+    b.disabled = true; b.textContent = 'Deleting…';
+    Auth.erase().then(()=>{ closeModal(); toast('Your account and everything in it was deleted'); })
+      .catch(e=>{ b.disabled = false; armed = false; b.textContent = 'Delete my account'; toast(e.message); });
   });
 }
 
 /* ---------------------------------------------------------------- favorites */
 const Favs = {
-  all(){ return mine.get('favs', []); },
-  has(key){ return Favs.all().includes(key); },
-  toggle(key){
-    const list = Favs.all();
-    const i = list.indexOf(key);
-    if(i >= 0) list.splice(i,1); else list.push(key);
-    mine.set('favs', list);
-    emit();
-    return i < 0;
+  all(){ return me ? [...me.favs] : []; },
+  has(key){ return !!me && me.favs.has(key); },
+  // Flips at once and puts it back if the server says no.
+  async toggle(key){
+    const on = !me.favs.has(key), set = v => { if(me){ v ? me.favs.add(key) : me.favs.delete(key); emit(); } };
+    set(on);
+    try{ await api('POST', 'favs', {place:key, on}); return on; }
+    catch(e){ set(!on); throw e; }
   }
 };
 
 /* ---------------------------------------------------------------- reviews */
+const TAGS = {staff:'Staff loved my dog', space:'Room to spread out', water:'Water bowls', shade:'Shady', big:'Good for big dogs', small:'Good for small dogs'};
 const Reviews = {
-  mine(key){ return mine.get('reviews', {})[key] || null; },
-  save(key, r){ const all = mine.get('reviews', {}); all[key] = r; const ok = mine.set('reviews', all); emit(); return ok; },
-  remove(key){ const all = mine.get('reviews', {}); delete all[key]; mine.set('reviews', all); emit(); }
+  mine(key){ return (me && me.reviews[key]) || null; },
+  shared:new Map(),                     // place key -> what everyone sees
+  async load(key){ const d = await api('GET', 'reviews?place=' + key); Reviews.shared.set(key, d); return d; },
+  async save(key, r){
+    const d = await api('PUT', 'reviews', Object.assign({place:key}, r));
+    me.reviews[key] = d.review; me.points = d.points;
+    await Reviews.load(key).catch(()=>{}); emit();
+    return d;
+  },
+  async remove(key){
+    const d = await api('DELETE', 'reviews?place=' + key);
+    delete me.reviews[key]; me.points = d.points;
+    await Reviews.load(key).catch(()=>{}); emit();
+  }
 };
 
 /* ---------------------------------------------------------------- submissions */
 const TYPE_LABELS = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee shop', hotel:'Hotel', store:'Pet store', mall:'Mall or shop', park:'Dog park', beach:'Dog beach', trail:'Trail', other:'Something else'};
 const AMEN_LABELS = {water:'Water bowls', menu:'Dog menu', treats:'Free treats', shade:'Shade', offleash:'Off-leash area', fenced:'Fully fenced', smalldog:'Small-dog area', beds:'Dog beds'};
 const Subs = {
-  all(){ return mine.get('submissions', []); },
-  add(s){
-    const list = Subs.all();
-    const day = Date.now() - 86400000;
-    if(list.filter(x=>new Date(x.at).getTime() > day).length >= 10) return {error:'You have reached today’s limit of 10 submissions. Please come back tomorrow.'};
-    const rec = Object.assign({id:uid(), at:new Date().toISOString(), status:'pending'}, s);
-    list.unshift(rec);
-    if(!mine.set('submissions', list)) return {error:'Your browser would not save this. Check that storage is not full or blocked.'};
-    emit();
-    return {rec};
-  }
+  all(){ return me ? me.submissions : []; },
+  async add(s){ const d = await api('POST', 'submissions', s); me.submissions.unshift(d.submission); emit(); }
 };
 
 function openAddSpot(){
@@ -321,17 +371,18 @@ function openAddSpot(){
         <label for="sp-notes">What makes it good for dogs?</label><textarea id="sp-notes" rows="3" maxlength="600" placeholder="Staff bring water bowls, shaded patio, pup cups on request…"></textarea>
         <p class="pa-err" id="sp-err" role="alert"></p>
         <button type="submit" class="pa-btn primary">Submit for review</button>
-      </form>${DEMO_NOTE}`});
+      </form>`});
     box.querySelector('#pa-spotform').addEventListener('submit', e=>{
       e.preventDefault();
       const v = id => box.querySelector(id).value.trim();
       const err = box.querySelector('#sp-err');
       if(v('#sp-name').length < 2){ err.textContent = 'Add the place name.'; box.querySelector('#sp-name').focus(); return; }
       if(v('#sp-city').length < 2){ err.textContent = 'Add the city.'; box.querySelector('#sp-city').focus(); return; }
-      const res = Subs.add({kind:'new', name:v('#sp-name'), type:v('#sp-type'), city:v('#sp-city'), addr:v('#sp-addr'), policy:v('#sp-policy'),
-        amen:[...box.querySelectorAll('[name=sp-amen]:checked')].map(c=>c.value), notes:v('#sp-notes')});
-      if(res.error){ err.textContent = res.error; return; }
-      openSubmissions('Thanks! Your spot is in the review queue.');
+      submitting(e.currentTarget, err, async ()=>{
+        await Subs.add({kind:'new', name:v('#sp-name'), type:v('#sp-type'), city:v('#sp-city'), addr:v('#sp-addr'), policy:v('#sp-policy'),
+          amen:[...box.querySelectorAll('[name=sp-amen]:checked')].map(c=>c.value), notes:v('#sp-notes')});
+        openSubmissions('Thanks! Your spot is in the review queue. You earn 20 paw points if it’s approved.');
+      });
     });
   });
 }
@@ -346,14 +397,15 @@ function openSuggestEdit(place){
         <label for="ed-notes">Tell us what you saw</label><textarea id="ed-notes" rows="4" maxlength="600" required placeholder="e.g. Visited last weekend and dogs are now allowed inside too."></textarea>
         <p class="pa-err" id="ed-err" role="alert"></p>
         <button type="submit" class="pa-btn primary">Send to our team</button>
-      </form>${DEMO_NOTE}`});
+      </form>`});
     box.querySelector('#pa-editform').addEventListener('submit', e=>{
       e.preventDefault();
       const notes = box.querySelector('#ed-notes').value.trim();
       if(notes.length < 10){ box.querySelector('#ed-err').textContent = 'Add a sentence about what should change.'; return; }
-      const res = Subs.add({kind:'edit', placeKey:placeKey(place), name:place.name, city:place.city, what:box.querySelector('#ed-what').value, notes});
-      if(res.error){ box.querySelector('#ed-err').textContent = res.error; return; }
-      closeModal(); toast('Thanks! Your edit is with our team for review.');
+      submitting(e.currentTarget, box.querySelector('#ed-err'), async ()=>{
+        await Subs.add({kind:'edit', placeKey:placeKey(place), name:place.name, city:place.city, what:box.querySelector('#ed-what').value, notes});
+        closeModal(); toast('Thanks! Your edit is with our team for review.');
+      });
     });
   });
 }
@@ -369,7 +421,7 @@ function openSubmissions(flash){
         <div class="pa-sub">${s.kind==='new' ? 'New spot' : 'Edit'} · ${esc(s.city||'')} · ${ago(s.at)}</div>
         ${s.notes ? `<p>${esc(s.notes)}</p>` : ''}</li>`).join('')}</ul>`
       : `<div class="pa-empty"><b>Nothing submitted yet</b>Add a dog-friendly spot or suggest an edit to a listing and it will show up here with its review status.</div>`}
-    <button type="button" class="pa-btn primary" id="pa-addmore">${I.plus} Add a spot</button>${DEMO_NOTE}`,
+    <button type="button" class="pa-btn primary" id="pa-addmore">${I.plus} Add a spot</button>`,
     onMount(box){ box.querySelector('#pa-addmore').addEventListener('click', openAddSpot); }});
 }
 
@@ -388,14 +440,12 @@ function report(targetType, targetId, label){
       </form>`});
     box.querySelector('#pa-repform').addEventListener('submit', e=>{
       e.preventDefault();
-      const list = db.get('reports', []);
-      list.unshift({id:uid(), targetType, targetId, label, reason:box.querySelector('[name=rp-reason]:checked').value,
-        notes:box.querySelector('#rp-notes').value.trim(), by:Auth.user().id, at:new Date().toISOString(), status:'open'});
-      db.set('reports', list);
-      // The reporter stops seeing a post they reported straight away.
-      if(targetType === 'post'){ const h = mine.get('hidden', []); h.push(targetId); mine.set('hidden', h); }
-      emit();
-      closeModal(); toast('Thanks. Our team will take a look.');
+      submitting(e.currentTarget, null, async ()=>{
+        await api('POST', 'reports', {targetType, targetId, label, reason:box.querySelector('[name=rp-reason]:checked').value, notes:box.querySelector('#rp-notes').value.trim()});
+        // The reporter stops seeing a post they reported straight away.
+        if(targetType === 'post'){ me.hidden.add(targetId); emit(); }
+        closeModal(); toast('Thanks. Our team will take a look.');
+      });
     });
   });
 }
@@ -425,7 +475,8 @@ function drawAccountButton(){
     + `<button type="button" role="menuitem" data-act="add">${I.plus} Add a spot</button>
        <a role="menuitem" href="${ROOT}community/">${I.chat} Community</a>`
     + (onMap ? '' : `<a role="menuitem" href="${ROOT}">${I.paw()} Map</a>`)
-    + (u ? `<hr><button type="button" role="menuitem" data-act="profile">${I.user} Edit profile</button>
+    + (u ? `<hr><button type="button" role="menuitem" data-act="profile">${I.paw()} Profile and badges</button>
+            ${u.staff ? `<a role="menuitem" href="${ROOT}admin/">${I.edit} Review queue</a>` : ''}
             <button type="button" role="menuitem" data-act="signout">Sign out</button>` : '');
 }
 function mountAccountButton(){
@@ -532,9 +583,10 @@ function initMap(){
         fav = document.createElement('button'); fav.type = 'button'; fav.className = 'pa-fav';
         fav.addEventListener('click', ()=>{
           requireUser(`Sign in to save ${current.name} to your favorites.`, ()=>{
-            const on = Favs.toggle(placeKey(current));
-            toast(on ? 'Saved to your spots' : 'Removed from your saved spots');
-            if(savedOnly) PS.renderList();
+            Favs.toggle(placeKey(current)).then(on=>{
+              toast(on ? 'Saved to your spots' : 'Removed from your saved spots');
+              if(savedOnly) PS.renderList();
+            }).catch(e=>toast(e.message));
           });
         });
         title.appendChild(fav);
@@ -545,24 +597,40 @@ function initMap(){
       fav.innerHTML = I.heart(on,17) + `<span>${on ? 'Saved' : 'Save'}</span>`;
     }
 
+    const data = Reviews.shared.get(key), own = u ? Reviews.mine(key) : null;
+    const score = d.querySelector('#d-paw');
+    if(score) score.innerHTML = data && data.score != null
+      ? `<span class="rate" aria-label="Paw score ${data.score} out of 5 from ${data.n} reviews">${I.rate(true,15)}<b>${data.score}</b></span> <span class="pa-sub">paw score (${data.n})</span>`
+      : `<span class="unrated">${data && data.n ? `${data.n} paw review${data.n===1?'':'s'}` : 'No paw reviews yet'}</span>`;
+
     const sec = d.querySelector('#d-reviews');
     if(sec){
-      const r = u ? Reviews.mine(key) : null;
-      sec.innerHTML = `<h3>Member reviews</h3>` + (r
-        ? `<div class="pa-review">
-             <div class="pa-rhead"><span class="pa-avatar">${esc(u.name[0].toUpperCase())}</span>
-               <div><b>${esc(u.name)}</b>${u.dogName ? ` <span class="pa-sub">with ${esc(u.dogName)}</span>` : ''}
-                 <div class="pa-stars" role="img" aria-label="${r.rating} out of 5">${[1,2,3,4,5].map(n=>I.star(n<=r.rating,14)).join('')}<span class="pa-sub">${ago(r.at)}</span></div></div></div>
-             <p>${esc(r.body)}</p>
-             ${r.held ? `<p class="pa-held">Held for a quick check by our team because it contains a link.</p>` : ''}
-             <div class="pa-ractions"><button type="button" class="pa-link" data-r="edit">Edit</button><button type="button" class="pa-link danger" data-r="del">Delete</button></div>
-             <p class="pa-sub">Demo: your review is stored in this browser and only you can see it.</p>
-           </div>`
-        : `<div class="pa-empty tight"><b>No member reviews yet</b>Been here with your dog? Tell other owners how it went.
-             <button type="button" class="pa-btn primary" data-r="write">Write a review</button></div>`);
+      const card = (r, isOwn)=>`<div class="pa-review">
+             <div class="pa-rhead"><span class="pa-avatar">${esc(r.name[0].toUpperCase())}</span>
+               <div><b>${esc(r.name)}</b>${r.dog ? ` <span class="pa-sub">with ${esc(r.dog)}</span>` : ''}${r.first ? ' <span class="pa-pill">First sniff</span>' : ''}
+                 <div class="pa-stars"><span role="img" aria-label="${r.rating} out of 5 paws">${[1,2,3,4,5].map(n=>I.rate(n<=r.rating,15)).join('')}</span><span class="pa-sub">${ago(r.at)}</span></div></div></div>
+             ${r.body ? `<p>${esc(r.body)}</p>` : ''}
+             ${r.tags.length ? `<div class="pa-tags">${r.tags.map(t=>`<span>${TAGS[t]}</span>`).join('')}</div>` : ''}
+             ${r.status === 'held' ? '<p class="pa-held">Held for a quick check by our team because it contains a link. Only you can see it for now.</p>' : ''}
+             ${r.status === 'removed' ? '<p class="pa-held">Our team took this review down. Only you can see it.</p>' : ''}
+             <div class="pa-ractions">${isOwn ? '<button type="button" class="pa-link" data-r="edit">Edit</button><button type="button" class="pa-link danger" data-r="del">Delete</button>'
+               : `<button type="button" class="pa-link pa-quiet" data-r="report" data-uid="${esc(r.uid)}" data-name="${esc(r.name)}">Report</button>`}</div>
+           </div>`;
+      const list = data ? data.reviews : [], others = list.filter(r=>!u || r.uid !== u.id), listed = own && list.find(r=>r.uid === u.id);
+      const top = data ? Object.entries(data.tags).filter(([,n])=>n >= 2).sort((a,b)=>b[1]-a[1]).slice(0,4) : [];
+      const write = '<button type="button" class="pa-btn primary" data-r="write">Write a review</button>';
+      sec.innerHTML = '<h3>Paw reviews</h3>'
+        + (top.length ? `<div class="pa-tags">${top.map(([t,n])=>`<span>${TAGS[t]} (${n})</span>`).join('')}</div>` : '')
+        + (own ? card(Object.assign({}, own, {name:u.name, dog:u.dogName, first:!!(listed && listed.first)}), true) : '')
+        + others.map(r=>card(r, false)).join('')
+        + (own ? '' : others.length ? write
+          : !data ? '<p class="pa-sub">Loading reviews…</p>'
+          : data.failed ? `<div class="pa-empty tight"><b>Reviews didn’t load</b>Close this place and open it again to retry.</div>`
+          : `<div class="pa-empty tight"><b>Be the first to sniff it out</b>The first review gets the First sniff credit and double paw points.${write}</div>`);
       sec.onclick = e=>{
         const b = e.target.closest('[data-r]'); if(!b) return;
-        if(b.dataset.r === 'del'){ Reviews.remove(key); toast('Review deleted'); }
+        if(b.dataset.r === 'del'){ b.disabled = true; Reviews.remove(key).then(()=>toast('Review deleted')).catch(x=>{ b.disabled = false; toast(x.message); }); }
+        else if(b.dataset.r === 'report') report('review', key + '/' + b.dataset.uid, `the review of ${p.name} by ${b.dataset.name}`);
         else openReview(p);
       };
     }
@@ -577,7 +645,9 @@ function initMap(){
       }
     }
   }
-  document.addEventListener('pawspots:detail', e=>{ current = e.detail.place; decorateDetail(); });
+  document.addEventListener('pawspots:detail', e=>{ current = e.detail.place; decorateDetail();
+    const key = placeKey(current);
+    Reviews.load(key).catch(()=>{ if(!Reviews.shared.has(key)) Reviews.shared.set(key, {n:0, score:null, tags:{}, reviews:[], failed:true}); }).then(decorateDetail); });
   listeners.add(()=>{ markCards(); decorateDetail(); if(savedOnly && !Auth.user()) setSaved(false); });
 
   function openReview(p){
@@ -588,16 +658,19 @@ function initMap(){
         <p class="pa-lede">How dog-friendly was <b>${esc(p.name)}</b>?</p>
         <form class="pa-form" id="pa-revform" novalidate>
           <div class="pa-starpick" role="radiogroup" aria-label="Your rating">
-            ${[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="false" data-n="${n}" aria-label="${n} star${n>1?'s':''}"></button>`).join('')}
+            ${[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="false" data-n="${n}" aria-label="${n} paw${n>1?'s':''}"></button>`).join('')}
           </div>
-          <label for="rv-body">Your review</label>
+          <fieldset class="pa-checks"><legend>What was it like? <span class="pa-opt">(+5 points with a written review)</span></legend>
+            ${Object.entries(TAGS).map(([v,l])=>`<label><input type="checkbox" name="rv-tag" value="${v}"${prev && prev.tags.includes(v) ? ' checked' : ''}> ${l}</label>`).join('')}
+          </fieldset>
+          <label for="rv-body">Your review <span class="pa-opt">(optional)</span></label>
           <textarea id="rv-body" rows="5" maxlength="2000" placeholder="Where did you sit? Was there water, shade, space between tables? How did the staff treat your dog?">${prev ? esc(prev.body) : ''}</textarea>
-          <p class="pa-sub">Be kind and specific. Reviews about your own visit help the most.</p>
+          <p class="pa-sub">Members earn paw points for reviews, and a low score earns the same as a high one. Please don’t review your own business.</p>
           <p class="pa-err" id="rv-err" role="alert"></p>
           <button type="submit" class="pa-btn primary">${prev ? 'Save changes' : 'Post review'}</button>
-        </form>${DEMO_NOTE}`});
+        </form>`});
       const stars = [...box.querySelectorAll('.pa-starpick button')];
-      const paint = ()=>stars.forEach(b=>{ const n = +b.dataset.n; b.innerHTML = I.star(n<=rating,30); b.setAttribute('aria-checked', String(n===rating)); b.tabIndex = (n===rating || (!rating && n===1)) ? 0 : -1; });
+      const paint = ()=>stars.forEach(b=>{ const n = +b.dataset.n; b.innerHTML = I.rate(n<=rating,32); b.setAttribute('aria-checked', String(n===rating)); b.tabIndex = (n===rating || (!rating && n===1)) ? 0 : -1; });
       stars.forEach(b=>{
         b.addEventListener('click', ()=>{ rating = +b.dataset.n; paint(); });
         b.addEventListener('keydown', e=>{
@@ -610,10 +683,16 @@ function initMap(){
       box.querySelector('#pa-revform').addEventListener('submit', e=>{
         e.preventDefault();
         const body = box.querySelector('#rv-body').value.trim(), err = box.querySelector('#rv-err');
-        if(!rating){ err.textContent = 'Pick a star rating.'; stars[0].focus(); return; }
-        if(body.length < 10){ err.textContent = 'Write at least a sentence (10 characters).'; box.querySelector('#rv-body').focus(); return; }
-        if(!Reviews.save(key, {rating, body, at:new Date().toISOString(), held:hasLink(body)})){ err.textContent = 'Your browser would not save this review.'; return; }
-        closeModal(); toast(prev ? 'Review updated' : 'Thanks for the review!');
+        if(!rating){ err.textContent = 'Pick 1 to 5 paws.'; stars[0].focus(); return; }
+        if(body && body.length < 10){ err.textContent = 'Write at least a sentence (10 characters), or leave it blank.'; box.querySelector('#rv-body').focus(); return; }
+        const before = points().total;
+        submitting(e.currentTarget, err, async ()=>{
+          const d = await Reviews.save(key, {rating, body, tags:[...box.querySelectorAll('[name=rv-tag]:checked')].map(c=>c.value)});
+          const won = d.points.total - before;
+          closeModal();
+          toast(d.review.status === 'held' ? 'Saved. Our team will check the link before others see it.'
+            : d.first ? `First sniff! You’re the first to review ${p.name}. +${won} paw points` : prev ? 'Review updated' : `Thanks for the review! +${won} paw points`);
+        });
       });
     });
   }
@@ -629,17 +708,20 @@ function initMap(){
   }
 
   markCards();
-  if(new URLSearchParams(location.search).get('saved') && Auth.user()) mapHooks.showSaved();
+  mapHooks.boot = ()=>{ if(new URLSearchParams(location.search).get('saved') && Auth.user()) mapHooks.showSaved(); };
 }
 
 /* ---------------------------------------------------------------- boot */
-window.PawAccount = {
-  db, mine, uid, esc, ago, slug, placeKey, hasLink, icons:I,
-  user:()=>Auth.user(), onChange:fn=>{ listeners.add(fn); }, refresh:emit,
+const API = window.PawAccount = {
+  api, esc, ago, slug, placeKey, hasLink, icons:I, points, EARN,
+  user:()=>Auth.user(), hidden:()=>me ? me.hidden : new Set(), reload:()=>loadMe().catch(()=>{}), onChange:fn=>{ listeners.add(fn); }, refresh:emit,
   requireUser, openAuth, openProfile, openAddSpot, openSubmissions, openModal, closeModal,
-  report, toast, points, DEMO_NOTE, STATUS, TYPE_LABELS
+  report, toast, STATUS, TYPE_LABELS
 };
-function boot(){ mountAccountButton(); initMap(); }
+function boot(){
+  mountAccountButton(); initMap();
+  API.ready = restoreSession().catch(e=>console.error(e)).then(()=>{ API.booted = true; emit(); if(mapHooks.boot) mapHooks.boot(); });
+}
 // index.html builds window.PawSpots inside its own DOMContentLoaded handler,
 // so wait one task for it.
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ()=>setTimeout(boot, 0));

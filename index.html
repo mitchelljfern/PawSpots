@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PawSpots — Dog-friendly places near you</title>
-<meta name="description" content="Find dog-friendly restaurants, bars, hotels, dog parks and pet shops — with clear inside or patio-only indicators, dog amenities and ratings.">
+<meta name="description" content="Find dog-friendly restaurants, bars, hotels, dog parks and pet shops — with clear inside or patio-only indicators, dog amenities and reviews from dog owners.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#317a45">
 
@@ -19,14 +19,14 @@
 <meta property="og:site_name" content="PawSpots">
 <meta property="og:url" content="https://pawspots.netlify.app/">
 <meta property="og:title" content="PawSpots — Dog-friendly places near you">
-<meta property="og:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and ratings.">
+<meta property="og:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and reviews from dog owners.">
 <meta property="og:image" content="https://pawspots.netlify.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PawSpots — dog-friendly places near you">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PawSpots — Dog-friendly places near you">
-<meta name="twitter:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and ratings.">
+<meta name="twitter:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and reviews from dog owners.">
 <meta name="twitter:image" content="https://pawspots.netlify.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -249,6 +249,7 @@ svg{flex:none;vertical-align:-2px}
 .photos img{width:100%;object-fit:cover;display:block}
 .photos button{padding:0;border:0;background:none;border-radius:10px;cursor:pointer}
 .photos button[aria-pressed="true"] img{outline:3px solid var(--green);outline-offset:-3px}
+.glink{display:inline-flex;align-items:center;gap:6px;margin:2px 0 10px;min-height:32px;font-size:13.5px;font-weight:600;color:var(--green-dark)}
 .srcnote{font-size:12px;color:var(--ink-3);margin-top:8px}
 .review{padding:13px 0;border-top:1px solid var(--line)}
 .review:first-of-type{border-top:none}
@@ -351,8 +352,7 @@ svg{flex:none;vertical-align:-2px}
   .detail.show .d-hero img,.detail.show .d-body>*{animation:none}
 }
 </style>
-<!-- Accounts, saved spots, reviews and submissions (demo build: data stays in
-     the visitor's browser). All of it lives in account/. -->
+<!-- Accounts, saved spots, reviews and submissions. All of it lives in account/. -->
 <link rel="stylesheet" href="account/account.css">
 <script src="account/account.js" defer></script>
 </head>
@@ -419,7 +419,6 @@ svg{flex:none;vertical-align:-2px}
     <div class="fpanel-body">
       <div class="fgroup" style="border-top:none"><h3 id="fh-friendly">Dog friendliness</h3><div class="opts" id="f-friendly" role="group" aria-labelledby="fh-friendly"></div></div>
       <div class="fgroup"><h3 id="fh-amen">Amenities</h3><div class="opts" id="f-amen" role="group" aria-labelledby="fh-amen"></div></div>
-      <div class="fgroup"><h3 id="fh-rating">Minimum rating</h3><div class="opts" id="f-rating" role="group" aria-labelledby="fh-rating"></div></div>
       <div class="fgroup"><h3 id="fh-dist">Distance</h3><div class="opts" id="f-dist" role="group" aria-labelledby="fh-dist"></div><div class="srcnote" id="distnote"></div></div>
     </div>
     <div class="fpanel-foot">
@@ -525,7 +524,6 @@ const PAW = (c='#fff',s=14)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24
 $('logomark').innerHTML = PAW('#fff',18);
 // The Guides tab takes room on phones, so the long placeholder hint is desktop-only.
 if(!DESKTOP.matches) $('search').placeholder='City or ZIP';
-const STAR = (f=1,s=13)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${f?'oklch(0.75 0.14 75)':'none'}" stroke="oklch(0.75 0.14 75)" stroke-width="2" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>`;
 const G = `<svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.3H12v4.5h6a5.1 5.1 0 0 1-2.2 3.4v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.4z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.6H2.1v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14a6.6 6.6 0 0 1 0-4.2V6.9H2.1a11 11 0 0 0 0 9.9L5.8 14z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 6.9L5.8 9.8c.9-2.7 3.3-4.4 6.2-4.4z"/></svg>`;
 const ICONS = {
   water:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>',
@@ -570,111 +568,111 @@ const TYPES = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee', hotel:'Hotel
 /* ============ sample data — Orange County ============ */
 /* PLACES:START */
 const PLACES = [
- {id:1,name:"Lazy Dog Restaurant & Bar",type:"restaurant",city:"Irvine",addr:"13290 Jamboree Rd, Irvine, CA 92602",lat:33.72848,lng:-117.78794,rating:4.4,reviews:2816,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:1,name:"Lazy Dog Restaurant & Bar",type:"restaurant",city:"Irvine",addr:"13290 Jamboree Rd, Irvine, CA 92602",lat:33.72848,lng:-117.78794,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: grilled burger patty or chicken breast with brown rice. Inside + outside, dogs patio only (heated). Chicken option safe for beef allergy."},
- {id:2,name:"The Attic",type:"restaurant",city:"Long Beach",addr:"3441 E Broadway, Long Beach, CA 90803",lat:33.76458,lng:-118.15152,rating:4.5,reviews:3536,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:2,name:"The Attic",type:"restaurant",city:"Long Beach",addr:"3441 E Broadway, Long Beach, CA 90803",lat:33.76458,lng:-118.15152,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu. Inside + outside, large patio. Southern food in a 19th-century house."},
- {id:3,name:"Park Bench Cafe",type:"restaurant",city:"Huntington Beach",addr:"17732 Goldenwest St, Huntington Beach, CA 92647",lat:33.7015,lng:-118.006,rating:4.6,reviews:1226,friendly:"patio",amen:["water", "menu", "shade"],featured:true,photo:"park-bench-cafe",alt:"The Park Bench Cafe and its umbrella-shaded tables in Huntington Central Park",credit:{"a": "Tracie Hall", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:The_Park_Bench_Cafe_(51808792279).jpg"},
+ {id:3,name:"Park Bench Cafe",type:"restaurant",city:"Huntington Beach",addr:"17732 Goldenwest St, Huntington Beach, CA 92647",lat:33.7015,lng:-118.006,friendly:"patio",amen:["water", "menu", "shade"],featured:true,photo:"park-bench-cafe",alt:"The Park Bench Cafe and its umbrella-shaded tables in Huntington Central Park",credit:{"a": "Tracie Hall", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:The_Park_Bench_Cafe_(51808792279).jpg"},
   blurb:"Dog menu: full canine menu (Rover Easy, Hot Diggity Dog, Peanut Butter Bone). Outdoor-focused, dedicated doggie dining area. Best full dog-date spot in OC."},
  {id:4,name:"Pacific Hideaway",type:"restaurant",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.6583,lng:-118.0028,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: chicken and rice, fish and sweet potato, or beef and veg. Inside + outside, dogs patio only. Pairs with Kimpton Shorebreak stay."},
- {id:5,name:"Sandy's Beach Shack",type:"restaurant",city:"Huntington Beach",addr:"315 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.65648,lng:-118.00216,rating:4.5,reviews:2323,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:5,name:"Sandy's Beach Shack",type:"restaurant",city:"Huntington Beach",addr:"315 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.65648,lng:-118.00216,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: grilled chicken or ground beef with kibble. Inside + outside, beachfront patio. $1 per dog order donated to HB Dog Beach."},
- {id:6,name:"Slater's 50/50",type:"restaurant",city:"Huntington Beach",addr:"17071 Beach Blvd, Huntington Beach, CA 92647",lat:33.71428,lng:-117.98949,rating:4.2,reviews:1588,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:6,name:"Slater's 50/50",type:"restaurant",city:"Huntington Beach",addr:"17071 Beach Blvd, Huntington Beach, CA 92647",lat:33.71428,lng:-117.98949,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: beef/turkey/50-50 patties, bacon, chicken strips. Inside + outside, dogs patio only. Turkey/chicken options safe for beef allergy."},
- {id:7,name:"Bruxie",type:"restaurant",city:"Orange",addr:"292 N Glassell St, Orange, CA 92866",lat:33.79135,lng:-117.8532,rating:4.6,reviews:2286,friendly:"patio",amen:["water", "treats"],featured:false,
+ {id:7,name:"Bruxie",type:"restaurant",city:"Orange",addr:"292 N Glassell St, Orange, CA 92866",lat:33.79135,lng:-117.8532,friendly:"patio",amen:["water", "treats"],featured:false,
   blurb:"All outdoor seating. Waffle sandwiches."},
- {id:8,name:"The Cliff Restaurant",type:"restaurant",city:"Laguna Beach",addr:"577 S Coast Hwy, Laguna Beach, CA 92651",lat:33.5399,lng:-117.78162,rating:4.4,reviews:4515,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:8,name:"The Cliff Restaurant",type:"restaurant",city:"Laguna Beach",addr:"577 S Coast Hwy, Laguna Beach, CA 92651",lat:33.5399,lng:-117.78162,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: puppy menu. Inside + outside, dedicated dog patio with ocean views. Sunset views."},
- {id:9,name:"Bad to the Bone BBQ",type:"restaurant",city:"San Juan Capistrano",addr:"31738 Rancho Viejo Rd, San Juan Capistrano, CA 92675",lat:33.50235,lng:-117.65298,rating:4.4,reviews:1322,friendly:"patio",amen:["water"],featured:false,
+ {id:9,name:"Bad to the Bone BBQ",type:"restaurant",city:"San Juan Capistrano",addr:"31738 Rancho Viejo Rd, San Juan Capistrano, CA 92675",lat:33.50235,lng:-117.65298,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, spacious patio. Horses have shown up too."},
- {id:10,name:"Lucille's Smokehouse BBQ",type:"restaurant",city:"Orange",addr:"4050 W Chapman Ave, Orange, CA 92868",lat:33.78865,lng:-117.89704,rating:4.2,reviews:2583,friendly:"patio",amen:["water"],featured:false,
+ {id:10,name:"Lucille's Smokehouse BBQ",type:"restaurant",city:"Orange",addr:"4050 W Chapman Ave, Orange, CA 92868",lat:33.78865,lng:-117.89704,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, heated patio."},
- {id:11,name:"Bluewater Grill",type:"restaurant",city:"Temecula",addr:"26700 Ynez Ct, Temecula, CA 92591",lat:33.51211,lng:-117.15182,rating:4.4,reviews:2565,friendly:"patio",amen:["water", "menu", "treats"],featured:true,
+ {id:11,name:"Bluewater Grill",type:"restaurant",city:"Temecula",addr:"26700 Ynez Ct, Temecula, CA 92591",lat:33.51211,lng:-117.15182,friendly:"patio",amen:["water", "menu", "treats"],featured:true,
   blurb:"Dog menu: House Made Bark Treats and Meat 'Roaff. Inside + outside, dogs patio only."},
- {id:12,name:"Stone Brewing World Bistro & Gardens",type:"bar",city:"San Diego",addr:"2816 Historic Decatur Rd Unit 116, San Diego, CA 92106",lat:32.7405,lng:-117.211,rating:4.4,reviews:2446,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
+ {id:12,name:"Stone Brewing World Bistro & Gardens",type:"bar",city:"San Diego",addr:"2816 Historic Decatur Rd Unit 116, San Diego, CA 92106",lat:32.7405,lng:-117.211,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
   blurb:"Dog menu. Inside + outside, huge garden area."},
- {id:13,name:"Sally's Fish House & Bar",type:"restaurant",city:"San Diego",addr:"1 Market Pl, San Diego, CA 92101",lat:32.706,lng:-117.169,rating:4.3,reviews:1664,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:13,name:"Sally's Fish House & Bar",type:"restaurant",city:"San Diego",addr:"1 Market Pl, San Diego, CA 92101",lat:32.706,lng:-117.169,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: pupcakes, chicken and rice, crab cookies, bones. Inside + outside, patio plus grassy area. Boardwalk location."},
- {id:14,name:"Shorehouse Kitchen",type:"restaurant",city:"La Jolla",addr:"2236 Avenida De La Playa, La Jolla, CA 92037",lat:32.8535,lng:-117.2545,rating:4.5,reviews:1819,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
+ {id:14,name:"Shorehouse Kitchen",type:"restaurant",city:"La Jolla",addr:"2236 Avenida De La Playa, La Jolla, CA 92037",lat:32.8535,lng:-117.2545,friendly:"patio",amen:["water", "menu", "shade"],featured:true,
   blurb:"Dog menu: grass-fed beef, roasted turkey, bacon bits. Inside + outside, dogs patio only. Turkey option safe for beef allergy."},
- {id:15,name:"The Crack Shack",type:"restaurant",city:"San Diego",addr:"2266 Kettner Blvd, San Diego, CA 92101",lat:32.7279,lng:-117.17119,rating:4.5,reviews:6403,friendly:"patio",amen:["water"],featured:false,
+ {id:15,name:"The Crack Shack",type:"restaurant",city:"San Diego",addr:"2266 Kettner Blvd, San Diego, CA 92101",lat:32.7279,lng:-117.17119,friendly:"patio",amen:["water"],featured:false,
   blurb:"Open-air layout, dogs welcome in yard."},
- {id:16,name:"Jake's",type:"restaurant",city:"Palm Springs",addr:"664 N Palm Canyon Dr, Palm Springs, CA 92262",lat:33.833,lng:-116.546,rating:4.4,reviews:758,friendly:"patio",amen:["water", "treats", "shade"],featured:false,
+ {id:16,name:"Jake's",type:"restaurant",city:"Palm Springs",addr:"664 N Palm Canyon Dr, Palm Springs, CA 92262",lat:33.833,lng:-116.546,friendly:"patio",amen:["water", "treats", "shade"],featured:false,
   blurb:"Inside + outside, dogs patio only. Named after the owners' Westie."},
- {id:17,name:"Liberty Sports Bar & Grill",type:"bar",city:"Mammoth Lakes",addr:"3399 Main St, Mammoth Lakes, CA 93546",lat:37.648,lng:-118.972,rating:4.2,reviews:623,friendly:"patio",amen:["water", "menu"],featured:true,
+ {id:17,name:"Liberty Sports Bar & Grill",type:"bar",city:"Mammoth Lakes",addr:"3399 Main St, Mammoth Lakes, CA 93546",lat:37.648,lng:-118.972,friendly:"patio",amen:["water", "menu"],featured:true,
   blurb:"Dog menu: grilled chicken and hamburger patties. Inside + outside, dogs patio only. Only true dog menu in the Eastern Sierra."},
- {id:18,name:"Distant Brewing",type:"bar",city:"Mammoth Lakes",addr:"568 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.642,lng:-118.969,rating:4.6,reviews:374,friendly:"full",amen:["water", "shade"],featured:false,indoor:true,
+ {id:18,name:"Distant Brewing",type:"bar",city:"Mammoth Lakes",addr:"568 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.642,lng:-118.969,friendly:"full",amen:["water", "shade"],featured:false,indoor:true,
   blurb:"Inside + outside - dogs allowed INDOORS on leash. Rare indoor-dog spot."},
- {id:19,name:"Mammoth Brewing Co.",type:"bar",city:"Mammoth Lakes",addr:"18 Lake Mary Rd, Mammoth Lakes, CA 93546",lat:37.649,lng:-118.9765,rating:4.2,reviews:1186,friendly:"patio",amen:["water"],featured:false,
+ {id:19,name:"Mammoth Brewing Co.",type:"bar",city:"Mammoth Lakes",addr:"18 Lake Mary Rd, Mammoth Lakes, CA 93546",lat:37.649,lng:-118.9765,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, spacious lodge-style grounds."},
- {id:20,name:"Side Door Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"100 Canyon Blvd #229, Mammoth Lakes, CA 93546",lat:37.651,lng:-118.98,rating:4,reviews:203,friendly:"patio",amen:["water", "shade"],featured:false,
+ {id:20,name:"Side Door Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"100 Canyon Blvd #229, Mammoth Lakes, CA 93546",lat:37.651,lng:-118.98,friendly:"patio",amen:["water", "shade"],featured:false,
   blurb:"Inside + outside, enclosed pet-friendly patio."},
- {id:21,name:"Lakanuki",type:"bar",city:"Mammoth Lakes",addr:"6201 Minaret Rd, Mammoth Lakes, CA 93546",lat:37.6512,lng:-118.9798,rating:3.8,reviews:548,friendly:"patio",amen:["water"],featured:false,
+ {id:21,name:"Lakanuki",type:"bar",city:"Mammoth Lakes",addr:"6201 Minaret Rd, Mammoth Lakes, CA 93546",lat:37.6512,lng:-118.9798,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, big tiki patio."},
- {id:22,name:"Roberto's Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"271 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.644,lng:-118.97,rating:4.3,reviews:1788,friendly:"patio",amen:["water"],featured:false,
+ {id:22,name:"Roberto's Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"271 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.644,lng:-118.97,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, largest patio in Mammoth. Flower-lined deck in summer."},
- {id:23,name:"The Warming Hut",type:"restaurant",city:"Mammoth Lakes",addr:"343 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.643,lng:-118.97,rating:4.4,reviews:864,friendly:"patio",amen:["water"],featured:false,
+ {id:23,name:"The Warming Hut",type:"restaurant",city:"Mammoth Lakes",addr:"343 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.643,lng:-118.97,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, dogs patio only."},
- {id:24,name:"Base Camp Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"3325 Main St, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.973,rating:3.9,reviews:85,friendly:"patio",amen:["water"],featured:false,
+ {id:24,name:"Base Camp Cafe",type:"restaurant",city:"Mammoth Lakes",addr:"3325 Main St, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.973,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, dogs patio only."},
- {id:25,name:"Convict Lake Resort Restaurant",type:"restaurant",city:"Mammoth Lakes",addr:"2000 Convict Lake Rd, Mammoth Lakes, CA 93546",lat:37.59,lng:-118.857,rating:4.7,reviews:273,friendly:"patio",amen:["water"],featured:false,
+ {id:25,name:"Convict Lake Resort Restaurant",type:"restaurant",city:"Mammoth Lakes",addr:"2000 Convict Lake Rd, Mammoth Lakes, CA 93546",lat:37.59,lng:-118.857,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, dogs patio only. 10 min south of Mammoth."},
- {id:26,name:"T-Bar Social Club",type:"bar",city:"June Lake",addr:"2588 CA-158, June Lake, CA 93529",lat:37.78,lng:-119.079,rating:4.7,reviews:119,friendly:"patio",amen:["water", "shade"],featured:false,
+ {id:26,name:"T-Bar Social Club",type:"bar",city:"June Lake",addr:"2588 CA-158, June Lake, CA 93529",lat:37.78,lng:-119.079,friendly:"patio",amen:["water", "shade"],featured:false,
   blurb:"Inside + outside, covered Tiki Terrace in summer. Seasonal - check before visiting."},
- {id:27,name:"Mountain Rambler Brewery",type:"bar",city:"Bishop",addr:"186 S Main St, Bishop, CA 93514",lat:37.362,lng:-118.396,rating:4.5,reviews:681,friendly:"patio",amen:["water", "shade"],featured:false,
+ {id:27,name:"Mountain Rambler Brewery",type:"bar",city:"Bishop",addr:"186 S Main St, Bishop, CA 93514",lat:37.362,lng:-118.396,friendly:"patio",amen:["water", "shade"],featured:false,
   blurb:"Inside + outside, 8-10 picnic tables set up for dogs. Classic post-climb stop."},
- {id:28,name:"Holy Smoke Texas Style BBQ",type:"restaurant",city:"Bishop",addr:"772 N Main St, Bishop, CA 93514",lat:37.37,lng:-118.395,rating:4.4,reviews:1917,friendly:"patio",amen:["water", "shade"],featured:false,
+ {id:28,name:"Holy Smoke Texas Style BBQ",type:"restaurant",city:"Bishop",addr:"772 N Main St, Bishop, CA 93514",lat:37.37,lng:-118.395,friendly:"patio",amen:["water", "shade"],featured:false,
   blurb:"Inside + outside, dogs on shaded patio."},
- {id:29,name:"Whiskey Creek",type:"restaurant",city:"Bishop",addr:"524 N Main St, Bishop, CA 93514",lat:37.367,lng:-118.395,rating:4.3,reviews:1134,friendly:"patio",amen:["water"],featured:false,
+ {id:29,name:"Whiskey Creek",type:"restaurant",city:"Bishop",addr:"524 N Main St, Bishop, CA 93514",lat:37.367,lng:-118.395,friendly:"patio",amen:["water"],featured:false,
   blurb:"Inside + outside, dogs patio only."},
- {id:30,name:"Copper Top BBQ",type:"restaurant",city:"Big Pine",addr:"442 N Main St, Big Pine, CA 93513",lat:37.168,lng:-118.29,rating:4.7,reviews:2524,friendly:"patio",amen:["water"],featured:false,
+ {id:30,name:"Copper Top BBQ",type:"restaurant",city:"Big Pine",addr:"442 N Main St, Big Pine, CA 93513",lat:37.168,lng:-118.29,friendly:"patio",amen:["water"],featured:false,
   blurb:"All outdoor operation, 6 pet-friendly tables. Classic 395 pit stop."},
- {id:31,name:"Montage Laguna Beach",type:"hotel",city:"Laguna Beach",addr:"30801 Coast Hwy, Laguna Beach, CA 92651",lat:33.51479,lng:-117.75704,rating:4.7,reviews:5983,friendly:"full",amen:["water", "menu", "treats", "shade"],featured:true,indoor:true,fee:"Fee applies",photo:"montage-laguna-beach",alt:"The pool at Montage Laguna Beach overlooking the ocean",credit:{"a": "Seasonscreep", "l": "CC BY 4.0", "u": "https://commons.wikimedia.org/wiki/File:Montage_Laguna_Beach_pool_2026.jpg"},
+ {id:31,name:"Montage Laguna Beach",type:"hotel",city:"Laguna Beach",addr:"30801 Coast Hwy, Laguna Beach, CA 92651",lat:33.51479,lng:-117.75704,friendly:"full",amen:["water", "menu", "treats", "shade"],featured:true,indoor:true,fee:"Fee applies",photo:"montage-laguna-beach",alt:"The pool at Montage Laguna Beach overlooking the ocean",credit:{"a": "Seasonscreep", "l": "CC BY 4.0", "u": "https://commons.wikimedia.org/wiki/File:Montage_Laguna_Beach_pool_2026.jpg"},
   blurb:"Dog menu: Furry Friend Menu (beef tenderloin or seared salmon with quinoa). Rooms + outdoor areas. Salmon plate safe for beef allergy."},
- {id:32,name:"Kimpton Shorebreak",type:"hotel",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.65808,lng:-118.00271,rating:4.6,reviews:1859,friendly:"full",amen:["water", "menu", "treats"],featured:true,indoor:true,fee:"No fee, no size/number limits",photo:"kimpton-shorebreak",alt:"A dog on the patio at the Shorebreak Hotel in Huntington Beach",credit:{"a": "Taro the Shiba Inu (Flickr)", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_at_Shorebreaks_Patio_Pet-a-Potty.jpg"},
+ {id:32,name:"Kimpton Shorebreak",type:"hotel",city:"Huntington Beach",addr:"500 Pacific Coast Hwy, Huntington Beach, CA 92648",lat:33.65808,lng:-118.00271,friendly:"full",amen:["water", "menu", "treats"],featured:true,indoor:true,fee:"No fee, no size/number limits",photo:"kimpton-shorebreak",alt:"A dog on the patio at the Shorebreak Hotel in Huntington Beach",credit:{"a": "Taro the Shiba Inu (Flickr)", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_at_Shorebreaks_Patio_Pet-a-Potty.jpg"},
   blurb:"Dog menu: via Pacific Hideaway. Rooms, lobby, Pacific Hideaway patio."},
- {id:33,name:"Kimpton Everly",type:"hotel",city:"Los Angeles",addr:"1800 Argyle Ave, Los Angeles, CA 90028",lat:34.10384,lng:-118.32478,rating:4.3,reviews:1372,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, no limits",
+ {id:33,name:"Kimpton Everly",type:"hotel",city:"Los Angeles",addr:"1800 Argyle Ave, Los Angeles, CA 90028",lat:34.10384,lng:-118.32478,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, no limits",
   blurb:"Rooms, lobby, wine hour."},
- {id:34,name:"Kimpton Hotel Palomar",type:"hotel",city:"Los Angeles",addr:"10740 Wilshire Blvd, Los Angeles, CA 90024",lat:34.0603,lng:-118.43745,rating:4.2,reviews:1550,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, no limits",
+ {id:34,name:"Kimpton Hotel Palomar",type:"hotel",city:"Los Angeles",addr:"10740 Wilshire Blvd, Los Angeles, CA 90024",lat:34.0603,lng:-118.43745,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, no limits",
   blurb:"Rooms, lobby."},
  {id:35,name:"The Hollywood Grande",type:"hotel",city:"Los Angeles",addr:"1541 Wilcox Ave, Los Angeles, CA 90028",lat:34.09888,lng:-118.33143,friendly:"full",amen:["water", "treats"],featured:false,indoor:true,fee:"About $150 per stay",
   blurb:"Rooms + rooftop dog-friendly zones. Marriott Autograph Collection hotel, formerly the Thompson Hollywood."},
- {id:36,name:"1 Hotel West Hollywood",type:"hotel",city:"West Hollywood",addr:"8490 Sunset Blvd, West Hollywood, CA 90069",lat:34.09417,lng:-118.3761,rating:4.3,reviews:1297,friendly:"full",amen:["water", "treats"],featured:false,indoor:true,fee:"Fee applies",
+ {id:36,name:"1 Hotel West Hollywood",type:"hotel",city:"West Hollywood",addr:"8490 Sunset Blvd, West Hollywood, CA 90069",lat:34.09417,lng:-118.3761,friendly:"full",amen:["water", "treats"],featured:false,indoor:true,fee:"Fee applies",
   blurb:"Rooms + select areas. WeHo dog parks have cool K9 turf."},
- {id:37,name:"Hotel del Coronado",type:"hotel",city:"Coronado",addr:"1500 Orange Ave, Coronado, CA 92118",lat:32.6805,lng:-117.1785,rating:4.5,reviews:20943,friendly:"full",amen:["water", "treats", "shade"],featured:false,indoor:true,fee:"Fee applies",photo:"hotel-del-coronado",alt:"The Hotel del Coronado photographed around 1900",credit:{"a": "William Henry Jackson", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Hotel_Del_c1900b.jpg"},
+ {id:37,name:"Hotel del Coronado",type:"hotel",city:"Coronado",addr:"1500 Orange Ave, Coronado, CA 92118",lat:32.6805,lng:-117.1785,friendly:"full",amen:["water", "treats", "shade"],featured:false,indoor:true,fee:"Fee applies",photo:"hotel-del-coronado",alt:"The Hotel del Coronado photographed around 1900",credit:{"a": "William Henry Jackson", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:Hotel_Del_c1900b.jpg"},
   blurb:"Rooms + grounds (K9 Concierge)."},
- {id:38,name:"Loews Coronado Bay Resort",type:"hotel",city:"Coronado",addr:"4000 Coronado Bay Rd, Coronado, CA 92118",lat:32.63144,lng:-117.13507,rating:4.4,reviews:5478,friendly:"full",amen:["water", "menu", "treats", "shade", "beds"],featured:true,indoor:true,fee:"Fee applies",photo:"loews-coronado-bay-resort",alt:"Loews Coronado Bay Resort seen from the water",credit:{"a": "C.W. Kim", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Loews2.jpg"},
+ {id:38,name:"Loews Coronado Bay Resort",type:"hotel",city:"Coronado",addr:"4000 Coronado Bay Rd, Coronado, CA 92118",lat:32.63144,lng:-117.13507,friendly:"full",amen:["water", "menu", "treats", "shade", "beds"],featured:true,indoor:true,fee:"Fee applies",photo:"loews-coronado-bay-resort",alt:"Loews Coronado Bay Resort seen from the water",credit:{"a": "C.W. Kim", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Loews2.jpg"},
   blurb:"Dog menu: pet room-service items. Rooms + grounds (Loews Loves Pets)."},
- {id:39,name:"Crown City Inn & Bistro",type:"hotel",city:"Coronado",addr:"520 Orange Ave, Coronado, CA 92118",lat:32.69281,lng:-117.17613,rating:4.7,reviews:373,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"Modest fee",
+ {id:39,name:"Crown City Inn & Bistro",type:"hotel",city:"Coronado",addr:"520 Orange Ave, Coronado, CA 92118",lat:32.69281,lng:-117.17613,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"Modest fee",
   blurb:"Rooms + bistro patio. Dog-friendly bistro patio on site."},
- {id:40,name:"La Quinta Resort & Club",type:"hotel",city:"La Quinta",addr:"49-499 Eisenhower Dr, La Quinta, CA 92253",lat:33.674,lng:-116.308,rating:4.5,reviews:3758,friendly:"full",amen:["water", "treats", "shade", "beds"],featured:false,indoor:true,fee:"Fee applies",photo:"la-quinta-resort",alt:"The front entrance of the La Quinta Resort and Club",credit:{"a": "Coolcaesar", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:La_Quinta_Resort_and_Club_Front_Entrance.jpg"},
+ {id:40,name:"La Quinta Resort & Club",type:"hotel",city:"La Quinta",addr:"49-499 Eisenhower Dr, La Quinta, CA 92253",lat:33.674,lng:-116.308,friendly:"full",amen:["water", "treats", "shade", "beds"],featured:false,indoor:true,fee:"Fee applies",photo:"la-quinta-resort",alt:"The front entrance of the La Quinta Resort and Club",credit:{"a": "Coolcaesar", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:La_Quinta_Resort_and_Club_Front_Entrance.jpg"},
   blurb:"Rooms + 18 hectares of lawns and paths. Many rooms open onto patios."},
- {id:41,name:"Hotel Santa Barbara",type:"hotel",city:"Santa Barbara",addr:"533 State St, Santa Barbara, CA 93101",lat:34.418,lng:-119.698,rating:4.2,reviews:526,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, any size",
+ {id:41,name:"Hotel Santa Barbara",type:"hotel",city:"Santa Barbara",addr:"533 State St, Santa Barbara, CA 93101",lat:34.418,lng:-119.698,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"No fee, any size",
   blurb:"Rooms + walkable downtown."},
- {id:42,name:"Arrowhead Pine Rose Cabins",type:"hotel",city:"Twin Peaks",addr:"25994 CA-189, Twin Peaks, CA 92391",lat:34.23785,lng:-117.23655,rating:4.6,reviews:585,friendly:"full",amen:["water", "shade"],featured:false,indoor:true,fee:"$35/night + $300 refundable deposit",
+ {id:42,name:"Arrowhead Pine Rose Cabins",type:"hotel",city:"Twin Peaks",addr:"25994 CA-189, Twin Peaks, CA 92391",lat:34.23785,lng:-117.23655,friendly:"full",amen:["water", "shade"],featured:false,indoor:true,fee:"$35/night + $300 refundable deposit",
   blurb:"Cabins + 4 wooded hectares."},
- {id:43,name:"The Westin Monache Resort",type:"hotel",city:"Mammoth Lakes",addr:"50 Hillside Dr, Mammoth Lakes, CA 93546",lat:37.6505,lng:-118.979,rating:4.4,reviews:1096,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"$50/night capped at $150/stay, 2 pets up to 18 kg (40 lb)",
+ {id:43,name:"The Westin Monache Resort",type:"hotel",city:"Mammoth Lakes",addr:"50 Hillside Dr, Mammoth Lakes, CA 93546",lat:37.6505,lng:-118.979,friendly:"full",amen:["water", "treats", "beds"],featured:false,indoor:true,fee:"$50/night capped at $150/stay, 2 pets up to 18 kg (40 lb)",
   blurb:"Designated rooms. Weight cap may rule out larger dogs."},
- {id:44,name:"Tamarack Lodge",type:"hotel",city:"Mammoth Lakes",addr:"163 Twin Lakes Rd, Mammoth Lakes, CA 93546",lat:37.621,lng:-119.009,rating:4.6,reviews:981,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$30/night per pet + $200 deposit, 2 pets up to 45 kg (100 lb)",
+ {id:44,name:"Tamarack Lodge",type:"hotel",city:"Mammoth Lakes",addr:"163 Twin Lakes Rd, Mammoth Lakes, CA 93546",lat:37.621,lng:-119.009,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$30/night per pet + $200 deposit, 2 pets up to 45 kg (100 lb)",
   blurb:"Cabins only (not main lodge). Close to trails."},
- {id:45,name:"Mammoth Creek Inn Hotel & Spa",type:"hotel",city:"Mammoth Lakes",addr:"663 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.639,lng:-118.969,rating:4.4,reviews:212,friendly:"full",amen:[],featured:false,indoor:true,fee:"$35/day per dog, 2 max",
+ {id:45,name:"Mammoth Creek Inn Hotel & Spa",type:"hotel",city:"Mammoth Lakes",addr:"663 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.639,lng:-118.969,friendly:"full",amen:[],featured:false,indoor:true,fee:"$35/day per dog, 2 max",
   blurb:"Designated rooms. 7-min walk to restaurants."},
- {id:46,name:"Edelweiss Lodge",type:"hotel",city:"Mammoth Lakes",addr:"1872 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.633,lng:-118.964,rating:4.2,reviews:153,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$20/night per dog, any size, 2 max",
+ {id:46,name:"Edelweiss Lodge",type:"hotel",city:"Mammoth Lakes",addr:"1872 Old Mammoth Rd, Mammoth Lakes, CA 93546",lat:37.633,lng:-118.964,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$20/night per dog, any size, 2 max",
   blurb:"Designated rooms. Crate required if unattended."},
- {id:47,name:"Convict Lake Resort",type:"hotel",city:"Mammoth Lakes",addr:"2000 Convict Lake Rd, Mammoth Lakes, CA 93546",lat:37.5905,lng:-118.8575,rating:4.7,reviews:964,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$12/night per pet, any size, 2 max",photo:"convict-lake-resort",alt:"Convict Lake in winter, surrounded by snow and mountains",credit:{"a": "Lion Exchange", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Convict_Lake_in_the_Winter.jpg"},
+ {id:47,name:"Convict Lake Resort",type:"hotel",city:"Mammoth Lakes",addr:"2000 Convict Lake Rd, Mammoth Lakes, CA 93546",lat:37.5905,lng:-118.8575,friendly:"full",amen:["shade"],featured:false,indoor:true,fee:"$12/night per pet, any size, 2 max",photo:"convict-lake-resort",alt:"Convict Lake in winter, surrounded by snow and mountains",credit:{"a": "Lion Exchange", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Convict_Lake_in_the_Winter.jpg"},
   blurb:"Cabins. Best value + on-site dog-friendly restaurant patio."},
- {id:48,name:"Ventura Grand Inn",type:"hotel",city:"Mammoth Lakes",addr:"3626 Main St, Mammoth Lakes, CA 93546",lat:37.646,lng:-118.968,rating:3.3,reviews:174,friendly:"full",amen:[],featured:false,indoor:true,fee:"$30/night per pet, any size, 2 max",
+ {id:48,name:"Ventura Grand Inn",type:"hotel",city:"Mammoth Lakes",addr:"3626 Main St, Mammoth Lakes, CA 93546",lat:37.646,lng:-118.968,friendly:"full",amen:[],featured:false,indoor:true,fee:"$30/night per pet, any size, 2 max",
   blurb:"Rooms. Recent reviews cite cleanliness issues."},
- {id:49,name:"Dow Villa Motel",type:"hotel",city:"Lone Pine",addr:"310 S Main St, Lone Pine, CA 93545",lat:36.6035,lng:-118.064,rating:4.4,reviews:967,friendly:"full",amen:[],featured:false,indoor:true,fee:"Call for fee, 2 pets max",
+ {id:49,name:"Dow Villa Motel",type:"hotel",city:"Lone Pine",addr:"310 S Main St, Lone Pine, CA 93545",lat:36.6035,lng:-118.064,friendly:"full",amen:[],featured:false,indoor:true,fee:"Call for fee, 2 pets max",
   blurb:"Certain motel rooms only (not Historic Dow Hotel). Call ahead to reserve pet room."},
- {id:50,name:"Best Western Frontier Motel",type:"hotel",city:"Lone Pine",addr:"1008 S Main St, Lone Pine, CA 93545",lat:36.594,lng:-118.063,rating:4.4,reviews:1666,friendly:"full",amen:[],featured:false,indoor:true,fee:"No fee, any size",
+ {id:50,name:"Best Western Frontier Motel",type:"hotel",city:"Lone Pine",addr:"1008 S Main St, Lone Pine, CA 93545",lat:36.594,lng:-118.063,friendly:"full",amen:[],featured:false,indoor:true,fee:"No fee, any size",
   blurb:"Rooms."},
- {id:51,name:"Quality Inn Lone Pine",type:"hotel",city:"Lone Pine",addr:"1920 S Main St, Lone Pine, CA 93545",lat:36.585,lng:-118.06,rating:4.1,reviews:695,friendly:"full",amen:[],featured:false,indoor:true,fee:"$20/night per pet, 2 pets up to 25 kg (55 lb)",
+ {id:51,name:"Quality Inn Lone Pine",type:"hotel",city:"Lone Pine",addr:"1920 S Main St, Lone Pine, CA 93545",lat:36.585,lng:-118.06,friendly:"full",amen:[],featured:false,indoor:true,fee:"$20/night per pet, 2 pets up to 25 kg (55 lb)",
   blurb:"6 ground-floor designated rooms. Grassy relief areas on property."},
- {id:52,name:"Vagabond Inn",type:"hotel",city:"Bishop",addr:"1030 N Main St, Bishop, CA 93514",lat:37.376,lng:-118.395,rating:3.9,reviews:809,friendly:"full",amen:[],featured:false,indoor:true,fee:"$15/night per pet, 2 max",
+ {id:52,name:"Vagabond Inn",type:"hotel",city:"Bishop",addr:"1030 N Main St, Bishop, CA 93514",lat:37.376,lng:-118.395,friendly:"full",amen:[],featured:false,indoor:true,fee:"$15/night per pet, 2 max",
   blurb:"Rooms."},
- {id:53,name:"Best Western Bishop Lodge",type:"hotel",city:"Bishop",addr:"1025 N Main St, Bishop, CA 93514",lat:37.3755,lng:-118.3948,rating:3.8,reviews:765,friendly:"full",amen:["water"],featured:false,indoor:true,fee:"$35/night",
+ {id:53,name:"Best Western Bishop Lodge",type:"hotel",city:"Bishop",addr:"1025 N Main St, Bishop, CA 93514",lat:37.3755,lng:-118.3948,friendly:"full",amen:["water"],featured:false,indoor:true,fee:"$35/night",
   blurb:"Rooms (crate required if left alone)."},
  {id:54,name:"Kathy May's Lakeview Cafe",type:"restaurant",city:"Huntington Beach",addr:"6611 Lakeview Dr, Huntington Beach, CA 92648",lat:33.6993,lng:-118.0106,friendly:"patio",amen:["water"],featured:false,
   blurb:"Outdoor patio only. In Huntington Central Park."},
@@ -5644,53 +5642,53 @@ const PLACES = [
   blurb:"Campsites. On Dillon Reservoir, right on the paved Recpath. Dogs on a leash no longer than 6 feet."},
  {id:2537,name:"Peak One Campground",type:"hotel",city:"Frisco",addr:"Peninsula Rd, Frisco, CO 80443",lat:39.58342,lng:-106.07131,friendly:"full",amen:[],featured:false,fee:"No pet fee listed; Confirm when booking",
   blurb:"Campsites. On Dillon Reservoir. Dogs on leash, bears in the area."},
- {id:2538,name:"Costa Mesa Bark Park",type:"park",city:"Costa Mesa",addr:"890 Arlington Dr, Costa Mesa, CA 92626",lat:33.6693,lng:-117.9089,rating:4.5,reviews:718,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2538,name:"Costa Mesa Bark Park",type:"park",city:"Costa Mesa",addr:"890 Arlington Dr, Costa Mesa, CA 92626",lat:33.6693,lng:-117.9089,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Grass/dirt. 2 acres, closed Wednesdays for maintenance, 7am-9pm."},
- {id:2539,name:"Bellis Park Dog Area",type:"park",city:"Buena Park",addr:"7171 8th St, Buena Park, CA 90621",lat:33.864,lng:-117.995,rating:4.3,reviews:743,friendly:"full",amen:["offleash", "fenced"],featured:false,
+ {id:2539,name:"Bellis Park Dog Area",type:"park",city:"Buena Park",addr:"7171 8th St, Buena Park, CA 90621",lat:33.864,lng:-117.995,friendly:"full",amen:["offleash", "fenced"],featured:false,
   blurb:"Surface: Grass. Bring your own water. Closed Wednesdays."},
- {id:2540,name:"Best Friend Dog Park",type:"park",city:"Huntington Beach",addr:"Edwards St, Huntington Beach, CA 92647",lat:33.706,lng:-118.014,rating:4.5,reviews:710,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2540,name:"Best Friend Dog Park",type:"park",city:"Huntington Beach",addr:"Edwards St, Huntington Beach, CA 92647",lat:33.706,lng:-118.014,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Wood chips. Plenty of seating for owners."},
- {id:2541,name:"Huntington Dog Beach",type:"beach",city:"Huntington Beach",addr:"20211 Huntington Bch Bike Trl (PCH between Seapoint & 21st), Huntington Beach, CA 92648",lat:33.665,lng:-118.009,rating:4.8,reviews:7036,friendly:"full",amen:["offleash"],featured:false,photo:"huntington-dog-beach",alt:"Huntington Dog Beach looking north towards Bolsa Chica",credit:{"a": "Dicklyon", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Huntington_Dog_Beach_and_Bolsa_Chica.jpg"},
+ {id:2541,name:"Huntington Dog Beach",type:"beach",city:"Huntington Beach",addr:"20211 Huntington Bch Bike Trl (PCH between Seapoint & 21st), Huntington Beach, CA 92648",lat:33.665,lng:-118.009,friendly:"full",amen:["offleash"],featured:false,photo:"huntington-dog-beach",alt:"Huntington Dog Beach looking north towards Bolsa Chica",credit:{"a": "Dicklyon", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Huntington_Dog_Beach_and_Bolsa_Chica.jpg"},
   blurb:"Surface: Sand. Bring your own water. Off-leash. Pairs with Park Bench Cafe or Sandy's afterward."},
- {id:2542,name:"Laguna Beach Dog Park",type:"park",city:"Laguna Beach",addr:"20672 Laguna Canyon Rd, Laguna Beach, CA 92651",lat:33.579,lng:-117.766,rating:4.7,reviews:490,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2542,name:"Laguna Beach Dog Park",type:"park",city:"Laguna Beach",addr:"20672 Laguna Canyon Rd, Laguna Beach, CA 92651",lat:33.579,lng:-117.766,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Decomposed granite with grass patches. First dog park in OC (1992), ~2 acres, sunrise to sunset, free parking."},
- {id:2543,name:"Pooch Park",type:"park",city:"Laguna Niguel",addr:"31575 Golden Lantern, Laguna Niguel, CA 92677",lat:33.509,lng:-117.7,rating:4.3,reviews:155,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2543,name:"Pooch Park",type:"park",city:"Laguna Niguel",addr:"31575 Golden Lantern, Laguna Niguel, CA 92677",lat:33.509,lng:-117.7,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Turf. ~2 acres, wash station near exit, gold standard for suburban OC parks."},
- {id:2544,name:"Orange Dog Park",type:"park",city:"Orange",addr:"190 S Yorba St, Orange, CA 92869",lat:33.787,lng:-117.833,rating:4.6,reviews:899,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2544,name:"Orange Dog Park",type:"park",city:"Orange",addr:"190 S Yorba St, Orange, CA 92869",lat:33.787,lng:-117.833,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Natural turf and dirt. Dog exercise equipment on site."},
- {id:2545,name:"Irvine Central Bark",type:"park",city:"Irvine",addr:"6405 Oak Canyon, Irvine, CA 92618",lat:33.682,lng:-117.742,rating:4.5,reviews:1003,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
+ {id:2545,name:"Irvine Central Bark",type:"park",city:"Irvine",addr:"6405 Oak Canyon, Irvine, CA 92618",lat:33.682,lng:-117.742,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Grass. ~3 acres of open field, opened 2000."},
- {id:2546,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,rating:4.7,reviews:4175,friendly:"full",amen:["offleash"],featured:false,photo:"yorba-regional-park",alt:"Ducks on the lake at Yorba Regional Park at dusk",credit:{"a": "David Lofink", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Ducks_at_Yorba_Regional_Park.jpg"},more:[{"p": "yorba-regional-park-2", "alt": "A mandarin duck at Yorba Regional Park", "credit": {"a": "Mike's Birds", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:Mandarin_Duck_(10440821363).jpg"}}, {"p": "yorba-regional-park-lake", "alt": "A lake in Yorba Regional Park at dusk", "credit": {"a": "David Lofink", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Yorba_Regional_Park.jpg"}}],
+ {id:2546,name:"Yorba Regional Park Off-Leash Area",type:"park",city:"Anaheim",addr:"7600 E La Palma Ave, Anaheim, CA 92807",lat:33.863,lng:-117.783,friendly:"full",amen:["offleash"],featured:false,photo:"yorba-regional-park",alt:"Ducks on the lake at Yorba Regional Park at dusk",credit:{"a": "David Lofink", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Ducks_at_Yorba_Regional_Park.jpg"},more:[{"p": "yorba-regional-park-2", "alt": "A mandarin duck at Yorba Regional Park", "credit": {"a": "Mike's Birds", "l": "CC BY-SA 2.0", "u": "https://commons.wikimedia.org/wiki/File:Mandarin_Duck_(10440821363).jpg"}}, {"p": "yorba-regional-park-lake", "alt": "A lake in Yorba Regional Park at dusk", "credit": {"a": "David Lofink", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Yorba_Regional_Park.jpg"}}],
   blurb:"Surface: Packed dirt and grass. Bring your own water. Biggest off-leash space in the county, recall-reliable dogs only, $5-7 vehicle fee."},
- {id:2547,name:"Recreation Park Dog Park",type:"park",city:"Long Beach",addr:"5201 E 7th St, Long Beach, CA 90804",lat:33.774,lng:-118.142,rating:4.5,reviews:825,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
+ {id:2547,name:"Recreation Park Dog Park",type:"park",city:"Long Beach",addr:"5201 E 7th St, Long Beach, CA 90804",lat:33.774,lng:-118.142,friendly:"full",amen:["offleash", "water", "shade", "fenced", "smalldog"],featured:true,
   blurb:"Surface: Grass. 2 acres, may close Monday mornings for maintenance."},
- {id:2548,name:"Rosie's Dog Beach",type:"beach",city:"Long Beach",addr:"5000 E Ocean Blvd, Long Beach, CA 90803",lat:33.759,lng:-118.14,rating:4.7,reviews:8466,friendly:"full",amen:["offleash"],featured:false,photo:"rosies-dog-beach",alt:"A bulldog on the sand at Rosie's Dog Beach in Long Beach",credit:{"a": "Justin Rudd", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:A_bulldog_at_Rosie%27s_Dog_Beach.jpg"},
+ {id:2548,name:"Rosie's Dog Beach",type:"beach",city:"Long Beach",addr:"5000 E Ocean Blvd, Long Beach, CA 90803",lat:33.759,lng:-118.14,friendly:"full",amen:["offleash"],featured:false,photo:"rosies-dog-beach",alt:"A bulldog on the sand at Rosie's Dog Beach in Long Beach",credit:{"a": "Justin Rudd", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:A_bulldog_at_Rosie%27s_Dog_Beach.jpg"},
   blurb:"Surface: Sand. Bring your own water. Off-leash. LA County's main off-leash beach."},
- {id:2549,name:"Coronado Dog Beach",type:"beach",city:"Coronado",addr:"Ocean Blvd (north end of Coronado Beach), Coronado, CA 92118",lat:32.694,lng:-117.186,rating:4.7,reviews:13610,friendly:"full",amen:["offleash"],featured:false,photo:"coronado-dog-beach",alt:"A Saint Bernard on the sand at Coronado dog beach",credit:{"a": "Jamie Lantzy", "l": "CC BY 2.5", "u": "https://commons.wikimedia.org/wiki/File:Saint_bernard_at_coronado_beach.jpg"},
+ {id:2549,name:"Coronado Dog Beach",type:"beach",city:"Coronado",addr:"Ocean Blvd (north end of Coronado Beach), Coronado, CA 92118",lat:32.694,lng:-117.186,friendly:"full",amen:["offleash"],featured:false,photo:"coronado-dog-beach",alt:"A Saint Bernard on the sand at Coronado dog beach",credit:{"a": "Jamie Lantzy", "l": "CC BY 2.5", "u": "https://commons.wikimedia.org/wiki/File:Saint_bernard_at_coronado_beach.jpg"},
   blurb:"Surface: Sand. Bring your own water. Off-leash. Pairs with Crown City Inn or Hotel del Coronado stays."},
- {id:2550,name:"Arroyo Burro (Hendry's) Beach",type:"beach",city:"Santa Barbara",addr:"2981 Cliff Dr, Santa Barbara, CA 93109",lat:34.403,lng:-119.742,rating:4.7,reviews:3420,friendly:"full",amen:["offleash"],featured:false,photo:"arroyo-burro-beach",alt:"Arroyo Burro Beach photographed around 1900, with a horse and buggy on the sand",credit:{"a": "Unknown", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:ArroyoBurroBeach_Buggy_c1900.jpg"},
+ {id:2550,name:"Arroyo Burro (Hendry's) Beach",type:"beach",city:"Santa Barbara",addr:"2981 Cliff Dr, Santa Barbara, CA 93109",lat:34.403,lng:-119.742,friendly:"full",amen:["offleash"],featured:false,photo:"arroyo-burro-beach",alt:"Arroyo Burro Beach photographed around 1900, with a horse and buggy on the sand",credit:{"a": "Unknown", "l": "Public domain", "u": "https://commons.wikimedia.org/wiki/File:ArroyoBurroBeach_Buggy_c1900.jpg"},
   blurb:"Surface: Sand. Bring your own water. Off-leash east of the slough mouth. Boathouse restaurant adjacent. Self-serve dog wash in the parking lot."},
  {id:2551,name:"Mammoth Lakes Community Dog Park",type:"park",city:"Mammoth Lakes",addr:"190 College Pkwy, Mammoth Lakes, CA 93546",lat:37.644,lng:-118.962,friendly:"full",amen:["offleash", "water", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Custom dog turf (465 sq m). Opened Nov 2024, ~1 acre, 4 benches, parking for ~40 cars."},
- {id:2552,name:"Bishop City Park Dog Park",type:"park",city:"Bishop",addr:"Bishop City Park (off N Main St), Bishop, CA 93514",lat:37.369,lng:-118.4,rating:4.6,reviews:189,friendly:"full",amen:["offleash", "water", "shade", "fenced"],featured:false,
+ {id:2552,name:"Bishop City Park Dog Park",type:"park",city:"Bishop",addr:"Bishop City Park (off N Main St), Bishop, CA 93514",lat:37.369,lng:-118.4,friendly:"full",amen:["offleash", "water", "shade", "fenced"],featured:false,
   blurb:"Surface: Grass. Central location in a very walkable dog town."},
- {id:2553,name:"Zoey's Dog Park",type:"park",city:"Lone Pine",addr:"430 N Main St, Lone Pine, CA 93545",lat:36.61,lng:-118.063,rating:4.5,reviews:75,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
+ {id:2553,name:"Zoey's Dog Park",type:"park",city:"Lone Pine",addr:"430 N Main St, Lone Pine, CA 93545",lat:36.61,lng:-118.063,friendly:"full",amen:["offleash", "fenced", "smalldog"],featured:false,
   blurb:"Surface: Grass. Bring your own water. Best leg-stretch stop on the 395 through Lone Pine."},
- {id:2554,name:"Healthy Spot",type:"store",city:"Costa Mesa",addr:"1880 Newport Blvd, Costa Mesa, CA 92627",lat:33.64244,lng:-117.91685,rating:4.6,reviews:121,friendly:"full",amen:["raw"],featured:false,indoor:true,
+ {id:2554,name:"Healthy Spot",type:"store",city:"Costa Mesa",addr:"1880 Newport Blvd, Costa Mesa, CA 92627",lat:33.64244,lng:-117.91685,friendly:"full",amen:["raw"],featured:false,indoor:true,
   blurb:"Strong raw selection with staff guidance plus samples and in-store treats. Closest premium raw stockist to home base."},
- {id:2555,name:"Animalia",type:"store",city:"Huntington Beach",addr:"16389 Bolsa Chica St, Huntington Beach, CA 92649",lat:33.72352,lng:-118.04221,rating:4.5,reviews:190,friendly:"full",amen:["raw"],featured:false,indoor:true,
+ {id:2555,name:"Animalia",type:"store",city:"Huntington Beach",addr:"16389 Bolsa Chica St, Huntington Beach, CA 92649",lat:33.72352,lng:-118.04221,friendly:"full",amen:["raw"],featured:false,indoor:true,
   blurb:"Specializes in raw and refrigerated fresh food plus local baker treats. Leashed pets welcome inside, special orders accepted. Also has self-serve wash tubs per recent reviews."},
- {id:2556,name:"Pet Evolution",type:"store",city:"Aliso Viejo",addr:"26541 Aliso Creek Rd A, Aliso Viejo, CA 92656",lat:33.576,lng:-117.725,rating:4.9,reviews:190,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
+ {id:2556,name:"Pet Evolution",type:"store",city:"Aliso Viejo",addr:"26541 Aliso Creek Rd A, Aliso Viejo, CA 92656",lat:33.576,lng:-117.725,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
   blurb:"Family self-serve wash with supplies included. Carries OC Raw and premium lines. Walk-ins welcome for the wash."},
- {id:2557,name:"Kriser's Natural Pet",type:"store",city:"Irvine",addr:"5365 Alton Pkwy, Irvine, CA 92604",lat:33.67144,lng:-117.78899,rating:4.5,reviews:145,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
+ {id:2557,name:"Kriser's Natural Pet",type:"store",city:"Irvine",addr:"5365 Alton Pkwy, Irvine, CA 92604",lat:33.67144,lng:-117.78899,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
   blurb:"Bookable online. Natural and raw brands (Stella & Chewy's etc.). Grooming also available."},
- {id:2558,name:"Top Dog Barkery",type:"store",city:"Huntington Beach",addr:"180 5th St #110, Huntington Beach, CA 92648",lat:33.66,lng:-117.999,rating:4.2,reviews:153,friendly:"full",amen:["raw"],featured:false,indoor:true,
+ {id:2558,name:"Top Dog Barkery",type:"store",city:"Huntington Beach",addr:"180 5th St #110, Huntington Beach, CA 92648",lat:33.66,lng:-117.999,friendly:"full",amen:["raw"],featured:false,indoor:true,
   blurb:"On-site bakery with made-to-order cakes and pastries. Good birthday-cake stop. Also offers 30-min self-wash per recent reviews."},
  {id:2559,name:"Woofpak Pet Kitchen",type:"store",city:"San Diego",addr:"4545 La Jolla Village Dr E-4, San Diego, CA 92122",lat:32.871,lng:-117.211,friendly:"full",amen:["raw"],featured:false,indoor:true,
   blurb:"Farm-to-bowl fresh meals and treats. A restaurant just for dogs with milk on tap. Location moved to San Diego (was OC), verify before visiting."},
- {id:2560,name:"Mammoth Pet Shop",type:"store",city:"Mammoth Lakes",addr:"26 Old Mammoth Rd L-2, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.969,rating:4.6,reviews:63,friendly:"full",amen:["wash"],featured:false,indoor:true,
+ {id:2560,name:"Mammoth Pet Shop",type:"store",city:"Mammoth Lakes",addr:"26 Old Mammoth Rd L-2, Mammoth Lakes, CA 93546",lat:37.647,lng:-118.969,friendly:"full",amen:["wash"],featured:false,indoor:true,
   blurb:"Self-serve wash station. Leashed pets welcome to browse."},
- {id:2561,name:"Tailwaggers",type:"store",city:"Bishop",addr:"1351 Rocking W Dr, Bishop, CA 93514",lat:37.354,lng:-118.39,rating:4.8,reviews:40,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
+ {id:2561,name:"Tailwaggers",type:"store",city:"Bishop",addr:"1351 Rocking W Dr, Bishop, CA 93514",lat:37.354,lng:-118.39,friendly:"full",amen:["wash", "raw"],featured:false,indoor:true,
   blurb:"Fully equipped bathing center. Quality foods and healthy treats. Largest pet store in the Eastern Sierra. Note the Mammoth location has been reported closed, verify before visiting that one."},
  {id:2562,name:"AVCA Dog Park at Creekside Park",type:"park",city:"Aliso Viejo",addr:"25894 Cedarbrook, Aliso Viejo, CA 92656",lat:33.5868,lng:-117.7161,friendly:"full",amen:["offleash", "smalldog"],featured:false,
   blurb:"Surface: Wood chips. Closed Wednesdays. Run by the Aliso Viejo Community Association, which sets visitor access."},
@@ -7807,7 +7805,7 @@ window.PawSpots = {places:PLACES, byId, extraFilter:null,
 // How many featured places the list shows before "Show all".
 const FEAT_CAP = 5;
 const state = {
-  types:new Set(), indoor:false, friendly:'any', amen:new Set(), minRating:0, maxDist:0, allFeat:false,
+  types:new Set(), indoor:false, friendly:'any', amen:new Set(), maxDist:0, allFeat:false,
   // Distances are measured from here until the visitor picks an area or shares
   // a location; the map itself opens on every place we list (see below).
   center:{lat:36.10,lng:-119.60}, centerLabel:null, selected:null,
@@ -7815,7 +7813,7 @@ const state = {
   // limited to that box. Map pins stay everywhere so other areas stay findable.
   area:null
 };
-const draft = {friendly:'any', amen:new Set(), minRating:0, maxDist:0};
+const draft = {friendly:'any', amen:new Set(), maxDist:0};
 
 /* ============ escapes ============ */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7932,8 +7930,6 @@ function filtered(ignoreArea){
       // A covered, heated patio is still a patio, and it also counts as "feels indoors".
       (p.friendly==='covered' && state.friendly!=='full') || (p.friendly==='full' && state.friendly==='covered')) &&
     [...state.amen].every(a=>p.amen.includes(a)) &&
-    // Unrated places can't satisfy a minimum rating, but must survive "Any".
-    (!state.minRating || (p.rating != null && p.rating >= state.minRating)) &&
     (!state.maxDist || dist(p)<=state.maxDist) &&
     // account/account.js narrows the list to saved spots through this hook.
     (!window.PawSpots.extraFilter || window.PawSpots.extraFilter(p))
@@ -7985,9 +7981,7 @@ function cardHtml(p){
       : `<div class="ph">photo<br>${esc(p.name.split(' ')[0].toLowerCase())}</div>`}</div>
     <div class="card-body">
       <div class="card-top"><span class="card-name">${esc(p.name)}</span>${p.featured?`<span class="pawbadge" title="Featured: most dog-friendly" role="img" aria-label="Featured: most dog-friendly">${PAW('oklch(0.30 0.05 75)',11)}</span>`:''}</div>
-      <div class="meta">${p.rating != null
-        ? `<span class="rate" aria-label="Rated ${p.rating} out of 5">${STAR(1,12)}${p.rating}</span><span class="gdot" role="img" aria-label="${p.reviews.toLocaleString()} Google reviews">(${p.reviews.toLocaleString()}) ${G}</span>`
-        : `<span class="unrated">Not rated yet</span>`}<span aria-hidden="true">·</span><span class="rate" style="font-weight:500;color:var(--ink-2)">${TICON(p.type,'currentColor',12)}${TYPES[p.type]}</span><span aria-hidden="true">·</span><span>${fmtDist(dist(p))}</span></div>
+      <div class="meta"><span class="rate" style="font-weight:500;color:var(--ink-2)">${TICON(p.type,'currentColor',12)}${TYPES[p.type]}</span><span aria-hidden="true">·</span><span>${fmtDist(dist(p))}</span></div>
       <div class="badges">${friendlyBadge(p)}<span class="amset">${p.amen.map(a=>`<span class="am am-${a}" title="${AMEN[a]}" role="img" aria-label="${AMEN[a]}">${ICONS[a]}</span>`).join('')}</span></div>
     </div>
   </button>`;
@@ -8132,9 +8126,8 @@ function detailHtml(p){
     ${p.credit ? `<div class="d-credit" id="dcredit" aria-live="polite">${creditHtml(placePhotos(p)[0])}</div>` : ''}
     <div class="d-body">
       <div class="d-title"><h2>${esc(p.name)}</h2>${p.featured?`<span class="featpill">${PAW('oklch(0.30 0.05 75)',12)}Featured</span>`:''}</div>
-      <div class="d-meta">${p.rating != null
-        ? `<span class="rate" aria-label="Rated ${p.rating} out of 5">${STAR(1,14)}<b>${p.rating}</b></span><span class="gdot">${p.reviews.toLocaleString()} Google reviews</span>`
-        : `<span class="unrated">Not rated yet</span>`}<span aria-hidden="true">·</span><span class="rate" style="font-weight:500;color:var(--ink-2)">${TICON(p.type,'currentColor',14)}${TYPES[p.type]}</span><span aria-hidden="true">·</span><span>${esc(p.city)} — ${fmtDist(dist(p))}</span></div>
+      <div class="d-meta"><span id="d-paw"><span class="unrated">No paw reviews yet</span></span><span aria-hidden="true">·</span><span class="rate" style="font-weight:500;color:var(--ink-2)">${TICON(p.type,'currentColor',14)}${TYPES[p.type]}</span><span aria-hidden="true">·</span><span>${esc(p.city)} — ${fmtDist(dist(p))}</span></div>
+      <a class="glink" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(p.name + ', ' + p.addr)}" target="_blank" rel="noopener">${G} See Google rating and reviews</a>
       <div class="d-banner ${friendlyInfo(p).cls}">
         <span class="ic" style="color:${friendlyInfo(p).cls==='full'?'oklch(0.45 0.1 150)':friendlyInfo(p).cls==='covered'?'oklch(0.42 0.1 245)':'oklch(0.55 0.12 70)'}">${friendlyInfo(p).icon}</span>
         <div><b>${friendlyInfo(p).title}</b>${friendlyInfo(p).body}</div>
@@ -8149,8 +8142,7 @@ function detailHtml(p){
         ${p.credit ? `<div class="srcnote">Photo${p.more ? 's' : ''} via Wikimedia Commons.</div>` : ''}
         <button type="button" class="ap-cta" data-addphoto>${['park','beach','trail'].includes(p.type) ? 'Have a photo of this place? Add it' : 'Own this business? Add your photos'}</button>
       </div>
-      <div class="d-sec" id="d-reviews"><h3>Reviews</h3>
-        <div class="empty" style="padding:20px 12px"><b>No reviews yet</b>Reviews will appear here once a reviews source is connected.</div>
+      <div class="d-sec" id="d-reviews"><h3>Paw reviews</h3>
       </div>
       <div class="d-actions">
         <button class="btn primary" style="background:var(--green);color:#fff">Directions</button>
@@ -8276,7 +8268,7 @@ function syncChips(){
     b.classList.toggle('on', state.indoor);
     b.setAttribute('aria-pressed', String(state.indoor));
   });
-  const n = (state.friendly!=='any') + state.amen.size + (state.minRating>0) + (state.maxDist>0);
+  const n = (state.friendly!=='any') + state.amen.size + (state.maxDist>0);
   ['fcount-m','fcount-d'].forEach(id=>{const el=$(id); el.style.display=n?'':'none'; el.textContent=n;});
   ['filterbtn-m','filterbtn-d'].forEach(id=>{
     const el = $(id);
@@ -8311,17 +8303,15 @@ function optRow(containerId, options, get, set, multi){
 function renderFilterPanel(){
   optRow('f-friendly',[['any','Any'],['full','Dogs OK inside'],['covered','Inside or heated, covered patio'],['patio','Patio OK']],()=>draft.friendly,v=>draft.friendly=v,false);
   optRow('f-amen',Object.entries(AMEN).filter(([a])=>PLACES.some(p=>p.amen.includes(a))),()=>draft.amen,v=>draft.amen.has(v)?draft.amen.delete(v):draft.amen.add(v),true);
-  optRow('f-rating',[[0,'Any'],[4,'4.0+'],[4.5,'4.5+']],()=>draft.minRating,v=>draft.minRating=v,false);
   // Nothing is rated until a reviews source is connected, so hide the whole
   // group rather than offering filters that can only return nothing.
-  $('f-rating').closest('.fgroup').style.display = PLACES.some(p=>p.rating!=null) ? '' : 'none';
   optRow('f-dist',[[0,'Any'],[5,'5 mi'],[10,'10 mi'],[25,'25 mi'],[50,'50 mi'],[100,'100 mi']],()=>draft.maxDist,v=>draft.maxDist=v,false);
   $('distnote').textContent = state.area ? 'Measured from the middle of the map area you searched' : state.centerLabel ? `Measured from ${state.centerLabel==='you'?'your location':state.centerLabel}` : 'Measured from the middle of the map — search an area to refine';
 }
 let filterOpener = null;
 function filtersOpen(){ return $('fpanel').classList.contains('show'); }
 function openFilters(e){
-  draft.friendly=state.friendly; draft.amen=new Set(state.amen); draft.minRating=state.minRating; draft.maxDist=state.maxDist;
+  draft.friendly=state.friendly; draft.amen=new Set(state.amen); draft.maxDist=state.maxDist;
   renderFilterPanel();
   filterOpener = e && e.currentTarget;
   $('fpanel').classList.add('show');
@@ -8341,9 +8331,9 @@ $('filterbtn-m').addEventListener('click',openFilters);
 $('filterbtn-d').addEventListener('click',openFilters);
 $('fclose').addEventListener('click',closeFilters);
 $('scrim').addEventListener('click',closeFilters);
-$('fclear').addEventListener('click',()=>{draft.friendly='any';draft.amen.clear();draft.minRating=0;draft.maxDist=0;renderFilterPanel();});
+$('fclear').addEventListener('click',()=>{draft.friendly='any';draft.amen.clear();draft.maxDist=0;renderFilterPanel();});
 $('fapply').addEventListener('click',()=>{
-  state.friendly=draft.friendly; state.amen=new Set(draft.amen); state.minRating=draft.minRating; state.maxDist=draft.maxDist;
+  state.friendly=draft.friendly; state.amen=new Set(draft.amen); state.maxDist=draft.maxDist;
   closeFilters(); syncChips(); renderList();
 });
 /* keep Tab inside whichever modal surface is open */

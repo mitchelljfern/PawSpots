@@ -130,9 +130,12 @@ def food_and_lodging():
                 kind = "bar"
 
             seating = r["Seating / Dogs Allowed"]
-            # California keeps dogs out of indoor food-service areas, so these
+            # Health codes here (CA, NV, IL) keep dogs out of indoor food-service areas, so these
             # are patio-only unless the row explicitly says dogs go inside.
-            friendly = "full" if kind == "hotel" or "INDOORS" in seating else "patio"
+            # ALL-WEATHER marks a covered or enclosed patio with heat: not the
+            # dining room, but it feels like indoors in winter.
+            friendly = ("full" if kind == "hotel" or "INDOORS" in seating
+                        else "covered" if "ALL-WEATHER" in seating else "patio")
 
             amen = []
             if yes(r["Water Bowls"]):

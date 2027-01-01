@@ -286,7 +286,7 @@ const Reviews = {
 };
 
 /* ---------------------------------------------------------------- submissions */
-const TYPE_LABELS = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee shop', hotel:'Hotel', store:'Pet store', park:'Dog park', beach:'Dog beach', trail:'Trail', other:'Something else'};
+const TYPE_LABELS = {restaurant:'Restaurant', bar:'Bar', coffee:'Coffee shop', hotel:'Hotel', store:'Pet store', mall:'Mall or shop', park:'Dog park', beach:'Dog beach', trail:'Trail', other:'Something else'};
 const AMEN_LABELS = {water:'Water bowls', menu:'Dog menu', treats:'Free treats', shade:'Shade', offleash:'Off-leash area', fenced:'Fully fenced', smalldog:'Small-dog area', beds:'Dog beds'};
 const Subs = {
   all(){ return mine.get('submissions', []); },

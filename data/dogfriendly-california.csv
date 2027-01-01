@@ -1588,6 +1588,304 @@ Restaurant,Cafe Rumi,Bay Area to Yosemite,"4799 Heyer Ave, Castro Valley, CA 945
 Bar,Fieldwork San Leandro,Bay Area to Yosemite,"100 W Juana Ave, San Leandro, CA 94577",,,"Outdoor tables, dogs welcome outside",No,N/A,No,N/A,N/A,N/A,Taproom and beer garden
 Bar,Drake's Barrel House,Bay Area to Yosemite,"1933 Davis St, San Leandro, CA 94577",,,Dogs welcome INDOORS and outside,No,N/A,No,N/A,N/A,N/A,Original brewery taproom
 Restaurant,Cafe Sorriso,Bay Area to Yosemite,"1501 Washington Ave, San Leandro, CA 94577",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Roomy patio
+Bar,Bucktown Pub,Chicago,"1658 W Cortland St, Chicago, IL 60622",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,Yes,N/A,N/A,Bucktown; Neighborhood tavern with free popcorn and a back beer garden
+Bar,Cody's Public House,Chicago,"1658 W Barry Ave, Chicago, IL 60657",,,"Dogs welcome INDOORS and on the patio, on leash",Yes - dog beer,N/A,No,N/A,Yes,N/A,Lakeview; Beer garden with grills you can use; Sells beer made for dogs
+Bar,Clark Street Ale House,Chicago,"742 N Clark St, Chicago, IL 60654",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,River North; Over 100 beers; Beer garden out back; Free popcorn
+Bar,River Shannon,Chicago,"425 W Armitage Ave, Chicago, IL 60614",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Pub with board games and TVs
+Bar,Midwest Coast Brewing,Chicago,"2137 W Walnut St, Chicago, IL 60612",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,Near West Side; Brewery taproom; Bring your own food
+Bar,Solemn Oath Brewery Still Life,Chicago,"2919 W Armitage Ave, Chicago, IL 60647",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Logan Square; Brewery taproom; 21 and over
+Bar,The Corner Bar Chicago,Chicago,"2224 N Leavitt St, Chicago, IL 60647",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Bucktown; Dogs welcome until 10pm when it is not crowded; Call ahead
+Bar,Kasey's Tavern,Chicago,"701 S Dearborn St, Chicago, IL 60605",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Printers Row; Neighborhood bar near the South Loop dog parks
+Bar,Lakeview Taproom,Chicago,"1426 W Irving Park Rd, Chicago, IL 60613",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,Lakeview; A short walk from Southport
+Bar,The Four Treys Tavern,Chicago,"3333 N Damen Ave, Chicago, IL 60657",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Roscoe Village; Pool table and darts
+Bar,Estereo,Chicago,"2450 N Milwaukee Ave, Chicago, IL 60647",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Logan Square; Corner bar with windows that open to the street
+Bar,Archie's Iowa & Rockwell Tavern,Chicago,"2600 W Iowa St, Chicago, IL 60622",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Humboldt Park and Ukrainian Village; Dive bar open since 1943; One guide lists the patio only, so ask first"
+Bar,The Arrogant Frog Bar,Chicago,"1365 W Fullerton Ave, Chicago, IL 60614",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Craft beer flights
+Bar,The Lodge Tavern,Chicago,"21 W Division St, Chicago, IL 60610",,,"Dogs welcome INDOORS, on leash",No,N/A,No,Yes,Yes,N/A,Gold Coast; Open since 1957
+Bar,PB&J: Pizza Beer and Jukebox,Chicago,"205 N Peoria St, Chicago, IL 60607",,,"Dogs welcome INDOORS and on the patio, on leash",Yes - Pupwich and house-made dog biscuits,N/A,No,N/A,N/A,N/A,"West Loop; One guide lists the patio only, so ask first"
+Bar,Lo Rez Brewing & Taproom,Chicago,"2101 S Carpenter St, Chicago, IL 60608",,,"Dogs welcome INDOORS and on the patio, on leash",No,Covered,No,N/A,N/A,N/A,Pilsen; Covered outdoor seats too; Bar snacks and cheese
+Bar,Wrigleyville North,Chicago,"3900 N Sheridan Rd, Chicago, IL 60613",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Wrigleyville; Dive bar with live music, a few blocks from the ballpark"
+Bar,Black Barrel Tavern,Chicago,"1061 W Madison St, Chicago, IL 60607",,,"Dogs welcome INDOORS and on the patio, on leash",Yes - puppaccino,N/A,No,N/A,Yes,N/A,West Loop; Visitors report dogs inside and out; Ask first
+Bar,Replay Lakeview,Chicago,"3439 N Halsted St, Chicago, IL 60657",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,Northalsted; Arcade bar with pinball
+Bar,She-nannigans,Chicago,"16 W Division St, Chicago, IL 60610",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Gold Coast; Sports bar; Policy comes from one bar guide, so ask first"
+Bar,Star Bar Chicago,Chicago,"853 N Western Ave, Chicago, IL 60622",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Ukrainian Village; Cocktails, wine and imported beer"
+Bar,The SoFo Tap,Chicago,"4923 N Clark St, Chicago, IL 60640",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Uptown, just north of Wrigleyville; Hosts Doggy Days events"
+Bar,Pup Social,Chicago,"2200 N Ashland Ave, Chicago, IL 60614",,,"Dogs welcome INDOORS, off leash in the play area",No,N/A,No,Yes,N/A,N/A,"Lincoln Park and Bucktown; Indoor and outdoor off-leash play with a self-pour bar and a heated patio; Membership or day pass, vaccine records and a temperament check needed"
+Restaurant,Ludlow Charlingtons Coffee Shop,Chicago,"2425 N Clark St, Chicago, IL 60614",,,Dogs welcome INDOORS and at the sidewalk tables,No,N/A,No,N/A,N/A,N/A,Lincoln Park; Family-owned coffee shop
+Restaurant,Big Star Wicker Park,Chicago,"1531 N Damen Ave, Chicago, IL 60622",,,"Dogs on the ALL-WEATHER patio: part covered, with heaters in winter",No,N/A,No,N/A,N/A,N/A,Wicker Park; Tacos and margaritas
+Restaurant,Paradise Park Chicago,Chicago,"1913 W North Ave, Chicago, IL 60622",,,Dogs on the ALL-WEATHER patio: retractable roof and heaters,No,N/A,No,N/A,N/A,N/A,"Wicker Park; Pizza, flamingos and swing seats; One bar guide says dogs can come inside too, so ask"
+Restaurant,Happy Camper Old Town,Chicago,"1209 N Wells St, Chicago, IL 60610",,,Dogs on the ALL-WEATHER patio: covered and heated,No,N/A,No,Yes,N/A,N/A,Old Town; Pizza
+Restaurant,Happy Camper Wrigleyville,Chicago,"3458 N Clark St, Chicago, IL 60657",,,Dogs on the ALL-WEATHER patio: covered and heated,No,N/A,No,Yes,N/A,N/A,Wrigleyville; Pizza; Gets loud on music nights and game days
+Bar,Park & Field,Chicago,"3509 W Fullerton Ave, Chicago, IL 60647",,,"Dogs on the ALL-WEATHER patio: enclosed and heated, plus yurts and fire pits",Yes - dog menu,N/A,No,N/A,N/A,N/A,Logan Square; Vintage sports bar
+Restaurant,Pizza Lobo Logan Square,Chicago,"3000 W Fullerton Ave, Chicago, IL 60647",,,"Dogs on the ALL-WEATHER patio: covered section, big heaters and a fire pit",No,N/A,No,N/A,N/A,N/A,Logan Square; New York-style pizza and cocktails
+Bar,Pilot Project Brewing Logan Square,Chicago,"2140 N Milwaukee Ave, Chicago, IL 60647",,,Dogs on the ALL-WEATHER patio: heated tent in winter,No,N/A,No,N/A,N/A,N/A,Logan Square; Dogs on the patio only
+Bar,The Moonlighter,Chicago,"3204 W Armitage Ave, Chicago, IL 60647",,,Dogs on the ALL-WEATHER patio: tents and heaters in winter,No,N/A,No,N/A,N/A,N/A,Logan Square; Picnic tables and burgers
+Restaurant,Farm Bar Lakeview,Chicago,"1300 W Wellington Ave, Chicago, IL 60657",,,Dogs on the ALL-WEATHER patio: covered and heated in cooler weather,Yes - Puppy Bowl,N/A,No,N/A,N/A,N/A,Lakeview; Farm-to-table cooking
+Restaurant,Antique Taco Bridgeport,Chicago,"1000 W 35th St, Chicago, IL 60608",,,"Dogs on the ALL-WEATHER patio: enclosed and heated, open all seasons",No,N/A,No,N/A,N/A,N/A,Bridgeport; Tacos; Hosts neighborhood events
+Bar,Queen Mary Tavern,Chicago,"2125 W Division St, Chicago, IL 60622",,,Dogs on the ALL-WEATHER patio: covered and heated all year,No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Cocktail bar with a nautical theme; Leash required
+Bar,The Leavitt Street Inn & Tavern,Chicago,"2345 N Leavitt St, Chicago, IL 60647",,,Dogs on the ALL-WEATHER patio: enclosed tent and fire pits,No,N/A,No,N/A,N/A,N/A,Bucktown; Tavern food
+Restaurant,Taureaux Tavern,Chicago,"155 W Van Buren St, Chicago, IL 60605",,,"Dogs on the ALL-WEATHER patio: covered, heated pergola",Yes - canine menu,N/A,No,Yes,N/A,N/A,The Loop; French bistro cooking
+Restaurant,Robert's Pizza & Dough Co.,Chicago,"465 N McClurg Ct, Chicago, IL 60611",,,Dogs on the ALL-WEATHER patio: retractable roof and heaters in the beer garden,No,N/A,No,N/A,N/A,N/A,Streeterville; On Ogden Slip by the river; The open riverside tables take dogs too
+Restaurant,Andros Taverna,Chicago,"2542 N Milwaukee Ave, Chicago, IL 60647",,,Dogs on the ALL-WEATHER patio: glass canopy and heaters,Yes - dog menu,N/A,No,N/A,N/A,N/A,Logan Square; Greek
+Bar,The Dandy Crown,Chicago,"694 N Milwaukee Ave, Chicago, IL 60642",,,"Dogs on the ALL-WEATHER patio: enclosed and heated, with fire pits, all year",Yes - pup menu,N/A,No,N/A,N/A,N/A,River West; Cocktails and a full kitchen
+Bar,Galway Arms,Chicago,"2442 N Clark St, Chicago, IL 60614",,,"Dogs on the ALL-WEATHER patio: roof, heaters and TVs",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Irish pub
+Restaurant,Colectivo Coffee Lincoln Park,Chicago,"2530 N Clark St, Chicago, IL 60614",,,Dogs on the ALL-WEATHER patio: enclosed all-season area and a fire pit,No,N/A,No,N/A,N/A,N/A,Lincoln Park; Open patio too
+Restaurant,The Perch Kitchen & Tap,Chicago,"1932 W Division St, Chicago, IL 60622",,,"Dogs on the ALL-WEATHER patio: covered, with heaters",Yes - Scruffy Scramble and dog beer,N/A,No,N/A,N/A,N/A,"Wicker Park; Brews its own beer; Dogs may be kept to the front patio, so ask"
+Restaurant,Avli River North,Chicago,"702 N Wells St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Greek; Patio is heated all year
+Restaurant,Nonnina,Chicago,"340 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",Yes - pup menu,N/A,No,N/A,N/A,N/A,River North; Italian; Patio is open all year with heated floors
+Restaurant,Barrio,Chicago,"65 W Kinzie St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",Yes - Bark-io menu,N/A,No,N/A,N/A,N/A,River North; Mexican; Patio is heated in season
+Restaurant,Siena Tavern,Chicago,"51 W Kinzie St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",Yes - Puppy Ciao menu,N/A,No,N/A,N/A,N/A,River North; Italian
+Restaurant,Tortello,Chicago,"1746 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Fresh pasta; Retractable roof over the patio
+Restaurant,The Gage,Chicago,"24 S Michigan Ave, Chicago, IL 60603",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; Across from Millennium Park; Heated patio
+Restaurant,Petterino's,Chicago,"150 N Dearborn St, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",Yes - dog menu and homemade biscuits,N/A,No,N/A,N/A,N/A,The Loop; Italian in the Theatre District; Covered patio in season
+Restaurant,Emerald Loop Bar & Grill,Chicago,"216 N Wabash Ave, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; Irish pub; Heaters on the sidewalk patio
+Restaurant,Acanto,Chicago,"18 S Michigan Ave, Chicago, IL 60603",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; Italian; Awning over the sidewalk patio
+Restaurant,South Branch Tavern & Grille,Chicago,"100 S Wacker Dr, Chicago, IL 60606",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; 200 seats beside the river
+Bar,First Draft,Chicago,"649 S Clark St, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Printers Row; Craft beer house
+Restaurant,Half Sour,Chicago,"755 S Clark St, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Printers Row; Bagels by day, bar by night"
+Restaurant,Grant Park Bistro,Chicago,"800 S Michigan Ave, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Large sidewalk patio across from Grant Park
+Restaurant,Gordo's Tiny Taco Bar,Chicago,"333 E Benton Pl, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeshore East; Tacos near the Lakeshore East dog park
+Bar,Sweetwater Tavern & Grille,Chicago,"225 N Michigan Ave, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; Near Millennium Park
+Restaurant,Broken English Taco Pub Loop,Chicago,"75 E Lake St, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Loop; Tacos
+Bar,The Northman Riverwalk,Chicago,"233 E Riverwalk S, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chicago Riverwalk; Cider garden; Summer only; Hosts Yappy Hours
+Bar,Island Party Hut,Chicago,"355 E Riverwalk S, Chicago, IL 60601",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chicago Riverwalk; Tiki bar; Summer only
+Bar,Lizzie McNeill's Irish Pub,Chicago,"400 N McClurg Ct, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Streeterville; Beside the river
+Restaurant,Chicago Burger Company,Chicago,"301 E North Water St, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Streeterville; Burgers by the river
+Restaurant,Cupitol Streeterville,Chicago,"455 E Illinois St, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Streeterville; Coffee, breakfast and sandwiches"
+Restaurant,Yolk Streeterville,Chicago,"355 E Ohio St, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Streeterville; Breakfast and lunch
+Restaurant,Beatrix Streeterville,Chicago,"671 N St Clair St, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Streeterville; Coffee bar and all-day menu
+Restaurant,Caffè Oliva,Chicago,"550 E Grand Ave, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Streeterville; Lakefront, by Navy Pier; Summer only"
+Bar,Harry Caray's Tavern Navy Pier,Chicago,"700 E Grand Ave, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Navy Pier; Sports bar on the pier
+Restaurant,The Albert,Chicago,"228 E Ontario St, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Streeterville; Einstein-themed restaurant with a patio
+Restaurant,Beatrix River North,Chicago,"519 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Coffee bar and all-day menu
+Bar,Bar Cargo,Chicago,"605 N Wells St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,River North; Roman-style pizza
+Restaurant,Yardbird Table & Bar,Chicago,"530 N Wabash Ave, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Southern cooking
+Bar,Hub 51,Chicago,"51 W Hubbard St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Casual bar and kitchen
+Bar,No Vacancy,Chicago,"509 N Wells St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Cocktail bar
+Restaurant,Vela,Chicago,"352 W Hubbard St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Mexican seafood; Small 16-seat patio
+Restaurant,Coco Pazzo,Chicago,"300 W Hubbard St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Tuscan
+Restaurant,The Smith River North,Chicago,"400 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Brasserie
+Restaurant,Xoco,Chicago,"449 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Mexican sandwiches and hot chocolate
+Restaurant,Bub City,Chicago,"435 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Barbecue
+Restaurant,Pizzeria Due,Chicago,"619 N Wabash Ave, Chicago, IL 60611",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Deep dish
+Bar,The Kerryman,Chicago,"661 N Clark St, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River North; Irish pub
+Restaurant,Layla & Ringo's,Chicago,"914 N Wells St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near North Side; Cafe
+Restaurant,Maple & Ash,Chicago,"8 W Maple St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gold Coast; Steakhouse
+Restaurant,Somerset,Chicago,"1112 N State St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gold Coast; American
+Restaurant,Small Cheval Old Town,Chicago,"1345 N Wells St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town; Burgers
+Restaurant,Roots Handmade Pizza Old Town,Chicago,"1610 N Wells St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town; Quad Cities-style pizza
+Restaurant,Broken English Taco Pub Old Town,Chicago,"1400 N Wells St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town; Tacos
+Bar,Corcoran's Grill & Pub,Chicago,"1615 N Wells St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town; Irish pub with 15 tables outside
+Bar,Old Town Pub Chicago,Chicago,"1339 N Wells St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town; Six tables outside
+Restaurant,Bandit,Chicago,"841 W Randolph St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",Yes - Pup Picks menu,N/A,No,N/A,N/A,N/A,West Loop; Sidewalk patio and a covered back patio
+Restaurant,Bar Siena,Chicago,"832 W Randolph St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",Yes - Puppy Ciao menu,N/A,No,N/A,N/A,N/A,West Loop; Italian
+Restaurant,Lyra,Chicago,"905 W Fulton Market, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",Yes - puppy menu,N/A,No,N/A,N/A,N/A,Fulton Market; Greek
+Restaurant,Avec West Loop,Chicago,"615 W Randolph St, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Mediterranean small plates
+Restaurant,The Publican,Chicago,"837 W Fulton Market, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Beer hall
+Restaurant,Gaijin,Chicago,"950 W Lake St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Fulton Market; Japanese savory pancakes
+Restaurant,Formento's,Chicago,"925 W Randolph St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Italian
+Restaurant,Duck Duck Goat,Chicago,"857 W Fulton Market, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Chinese
+Restaurant,Kuma's Corner West Loop,Chicago,"852 W Fulton Market, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Burgers and loud music
+Restaurant,Cira,Chicago,"200 N Green St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Fulton Market; Mediterranean, in The Hoxton hotel"
+Restaurant,Parlor Pizza Bar West Loop,Chicago,"108 N Green St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,West Loop; Ping-pong on the patio
+Restaurant,Beatrix Fulton Market,Chicago,"834 W Fulton Market, Chicago, IL 60604",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Coffee bar and all-day menu
+Restaurant,Federales Fulton Market,Chicago,"180 N Morgan St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Tacos in an open-air space
+Bar,Sunnygun,Chicago,"664 W Lake St, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Cocktail bar with DJ nights
+Restaurant,City Winery Chicago,Chicago,"1200 W Randolph St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Winery and music venue
+Bar,Kaiser Tiger,Chicago,"1415 W Randolph St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"West Loop; Sausages and beer; Beer garden is seasonal, with bocce"
+Bar,Bunker,Chicago,"1515 W Monroe St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Near Skinner Bark Park
+Bar,The Aberdeen Tap,Chicago,"440 N Aberdeen St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Craft beer
+Bar,Guinness Open Gate Brewery Chicago,Chicago,"901 W Kinzie St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fulton Market; Brewery and restaurant
+Bar,Recess Chicago,Chicago,"838 W Kinzie St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,"West Town; 14,000 square foot patio"
+Bar,The Dawson,Chicago,"730 W Grand Ave, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River West; Large patio
+Bar,Rebel & Rye,Chicago,"726 W Grand Ave, Chicago, IL 60654",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"River West; Whiskey bar; One bar guide says dogs can come inside too, so ask"
+Bar,Jefferson Tap & Grille,Chicago,"325 N Jefferson St, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,West Loop; Sports bar
+Bar,Third Rail Tavern,Chicago,"1133 W Madison St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Bar and grill
+Bar,Dugan's on Halsted,Chicago,"128 S Halsted St, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greektown; Irish sports bar
+Restaurant,Wishbone,Chicago,"161 N Jefferson St, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",Yes - dog ice cream,N/A,No,N/A,N/A,N/A,West Loop; Southern breakfast and lunch
+Restaurant,Lou Mitchell's,Chicago,"565 W Jackson Blvd, Chicago, IL 60661",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Loop; Diner open since 1923
+Bar,District Brew Yards,Chicago,"417 N Ashland Ave, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"West Town; Several breweries under one roof; Listings disagree on dogs inside, so ask"
+Bar,Irish Nobleman Pub,Chicago,"1367 W Erie St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Small enclosed patio in the warmer months
+Restaurant,Diego,Chicago,"459 N Ogden Ave, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,West Town; Mexican; Small patio
+Restaurant,Standing Passengers,Chicago,"1458 W Chicago Ave, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Coffee shop with a back patio
+Restaurant,Spoke & Bird South Loop,Chicago,"205 E 18th St, Chicago, IL 60616",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"South Loop; Cafe with a 3,000 square foot beer garden"
+Bar,Flo & Santos,Chicago,"1310 S Wabash Ave, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Pizza and pierogi
+Restaurant,Il Culaccino,Chicago,"2134 S Indiana Ave, Chicago, IL 60616",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Italian; Patio is partly roofed
+Restaurant,Tapas Valencia,Chicago,"1530 S State St, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Spanish tapas
+Bar,Weather Mark Tavern,Chicago,"1503 S Michigan Ave, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,South Loop; Sailing-themed bar
+Bar,Duneyrr Wine & Beer,Chicago,"2337 S Michigan Ave, Chicago, IL 60616",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Fermentation house and taproom
+Bar,Reggies Chicago,Chicago,"2105 S State St, Chicago, IL 60616",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Music venue with sidewalk tables in summer
+Restaurant,Little Branch Cafe,Chicago,"1251 S Prairie Ave, Chicago, IL 60605",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Loop; Coffee and brunch
+Bar,Maria's Packaged Goods & Community Bar,Chicago,"960 W 31st St, Chicago, IL 60608",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bridgeport; Craft beer and cocktails; Shares the building with Kimski
+Restaurant,Kimski,Chicago,"960 W 31st St, Chicago, IL 60608",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Bridgeport; Korean and Polish street food, on the patio with Maria's"
+Restaurant,3 Little Pigs,Chicago,"964 W 31st St, Chicago, IL 60608",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bridgeport; Chinese
+Bar,Alulu Brewery & Pub,Chicago,"2011 S Laflin St, Chicago, IL 60608",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pilsen; Picnic tables out front
+Bar,Hawkeye's Bar & Grill,Chicago,"1458 W Taylor St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Little Italy; Sports bar
+Bar,The Embassy,Chicago,"1435 W Taylor St, Chicago, IL 60607",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Little Italy; Irish bar with a backyard patio
+Bar,Off Color Brewing Mousetrap,Chicago,"1460 N Kingsbury St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Taproom; Dogs on the patio only
+Restaurant,Gemini,Chicago,"2075 N Lincoln Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; American bistro
+Bar,Ranalli's,Chicago,"1925 N Lincoln Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Pizza on a big patio
+Restaurant,Summer House Lincoln Park,Chicago,"1954 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; California-style menu
+Restaurant,Cafe Ba-Ba-Reeba!,Chicago,"2024 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Spanish tapas
+Restaurant,Avli Taverna,Chicago,"1335 W Wrightwood Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Greek
+Bar,Parlay Lincoln Park,Chicago,"950 W Wrightwood Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Sports bar
+Restaurant,Olor Coffee Bar,Chicago,"1013 W Webster Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Colombian coffee
+Restaurant,Sweetwaters Coffee & Tea,Chicago,"1457 N Halsted St, Chicago, IL 60610",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Coffee and tea
+Restaurant,Homeslice,Chicago,"938 W Webster Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Pizza
+Bar,Broken Barrel Bar,Chicago,"2548 N Southport Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Covered patio; Smoked meats
+Bar,Tapster Lincoln Park,Chicago,"1059 W Wrightwood Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Self-pour taps and a large covered patio
+Restaurant,Dimmi Dimmi,Chicago,"1112 W Armitage Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Italian
+Restaurant,Las Fuentes,Chicago,"2558 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Mexican
+Restaurant,Parson's Chicken & Fish Lincoln Park,Chicago,"2435 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Fried chicken and slushies
+Bar,Ravens,Chicago,"2326 N Clark St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Late-night beer garden
+Bar,Tripoli Tap,Chicago,"1147 W Armitage Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Patio is seasonal
+Bar,Weeds Tavern,Chicago,"1555 N Dayton St, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Backyard games
+Restaurant,The Wiener's Circle,Chicago,"2622 N Clark St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Hot dogs served with attitude; Back patio has heaters
+Restaurant,The Patio at Cafe Brauer,Chicago,"2021 N Stockton Dr, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Overlooks the pond south of Lincoln Park Zoo; Summer only; Dogs are not allowed in the zoo
+Bar,McGee's Tavern & Grille,Chicago,"950 W Webster Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Sports bar with 10 tables outside
+Restaurant,Athenian Room,Chicago,"807 W Webster Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Greek
+Bar,Glascott's Saloon,Chicago,"2158 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Three sidewalk tables with umbrellas
+Bar,Halligan Bar,Chicago,"2274 N Lincoln Ave, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Irish pub
+Bar,Golden Dagger,Chicago,"2447 N Halsted St, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Park; Music venue and coffee bar
+Restaurant,D'Agostino's Wrigleyville,Chicago,"1351 W Addison St, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",Yes - doggie menu,N/A,No,N/A,N/A,N/A,Wrigleyville; Tavern-style pizza
+Bar,Lucky Dorr,Chicago,"1101 W Waveland Ave, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Wrigleyville; Beside the ballpark; Dogs only at Pups on the Patio, Thursdays 6pm to 9pm"
+Bar,Murphy's Bleachers,Chicago,"3655 N Sheffield Ave, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wrigleyville; Behind the Wrigley Field bleachers; Packed on game days
+Bar,Nisei Lounge,Chicago,"3439 N Sheffield Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wrigleyville; Dive bar; Bring your own food
+Bar,The Graystone Tavern,Chicago,"3441 N Sheffield Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wrigleyville; Sports bar with a back patio
+Bar,Stolen Saddle,Chicago,"3505 N Clark St, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wrigleyville; Country bar
+Bar,Gman Tavern,Chicago,"3740 N Clark St, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wrigleyville; Near the ballpark
+Restaurant,Uncommon Ground,Chicago,"3800 N Clark St, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Wrigleyville; Organic cafe and brewery
+Restaurant,Mia Francesca,Chicago,"3311 N Clark St, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Italian on a cobblestone terrace
+Restaurant,Crosby's Kitchen,Chicago,"3455 N Southport Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,"Lakeview, Southport Corridor; Rotisserie and American"
+Restaurant,Tuco and Blondie,Chicago,"3358 N Southport Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Lakeview, Southport Corridor; Tex-Mex"
+Bar,Corridor Brewery & Provisions,Chicago,"3446 N Southport Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Lakeview, Southport Corridor; Brewpub"
+Bar,Port & Park,Chicago,"4000 N Southport Ave, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Bistro and bar
+Bar,Toons Bar & Grill,Chicago,"3857 N Southport Ave, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Lakeview; Wings, near the Music Box Theatre"
+Restaurant,Tied House,Chicago,"3157 N Southport Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Outdoor fireplace on the patio
+Bar,DryHop Brewers,Chicago,"3155 N Broadway, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Brewpub
+Bar,Sheffield's Wine & Beer Garden,Chicago,"3258 N Sheffield Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Barbecue under big trees
+Restaurant,Barcocina,Chicago,"2901 N Sheffield Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Lakeview; Mexican; Heaters, couches and fire pits on the patio"
+Bar,Kirkwood,Chicago,"2934 N Sheffield Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Indiana sports bar with a beer garden
+Bar,Will's Northwoods Inn,Chicago,"3030 N Racine Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Wisconsin-style bar and beer garden
+Bar,George Street Pub,Chicago,"2858 N Halsted St, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Mussels and burgers
+Bar,Sidetrack,Chicago,"3349 N Halsted St, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northalsted; Gay bar with a ground-floor patio
+Restaurant,Lark,Chicago,"3441 N Halsted St, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northalsted; Brunch and bingo nights
+Bar,GoodTimes Brewery + Kitchen,Chicago,"3827 N Broadway, Chicago, IL 60613",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Brewpub
+Restaurant,Le Petit Marcel,Chicago,"2914 N Broadway, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; French; Two sidewalk patios
+Restaurant,Bacino's Italian Grill,Chicago,"248 W Diversey Pkwy, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Near Diversey Harbor
+Restaurant,Half Shell,Chicago,"676 W Diversey Pkwy, Chicago, IL 60614",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Seafood
+Restaurant,Gotham Bagels Lakeview,Chicago,"2801 N Lincoln Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Fenced patio shared with Eduardo's Enoteca
+Restaurant,Pedestrian Coffee,Chicago,"939 W Belmont Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Coffee
+Restaurant,Ancient Grounds,Chicago,"1022 W Belmont Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Coffee
+Restaurant,Doppio Coffee House,Chicago,"3054 N Greenview Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Coffee
+Restaurant,Coffee Lab & Roasters,Chicago,"2823 N Lincoln Ave, Chicago, IL 60657",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakeview; Coffee
+Bar,Village Tap,Chicago,"2055 W Roscoe St, Chicago, IL 60618",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Roscoe Village; Beer garden and 26 taps
+Bar,Volo Restaurant Wine Bar,Chicago,"2008 W Roscoe St, Chicago, IL 60618",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Roscoe Village; Hidden back patio with a roof
+Bar,Roscoe Village Pub,Chicago,"2159 W Addison St, Chicago, IL 60618",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Roscoe Village; Patio with a brick fireplace
+Restaurant,Hexe Coffee,Chicago,"2000 W Diversey Pkwy, Chicago, IL 60618",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Hamlin Park; Coffee and cocktails; Front patio is open all year
+Restaurant,A Tavola,Chicago,"2148 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Italian
+Restaurant,Antique Taco Wicker Park,Chicago,"1360 N Milwaukee Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Tacos
+Restaurant,Fatso's Last Stand Ukrainian Village,Chicago,"2258 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Hot dogs and shrimp
+Bar,The Fifty/50,Chicago,"2047 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Sports bar
+Bar,Happy Village,Chicago,"1059 N Wolcott Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Leafy beer garden
+Restaurant,Ina Mae Tavern,Chicago,"1415 N Wood St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; New Orleans cooking
+Restaurant,Kanela Breakfast Club Wicker Park,Chicago,"1408 N Milwaukee Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Breakfast and lunch
+Restaurant,Mott St,Chicago,"1401 N Ashland Ave, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Asian American
+Bar,Empty Bottle,Chicago,"1035 N Western Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Music venue
+Bar,Elston Electric,Chicago,"1357 N Elston Ave, Chicago, IL 60642",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Arcade bar
+Restaurant,Prequel Cafe,Chicago,"1957 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Coffee
+Restaurant,The Wormhole Coffee,Chicago,"1462 N Milwaukee Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; 1980s-themed coffee shop
+Restaurant,Gallery Cafe,Chicago,"1760 W North Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Coffee and sandwiches
+Restaurant,Piece Brewery & Pizzeria,Chicago,"1927 W North Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; New Haven-style pizza
+Bar,Lottie's Pub,Chicago,"1925 W Cortland St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bucktown; Sports bar
+Bar,Backstory Tavern,Chicago,"1610 W North Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bucktown; Back patio
+Bar,The Hurley Tap,Chicago,"1645 W Cortland St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes - on request,N/A,N/A,Bucktown; Bar food
+Bar,Bangers & Lace,Chicago,"1670 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Wicker Park; Sausages and craft beer
+Bar,Easy Bar,Chicago,"1944 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Cocktail lounge
+Bar,Fatpour Tap Works Wicker Park,Chicago,"2005 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Burgers and beer
+Restaurant,Milk & Honey Cafe,Chicago,"1920 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Breakfast and lunch; Seven outdoor tables
+Restaurant,Parlor Pizza Bar Wicker Park,Chicago,"1824 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Pizza
+Restaurant,Roots Handmade Pizza West Town,Chicago,"1924 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Quad Cities-style pizza
+Restaurant,Dell' Rooster,Chicago,"1825 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Town; Paella and chilaquiles
+Bar,The Delta,Chicago,"1745 W North Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Wicker Park; Tamales, catfish and cocktails"
+Bar,Gold Star Bar,Chicago,"1755 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Old-school bar with free pool
+Restaurant,Kasama,Chicago,"1001 N Winchester Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Filipino bakery and restaurant; Patio is seasonal
+Bar,Le Midi Wine,Chicago,"2108 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Ukrainian Village; Wine bar; Vegan dog treats; Dogs are not allowed inside
+Restaurant,Letizia's Natural Bakery,Chicago,"2144 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Bakery with a back garden
+Bar,Nick's Beer Garden,Chicago,"1516 N Milwaukee Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Wicker Park; Late-night bar; One bar guide says dogs can come inside too, so ask"
+Bar,Phyllis' Musical Inn,Chicago,"1800 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Live music and a beer garden; Dogs until 8pm
+Restaurant,Small Cheval Wicker Park,Chicago,"1732 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wicker Park; Burgers
+Restaurant,Star Lounge Coffee Bar,Chicago,"2521 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ukrainian Village; Dark Matter coffee and a back patio
+Bar,Sportsman's Club,Chicago,"948 N Western Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Humboldt Park and Ukrainian Village; Cocktails in the backyard; Listings disagree on dogs inside, so ask"
+Bar,The Hi-Lo,Chicago,"1110 N California Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Humboldt Park; Backyard patio with its own bar, pergola and fireplace"
+Restaurant,Bàrbaro Taqueria,Chicago,"2525 W North Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Humboldt Park; Tacos and margaritas
+Bar,The California Clipper,Chicago,"1002 N California Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Humboldt Park; Historic cocktail lounge
+Restaurant,La Bruquena,Chicago,"2726 W Division St, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Humboldt Park; Puerto Rican, on Paseo Boricua"
+Restaurant,Humboldt Haus Sandwich Bar,Chicago,"2956 W North Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Humboldt Park; Sandwiches by the park
+Bar,Suncatcher Brewing,Chicago,"2849 W Chicago Ave, Chicago, IL 60622",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Humboldt Park; Brewery taproom
+Restaurant,Parson's Chicken & Fish Logan Square,Chicago,"2952 W Armitage Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Fried chicken and slushies
+Restaurant,Longman & Eagle,Chicago,"2657 N Kedzie Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Gastropub
+Bar,The Harding Tavern,Chicago,"2732 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Tavern
+Bar,The Native,Chicago,"2417 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Large back patio
+Bar,Logan 11 Bar & Kitchen,Chicago,"2230 N California Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Brunch and bar food
+Bar,Spilt Milk,Chicago,"2758 W Fullerton Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Neighborhood bar
+Restaurant,Sip of Hope Coffee,Chicago,"3039 W Fullerton Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Coffee shop that funds mental health work
+Bar,Maplewood Brewery & Distillery,Chicago,"2717 N Maplewood Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Brewery with Polish-inspired food
+Bar,Wyler Road,Chicago,"3581 W Belden Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Sandwiches and beer
+Restaurant,Bungalow by Middle Brow,Chicago,"2840 W Armitage Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Logan Square; Pizza, bread and natural wine; Patio is heated"
+Restaurant,Bang Bang Pie & Biscuits,Chicago,"2051 N California Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Big backyard
+Restaurant,Lardon,Chicago,"2200 N California Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Logan Square; Cured meats, coffee and sandwiches"
+Restaurant,Lula Cafe,Chicago,"2537 N Kedzie Blvd, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Farm-to-table
+Bar,Easy Does It,Chicago,"2354 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Natural wine bar and bottle shop
+Restaurant,Federales Logan Square,Chicago,"2471 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Tacos in an open-air space
+Bar,Go Tavern & Liquors,Chicago,"3219 W Armitage Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Back patio with murals
+Restaurant,Mi Tocaya Antojería,Chicago,"2800 W Logan Blvd, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Mexican
+Bar,Scofflaw,Chicago,"3201 W Armitage Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Gin bar with a cocktail garden
+Restaurant,"Table, Donkey and Stick",Chicago,"2728 W Armitage Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Alpine cooking
+Bar,The Welcome Back Lounge,Chicago,"2423 N Milwaukee Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Dive bar with a back lawn
+Bar,O's Tap,Chicago,"2044 N Western Ave, Chicago, IL 60647",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bucktown; Back patio
+Hotel,Kimpton Gray Hotel,Chicago,"122 W Monroe St, Chicago, IL 60603",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,The Loop; Confirm the pet policy when booking
+Hotel,Hotel Zachary,Chicago,"3630 N Clark St, Chicago, IL 60613",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 pets, no size limit","Wrigleyville, across from Wrigley Field; Confirm the pet policy when booking"
+Hotel,The Hoxton Chicago,Chicago,"200 N Green St, Chicago, IL 60607",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,Fulton Market; Confirm the pet policy when booking
+Hotel,L7 Chicago by Lotte,Chicago,"225 N Wabash Ave, Chicago, IL 60601",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,"The Loop, by the river; Confirm the pet policy when booking"
+Hotel,Chicago Athletic Association,Chicago,"12 S Michigan Ave, Chicago, IL 60603",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 pets, no size limit","The Loop, across from Millennium Park; Confirm the pet policy when booking"
+Hotel,Sheraton Grand Chicago Riverwalk,Chicago,"301 E North Water St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; 1 pet, 75 pounds max","Streeterville, on the river; Confirm the pet policy when booking"
+Hotel,Aloft Chicago Downtown River North,Chicago,"515 N Clark St, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 pets, 40 pounds max",River North; Confirm the pet policy when booking
+Hotel,Aloft Chicago Mag Mile,Chicago,"243 E Ontario St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $5 per pet; Up to 2 pets, 40 pounds max",Streeterville; Confirm the pet policy when booking
+Hotel,The River Hotel,Chicago,"75 E Wacker Dr, Chicago, IL 60601",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; 1 pet, 25 pounds max","The Loop, by the river; Confirm the pet policy when booking"
+Hotel,Best Western Plus Hawthorne Terrace,Chicago,"3434 N Broadway, Chicago, IL 60657",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night; Up to 2 pets, 80 pounds max","Lakeview, near Wrigleyville and Belmont Harbor; Confirm the pet policy when booking"
+Hotel,Ray's Bucktown Bed and Breakfast,Chicago,"2144 N Leavitt St, Chicago, IL 60647",,,Rooms,No,N/A,No,N/A,N/A,About $20 pet fee; No size limit,Bucktown; Confirm the pet policy when booking
+Hotel,Embassy Suites Chicago Magnificent Mile,Chicago,"511 N Columbus Dr, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, no size limit",Streeterville; Confirm the pet policy when booking
+Hotel,Level Chicago River North,Chicago,"369 W Grand Ave, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per night; Up to 2 pets, no size limit",River North; Apartment-style suites; Confirm the pet policy when booking
+Hotel,Level Chicago Fulton Market,Chicago,"354 N Union Ave, Chicago, IL 60661",,,Rooms,No,N/A,No,N/A,N/A,About $25 per night; No size limit,Fulton Market; Apartment-style suites; Confirm the pet policy when booking
+Hotel,AC Hotel Chicago Downtown,Chicago,"630 N Rush St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $30 per night; Up to 2 pets, no size limit",River North; Confirm the pet policy when booking
+Hotel,The Drake,Chicago,"140 E Walton Pl, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $100 pet fee; Up to 2 pets, 75 pounds max","Gold Coast, by Oak Street Beach; Confirm the pet policy when booking"
+Hotel,Pendry Chicago,Chicago,"230 N Michigan Ave, Chicago, IL 60601",,,Rooms,No,N/A,No,N/A,N/A,"About $125 pet fee; Up to 2 pets, no size limit",The Loop; Confirm the pet policy when booking
+Hotel,The Emily Hotel,Chicago,"311 N Morgan St, Chicago, IL 60607",,,Rooms,No,N/A,No,N/A,N/A,"About $100 pet fee; Up to 2 pets, no size limit",Fulton Market; Confirm the pet policy when booking
+Hotel,Loews Chicago Hotel,Chicago,"455 N Park Dr, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $100 per stay; Up to 2 pets, no size limit",Streeterville; Confirm the pet policy when booking
+Hotel,The Westin Michigan Avenue Chicago,Chicago,"909 N Michigan Ave, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $150 pet fee; 1 pet, 50 pounds max",Magnificent Mile; Confirm the pet policy when booking
+Hotel,Moxy Chicago Downtown,Chicago,"530 N LaSalle Dr, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"About $50 per night; 1 pet, 40 pounds max",River North; Confirm the pet policy when booking
+Hotel,Hilton Garden Inn Chicago Downtown South Loop,Chicago,"55 E 11th St, Chicago, IL 60605",,,Rooms,No,N/A,No,N/A,N/A,"About $50 pet fee; Up to 2 pets, 50 pounds max","South Loop, near Grant Bark Park; Confirm the pet policy when booking"
+Hotel,Hilton Garden Inn Chicago McCormick Place,Chicago,"123 E Cermak Rd, Chicago, IL 60616",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, 75 pounds max",South Loop; Confirm the pet policy when booking
+Hotel,The Wade,Chicago,"644 N Lake Shore Dr, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night; Up to 2 pets, 40 pounds max","Streeterville, across from the lake; Confirm the pet policy when booking"
+Hotel,Home2 Suites Chicago River North,Chicago,"110 W Huron St, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, 25 pounds max",River North; Confirm the pet policy when booking
+Hotel,Hyatt Centric Chicago Magnificent Mile,Chicago,"633 N St Clair St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $100 pet fee; Up to 2 pets, 50 pounds max",Streeterville; Confirm the pet policy when booking
+Hotel,Arlo Chicago,Chicago,"168 N Michigan Ave, Chicago, IL 60601",,,Rooms,No,N/A,No,N/A,N/A,"About $20 per pet per night; Up to 2 pets, 75 pounds max","The Loop, near Millennium Park; Confirm the pet policy when booking"
+Hotel,Kinzie Hotel,Chicago,"20 W Kinzie St, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"About $95 pet fee; Up to 2 pets, no size limit",River North; Confirm the pet policy when booking
+Hotel,Hampton Inn Majestic Chicago Theatre District,Chicago,"22 W Monroe St, Chicago, IL 60603",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, 75 pounds max",The Loop; Confirm the pet policy when booking
+Hotel,Hampton Inn Chicago Downtown West Loop,Chicago,"116 N Jefferson St, Chicago, IL 60661",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, 75 pounds max",West Loop; Confirm the pet policy when booking
+Hotel,Staypineapple Chicago,Chicago,"1 W Washington St, Chicago, IL 60602",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per night; Up to 2 pets, no size limit",The Loop; Confirm the pet policy when booking
+Hotel,Canopy by Hilton Chicago Central Loop,Chicago,"226 W Jackson Blvd, Chicago, IL 60606",,,Rooms,No,N/A,No,N/A,N/A,"About $75 pet fee; Up to 2 pets, 75 pounds max",The Loop; Confirm the pet policy when booking
+Hotel,Nobu Hotel Chicago,Chicago,"155 N Peoria St, Chicago, IL 60607",,,Rooms,No,N/A,No,N/A,N/A,"About $150 per pet; Up to 2 pets, 50 pounds max",West Loop; Confirm the pet policy when booking
+Hotel,The LaSalle Chicago,Chicago,"208 S LaSalle St, Chicago, IL 60604",,,Rooms,No,N/A,No,N/A,N/A,"About $150 pet fee; Up to 2 pets, no size limit",The Loop; Confirm the pet policy when booking
+Hotel,ACME Hotel Chicago,Chicago,"15 E Ohio St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $60 pet fee; Up to 2 pets, 75 pounds max",River North; Confirm the pet policy when booking
+Hotel,La Quinta Chicago Downtown,Chicago,"1 S Franklin St, Chicago, IL 60606",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night; Up to 2 pets, 75 pounds max",The Loop; Confirm the pet policy when booking
+Hotel,Claridge House,Chicago,"1244 N Dearborn Pkwy, Chicago, IL 60610",,,Rooms,No,N/A,No,N/A,N/A,"Pet fee, ask when booking; Up to 2 pets, 75 pounds max",Gold Coast; Confirm the pet policy when booking
+Hotel,The Langham Chicago,Chicago,"330 N Wabash Ave, Chicago, IL 60654",,,Rooms,No,N/A,No,N/A,N/A,"$150 for short stays, $300 for 7 nights or more; Up to 2 pets, 35 pounds max","River North, on the river; Confirm the pet policy when booking"
+Hotel,The Peninsula Chicago,Chicago,"108 E Superior St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"$350 up to 30 pounds, $500 for 31 to 50 pounds, plus tax",Magnificent Mile; Confirm the pet policy when booking
+Hotel,The Ritz-Carlton Chicago,Chicago,"160 E Pearson St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"$250 pet fee; Up to 2 pets, 25 pounds max",Magnificent Mile; Confirm the pet policy when booking
+Hotel,The Talbott Hotel,Chicago,"20 E Delaware Pl, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"About $100 pet fee; Up to 2 dogs, 50 pounds max",Gold Coast; Confirm the pet policy when booking
+Hotel,Royal Sonesta Chicago River North,Chicago,"505 N State St, Chicago, IL 60611",,,Rooms,No,N/A,No,N/A,N/A,"Pet fee, ask when booking; Up to 2 pets, no size limit",River North; Confirm the pet policy when booking
 Hotel,Cosmopolitan of Las Vegas,Las Vegas,"3708 S Las Vegas Blvd, Las Vegas, NV 89109",,,Rooms,No,N/A,No,N/A,N/A,"About $100 per dog per night; 2 dogs, any size; Confirm when booking","On the Strip; Has The Doghouse, a 24-hour indoor pet relief area on level 14 of the Chelsea Tower; No dogs on the casino floor, in restaurants or at the pool"
 Hotel,ARIA Resort & Casino,Las Vegas,"3730 S Las Vegas Blvd, Las Vegas, NV 89158",,,Rooms,No,N/A,No,N/A,N/A,"About $150 per dog per night, $200 in suites; 2 dogs, 100 pounds combined; Confirm when booking",On the Strip; Book a dog-friendly room type; No dogs on the casino floor or at the pool
 Hotel,Vdara Hotel & Spa,Las Vegas,"2600 W Harmon Ave, Las Vegas, NV 89121",,,Rooms,No,N/A,No,N/A,N/A,"About $150 per dog per night, $200 in suites; 2 dogs, 100 pounds combined; Confirm when booking","Smoke-free, no casino; Small dog park on site; Book a dog-friendly room type"

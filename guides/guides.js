@@ -64,7 +64,7 @@
       entries.forEach(function (en) { if (en.isIntersecting) current = en.target.id; });
       if (!current || !byId[current]) return;
       links.forEach(function (a) { a.classList.toggle('on', a === byId[current]); });
-      var a = byId[current], ul = a.parentNode.parentNode;
+      var a = byId[current], ul = jump;
       var left = a.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2;
       ul.scrollTo({ left: left, behavior: 'smooth' });
     }, { rootMargin: '-45% 0px -50% 0px' });

@@ -5,12 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PawSpots — Dog-friendly places near you</title>
 <meta name="description" content="Find dog-friendly restaurants, bars, hotels, dog parks and pet shops — with clear inside or patio-only indicators, dog amenities and reviews from dog owners.">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#317a45">
-
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://pawspots.netlify.app/">
 
 <!-- Link previews: iMessage, Slack, Facebook and X all read these. og:image must
@@ -28,70 +22,46 @@
 <meta name="twitter:title" content="PawSpots — Dog-friendly places near you">
 <meta name="twitter:description" content="Restaurants, bars, hotels, dog parks and pet shops that welcome dogs — with clear inside or patio-only indicators, dog amenities and reviews from dog owners.">
 <meta name="twitter:image" content="https://pawspots.netlify.app/og.png">
+<!-- site:head -->
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#317a45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site/site.css">
+<link rel="stylesheet" href="account/account.css">
+<script src="site/site.js" defer></script>
+<script src="account/account.js" defer></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":".nav a:not([data-tab=map]), .gcard"},"eagerness":"moderate"},{"source":"document","where":{"selector_matches":".nav a[data-tab=map], .logo"},"eagerness":"conservative"}]}</script>
+<!-- /site:head -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
 <!-- Groups nearby pins into numbered circles. Needs Leaflet above it. -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous" defer></script>
 <style>
-:root{
-  --green:oklch(0.52 0.11 150); --green-dark:oklch(0.40 0.09 150); --green-soft:oklch(0.95 0.02 150);
-  --amber:oklch(0.75 0.14 75); --amber-soft:oklch(0.95 0.04 80); --amber-text:oklch(0.55 0.12 70);
-  --ink:oklch(0.25 0.02 150); --ink-2:oklch(0.48 0.02 150); --ink-3:oklch(0.62 0.015 150);
-  --bg:oklch(0.985 0.005 140); --card:#fff; --line:oklch(0.91 0.01 145);
-  --radius:14px; --shadow:0 2px 10px rgba(20,40,25,.10), 0 1px 2px rgba(20,40,25,.06);
-  --font-display:"Bricolage Grotesque", system-ui, sans-serif;
-  --ease:cubic-bezier(.3,.9,.3,1);
-}
-*{box-sizing:border-box}
 html,body{height:100%}
-body{margin:0;font:400 15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{font-size:15px;line-height:1.45;overflow:hidden}
 a{color:var(--green);text-decoration:none}
 a:hover{color:var(--green-dark);text-decoration:underline}
-button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;padding:0}
-h1,h2,h3{font-family:var(--font-display);margin:0}
-svg{flex:none;vertical-align:-2px}
+svg{vertical-align:-2px}
 .rate,.gdot,.stars{display:inline-flex;align-items:center;gap:3px}
-:focus-visible{outline:2.5px solid var(--green-dark);outline-offset:2px;border-radius:6px}
 .leaflet-marker-icon:focus-visible{outline-offset:1px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 #app{display:grid;height:100dvh;grid-template-rows:auto auto 1fr;position:relative}
-/* ---------- top bar ---------- */
-.topbar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--line);z-index:1002;position:relative}
-.logo{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--green-dark)}
-.logo .mark{width:30px;height:30px;border-radius:9px;background:var(--green);display:grid;place-items:center}
-/* Site nav: Map (here) and the park guides. On phones only the Guides link
-   shows, as a pill at the end of the bar; on desktop both sit by the logo. */
-.nav{display:flex;gap:4px;order:3;flex:none}
-.nav a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--green);font-weight:650;font-size:14px;color:var(--green-dark);white-space:nowrap;text-decoration:none}
-.nav a:hover{background:var(--green-soft);text-decoration:none;color:var(--green-dark)}
-.nav a[aria-current="page"]{display:none}
-/* Community sits in the account menu on phones, where the bar has no room. */
-@media(max-width:1023px){.nav a.nav-community{display:none}}
-/* The account button shares the bar now, so the wordmark gives way to the search box on phones. */
-@media(max-width:479px){.logo>span:last-child{display:none}}
-.searchwrap{flex:1;position:relative;max-width:520px}
-.searchbox{display:flex;align-items:center;gap:8px;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;transition:border-color .15s}
-.searchbox:focus-within{border-color:var(--green)}
-.searchbox input{border:none;background:none;outline:none;font:inherit;width:100%;color:var(--ink)}
-.searchbox input::placeholder{color:var(--ink-3)}
+/* ---------- area suggestions under the search box ---------- */
 .suggest{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;display:none;z-index:1005}
 .suggest.open{display:block}
 .suggest button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:10px 14px;font-size:14px}
 .suggest button:hover,.suggest button.active{background:var(--green-soft)}
 .suggest button:focus-visible{outline-offset:-3px}
 .suggest .zip{color:var(--ink-3);font-size:12.5px;margin-left:auto}
-/* ---------- chips row ---------- */
-.chipsrow{display:flex;gap:8px;align-items:center;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;z-index:1001;position:relative}
-.chipsrow::-webkit-scrollbar{display:none}
-.chip{flex:none;display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:13.5px;font-weight:500;color:var(--ink-2);transition:all .15s;white-space:nowrap}
-.chip:hover{border-color:var(--green)}
-.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+/* ---------- type chips (the rest of .chip is in site/site.css) ---------- */
 .chip.cool{border-color:oklch(0.72 0.09 235);color:oklch(0.42 0.1 245)}
-.chip.cool.on{background:oklch(0.47 0.11 245);border-color:oklch(0.47 0.11 245);color:#fff}
+.chip.cool.on,.chip.cool[aria-pressed="true"]{background:oklch(0.47 0.11 245);border-color:oklch(0.47 0.11 245);color:#fff}
 .chip.filterbtn{border-color:var(--ink);color:var(--ink);font-weight:600}
 .chip.filterbtn.active{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
 .chip .count{background:var(--amber);color:var(--ink);border-radius:999px;font-size:11px;font-weight:700;padding:1px 6px}
@@ -99,6 +69,9 @@ svg{flex:none;vertical-align:-2px}
 .main{position:relative;overflow:hidden}
 #map{position:absolute;inset:0;z-index:1}
 .leaflet-container{font:inherit}
+/* Keep the map buttons and credit above the collapsed list on phones. */
+@media(max-width:1023px){.leaflet-bottom{bottom:calc(56px + var(--navspace))}
+  .sheet:not(.open,.dragging) .sheet-body{visibility:hidden;transition:visibility 0s .3s}}
 /* pins */
 .pin{filter:drop-shadow(0 2px 3px rgba(0,0,0,.3));transition:transform .12s}
 .pin:hover{transform:scale(1.12)}
@@ -109,18 +82,18 @@ svg{flex:none;vertical-align:-2px}
 .cluster.lg{font-size:16px}
 .leaflet-marker-icon:has(>.cluster):focus-visible{border-radius:50%;outline-offset:5px}
 /* ---------- sheet / sidebar ---------- */
-.sheet{position:absolute;left:0;right:0;bottom:0;z-index:900;background:var(--card);border-radius:18px 18px 0 0;box-shadow:0 -4px 24px rgba(20,40,25,.18);transform:translateY(calc(100% - 56px));transition:transform .3s var(--ease);display:flex;flex-direction:column;max-height:78%}
+.sheet{position:absolute;left:0;right:0;bottom:0;z-index:900;background:var(--card);border-radius:18px 18px 0 0;box-shadow:0 -4px 24px rgba(20,40,25,.18);transform:translateY(calc(100% - 56px - var(--navspace)));transition:transform .3s var(--ease);display:flex;flex-direction:column;max-height:78%}
 .sheet.open{transform:translateY(0)}
 .sheet.dragging{transition:none}
 .sheet-head{padding:8px 18px 10px;flex:none;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none}
 .sheet-head:focus-visible{outline-offset:-3px}
 .grabber{width:38px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 8px}
 .sheet-title{display:flex;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden}
-.sheet-title h2{font-size:16px;font-weight:700;flex:none}
+.sheet-title h1{font-size:16px;font-weight:700;flex:none}
 .sheet-title span{color:var(--ink-3);font-size:13px;overflow:hidden;text-overflow:ellipsis}
 /* min-height:0 — without it the flex item's automatic minimum size is its
    content height, so it never overflows and never scrolls. */
-.sheet-body{overflow-y:auto;padding:0 14px 20px;overscroll-behavior:contain;min-height:0}
+.sheet-body{overflow-y:auto;padding:0 14px calc(20px + var(--navspace));overscroll-behavior:contain;min-height:0}
 /* featured strip */
 .feat-h{display:flex;align-items:center;gap:7px;margin:8px 2px 10px;font-family:var(--font-display);font-weight:700;font-size:14.5px;color:var(--amber-text)}
 .list-h{display:flex;align-items:center;gap:7px;margin:18px 2px 10px;font-family:var(--font-display);font-weight:700;font-size:14.5px;color:var(--ink-2)}
@@ -173,7 +146,7 @@ svg{flex:none;vertical-align:-2px}
 .areabar[hidden]{display:none}
 .areabar button{font-weight:650;text-decoration:underline;text-underline-offset:2px;color:var(--green-dark);padding:2px 0}
 .areabar button:hover{color:var(--ink)}
-.preview{position:absolute;left:12px;right:12px;bottom:68px;z-index:950;transform:translateY(140%);transition:transform .25s var(--ease), visibility 0s .25s;visibility:hidden}
+.preview{position:absolute;left:12px;right:12px;bottom:calc(68px + var(--navspace));z-index:950;transform:translateY(140%);transition:transform .25s var(--ease), visibility 0s .25s;visibility:hidden}
 .preview.show{transform:none;visibility:visible;transition:transform .25s var(--ease), visibility 0s}
 .preview .card{box-shadow:0 6px 24px rgba(20,40,25,.22)}
 /* ---------- filter panel ---------- */
@@ -192,7 +165,7 @@ svg{flex:none;vertical-align:-2px}
 .opt.on{background:var(--green);border-color:var(--green);color:#fff}
 .opt.amber-on{background:var(--amber);border-color:var(--amber);color:var(--ink)}
 .fpanel-foot{display:flex;gap:10px;padding:14px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);flex:none}
-.btn{border-radius:12px;padding:12px 18px;font-weight:650;font-size:14.5px;transition:all .15s;white-space:nowrap}
+.btn{border-radius:999px;padding:12px 18px;font-weight:650;font-size:14.5px;transition:all .15s;white-space:nowrap}
 .btn.ghost{color:var(--ink-2)}
 .btn.ghost:hover{color:var(--ink)}
 .btn.primary{background:var(--green);color:#fff;flex:1;text-align:center}
@@ -317,26 +290,18 @@ svg{flex:none;vertical-align:-2px}
 .empty{text-align:center;padding:40px 20px;color:var(--ink-3)}
 .empty b{display:block;color:var(--ink-2);font-size:15px;margin-bottom:4px}
 /* ---------- desktop ---------- */
-.deskonly{display:none}
 @media(min-width:1024px){
-  #app{grid-template-rows:auto 1fr;grid-template-columns:440px 1fr}
-  .topbar{grid-column:1/3;padding:12px 20px}
-  .nav{order:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px;margin-right:6px}
-  .nav a{border:none;color:var(--ink-2)}
-  .nav a[aria-current="page"]{display:inline-flex;background:var(--green);color:#fff}
-  .nav a:not([aria-current]):hover{background:none;color:var(--ink)}
-  .chipsrow{display:none}
+  #app{grid-template-rows:auto auto 1fr;grid-template-columns:440px 1fr}
+  .topbar,.sitebar{grid-column:1/3}
   .main{grid-column:2}
   /* Same reason as .sheet-body: the grid item has to be allowed to shrink
      below its content height, or the list runs off the bottom of the viewport
      with no way to scroll it. */
-  .sheet{position:static;grid-column:1;grid-row:2;transform:none !important;max-height:none;min-height:0;border-radius:0;border-right:1px solid var(--line);box-shadow:none}
+  .sheet{position:static;grid-column:1;grid-row:3;transform:none !important;max-height:none;min-height:0;border-radius:0;border-right:1px solid var(--line);box-shadow:none}
   .sheet-head{cursor:default;padding-top:14px;touch-action:auto}
   .grabber{display:none}
-  .deskonly{display:flex}
-  .desk-chips{gap:8px;align-items:center;flex-wrap:wrap;padding:0 4px 12px}
   .preview{display:none}
-  .fpanel{left:auto;right:auto;bottom:auto;top:118px;width:440px;margin-left:20px;border-radius:16px;box-shadow:0 12px 40px rgba(20,40,25,.25);max-height:calc(100dvh - 160px)}
+  .fpanel{left:auto;right:auto;bottom:auto;top:calc(var(--topbar) + var(--bar) + 8px);width:440px;margin-left:var(--gutter);border-radius:16px;box-shadow:0 12px 40px rgba(20,40,25,.25);max-height:calc(100dvh - var(--topbar) - var(--bar) - 24px)}
   .fpanel:not(.show){display:none}
   .detail{left:50%;top:50%;bottom:auto;right:auto;width:min(760px,92vw);max-height:88dvh;padding-bottom:0;transform:translate(-50%,-46%) scale(.94);opacity:0;pointer-events:none;border-radius:22px;box-shadow:0 30px 90px rgba(10,25,15,.45);transition:opacity .18s ease, transform .22s cubic-bezier(.4,0,1,1), visibility 0s .22s}
   .detail.show{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto;transition:opacity .3s ease, transform .6s cubic-bezier(.16,1,.3,1), visibility 0s}
@@ -352,35 +317,23 @@ svg{flex:none;vertical-align:-2px}
   .detail.show .d-hero img,.detail.show .d-body>*{animation:none}
 }
 </style>
-<!-- Accounts, saved spots, reviews and submissions. All of it lives in account/. -->
-<link rel="stylesheet" href="account/account.css">
-<script src="account/account.js" defer></script>
 </head>
 <body>
 <div id="app">
-  <header class="topbar">
-    <h1 class="logo"><span class="mark" id="logomark"></span><span>PawSpots</span></h1>
-    <nav class="nav" aria-label="Site">
-      <a href="./" aria-current="page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
-      <a href="guides/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
-      <a href="community/" class="nav-community"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Community</a>
-    </nav>
-    <div class="searchwrap">
-      <div class="searchbox">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <label class="sr-only" for="search">Search by city or ZIP code</label>
-        <input id="search" placeholder="City or ZIP — try “Mammoth Lakes” or 92101" autocomplete="off" autocorrect="off" spellcheck="false"
-               role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
-      </div>
-      <div class="suggest" id="suggest" role="listbox" aria-label="Area suggestions"></div>
-    </div>
-    <button class="chip filterbtn deskonly" id="filterbtn-d" style="align-items:center;order:4" aria-haspopup="dialog" aria-expanded="false">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
-      Filters <span class="count" id="fcount-d" style="display:none"></span>
-    </button>
-  </header>
+<!-- site:header map -->
+<header class="topbar">
+  <a class="logo" href="./" aria-label="PawSpots home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg></span><span class="word">PawSpots</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="./" data-tab="map" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
+    <a href="guides/" data-tab="guides"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8 7h8M8 11h6"/></svg>Guides</a>
+    <a href="community/" data-tab="community"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Community</a>
+  </nav>
+  <div class="searchwrap"><div class="searchbox"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="search">Search by city or ZIP code</label><input id="search" placeholder="City or ZIP" autocomplete="off" autocorrect="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list"></div><div class="suggest" id="suggest" role="listbox" aria-label="Area suggestions"></div></div>
+  <div class="pa-acct"><button type="button" class="pa-acctbtn" aria-haspopup="menu" aria-expanded="false" aria-label="Account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></button></div>
+</header>
+<!-- /site:header -->
 
-  <div class="chipsrow" id="chipsrow" role="group" aria-label="Place type filters">
+  <div class="sitebar" id="chipsrow" role="group" aria-label="Place type filters">
     <button class="chip filterbtn" id="filterbtn-m" aria-haspopup="dialog" aria-expanded="false">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
       Filters <span class="count" id="fcount-m" style="display:none"></span>
@@ -396,10 +349,9 @@ svg{flex:none;vertical-align:-2px}
   <aside class="sheet" id="sheet" aria-label="Places list">
     <div class="sheet-head" id="sheethead" aria-controls="sheetbody">
       <div class="grabber"></div>
-      <div class="sheet-title"><h2 id="listtitle">Dog-friendly places</h2><span id="listcount"></span></div>
+      <div class="sheet-title"><h1 id="listtitle">Dog-friendly places</h1><span id="listcount"></span></div>
     </div>
     <div class="sheet-body" id="sheetbody">
-      <div class="deskonly desk-chips" id="deskchips" role="group" aria-label="Place type filters"></div>
       <div class="areabar" id="areabar" hidden><span>Showing this map area only</span><button type="button" id="areaclear">Show all places</button></div>
       <div id="featwrap"></div>
       <div class="list-h" id="allhead">
@@ -517,13 +469,12 @@ document.addEventListener('DOMContentLoaded', function(){
 
 const $ = id => document.getElementById(id);
 const DESKTOP = window.matchMedia('(min-width:1024px)');
+// How much of the collapsed list shows on phones: its title plus the floating menu.
+const PEEK = () => 36 + parseFloat(getComputedStyle($('sheetbody')).paddingBottom);
 const REDUCED = window.matchMedia('(prefers-reduced-motion:reduce)');
 
 /* ============ brand assets ============ */
 const PAW = (c='#fff',s=14)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${c}" aria-hidden="true"><ellipse cx="12" cy="15.8" rx="5.1" ry="4.3"/><circle cx="5.9" cy="10.8" r="2.1"/><circle cx="9.9" cy="7.6" r="2.25"/><circle cx="14.1" cy="7.6" r="2.25"/><circle cx="18.1" cy="10.8" r="2.1"/></svg>`;
-$('logomark').innerHTML = PAW('#fff',18);
-// The Guides tab takes room on phones, so the long placeholder hint is desktop-only.
-if(!DESKTOP.matches) $('search').placeholder='City or ZIP';
 const G = `<svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.3H12v4.5h6a5.1 5.1 0 0 1-2.2 3.4v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.4z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.6H2.1v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14a6.6 6.6 0 0 1 0-4.2V6.9H2.1a11 11 0 0 0 0 9.9L5.8 14z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 6.9L5.8 9.8c.9-2.7 3.3-4.4 6.2-4.4z"/></svg>`;
 const ICONS = {
   water:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>',
@@ -7826,7 +7777,7 @@ const map = hasLeaflet
   ? L.map('map',{zoomControl:false}).setView([state.center.lat,state.center.lng],6)
   : {on(){},flyTo(){},setView(){},invalidateSize(){}};
 if(hasLeaflet){
-  map.fitBounds(L.latLngBounds(PLACES.map(p=>[p.lat,p.lng])),{padding:[36,36],animate:false});
+  map.fitBounds(L.latLngBounds(PLACES.map(p=>[p.lat,p.lng])),{paddingTopLeft:[36,36],paddingBottomRight:[36,DESKTOP.matches?36:PEEK()+36],animate:false});
   L.control.zoom({position:'bottomright'}).addTo(map);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:19}).addTo(map);
 } else {
@@ -7865,7 +7816,7 @@ function makePinLayer(){
   // zoom buttons and, on phones, the collapsed list along the bottom.
   const zoomToBounds = L.MarkerCluster.prototype.zoomToBounds;
   L.MarkerCluster.include({zoomToBounds(){
-    return zoomToBounds.call(this,{paddingTopLeft:[56,64], paddingBottomRight:[56,DESKTOP.matches?40:80]});
+    return zoomToBounds.call(this,{paddingTopLeft:[56,64], paddingBottomRight:[56,DESKTOP.matches?40:PEEK()+24]});
   }});
   return L.markerClusterGroup({
     // Group tightly once zoomed in to streets, so single spots appear sooner.
@@ -8269,15 +8220,15 @@ function syncChips(){
     b.setAttribute('aria-pressed', String(state.indoor));
   });
   const n = (state.friendly!=='any') + state.amen.size + (state.maxDist>0);
-  ['fcount-m','fcount-d'].forEach(id=>{const el=$(id); el.style.display=n?'':'none'; el.textContent=n;});
-  ['filterbtn-m','filterbtn-d'].forEach(id=>{
+  ['fcount-m'].forEach(id=>{const el=$(id); el.style.display=n?'':'none'; el.textContent=n;});
+  ['filterbtn-m'].forEach(id=>{
     const el = $(id);
     el.classList.toggle('active',n>0);
     el.setAttribute('aria-label', n ? `Filters, ${n} active` : 'Filters');
   });
 }
-chipSet('chipsrow'); chipSet('deskchips');
-// keep the mobile filter button at the head of the scrolling chip row
+chipSet('chipsrow');
+// keep the filter button at the head of the scrolling chip row
 $('chipsrow').prepend($('filterbtn-m'));
 
 /* ============ filter panel ============ */
@@ -8316,19 +8267,18 @@ function openFilters(e){
   filterOpener = e && e.currentTarget;
   $('fpanel').classList.add('show');
   $('scrim').classList.add('show');
-  ['filterbtn-m','filterbtn-d'].forEach(id=>$(id).setAttribute('aria-expanded','true'));
+  ['filterbtn-m'].forEach(id=>$(id).setAttribute('aria-expanded','true'));
   $('fclose').focus({preventScroll:true});
 }
 function closeFilters(){
   if(!filtersOpen()) return;
   $('fpanel').classList.remove('show');
   $('scrim').classList.remove('show');
-  ['filterbtn-m','filterbtn-d'].forEach(id=>$(id).setAttribute('aria-expanded','false'));
+  ['filterbtn-m'].forEach(id=>$(id).setAttribute('aria-expanded','false'));
   if(filterOpener && document.contains(filterOpener) && filterOpener.offsetParent!==null) filterOpener.focus({preventScroll:true});
   filterOpener = null;
 }
 $('filterbtn-m').addEventListener('click',openFilters);
-$('filterbtn-d').addEventListener('click',openFilters);
 $('fclose').addEventListener('click',closeFilters);
 $('scrim').addEventListener('click',closeFilters);
 $('fclear').addEventListener('click',()=>{draft.friendly='any';draft.amen.clear();draft.maxDist=0;renderFilterPanel();});
@@ -8430,7 +8380,7 @@ let drag = null;
 sheetHead.addEventListener('pointerdown',e=>{
   if(DESKTOP.matches || e.button) return;
   drag = {id:e.pointerId, y:e.clientY, moved:false, open:sheet.classList.contains('open'), base:0};
-  drag.base = drag.open ? 0 : sheet.offsetHeight - 56;
+  drag.base = drag.open ? 0 : sheet.offsetHeight - PEEK();
   sheetHead.setPointerCapture(e.pointerId);
   sheet.classList.add('dragging');
 });
@@ -8438,7 +8388,7 @@ sheetHead.addEventListener('pointermove',e=>{
   if(!drag || e.pointerId!==drag.id) return;
   const dy = e.clientY - drag.y;
   if(Math.abs(dy) > 6) drag.moved = true;
-  const max = sheet.offsetHeight - 56;
+  const max = sheet.offsetHeight - PEEK();
   sheet.style.transform = `translateY(${Math.max(0, Math.min(max, drag.base + dy))}px)`;
 });
 function endDrag(e){

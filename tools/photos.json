@@ -928,5 +928,85 @@
     "author": "Cbl62",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_at_Upper_Las_Virgenes_Canyon.JPG"
+  },
+  "irvine-regional-park-2": {
+    "file": "irvine-regional-park-2.jpg",
+    "place": "Irvine Regional Park",
+    "alt": "Fall leaves by the water at Irvine Regional Park, December 2012",
+    "author": "Cbeekman",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Irvine_Regional_Park_in_December.jpg"
+  },
+  "doheny-state-beach": {
+    "file": "doheny-state-beach.jpg",
+    "place": "Doheny State Beach (picnic area and paths)",
+    "alt": "The beach at Doheny, seen from the sand, where dogs are not allowed",
+    "author": "Sewageboy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doheny_State_Beach_birds.jpg"
+  },
+  "doheny-state-beach-2": {
+    "file": "doheny-state-beach-2.jpg",
+    "place": "Doheny State Beach (picnic area and paths)",
+    "alt": "Surfers at Doheny State Beach in 2008",
+    "author": "debaird",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doheny_Beach_surfers.jpg"
+  },
+  "tri-city-regional-park": {
+    "file": "tri-city-regional-park.jpg",
+    "place": "Tri-City Regional Park",
+    "alt": "Paved path to the lake at Tri-City Regional Park",
+    "author": "Sergei Gussev",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_County_(26063551540).jpg"
+  },
+  "turtle-rock-trail": {
+    "file": "turtle-rock-trail.jpg",
+    "place": "Turtle Rock Trail",
+    "alt": "The turtle-shaped rock that Turtle Rock is named for, 2008",
+    "author": "Jerry picker at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turtle_rock_feb_2008_detail.jpg"
+  },
+  "hollywood-roosevelt": {
+    "file": "hollywood-roosevelt.jpg",
+    "place": "The Hollywood Roosevelt",
+    "alt": "The Hollywood Roosevelt behind tall palm trees, 2015",
+    "author": "Jason Chang",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Roosevelt_Hotel_2015.jpg"
+  },
+  "langham-huntington": {
+    "file": "langham-huntington.jpg",
+    "place": "The Langham Huntington, Pasadena",
+    "alt": "The Langham Huntington with the San Gabriel Mountains behind it",
+    "author": "The Langham Huntington Pasadena, Los Angeles",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Langham_los_angeles.jpg"
+  },
+  "runyon-canyon-park": {
+    "file": "runyon-canyon-park.jpg",
+    "place": "Runyon Canyon Park",
+    "alt": "The east trail at Runyon Canyon, seen from the west trail",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Runyon_Canyon_east_trail.jpg"
+  },
+  "chateau-marmont": {
+    "file": "chateau-marmont.jpg",
+    "place": "Chateau Marmont",
+    "alt": "Chateau Marmont above the trees, 2014",
+    "author": "Tony Hisgett",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chateau_Marmont_Hollywood_(15061611393).jpg"
+  },
+  "georgian-hotel": {
+    "file": "georgian-hotel.jpg",
+    "place": "The Georgian Hotel",
+    "alt": "The turquoise front and rooftop sign of The Georgian Hotel, 2019",
+    "author": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Facade_of_The_Georgian_Hotel_-_Santa_Monica_-_California_-_USA_-_01_(47130376062).jpg"
   }
 }

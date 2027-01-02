@@ -1152,5 +1152,221 @@
     "author": "U.S. Department of Agriculture",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sturtevant_Falls_(15294301478).jpg"
+  },
+  "hollywood-roosevelt-2": {
+    "file": "hollywood-roosevelt-2.jpg",
+    "place": "The Hollywood Roosevelt",
+    "alt": "The lobby of the Hollywood Roosevelt, 2025",
+    "author": "Caterpillar84",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roosevelt_Hotel_lobby-1.jpg"
+  },
+  "beverly-hills-hotel-3": {
+    "file": "beverly-hills-hotel-3.jpg",
+    "place": "The Beverly Hills Hotel",
+    "alt": "The Beverly Hills Hotel sign on Sunset Boulevard, 2007",
+    "author": "Minnaert",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BeverlyHillsHotel02.jpg"
+  },
+  "runyon-canyon-park-3": {
+    "file": "runyon-canyon-park-3.jpg",
+    "place": "Runyon Canyon Park",
+    "alt": "Walkers near the top of the west trail at Runyon Canyon, 2013",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Runyon_Canyon_top_of_the_hike.jpg"
+  },
+  "runyon-canyon-park-4": {
+    "file": "runyon-canyon-park-4.jpg",
+    "place": "Runyon Canyon Park",
+    "alt": "Looking south over Los Angeles from Runyon Canyon, 2014",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_view_from_Runyon_Canyon.jpg"
+  },
+  "beverly-wilshire": {
+    "file": "beverly-wilshire.jpg",
+    "place": "Beverly Wilshire",
+    "alt": "The Beverly Wilshire at the foot of Rodeo Drive, 2007",
+    "author": "manolo_higueras",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_-_panoramio.jpg"
+  },
+  "chateau-marmont-2": {
+    "file": "chateau-marmont-2.jpg",
+    "place": "Chateau Marmont",
+    "alt": "Chateau Marmont and its sign on the Sunset Strip, 2006",
+    "author": "Gary Minnaert",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ChateauMarmont_01.jpg"
+  },
+  "hotel-bel-air-3": {
+    "file": "hotel-bel-air-3.jpg",
+    "place": "Hotel Bel-Air",
+    "alt": "The restaurant at Hotel Bel-Air, 2004",
+    "author": "Alan Light",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Bel_Air_restaurant.jpg"
+  },
+  "leo-carrillo-state-beach-2": {
+    "file": "leo-carrillo-state-beach-2.jpg",
+    "place": "Leo Carrillo State Beach, North Beach",
+    "alt": "Sunset at Leo Carrillo State Beach, 2003",
+    "author": "Jim Helvey",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leo_Carrillo_State_Beach_-_panoramio.jpg"
+  },
+  "four-seasons-westlake": {
+    "file": "four-seasons-westlake.jpg",
+    "place": "Four Seasons Hotel Westlake Village",
+    "alt": "The Four Seasons Westlake Village, 2014",
+    "author": "Patrick Pelletier",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Westlake_Village_Side_2014.jpg"
+  },
+  "four-seasons-westlake-2": {
+    "file": "four-seasons-westlake-2.jpg",
+    "place": "Four Seasons Hotel Westlake Village",
+    "alt": "The bar at the Four Seasons Westlake Village, 2014",
+    "author": "Patrick Pelletier",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Westlake_Village_Bar_2014.jpg"
+  },
+  "old-zoo-loop-2": {
+    "file": "old-zoo-loop-2.jpg",
+    "place": "Old Zoo Loop",
+    "alt": "Empty enclosures at the old Griffith Park Zoo, 2011",
+    "author": "Chad Davis",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_Park_Zoo_(51386657686).jpg"
+  },
+  "upper-las-virgenes-canyon-2": {
+    "file": "upper-las-virgenes-canyon-2.jpg",
+    "place": "Upper Las Virgenes Canyon Open Space",
+    "alt": "The Victory Trailhead gateway to Upper Las Virgenes Canyon, 2008",
+    "author": "Cbl62",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Victory_Gateway_at_Upper_Los_Virgenes.JPG"
+  },
+  "upper-las-virgenes-canyon-3": {
+    "file": "upper-las-virgenes-canyon-3.jpg",
+    "place": "Upper Las Virgenes Canyon Open Space",
+    "alt": "A valley oak in spring at Upper Las Virgenes Canyon, 2008",
+    "author": "Cbl62",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oak_at_Upper_Las_Virgenes_Canyon.JPG"
+  },
+  "towsley-canyon-2": {
+    "file": "towsley-canyon-2.jpg",
+    "place": "Towsley Canyon",
+    "alt": "Sunrise over Towsley Canyon, 2014",
+    "author": "Jeff Turner",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_Hike_at_Towsley_Canyon_(12256271483).jpg"
+  },
+  "hahamongna": {
+    "file": "hahamongna.jpg",
+    "place": "Hahamongna Watershed Park",
+    "alt": "Mountains beyond the brush at Hahamongna Watershed Park, 2012",
+    "author": "Levi Clancy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hahamongna_Watershed_Park,_Altadena,_Pasadena_area,_Los_Angeles,_California_03.jpg"
+  },
+  "omni-san-diego": {
+    "file": "omni-san-diego.jpg",
+    "place": "Omni San Diego Hotel",
+    "alt": "The Omni San Diego beside Petco Park, 2008",
+    "author": "yoni dalton",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Omni_hotel_san_diego_-_panoramio.jpg"
+  },
+  "mission-trails": {
+    "file": "mission-trails.jpg",
+    "place": "Mission Trails Visitor Center Loop",
+    "alt": "Mission Trails Regional Park in October 2022",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mission_Trails_Regional_Park_in_October_1.jpg"
+  },
+  "los-penasquitos-canyon": {
+    "file": "los-penasquitos-canyon.jpg",
+    "place": "Los Penasquitos Canyon Preserve",
+    "alt": "Trail through dry grass in Los Penasquitos Canyon, 2017",
+    "author": "RightCowLeftCoast",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Penasquitos_Canyon_Preserve_1_of_2.jpg"
+  },
+  "alesmith": {
+    "file": "alesmith.jpg",
+    "place": "AleSmith Brewing Company",
+    "alt": "AleSmith's Miramar brewery and beer garden, 2016",
+    "author": "Liannadavis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alesmith_Miramar_exterior.jpg"
+  },
+  "baja-bettys": {
+    "file": "baja-bettys.jpg",
+    "place": "Baja Betty's",
+    "alt": "The patio at Baja Betty's in Hillcrest, 2022",
+    "author": "RL0919",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baja_Betty%27s_in_Hillcrest.png"
+  },
+  "the-prado": {
+    "file": "the-prado.jpg",
+    "place": "The Prado at Balboa Park",
+    "alt": "El Prado, the Balboa Park walkway The Prado is on, 2016",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Prado_Balboa_Park_2.jpg"
+  },
+  "cowles-mountain": {
+    "file": "cowles-mountain.jpg",
+    "place": "Cowles Mountain Trail",
+    "alt": "Sunset from the top of Cowles Mountain, 2007",
+    "author": "michaelwm25",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cowles_Mtn._Top_Sunset_-_panoramio.jpg"
+  },
+  "blue-sky-reserve": {
+    "file": "blue-sky-reserve.jpg",
+    "place": "Blue Sky Ecological Reserve",
+    "alt": "The main entrance trail at Blue Sky Ecological Reserve, 2009",
+    "author": "Stickpen",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueskyecologicalreserve.jpg"
+  },
+  "elfin-forest": {
+    "file": "elfin-forest.jpg",
+    "place": "Elfin Forest Recreational Reserve",
+    "alt": "Oaks along Escondido Creek at Elfin Forest, 2024",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Below_the_Oaks_-_Elfin_Forest_1.jpg"
+  },
+  "lake-cuyamaca": {
+    "file": "lake-cuyamaca.jpg",
+    "place": "Lake Cuyamaca Loop",
+    "alt": "Lake Cuyamaca, February 2022",
+    "author": "Pink Floyd Fan 101",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Cuyamaca_in_2022.jpg"
+  },
+  "imperial-beach": {
+    "file": "imperial-beach.jpg",
+    "place": "Imperial Beach to the Tijuana River Mouth",
+    "alt": "The pier plaza at Imperial Beach, 2008",
+    "author": "Henryk Kotowski",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_beach_ca_1.jpg"
+  },
+  "manchester-grand-hyatt": {
+    "file": "manchester-grand-hyatt.jpg",
+    "place": "Manchester Grand Hyatt San Diego",
+    "alt": "The Manchester Grand Hyatt seen from the bay, 2013",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manchester_Grand_Hyatt_Hotel,_San_Diego.jpg"
   }
 }

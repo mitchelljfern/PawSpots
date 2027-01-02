@@ -1008,5 +1008,149 @@
     "author": "Adam Jones",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Facade_of_The_Georgian_Hotel_-_Santa_Monica_-_California_-_USA_-_01_(47130376062).jpg"
+  },
+  "beverly-hills-hotel": {
+    "file": "beverly-hills-hotel.jpg",
+    "place": "The Beverly Hills Hotel",
+    "alt": "The pink Beverly Hills Hotel behind its palms on Sunset Boulevard, 2007",
+    "author": "Minnaert",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BeverlyHillsHotel01.jpg"
+  },
+  "beverly-hills-hotel-2": {
+    "file": "beverly-hills-hotel-2.jpg",
+    "place": "The Beverly Hills Hotel",
+    "alt": "The front driveway of the Beverly Hills Hotel, about 1925",
+    "author": "Los Angeles Times",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Hills_Hotel,_front_driveway_and_entrance.jpg"
+  },
+  "runyon-canyon-park-2": {
+    "file": "runyon-canyon-park-2.jpg",
+    "place": "Runyon Canyon Park",
+    "alt": "The Hollywood Sign seen from the west trail at Runyon Canyon, 2013",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_from_Runyon_Canyon_trail.jpg"
+  },
+  "georgian-hotel-2": {
+    "file": "georgian-hotel-2.jpg",
+    "place": "The Georgian Hotel",
+    "alt": "The Georgian Hotel on Ocean Avenue, 2023",
+    "author": "Freedompics",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Georgian_Hotel_in_Santa_Monica_on_Ocean.jpg"
+  },
+  "sunset-tower-hotel": {
+    "file": "sunset-tower-hotel.jpg",
+    "place": "Sunset Tower Hotel",
+    "alt": "The Art Deco top of the Sunset Tower Hotel, 2014",
+    "author": "Tony Hisgett",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_Tower_Hotel_(15548563006).jpg"
+  },
+  "tail-o-the-pup": {
+    "file": "tail-o-the-pup.jpg",
+    "place": "Tail o' the Pup",
+    "alt": "The giant hot dog stand at Tail o' the Pup, 2024",
+    "author": "Josh Lim (Sky Harbor)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tail_o%27_the_Pup,_March_2024.jpg"
+  },
+  "waldorf-astoria-beverly-hills": {
+    "file": "waldorf-astoria-beverly-hills.jpg",
+    "place": "Waldorf Astoria Beverly Hills",
+    "alt": "The rooftop pool at the Waldorf Astoria Beverly Hills, 2017",
+    "author": "Lmaslauski",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WABH_Pool_0001.jpg"
+  },
+  "peninsula-beverly-hills": {
+    "file": "peninsula-beverly-hills.jpg",
+    "place": "The Peninsula Beverly Hills",
+    "alt": "The entrance to The Peninsula Beverly Hills, 2015",
+    "author": "Toglenn",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Beverly_Hills_2015.jpg"
+  },
+  "fairmont-miramar": {
+    "file": "fairmont-miramar.jpg",
+    "place": "Fairmont Miramar Hotel & Bungalows",
+    "alt": "The Fairmont Miramar in Santa Monica, 2021",
+    "author": "DocFreeman24",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Miramar_Hotel.jpg"
+  },
+  "viceroy-santa-monica": {
+    "file": "viceroy-santa-monica.jpg",
+    "place": "Viceroy Santa Monica",
+    "alt": "The Viceroy Santa Monica, 2008",
+    "author": "Cbl62",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Viceroy_Hotel,_Santa_Monica,_California.JPG"
+  },
+  "silver-lake-dog-park": {
+    "file": "silver-lake-dog-park.jpg",
+    "place": "Silver Lake Dog Park",
+    "alt": "The Silver Lake Reservoir, just above the dog park, 2015",
+    "author": "Junkyardsparkle",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_Lake_Reservoir_looking_north_2015-10-11.jpg"
+  },
+  "burbank-peak": {
+    "file": "burbank-peak.jpg",
+    "place": "Burbank Peak and Wisdom Tree",
+    "alt": "Burbank Peak seen from the trailhead, 2024",
+    "author": "The Fun Chronicles",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burbank_Peak_Seen_From_Burbank_Peak_Trailhead.jpg"
+  },
+  "joans-on-third-2": {
+    "file": "joans-on-third-2.jpg",
+    "place": "Joan's on Third",
+    "alt": "Sidewalk tables at Joan's on Third, 2008",
+    "author": "ChildofMidnight",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joan%27s_on_Third_2.jpg"
+  },
+  "hotel-bel-air-2": {
+    "file": "hotel-bel-air-2.jpg",
+    "place": "Hotel Bel-Air",
+    "alt": "The pool and gardens at Hotel Bel-Air, 2004",
+    "author": "Alan Light",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Bel_Air.jpg"
+  },
+  "leo-carrillo-state-beach": {
+    "file": "leo-carrillo-state-beach.jpg",
+    "place": "Leo Carrillo State Beach, North Beach",
+    "alt": "Rocky shore at Leo Carrillo State Beach, 2017",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Leo_Carrillo_State_Beach_(35463735151).jpg"
+  },
+  "puddingstone-reservoir": {
+    "file": "puddingstone-reservoir.jpg",
+    "place": "Puddingstone Reservoir",
+    "alt": "Puddingstone Reservoir, 2018",
+    "author": "David17p",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puddingstone_Reservoir.jpg"
+  },
+  "towsley-canyon": {
+    "file": "towsley-canyon.jpg",
+    "place": "Towsley Canyon",
+    "alt": "The trail into the narrows at Towsley Canyon, 2009",
+    "author": "Jeff Turner",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heading_Into_The_Narrows_at_Towsley_Canyon_-_Santa_Clarita,_California_(3360647097).jpg"
+  },
+  "sturtevant-falls": {
+    "file": "sturtevant-falls.jpg",
+    "place": "Sturtevant Falls from Chantry Flat",
+    "alt": "Hikers below Sturtevant Falls, 2014",
+    "author": "U.S. Department of Agriculture",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sturtevant_Falls_(15294301478).jpg"
   }
 }

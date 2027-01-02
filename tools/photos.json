@@ -461,7 +461,7 @@
     "file": "surf-and-sand-resort.jpg",
     "place": "Surf & Sand Resort",
     "alt": "Balconies at the Surf & Sand Resort at sunset",
-    "author": "inkknife_2000 (7.5 million views +)",
+    "author": "inkknife_2000",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Surf_and_Sand_Sunset,_Lagua_Beach,_CA_9-16_(22762209038).jpg"
   },
@@ -3624,5 +3624,1197 @@
     "author": "Daderot",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Headlands_-_Mendocino,_California_-_DSC01732.JPG"
+  },
+  "brickell-city-centre": {
+    "file": "brickell-city-centre.jpg",
+    "place": "Brickell City Centre",
+    "alt": "The climate ribbon roof at Brickell City Centre, 2016",
+    "author": "Phillip Pessar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brickell_City_Centre_climate_ribbon.jpg"
+  },
+  "carnelian-bay": {
+    "file": "carnelian-bay.jpg",
+    "place": "Carnelian West Beach",
+    "alt": "The shore at Carnelian Bay, 2010",
+    "author": "inkknife_2000",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnelian_Bay,_Lake_Tahoe_9-10_(14524498590).jpg"
+  },
+  "ceran-st-vrain": {
+    "file": "ceran-st-vrain.jpg",
+    "place": "Ceran St. Vrain Trail",
+    "alt": "The marker at the Ceran St. Vrain trailhead, 2009",
+    "author": "MattWright",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2009-05-30_-_Ceran_St._Vrain_Trailhead_Marker.jpg"
+  },
+  "cheatham-hill": {
+    "file": "cheatham-hill.jpg",
+    "place": "Cheatham Hill Trail",
+    "alt": "Civil War cannons at Cheatham Hill, 2018",
+    "author": "farrargirl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:12_pounder_Confederate_cannons,_Cheatham%E2%80%99s_Hill,_Battle_of_Kennesaw_Mountain.jpg"
+  },
+  "colorado-mines-peak": {
+    "file": "colorado-mines-peak.jpg",
+    "place": "Colorado Mines Peak Trail",
+    "alt": "The trail toward Colorado Mines Peak, 2013",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CO_Mines_6.jpg"
+  },
+  "cooks-meadow": {
+    "file": "cooks-meadow.jpg",
+    "place": "Cook's Meadow Loop",
+    "alt": "A park shuttle near Cook's Meadow with Half Dome behind, 2022",
+    "author": "Pi.1415926535",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_Shuttle_bus_with_Half_Dome_behind,_May_2022.JPG"
+  },
+  "dakota-ridge": {
+    "file": "dakota-ridge.jpg",
+    "place": "Dakota Ridge Trail",
+    "alt": "The way onto the Dakota Ridge Trail at Dinosaur Ridge, 2017",
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ridge_Trail_access_2017-09-30_1708.jpg"
+  },
+  "east-roswell-dog-park": {
+    "file": "east-roswell-dog-park.jpg",
+    "place": "East Roswell Park Dog Park",
+    "alt": "The dog park at East Roswell Park, 2022",
+    "author": "Nickolas Gupton",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roswell,_GA_-_Dog_Park_1.jpg"
+  },
+  "george-bush-park": {
+    "file": "george-bush-park.jpg",
+    "place": "George Bush Park Trail",
+    "alt": "Buffalo Bayou in George Bush Park, 2025",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025-09-14_14_52_09_View_west_up_Buffalo_Bayou_within_George_Bush_Park_in_Houston,_Harris_County,_Texas.jpg"
+  },
+  "griffith-park": {
+    "file": "griffith-park.jpg",
+    "place": "Griffith Park Dog Park",
+    "alt": "Downtown LA from a trail in Griffith Park, 2006",
+    "author": "Serouj",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_LA_from_Griffith_Park.jpg"
+  },
+  "hart-memorial-park": {
+    "file": "hart-memorial-park.jpg",
+    "place": "Hart Memorial Park",
+    "alt": "The lake at Hart Memorial Park, 2021",
+    "author": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hart_Memorial_Park.jpg"
+  },
+  "herbert-von-king-park": {
+    "file": "herbert-von-king-park.jpg",
+    "place": "Herbert Von King Park Dog Run",
+    "alt": "Herbert Von King Park and the brick row houses beside it, 2019",
+    "author": "Andre Carrotflower",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bed-Stuy_20191130_-_31_-_Herbert_Von_King_Park.jpg"
+  },
+  "jacks-peak-park": {
+    "file": "jacks-peak-park.jpg",
+    "place": "Jacks Peak Park",
+    "alt": "A trail through the Monterey pines at Jacks Peak Park, 2007",
+    "author": "Elf",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JacksPeakParkTrail_P9150038.JPG"
+  },
+  "kensington-dog-run": {
+    "file": "kensington-dog-run.jpg",
+    "place": "Kensington Dog Run",
+    "alt": "The Kensington Dog Run, 2022",
+    "author": "Wil540 art",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:05_01_2022_Kensington_Dog_Run_Brooklyn_NYC.jpg"
+  },
+  "kierland-commons": {
+    "file": "kierland-commons.jpg",
+    "place": "Kierland Commons",
+    "alt": "Main Street at Kierland Commons, 2008",
+    "author": "Cygnusloop99",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kierland_-_East1_-_2008-04-14.JPG"
+  },
+  "lee-vining-creek": {
+    "file": "lee-vining-creek.jpg",
+    "place": "Lee Vining Creek Trail",
+    "alt": "Lee Vining Creek in the fall, 2012",
+    "author": "Photographersnature",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lee_Vining_Creek_in_the_Fall.jpg"
+  },
+  "leroy-street-dog-run": {
+    "file": "leroy-street-dog-run.jpg",
+    "place": "Leroy Street Dog Run",
+    "alt": "The Leroy Street Dog Run in Hudson River Park, 2019",
+    "author": "Tdorante10",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_013.jpg"
+  },
+  "mason-district-park": {
+    "file": "mason-district-park.jpg",
+    "place": "Mason District Dog Park",
+    "alt": "The lake at Mason District Park, 2026",
+    "author": "Zatoicy",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mason_District_Park_Lake.png"
+  },
+  "maria-hernandez-park": {
+    "file": "maria-hernandez-park.jpg",
+    "place": "Maria Hernandez Park Dog Run",
+    "alt": "The center plaza at Maria Hernandez Park, 2021",
+    "author": "SnowFire",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Hernandez_Park_June_2021_center_plaza.jpg"
+  },
+  "monarch-lake": {
+    "file": "monarch-lake.jpg",
+    "place": "Monarch Lake Loop",
+    "alt": "Monarch Lake, 2022",
+    "author": "Jeffrey Beall",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monarch_Lake.JPG"
+  },
+  "mosaic-district": {
+    "file": "mosaic-district.jpg",
+    "place": "Mosaic District",
+    "alt": "The Mosaic District at night, 2012",
+    "author": "Payton Chung",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosaic_District_(7998814990).jpg"
+  },
+  "mount-sniktau": {
+    "file": "mount-sniktau.jpg",
+    "place": "Mount Sniktau Trail",
+    "alt": "Mount Sniktau from the southwest, 2013",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt_Sniktau_from_the_SW.jpg"
+  },
+  "owl-canyon": {
+    "file": "owl-canyon.jpg",
+    "place": "Owl Canyon Trail",
+    "alt": "A hiker in Owl Canyon, 2018",
+    "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Owl_Canyon_Hiking_Trail_(c7d18605-0dce-4afe-a021-a9382f91fc63).jpg"
+  },
+  "piedmont-park": {
+    "file": "piedmont-park.jpg",
+    "place": "Piedmont Park Loop",
+    "alt": "The Midtown skyline from Piedmont Park, 2006",
+    "author": "Jon Gos",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AtlantaSkylinePiedmontPark.jpg"
+  },
+  "scottsdale-fashion-square": {
+    "file": "scottsdale-fashion-square.jpg",
+    "place": "Scottsdale Fashion Square",
+    "alt": "An entrance to Scottsdale Fashion Square, 2010",
+    "author": "Cygnusloop99",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fashion_Square_-_East_Addition_Entrance_South_-_2010-01-24.JPG"
+  },
+  "st-vrain-state-park": {
+    "file": "st-vrain-state-park.jpg",
+    "place": "St. Vrain State Park",
+    "alt": "Bald Eagle Pond at St. Vrain State Park, 2017",
+    "author": "Jeffrey Beall",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Vrain_State_Park.JPG"
+  },
+  "stoddard-peak": {
+    "file": "stoddard-peak.jpg",
+    "place": "Stoddard Peak",
+    "alt": "Stoddard Peak seen from Frankish Peak, 2022",
+    "author": "The Fun Chronicles",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:40_Frankish_Peak_Summit_Views_(17)_-_4,629%27_Stoddard_Peak_True_Summit_(C).jpg"
+  },
+  "terry-hershey-park": {
+    "file": "terry-hershey-park.jpg",
+    "place": "Terry Hershey Park Trail",
+    "alt": "A dirt path in Terry Hershey Park",
+    "author": "Scott Ehardt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Terry_Hershey_Park_trail.jpg"
+  },
+  "vitruvian-park": {
+    "file": "vitruvian-park.jpg",
+    "place": "Vitruvian Park",
+    "alt": "Holiday lights at Vitruvian Park, 2012",
+    "author": "SwisterTwister",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VitruvianPark_in_AddisonTexas-December152012-TrailView.jpg"
+  },
+  "cavallo-point": {
+    "file": "cavallo-point.jpg",
+    "place": "Cavallo Point Lodge",
+    "alt": "The historic officers' houses at Cavallo Point, 2012",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cavallo_Point_Lodge.jpg"
+  },
+  "cosmopolitan-las-vegas": {
+    "file": "cosmopolitan-las-vegas.jpg",
+    "place": "Cosmopolitan of Las Vegas",
+    "alt": "The Cosmopolitan across the Bellagio lake, 2023",
+    "author": "Loganfrick",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cosmopolitan_of_Las_Vegas_May_21_2023.jpg"
+  },
+  "crane-flat": {
+    "file": "crane-flat.jpg",
+    "place": "Crane Flat Campground",
+    "alt": "The woods at Crane Flat, 2011",
+    "author": "David Balmer",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crane_Flat_-_panoramio.jpg"
+  },
+  "four-seasons-houston": {
+    "file": "four-seasons-houston.jpg",
+    "place": "Four Seasons Hotel Houston",
+    "alt": "A lounge at the Four Seasons Houston, 2022",
+    "author": "MDSI NY",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Houston.jpg"
+  },
+  "hampton-inn-majestic": {
+    "file": "hampton-inn-majestic.jpg",
+    "place": "Hampton Inn Majestic Chicago Theatre District",
+    "alt": "The Majestic Building, home of the hotel, 2008",
+    "author": "Sknuteson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Majestic_Building_and_Theater.JPG"
+  },
+  "hotel-teatro": {
+    "file": "hotel-teatro.jpg",
+    "place": "Hotel Teatro",
+    "alt": "The 1911 Tramway Building that houses Hotel Teatro, 2012",
+    "author": "Midimacman",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TRAMWAY_BUILDING_(Teatro_Hotel)-1100_14th_Street.JPG"
+  },
+  "hotel-zaza-houston": {
+    "file": "hotel-zaza-houston.jpg",
+    "place": "Hotel ZaZa Houston Museum District",
+    "alt": "Hotel ZaZa in the Museum District, 2022",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_ZaZa_Houston_Museum_District_01.jpg"
+  },
+  "hyatt-regency-bethesda": {
+    "file": "hyatt-regency-bethesda.jpg",
+    "place": "Hyatt Regency Bethesda",
+    "alt": "The Hyatt Regency Bethesda, 2023",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Bethesda.jpg"
+  },
+  "hyatt-regency-phoenix": {
+    "file": "hyatt-regency-phoenix.jpg",
+    "place": "Hyatt Regency Phoenix",
+    "alt": "The Hyatt Regency Phoenix, 2022",
+    "author": "Cazzy82",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Phoenix_2022.jpg"
+  },
+  "langham-chicago": {
+    "file": "langham-chicago.jpg",
+    "place": "The Langham Chicago",
+    "alt": "A walkway at The Langham Chicago, 2015",
+    "author": "Juan Sarasua",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Langham_(22823755165).jpg"
+  },
+  "magnolia-hotel-denver": {
+    "file": "magnolia-hotel-denver.jpg",
+    "place": "Magnolia Hotel Denver",
+    "alt": "The Magnolia Hotel at 17th and Stout, 2009",
+    "author": "Nyttend",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:First_National_Bank_Building,_Denver.jpg"
+  },
+  "mandalay-bay": {
+    "file": "mandalay-bay.jpg",
+    "place": "Mandalay Bay",
+    "alt": "Mandalay Bay at night, 2006",
+    "author": "Ken Lund",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandalay_Bay_Resort_and_Casino.jpg"
+  },
+  "oceanside-inn-fort-bragg": {
+    "file": "oceanside-inn-fort-bragg.jpg",
+    "place": "Oceanside Inn & Suites",
+    "alt": "The motel at 820 North Main Street, 2014",
+    "author": "Ellin Beltz",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Bragg_CA_Motel.jpg"
+  },
+  "omni-san-francisco": {
+    "file": "omni-san-francisco.jpg",
+    "place": "Omni San Francisco Hotel",
+    "alt": "The Omni San Francisco Hotel, 2019",
+    "author": "Syced2",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Omni_San_Francisco_Hotel.jpg"
+  },
+  "park-mgm": {
+    "file": "park-mgm.jpg",
+    "place": "Park MGM",
+    "alt": "Eataly at Park MGM, 2024",
+    "author": "Han Zheng",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eataly_in_Park_MGM_(53879932653).jpg"
+  },
+  "table-mountain-inn": {
+    "file": "table-mountain-inn.jpg",
+    "place": "Table Mountain Inn",
+    "alt": "The Table Mountain Inn in Golden, 2009",
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_Mtn_Inn_2009-07-21_58.jpg"
+  },
+  "tamarack-flat": {
+    "file": "tamarack-flat.jpg",
+    "place": "Tamarack Flat Campground",
+    "alt": "A campsite at Tamarack Flat, 2005",
+    "author": "Eeekster",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamarack-Flat-Campsite.jpg"
+  },
+  "westin-denver": {
+    "file": "westin-denver.jpg",
+    "place": "The Westin Denver Downtown",
+    "alt": "The Westin Denver Downtown, 2016",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Westin_Denver_Downtown_2016-04-20.jpg"
+  },
+  "upper-pines": {
+    "file": "upper-pines.jpg",
+    "place": "Upper Pines Campground",
+    "alt": "Upper Pines Campground, 2008",
+    "author": "Andrew Burnham",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_-_Upper_Pines_Campground_-_panoramio.jpg"
+  },
+  "snow-mountain-ranch": {
+    "file": "snow-mountain-ranch.jpg",
+    "place": "YMCA Snow Mountain Ranch",
+    "alt": "The view from a cabin at Snow Mountain Ranch, 2012",
+    "author": "RussellTn",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocky_Mountains_Snow_Mountain_Ranch.jpg"
+  },
+  "yosemite-creek-campground": {
+    "file": "yosemite-creek-campground.jpg",
+    "place": "Yosemite Creek Campground",
+    "alt": "The log bridge at Yosemite Creek Campground, 2005",
+    "author": "Eeekster",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite-Creek-Campground-Bridge.jpg"
+  },
+  "buffalo-bayou-park": {
+    "file": "buffalo-bayou-park.jpg",
+    "place": "Buffalo Bayou Park Loop",
+    "alt": "Buffalo Bayou Park and the Houston skyline, 2022",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Houston_May_2022_13_(Buffalo_Bayou_Park_and_skyline).jpg"
+  },
+  "cave-rock": {
+    "file": "cave-rock.jpg",
+    "place": "Cave Rock State Park",
+    "alt": "Clear water at Cave Rock State Park, 2022",
+    "author": "Blake Everett Carroll",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cave_Rock_State_Park,_Lake_Tahoe,_Nevada,_20220514,_04.jpg"
+  },
+  "cedar-hill-state-park": {
+    "file": "cedar-hill-state-park.jpg",
+    "place": "Cedar Hill State Park",
+    "alt": "Joe Pool Lake from the Talala Overlook, 2025",
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_View_Cedar_Hill_State_Park_Texas_2025.jpg"
+  },
+  "chimney-beach": {
+    "file": "chimney-beach.jpg",
+    "place": "Chimney Beach",
+    "alt": "Sunset at Chimney Beach, 2022",
+    "author": "Blake Everett Carroll",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimney_Beach,_Lake_Tahoe,_Nevada,_20220906,_10.jpg"
+  },
+  "cochran-shoals": {
+    "file": "cochran-shoals.jpg",
+    "place": "Cochran Shoals Trail",
+    "alt": "A bridge on the Cochran Shoals Trail, 2025",
+    "author": "John Phelan",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cochran_Shoals_Trail_bridge,_Cumberland_GA.jpg"
+  },
+  "columbia-state-historic-park": {
+    "file": "columbia-state-historic-park.jpg",
+    "place": "Columbia State Historic Park",
+    "alt": "Pigeons on an old storefront in Columbia, 2022",
+    "author": "bilbord99",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Columbia_State_Historic_Park,_California_in_2022_-_1.jpg"
+  },
+  "del-valle": {
+    "file": "del-valle.jpg",
+    "place": "Del Valle Regional Park",
+    "alt": "Lake Del Valle in spring, 2018",
+    "author": "SelfieCity",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_del_Valle.jpg"
+  },
+  "dillon-reservoir": {
+    "file": "dillon-reservoir.jpg",
+    "place": "Dillon Reservoir Loop",
+    "alt": "Dillon Reservoir, 2014",
+    "author": "jimmy thomas",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dillon_Reservoir_(15452126668).jpg"
+  },
+  "downtown-summerlin": {
+    "file": "downtown-summerlin.jpg",
+    "place": "Downtown Summerlin",
+    "alt": "The shops at Downtown Summerlin, 2024",
+    "author": "Roc0ast3r",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Summerlin_in_Summerlin_South,_Nevada_(2024)_--_3197.jpg"
+  },
+  "eldorado-canyon": {
+    "file": "eldorado-canyon.jpg",
+    "place": "Eldorado Canyon State Park",
+    "alt": "South Boulder Creek in Eldorado Canyon, 2014",
+    "author": "Jeffrey Beall",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Boulder_Creek_(Colorado).JPG"
+  },
+  "fletcher-canyon": {
+    "file": "fletcher-canyon.jpg",
+    "place": "Fletcher Canyon Trail",
+    "alt": "The narrow walls of Fletcher Canyon, 2006",
+    "author": "Stan Shebs",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fletcher_Canyon_3.jpg"
+  },
+  "fort-greene-park": {
+    "file": "fort-greene-park.jpg",
+    "place": "Fort Greene Park",
+    "alt": "The information center at Fort Greene Park, 2009",
+    "author": "Jim.henderson",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Greene_Parkhouse_jeh.JPG"
+  },
+  "georgetown-waterfront": {
+    "file": "georgetown-waterfront.jpg",
+    "place": "Georgetown Waterfront Park",
+    "alt": "Georgetown Waterfront Park and the Potomac, 2023",
+    "author": "Cornflower123",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Waterfront_Park.jpg"
+  },
+  "glacier-point": {
+    "file": "glacier-point.jpg",
+    "place": "Glacier Point",
+    "alt": "The view from Glacier Point, 2023",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glacier_Point_-_55282131829.jpg"
+  },
+  "greenwood-state-beach": {
+    "file": "greenwood-state-beach.jpg",
+    "place": "Greenwood State Beach",
+    "alt": "A sea stack off Greenwood State Beach, 2019",
+    "author": "Peter D. Tillman",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Island_offshore_of_Elk,_California.jpeg"
+  },
+  "hains-point": {
+    "file": "hains-point.jpg",
+    "place": "Hains Point Loop",
+    "alt": "The lawn at Hains Point, 2026",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hains_Point_East_Potomac_Park_Washington_DC_2026-10-30_11-38-35_1.jpg"
+  },
+  "hayward-shoreline": {
+    "file": "hayward-shoreline.jpg",
+    "place": "Hayward Regional Shoreline",
+    "alt": "The Bay Trail at Hayward Regional Shoreline, 2011",
+    "author": "Lauraat",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Bay_Trail_in_Hayward_Regional_Shoreline.jpg"
+  },
+  "highland-park-village": {
+    "file": "highland-park-village.jpg",
+    "place": "Highland Park Village",
+    "alt": "Highland Park Village, 2016",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Highland_Park_July_2016_07_(Highland_Park_Village).jpg"
+  },
+  "kennesaw-mountain": {
+    "file": "kennesaw-mountain.jpg",
+    "place": "Kennesaw Mountain Trail",
+    "alt": "Kennesaw Mountain, 2015",
+    "author": "Thomson20192",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kennesaw_Mountain_(22160431461).jpg"
+  },
+  "kraft-mountain": {
+    "file": "kraft-mountain.jpg",
+    "place": "Kraft Mountain Loop",
+    "alt": "The Kraft Mountain trailhead, 2024",
+    "author": "BLM Nevada",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Trailhead_at_Kraft_Mountain_(54084375465).jpg"
+  },
+  "lake-chabot": {
+    "file": "lake-chabot.jpg",
+    "place": "Lake Chabot",
+    "alt": "The marina at Lake Chabot, 2022",
+    "author": "Lights and freedom",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Chabot_marina_6.jpg"
+  },
+  "limantour-beach": {
+    "file": "limantour-beach.jpg",
+    "place": "Limantour Beach",
+    "alt": "Wildflowers at Limantour Beach, 2016",
+    "author": "Jessica Ruscello",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Limantour_Beach,_United_States_(Unsplash).jpg"
+  },
+  "lower-yosemite-fall": {
+    "file": "lower-yosemite-fall.jpg",
+    "place": "Lower Yosemite Fall Trail",
+    "alt": "Lower Yosemite Fall nearly dry in September 2004",
+    "author": "ogwen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls_-_panoramio_(3).jpg"
+  },
+  "marcus-garvey-park": {
+    "file": "marcus-garvey-park.jpg",
+    "place": "Marcus Garvey Park Dog Run",
+    "alt": "Marcus Garvey Park, 2010",
+    "author": "Гатерас",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MarcusGarveyPark.JPG"
+  },
+  "mccarren-park": {
+    "file": "mccarren-park.jpg",
+    "place": "McCarren Park Dog Run",
+    "alt": "The lawn at McCarren Park, 2020",
+    "author": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McCarren_Pk_COVID_jeh.jpg"
+  },
+  "milagra-ridge": {
+    "file": "milagra-ridge.jpg",
+    "place": "Milagra Ridge",
+    "alt": "Pacifica from Milagra Ridge, 2018",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milagra_Ridge_-_March_2018_(4592).jpg"
+  },
+  "mount-tallac": {
+    "file": "mount-tallac.jpg",
+    "place": "Mount Tallac Trail",
+    "alt": "Mount Tallac in early June",
+    "author": "Rabit 115",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MountTallac.jpg"
+  },
+  "olmsted-point": {
+    "file": "olmsted-point.jpg",
+    "place": "Olmsted Point",
+    "alt": "Granite slopes at Olmsted Point, 2004",
+    "author": "ogwen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olmstead_Point_-_panoramio.jpg"
+  },
+  "owls-head-park": {
+    "file": "owls-head-park.jpg",
+    "place": "Owl's Head Park Dog Run",
+    "alt": "The harbor view from Owl's Head Park, 2021",
+    "author": "GK tramrunner RU",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscapes_of_Owls%27_Head_Park_in_Brooklyn,_New_York.jpg"
+  },
+  "panum-crater": {
+    "file": "panum-crater.jpg",
+    "place": "Panum Crater Trail",
+    "alt": "The rim of Panum Crater, 2015",
+    "author": "Akos Kokai",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panum_Crater_rim_panorama_(19374465916).jpg"
+  },
+  "pillar-point-bluff": {
+    "file": "pillar-point-bluff.jpg",
+    "place": "Pillar Point Bluff",
+    "alt": "The Pillar Point coast from the air, 2009",
+    "author": "Doc Searls",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_aerial_view_of_Pillar_Point_Harbor_and_Bluff.jpg"
+  },
+  "ponce-city-market": {
+    "file": "ponce-city-market.jpg",
+    "place": "Ponce City Market",
+    "alt": "The Central Food Hall at Ponce City Market, 2018",
+    "author": "Tim Farley",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Food_Hall_of_Ponce_City_Market,_seen_from_upper_level_at_night.jpg"
+  },
+  "poplar-beach": {
+    "file": "poplar-beach.jpg",
+    "place": "Poplar Beach",
+    "alt": "The beach and bluffs at Half Moon Bay, 2014",
+    "author": "Runner1928",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Moon_Bay_beach_and_bluffs.jpg"
+  },
+  "pudding-creek-beach": {
+    "file": "pudding-creek-beach.jpg",
+    "place": "Pudding Creek Beach",
+    "alt": "Surf at Pudding Creek Beach, 2020",
+    "author": "Sergey Yarmolyuk",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pudding_Creek_Beach_surf.jpg"
+  },
+  "railtown-1897": {
+    "file": "railtown-1897.jpg",
+    "place": "Railtown 1897 State Historic Park",
+    "alt": "The blacksmith shop at Railtown 1897, 2011",
+    "author": "Cullen328",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blacksmith_shop_Jamestown.jpg"
+  },
+  "river-mountains": {
+    "file": "river-mountains.jpg",
+    "place": "River Mountains Loop Trail",
+    "alt": "The River Mountains behind Henderson, 2026",
+    "author": "Amelia Hollis",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Henderson,_Nevada_along_the_boundary_with_the_River_Mountains_along_its_eastern_border.jpg"
+  },
+  "rodeo-beach": {
+    "file": "rodeo-beach.jpg",
+    "place": "Rodeo Beach",
+    "alt": "Rodeo Beach, 2026",
+    "author": "Ben1152000",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rodeo_Beach,_Marin_Headlands_(October_2026).jpg"
+  },
+  "sahuaro-ranch": {
+    "file": "sahuaro-ranch.jpg",
+    "place": "Sahuaro Ranch Dog Park",
+    "alt": "Old farm machinery at Sahuaro Ranch Park, 2012",
+    "author": "Tony the Marine",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Machinery_and_Stable.jpg"
+  },
+  "seacliff-state-beach": {
+    "file": "seacliff-state-beach.jpg",
+    "place": "Seacliff State Beach",
+    "alt": "The concrete ship off Seacliff State Beach, 2012",
+    "author": "Richard Masoner",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SSPaloAlto2012-07-08.jpg"
+  },
+  "silly-mountain": {
+    "file": "silly-mountain.jpg",
+    "place": "Silly Mountain Trail",
+    "alt": "The Old Mine trail at Silly Mountain, 2022",
+    "author": "Exploreaholic AZ",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trail_in_Silly_Mountain.png"
+  },
+  "spooner-lake": {
+    "file": "spooner-lake.jpg",
+    "place": "Spooner Lake Loop",
+    "alt": "The trail beside Spooner Lake, 2013",
+    "author": "Patrick Nouhailler's…",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spooner_Lake_-_panoramio_(13).jpg"
+  },
+  "spring-mountain-ranch": {
+    "file": "spring-mountain-ranch.jpg",
+    "place": "Spring Mountain Ranch State Park",
+    "alt": "The red cliffs above Spring Mountain Ranch, 2016",
+    "author": "Thomas Farley",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nevada%27s_Spring_Mountain_Ranch_State_Park.jpg"
+  },
+  "strand-galveston": {
+    "file": "strand-galveston.jpg",
+    "place": "The Strand Historic District",
+    "alt": "Old storefronts on The Strand, 2022",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galveston_March_2022_07_(Strand_Historic_District).jpg"
+  },
+  "suwanee-creek-greenway": {
+    "file": "suwanee-creek-greenway.jpg",
+    "place": "Suwanee Creek Greenway",
+    "alt": "A boardwalk on the Suwanee Creek Greenway, 2019",
+    "author": "Thomson200",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suwanee_Creek_Greenway_boardwalks,_March_2019.jpg"
+  },
+  "tempe-marketplace": {
+    "file": "tempe-marketplace.jpg",
+    "place": "Tempe Marketplace",
+    "alt": "A courtyard at Tempe Marketplace, 2008",
+    "author": "Cygnusloop99",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempe_Marketplace_-_2008-04-17_-_Image1.JPG"
+  },
+  "battery-atlanta": {
+    "file": "battery-atlanta.jpg",
+    "place": "The Battery Atlanta",
+    "alt": "Game day crowds at The Battery Atlanta, 2017",
+    "author": "Nemov",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_at_The_Battery_Atlanta.jpg"
+  },
+  "tomales-bay-trail": {
+    "file": "tomales-bay-trail.jpg",
+    "place": "Tomales Bay Trail",
+    "alt": "The view from the Tomales Bay Trail, 2023",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomales_Bay_Trailhead_-_January_2023_-_Sarah_Stierch_11.jpg"
+  },
+  "vickery-creek": {
+    "file": "vickery-creek.jpg",
+    "place": "Vickery Creek Trail",
+    "alt": "Vickery Creek above the dam, 2012",
+    "author": "TranceMist",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VickeryCreekAboveDamJan15_2012.jpg"
+  },
+  "virginia-lakes": {
+    "file": "virginia-lakes.jpg",
+    "place": "Virginia Lakes Trail",
+    "alt": "Little Virginia Lake and Black Mountain, 2019",
+    "author": "Don Graham",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Virginia_Lake,_Sierra_Nevada,_CA.jpg"
+  },
+  "the-606": {
+    "file": "the-606.jpg",
+    "place": "The 606 (Bloomingdale Trail)",
+    "alt": "The Damen Avenue ramp onto The 606, 2023",
+    "author": "AlphaBeta135",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bloomingdale_Trail_western_access_ramp_to_Damen_Ave_-_Chicago,_IL_-_April_2023.jpg"
+  },
+  "katy-trail-dallas": {
+    "file": "katy-trail-dallas.jpg",
+    "place": "Katy Trail (Dallas)",
+    "alt": "The Katy Trail near Reverchon Park, 2018",
+    "author": "Stephenbharrison",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Katy_Trail.jpg"
+  },
+  "cedar-hill-campground": {
+    "file": "cedar-hill-campground.jpg",
+    "place": "Cedar Hill State Park Campground",
+    "alt": "The swimming area at Cedar Hill State Park, 2014",
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedar_hill_state_park_swimming_area.jpg"
+  },
+  "colorado-chautauqua": {
+    "file": "colorado-chautauqua.jpg",
+    "place": "Colorado Chautauqua",
+    "alt": "The Dining Hall at Chautauqua with the Flatirons behind",
+    "author": "Hustvedt",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorado_Chautaqua_Dining_Hall.jpg"
+  },
+  "excalibur": {
+    "file": "excalibur.jpg",
+    "place": "Excalibur Hotel & Casino",
+    "alt": "Excalibur at night, 2009",
+    "author": "Pavel Špindler",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_-_Hotel_Excalibur_-_panoramio.jpg"
+  },
+  "flamingo-las-vegas": {
+    "file": "flamingo-las-vegas.jpg",
+    "place": "Flamingo Las Vegas",
+    "alt": "The Flamingo sign in its Hilton days",
+    "author": "André Corboz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas._Insegna_dell%27Hotel_Flamingo.jpg"
+  },
+  "hilton-atlanta": {
+    "file": "hilton-atlanta.jpg",
+    "place": "Hilton Atlanta",
+    "alt": "Looking up the atrium at the Hilton Atlanta, 2019",
+    "author": "Warren LeMay",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atrium,_Hilton_Atlanta_Hotel,_Atlanta,_GA_(46558872485).jpg"
+  },
+  "hoover-dam-lodge": {
+    "file": "hoover-dam-lodge.jpg",
+    "place": "Hoover Dam Lodge",
+    "alt": "Hoover Dam Lodge with Lake Mead behind, 2015",
+    "author": "Alison",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoover_Dam_Lodge_Hotel_%26_Casino.jpg"
+  },
+  "hyatt-crystal-city": {
+    "file": "hyatt-crystal-city.jpg",
+    "place": "Hyatt Regency Crystal City",
+    "alt": "The Hyatt Regency Crystal City, 2013",
+    "author": "Farragutful",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Crystal_City_at_Reagan_National_Airport.JPG"
+  },
+  "peter-strauss-ranch": {
+    "file": "peter-strauss-ranch.jpg",
+    "place": "Peter Strauss Ranch",
+    "alt": "The stone amphitheater at Peter Strauss Ranch, 2012",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Strauss_Ranch_(7940612514).jpg"
+  },
+  "socrates-sculpture-park": {
+    "file": "socrates-sculpture-park.jpg",
+    "place": "Socrates Sculpture Park",
+    "alt": "The East River from Socrates Sculpture Park, 2026",
+    "author": "Joe Mabel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:North_on_the_East_River_from_Socrates_Sculpture_Park_01.jpg"
+  },
+  "brickell-city-centre-2": {
+    "file": "brickell-city-centre-2.jpg",
+    "place": "Brickell City Centre",
+    "alt": "The open-air walkways at Brickell City Centre, 2016",
+    "author": "Scott Brody",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brickell_City_Centre_Inside.jpg"
+  },
+  "cheatham-hill-2": {
+    "file": "cheatham-hill-2.jpg",
+    "place": "Cheatham Hill Trail",
+    "alt": "A trail on Cheatham Hill, 2020",
+    "author": "Arehbein1417",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kennesaw_Mountain_Battlefield_Cheatham_Hill.tif"
+  },
+  "colorado-mines-peak-2": {
+    "file": "colorado-mines-peak-2.jpg",
+    "place": "Colorado Mines Peak Trail",
+    "alt": "Colorado Mines Peak from Berthoud Pass, 2016",
+    "author": "Thomson200",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorado_Mines_Peak,_Berthoud_Pass,_July_2016.jpg"
+  },
+  "cross-marin-trail": {
+    "file": "cross-marin-trail.jpg",
+    "place": "Cross Marin Trail",
+    "alt": "The Cross Marin Trail near Wildcat Canyon, 2018",
+    "author": "Pi.1415926535",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cross_Marin_Trail_near_Wildcat_Canyon,_April_2018.JPG"
+  },
+  "george-bush-park-2": {
+    "file": "george-bush-park-2.jpg",
+    "place": "George Bush Park Trail",
+    "alt": "A footbridge over Buffalo Bayou in George Bush Park, 2007",
+    "author": "JuWiki",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Bush_Park_1.JPG"
+  },
+  "kensington-dog-run-2": {
+    "file": "kensington-dog-run-2.jpg",
+    "place": "Kensington Dog Run",
+    "alt": "The Kensington Dog Run in winter, 2022",
+    "author": "Wil540 art",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:01_06_2022_Kensington_Dog_Run_Parade_Ground.jpg"
+  },
+  "lee-vining-creek-2": {
+    "file": "lee-vining-creek-2.jpg",
+    "place": "Lee Vining Creek Trail",
+    "alt": "Rapids on lower Lee Vining Creek, 2009",
+    "author": "Daniel Mayer (mav)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mono_Lake_-_Lee_Vinning_Creek_rapids.JPG"
+  },
+  "leroy-street-dog-run-2": {
+    "file": "leroy-street-dog-run-2.jpg",
+    "place": "Leroy Street Dog Run",
+    "alt": "The fence and gate of the Leroy Street Dog Run, 2019",
+    "author": "Tdorante10",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_010_-_Leroy_Street_Dog_Run.jpg"
+  },
+  "leo-carrillo-campground": {
+    "file": "leo-carrillo-campground.jpg",
+    "place": "Leo Carrillo State Park Campground",
+    "alt": "The sea arches at Leo Carrillo, 2015",
+    "author": "Cam Adams",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leo_Carrillo_State_Park,_Malibu,_United_States_(Unsplash).jpg"
+  },
+  "mackerricher-campground": {
+    "file": "mackerricher-campground.jpg",
+    "place": "MacKerricher State Park Campground",
+    "alt": "The whale skeleton at MacKerricher State Park, 2023",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MacKerricher_State_Park_-_April_2023_-_Sarah_Stierch_01.jpg"
+  },
+  "mendocino-grove": {
+    "file": "mendocino-grove.jpg",
+    "place": "Mendocino Grove",
+    "alt": "A tent at Mendocino Grove, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Grove_-_April_2024_-_Sarah_Stierch_01.jpg"
+  },
+  "new-brighton-campground": {
+    "file": "new-brighton-campground.jpg",
+    "place": "New Brighton State Beach Campground",
+    "alt": "Evening light at New Brighton State Beach, 2012",
+    "author": "Stéphane",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Brighton_State_Beach_sparkling.jpg"
+  },
+  "parc-55": {
+    "file": "parc-55.jpg",
+    "place": "Parc 55",
+    "alt": "Parc 55 rising above the street, 2020",
+    "author": "Sam Wilson",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_55_hotel.jpg"
+  },
+  "paris-las-vegas": {
+    "file": "paris-las-vegas.jpg",
+    "place": "Paris Las Vegas",
+    "alt": "Paris Las Vegas from the Strip, an older slide",
+    "author": "André Corboz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas._Veduta_dell%27Hotel_Paris_dalla_Strip_(DOI_13821).jpg"
+  },
+  "resorts-world": {
+    "file": "resorts-world.jpg",
+    "place": "Resorts World Las Vegas",
+    "alt": "Inside Resorts World, 2025",
+    "author": "Antony-22",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Resorts_World_Las_Vegas_2025i.jpg"
+  },
+  "sheraton-times-square": {
+    "file": "sheraton-times-square.jpg",
+    "place": "Sheraton New York Times Square Hotel",
+    "alt": "The Sheraton on Seventh Avenue, 2021",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheraton_New_York_Times_Square_Hotel_(51494330596).jpg"
+  },
+  "high-line-hotel": {
+    "file": "high-line-hotel.jpg",
+    "place": "The High Line Hotel",
+    "alt": "The brick front of The High Line Hotel, 2023",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_High_Line_Hotel_001.jpg"
+  },
+  "the-pierre": {
+    "file": "the-pierre.jpg",
+    "place": "The Pierre",
+    "alt": "The Pierre from Central Park South, 2011",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre_Hotel_from_Central_Park_South.jpg"
+  },
+  "sherry-netherland": {
+    "file": "sherry-netherland.jpg",
+    "place": "The Sherry-Netherland",
+    "alt": "The Sherry-Netherland tower, 2011",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sherry_Netherland_781_Fifth_Avenue.jpg"
+  },
+  "vanderpump-hotel": {
+    "file": "vanderpump-hotel.jpg",
+    "place": "The Vanderpump Hotel",
+    "alt": "The hotel in 2014, when it was The Cromwell",
+    "author": "EconomicOldenburger",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Cromwell_Las_Vegas_at_Night.jpg"
+  },
+  "virgin-hotels-nyc": {
+    "file": "virgin-hotels-nyc.jpg",
+    "place": "Virgin Hotels New York City",
+    "alt": "The Virgin Hotels tower, 2023",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Virgin_Hotel_Manhattan.jpg"
+  },
+  "westgate-las-vegas": {
+    "file": "westgate-las-vegas.jpg",
+    "place": "Westgate Las Vegas Resort & Casino",
+    "alt": "The casino floor at Westgate, 2022",
+    "author": "jasonwoodhead23",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:West_gate_hotel_Las_Vegas_Nevada_2022_-_52074245484.jpg"
+  },
+  "carl-schurz-dog-run": {
+    "file": "carl-schurz-dog-run.jpg",
+    "place": "Carl Schurz Park Dog Run",
+    "alt": "A dog in a Halloween costume at Carl Schurz Park, 2007",
+    "author": "istolethetv",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spiderpup_(1701174663).jpg"
+  },
+  "congressional-cemetery": {
+    "file": "congressional-cemetery.jpg",
+    "place": "Congressional Cemetery",
+    "alt": "Cenotaphs at Congressional Cemetery, 2016",
+    "author": "Stabbur's Master",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington,_DC_-_Congressional_Cemetery.jpg"
+  },
+  "fort-baker": {
+    "file": "fort-baker.jpg",
+    "place": "Fort Baker",
+    "alt": "The parade ground at Fort Baker, 2017",
+    "author": "Sausalitoarchitect",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Baker,_Cavallo_Point.jpg"
+  },
+  "industry-city": {
+    "file": "industry-city.jpg",
+    "place": "Industry City",
+    "alt": "A courtyard between the warehouses at Industry City, 2023",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Industry_City_March_2023_040.jpg"
+  },
+  "kenilworth-gardens": {
+    "file": "kenilworth-gardens.jpg",
+    "place": "Kenilworth Park & Aquatic Gardens",
+    "alt": "Lotus ponds at Kenilworth, 2026",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenilworth_Park_and_Aquatic_Gardens_-_June_2026_-_28.jpg"
+  },
+  "macys-herald-square": {
+    "file": "macys-herald-square.jpg",
+    "place": "Macy's Herald Square",
+    "alt": "Macy's Herald Square, 2010",
+    "author": "Elbie Ancona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MACY*S_NYC.JPG"
+  },
+  "mori-point": {
+    "file": "mori-point.jpg",
+    "place": "Mori Point",
+    "alt": "Waves below Mori Point, 2012",
+    "author": "Panegyrics of Granovetter",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:13940_Mori_Point_(6940872704).jpg"
+  },
+  "pelham-bay-park": {
+    "file": "pelham-bay-park.jpg",
+    "place": "Pelham Bay Park Dog Run",
+    "alt": "The rocky shore in Pelham Bay Park, 2008",
+    "author": "Bogdan Migulski",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelham_Bay_Park_(2547805685).jpg"
+  },
+  "penns-landing": {
+    "file": "penns-landing.jpg",
+    "place": "Penn's Landing Dog Park",
+    "alt": "The ships at Penn's Landing, 2015",
+    "author": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moshulu_Olympia_PA1.jpg"
+  },
+  "merrick-park": {
+    "file": "merrick-park.jpg",
+    "place": "Shops at Merrick Park",
+    "alt": "The fountain at the Shops at Merrick Park, 2024",
+    "author": "Phillip Pessar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shops_at_Merrick_Park_Coral_Gables_-_Still_Fountain.jpg"
+  },
+  "silver-comet-mavell": {
+    "file": "silver-comet-mavell.jpg",
+    "place": "Silver Comet Trail (Mavell Road)",
+    "alt": "The Silver Comet Trail farther west in Mableton, 2025",
+    "author": "John Phelan",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_Comet_Trail_cut,_Mableton_GA.jpg"
+  },
+  "stuyvesant-square": {
+    "file": "stuyvesant-square.jpg",
+    "place": "Stuyvesant Square Dog Run",
+    "alt": "A walkway in Stuyvesant Square, 2010",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stuyvesant_Square_in_summer.jpg"
+  },
+  "tidal-basin": {
+    "file": "tidal-basin.jpg",
+    "place": "Tidal Basin Loop",
+    "alt": "The Tidal Basin from the Jefferson Memorial, 2015",
+    "author": "Nap173",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tidal_Basin_from_the_Jefferson_Memorial.jpg"
+  },
+  "tunnel-view": {
+    "file": "tunnel-view.jpg",
+    "place": "Tunnel View",
+    "alt": "Yosemite Valley from Tunnel View, 2024",
+    "author": "Steffen Schmitz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park,_Tunnel_View,_2024-07_CN-01.jpg"
+  },
+  "national-arboretum": {
+    "file": "national-arboretum.jpg",
+    "place": "United States National Arboretum",
+    "alt": "A water lily at the National Arboretum, 2006",
+    "author": "Alexander Maier",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nymphaea,_National_Arboretum.jpg"
+  },
+  "hotel-chelsea": {
+    "file": "hotel-chelsea.jpg",
+    "place": "Hotel Chelsea",
+    "alt": "The front of the Hotel Chelsea, 2022",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Chelsea_November_2022_001.jpg"
+  },
+  "tuolumne-meadows": {
+    "file": "tuolumne-meadows.jpg",
+    "place": "Tuolumne Meadows Campground",
+    "alt": "Tuolumne Meadows, 2015",
+    "author": "Jarek Tuszyński",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuolumne_Meadows_-_meadows_-_01.JPG"
   }
 }

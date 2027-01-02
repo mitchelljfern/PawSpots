@@ -3258,3 +3258,406 @@ Hotel,Hampton Inn & Suites Houston Sugar Land,Houston,"218 Promenade Way, Sugar 
 Hotel,Cedar Hill State Park Campground,Dallas-Fort Worth,"1570 W FM 1382, Cedar Hill, TX 75104",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,On Joe Pool Lake; Dogs on a leash of 6 feet or shorter; No dogs in buildings or at the swim beach
 Hotel,Brazos Bend State Park Campground,Houston,"21901 FM 762 Rd, Needville, TX 77461",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,Dogs on a leash of 6 feet or shorter; Alligators live in the lakes
 Hotel,Galveston Island State Park Campground,Houston,"14901 FM 3005, Galveston, TX 77554",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,Beach and bay camping; Dogs on a leash of 6 feet or shorter; No dogs in buildings
+Bar,d.b.a. East Village,New York City,"41 1st Ave, New York, NY 10003",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"East Village; Beer and whiskey bar with a covered, heated back garden; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Tom & Jerry's,New York City,"288 Elizabeth St, New York, NY 10012",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"NoHo; Neighborhood bar; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Boris & Horton,New York City,"195 Avenue A, New York, NY 10009",,,"Dogs welcome INDOORS, with an off-leash dog area",No,N/A,No,N/A,N/A,N/A,"East Village; Dog cafe and wine bar with a separate off-leash dog room; Small entry fee for the dog room unless you are a member; Order food on the cafe side; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Puffy's Tavern,New York City,"81 Hudson St, New York, NY 10013",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Tribeca; Old-school corner bar; Ask at the door, because New York rules only cover dogs on patios"
+Bar,The Waylon,New York City,"736 10th Ave, New York, NY 10019",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Hell's Kitchen; Country music bar; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Fiddlesticks Pub,New York City,"56 Greenwich Ave, New York, NY 10011",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Greenwich Village; Irish pub; One guide lists the sidewalk tables only; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Beckett's Bar & Grill,New York City,"81 Pearl St, New York, NY 10004",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Financial District, on Stone Street; Outdoor tables March to November; One guide lists the outdoor tables only; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Sojourn Social,New York City,"1708 2nd Ave, New York, NY 10128",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Upper East Side; Back garden and sidewalk tables; Hosts yappy hours; One guide lists the outdoor tables only; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Lucky Dog,New York City,"303 Bedford Ave, Brooklyn, NY 11211",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Williamsburg; Dive bar with a big backyard; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Do or Dive,New York City,"1108 Bedford Ave, Brooklyn, NY 11216",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Bed-Stuy; Dive bar; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Buttermilk Bar,New York City,"577 5th Ave, Brooklyn, NY 11215",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"South Slope; Neighborhood bar; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Wild East Brewing,New York City,"623 Sackett St, Brooklyn, NY 11217",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Gowanus; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Grimm Artisanal Ales,New York City,"990 Metropolitan Ave, Brooklyn, NY 11211",,,"Dogs welcome INDOORS on the ground floor only, on leash",No,N/A,No,N/A,N/A,N/A,"East Williamsburg; Brewery taproom; Ground floor only, not the rooftop or dining area; A brewery cat may wander by; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Other Half Brewing Domino Park,New York City,"34 River St, Brooklyn, NY 11249",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Williamsburg, by Domino Park; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Other Half Brewing Centre Street,New York City,"195 Centre St, Brooklyn, NY 11231",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Carroll Gardens; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Kings County Brewers Collective,New York City,"381 Troutman St, Brooklyn, NY 11237",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Bushwick; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Strong Rope Brewery Red Hook,New York City,"185 Van Dyke St, Brooklyn, NY 11231",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Red Hook; Brewery taproom near the waterfront; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Evil Twin Brewing Dumbo,New York City,"43 Main St, Brooklyn, NY 11201",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Dumbo; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Evil Twin Brewing NYC,New York City,"16-16 George St, Ridgewood, NY 11385",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Ridgewood; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Fifth Hammer Brewing,New York City,"10-28 46th Ave, Long Island City, NY 11101",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,Yes,N/A,"Hunters Point; Brewery taproom, dogs welcome all year; Ask at the door, because New York rules only cover dogs on patios"
+Bar,LIC Beer Project,New York City,"39-28 23rd St, Long Island City, NY 11101",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Dutch Kills; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Focal Point Beer Co.,New York City,"43-50 12th St, Long Island City, NY 11101",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Hunters Point; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Rockaway Brewing Company LIC,New York City,"46-01 5th St, Long Island City, NY 11101",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Hunters Point; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Finback Brewery,New York City,"78-01 77th Ave, Glendale, NY 11385",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Finback Brooklyn,New York City,"545 President St, Brooklyn, NY 11215",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Gowanus; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Bridge and Tunnel Brewery,New York City,"15-35 Decatur St, Ridgewood, NY 11385",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Small brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Transmitter Brewing,New York City,"141 Flushing Ave, Brooklyn, NY 11205",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Brooklyn Navy Yard; Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Keg & Lantern Southside,New York City,"104 S 4th St, Brooklyn, NY 11249",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Brewery taproom; Ask at the door, because New York rules only cover dogs on patios"
+Bar,The Gibson,New York City,"108 Bedford Ave, Brooklyn, NY 11249",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Williamsburg; Whiskey bar with a garden; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Westlight,New York City,"111 N 12th St, Brooklyn, NY 11249",,,"Dogs welcome INDOORS and on the terrace, on leash",No,N/A,No,N/A,N/A,N/A,"Williamsburg, on top of The William Vale; Rooftop bar with skyline views; Ask at the door, because New York rules only cover dogs on patios"
+Bar,Pine Box Rock Shop,New York City,"12 Grattan St, Brooklyn, NY 11206",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Bushwick; Vegan bar; Policy comes from visitor reviews; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Chateau Le Woof,New York City,"31-01 Vernon Blvd, Astoria, NY 11106",,,"Dogs welcome INDOORS, with an off-leash dog area",Yes - dog menu,N/A,No,N/A,N/A,N/A,"Dog cafe and bar with an indoor off-leash play area; Across from Socrates Sculpture Park; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Annie's Social,New York City,"34-01 Francis Lewis Blvd, Flushing, NY 11358",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Auburndale; Coffee and pastries; Dogs can socialize inside; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Little Flower Cafe,New York City,"25-35 36th Ave, Astoria, NY 11106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cafe
+Restaurant,Mriga,New York City,"46-10 Skillman Ave, Sunnyside, NY 11104",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Wine bar and bakery; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Social House Cafe,New York City,"60 Broadway, Brooklyn, NY 11249",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,Yes,N/A,"Williamsburg; Coffee shop; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Beepublic,New York City,"181 Front St, Brooklyn, NY 11201",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Dumbo; Coffee and light bites; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,Brooklyn Perk Coffee,New York City,"605 Flatbush Ave, Brooklyn, NY 11225",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Prospect Lefferts Gardens; Coffee shop; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,City Coffee Bar,New York City,"914 Columbus Ave, New York, NY 10025",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Upper West Side; Coffee shop; Ask at the door, because New York rules only cover dogs on patios"
+Restaurant,The Wilson,New York City,"132 W 27th St, New York, NY 10001",,,"Dogs on the ALL-WEATHER patio: covered and heated, with fans in summer","Yes - steak, burgers and pupsicles",N/A,No,N/A,N/A,N/A,Chelsea; American and seafood; At the INNSiDE hotel
+Restaurant,Barking Dog Hell's Kitchen,New York City,"329 W 49th St, New York, NY 10019",,,"Dogs on the ALL-WEATHER patio: partly covered and heated, fully enclosed in winter",Yes - dog menu,N/A,No,N/A,N/A,N/A,"Hell's Kitchen, in Worldwide Plaza; Diner food and brunch"
+Restaurant,Barking Dog Upper East Side,New York City,"1678 3rd Ave, New York, NY 10128",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Upper East Side; Diner food and brunch; Patio is heated in winter; Hosts yappy hours
+Restaurant,Avoca,New York City,"1678 1st Ave, New York, NY 10128",,,Dogs on the ALL-WEATHER patio: enclosed and heated in winter,"Yes - ""mutt loaf"" and other dog dishes",N/A,No,N/A,N/A,N/A,Upper East Side; Staff can bring out a dog bed
+Restaurant,Loulou,New York City,"176 8th Ave, New York, NY 10011",,,Dogs on the ALL-WEATHER patio: covered and heated all winter,Yes - dog menu with pupsicles,N/A,No,N/A,N/A,N/A,Chelsea; French bistro
+Restaurant,Pappardella,New York City,"316 Columbus Ave, New York, NY 10023",,,Dogs on the ALL-WEATHER patio: covered and heated,Yes - PUPardella menu,N/A,No,N/A,N/A,N/A,Upper West Side; Italian; Better for smaller dogs
+Restaurant,Jacob's Pickles,New York City,"680 Columbus Ave, New York, NY 10025",,,"Dogs on the ALL-WEATHER patio: covered and heated, open all year",No,N/A,No,N/A,N/A,N/A,Upper West Side; Southern comfort food
+Restaurant,Flex Mussels,New York City,"1431 3rd Ave, New York, NY 10028",,,Dogs on the ALL-WEATHER patio: enclosed and heated,No,N/A,No,N/A,N/A,N/A,Upper East Side; Mussels and seafood
+Restaurant,Canto Upper West Side,New York City,"2014 Broadway, New York, NY 10023",,,"Dogs on the ALL-WEATHER patio: covered and heated, open all year",No,N/A,No,N/A,N/A,N/A,Upper West Side; Mediterranean
+Restaurant,Lido Harlem,New York City,"2168 Frederick Douglass Blvd, New York, NY 10026",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Harlem; Italian; Covered outdoor seating
+Restaurant,Locanda Verde,New York City,"377 Greenwich St, New York, NY 10013",,,Dogs on the ALL-WEATHER patio: covered and heated,No,N/A,No,N/A,N/A,N/A,"Tribeca; Italian, in the Greenwich Hotel"
+Restaurant,Pastis,New York City,"52 Gansevoort St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Meatpacking District; French bistro; Patio is heated and partly covered
+Restaurant,Pasquale Jones,New York City,"187 Mulberry St, New York, NY 10012",,,Dogs on the ALL-WEATHER patio: covered and heated,No,N/A,No,N/A,N/A,N/A,Nolita; Pizza and Italian
+Restaurant,Max Bratwurst und Bier,New York City,"47-02 30th Ave, Astoria, NY 11103",,,Dogs on the ALL-WEATHER patio: enclosed and heated,No,N/A,No,N/A,N/A,N/A,German food and beer
+Restaurant,Mom's Kitchen & Bar,New York City,"33-01 31st Ave, Astoria, NY 11106",,,"Dogs on the ALL-WEATHER patio: covered, and heated in winter",No,N/A,No,N/A,N/A,N/A,Comfort food and all-day brunch
+Bar,The Ditty,New York City,"35-03 Ditmars Blvd, Astoria, NY 11105",,,"Dogs on the ALL-WEATHER patio: covered, heated backyard",No,N/A,No,N/A,N/A,N/A,Ditmars; Neighborhood bar
+Restaurant,Black Forest Brooklyn Smith Street,New York City,"181 Smith St, Brooklyn, NY 11201",,,"Dogs on the ALL-WEATHER patio: covered and heated, open all year",No,N/A,No,N/A,N/A,N/A,Boerum Hill; German beer hall
+Restaurant,Muse Thai,New York City,"689 Washington Ave, Brooklyn, NY 11238",,,Dogs on the ALL-WEATHER patio: fully covered and climate controlled,No,N/A,No,N/A,N/A,N/A,Prospect Heights; Thai
+Restaurant,Emblem,New York City,"187 Graham Ave, Brooklyn, NY 11206",,,"Dogs on the ALL-WEATHER patio: covered, heated back garden",No,N/A,No,N/A,N/A,N/A,Williamsburg
+Restaurant,BABA on Withers,New York City,"47 Withers St, Brooklyn, NY 11211",,,"Dogs on the ALL-WEATHER patio: covered, heated backyard",No,N/A,No,N/A,N/A,N/A,Williamsburg
+Restaurant,Veselka,New York City,"144 2nd Ave, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Ukrainian; No reservations
+Restaurant,The Garden at The Standard,New York City,"25 Cooper Sq, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Enclosed garden patio at The Standard hotel
+Restaurant,Cafe Mogador,New York City,"101 St Marks Pl, New York, NY 10009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Moroccan and Mediterranean
+Restaurant,Hearth,New York City,"403 E 12th St, New York, NY 10009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Italian
+Restaurant,Hanoi House,New York City,"119 St Marks Pl, New York, NY 10009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Vietnamese
+Restaurant,Bar Primi,New York City,"325 Bowery, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Italian
+Restaurant,Cafe Maud,New York City,"132 2nd Ave, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Cafe and bar
+Restaurant,Mighty Quinn's BBQ East Village,New York City,"103 2nd Ave, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Village; Barbecue
+Restaurant,Via Carota,New York City,"51 Grove St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Italian; Waits can be long
+Restaurant,Bar Pisellino,New York City,"52 Grove St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Italian cafe and bar; Covered sidewalk seats on a busy street
+Restaurant,Judy Z's,New York City,"1 7th Ave S, New York, NY 10014",,,"Inside + outside, dogs on the patio",Yes - Furbaby Cafe menu,N/A,No,N/A,N/A,N/A,West Village; Sports tavern with a heated patio
+Restaurant,Da Andrea,New York City,"35 W 13th St, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greenwich Village; Italian
+Restaurant,Hudson Clearwater,New York City,"447 Hudson St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; American
+Restaurant,I Sodi,New York City,"314 Bleecker St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"West Village; Tuscan; Small, so call ahead"
+Restaurant,Boucherie West Village,New York City,"99 7th Ave S, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; French
+Restaurant,B'artusi,New York City,"520 Hudson St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Wine bar and Italian
+Restaurant,Fairfax,New York City,"234 W 4th St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Corner cafe and wine bar
+Bar,Hudson Hound,New York City,"575 Hudson St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Irish pub
+Restaurant,La Bonbonniere,New York City,"28 8th Ave, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Old-fashioned diner
+Restaurant,La Contenta Oeste,New York City,"78 W 11th St, New York, NY 10011",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Greenwich Village; Mexican
+Restaurant,Caliente Cab Co.,New York City,"61 7th Ave S, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Mexican and margaritas
+Restaurant,Drift In,New York City,"389 West St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Village; Cafe and bar by the Hudson River
+Bar,The Standard Biergarten,New York City,"848 Washington St, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Meatpacking District; Beer garden under the High Line
+Bar,City Vineyard,New York City,"233 West St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Tribeca, at Pier 26; Wine garden on the Hudson; Private heated domes can be booked in winter"
+Restaurant,Grand Banks,New York City,"Pier 25 at Hudson River Park, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Oyster bar on a historic sailboat; Open in season only
+Restaurant,Frenchette,New York City,"241 W Broadway, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; French; Some tables in a heated outdoor cabin
+Bar,Terroir Tribeca,New York City,"24 Harrison St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Wine bar
+Restaurant,One White Street,New York City,"1 White St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Farm-to-table
+Restaurant,Fonda Tribeca,New York City,"139 Duane St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Mexican
+Restaurant,Bubby's,New York City,"120 Hudson St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Comfort food
+Restaurant,Terra,New York City,"225 W Broadway, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Italian; Heated patio
+Restaurant,Walker's,New York City,"16 N Moore St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Tribeca; Old tavern; First come, first served"
+Restaurant,Laughing Man Cafe,New York City,"184 Duane St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Coffee
+Restaurant,Tiny's & The Bar Upstairs,New York City,"135 W Broadway, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; American
+Restaurant,Serafina Tribeca,New York City,"95 W Broadway, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Italian and pizza
+Restaurant,Two Hands Tribeca,New York City,"251 Church St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Australian-style cafe
+Restaurant,Anejo Tribeca,New York City,"301 Church St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Mexican
+Restaurant,Sarabeth's Tribeca,New York City,"339 Greenwich St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tribeca; Breakfast and brunch
+Bar,Sixpoint Brewery,New York City,"200 Liberty St, New York, NY 10281",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Battery Park City, at Brookfield Place; Covered patio; Dogs on the patio only"
+Restaurant,P.J. Clarke's on the Hudson,New York City,"250 Vesey St, New York, NY 10281",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; Burgers and oysters with river views
+Restaurant,Le District,New York City,"225 Liberty St, New York, NY 10281",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Battery Park City, at Brookfield Place; French market and bistro; Terrace in warm months"
+Restaurant,Del Frisco's Grille Brookfield Place,New York City,"250 Vesey St, New York, NY 10281",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; American grill; Weather permitting
+Restaurant,Parm Battery Park City,New York City,"250 Vesey St, New York, NY 10080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; Italian-American
+Bar,Treadwell Park Downtown,New York City,"301 S End Ave, New York, NY 10280",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; Beer hall and sports bar
+Restaurant,El Vez New York,New York City,"259 Vesey St, New York, NY 10010",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; Mexican; Fenced patio away from traffic
+Restaurant,Anassa Taverna Battery Park City,New York City,"104 N End Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Battery Park City; Greek
+Restaurant,Friedman's Battery Park City,New York City,"245 Murray St, New York, NY 10004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Battery Park City; American, gluten-free friendly"
+Restaurant,Industry Kitchen,New York City,"70 South St, New York, NY 10005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seaport; Pizza and American; Waterfront patio with Brooklyn Bridge views
+Restaurant,Westville Wall Street,New York City,"110 Wall St, New York, NY 10005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Financial District; Vegetable-heavy American
+Restaurant,Adrienne's Pizzabar,New York City,"54 Stone St, New York, NY 10004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Financial District, on Stone Street; Square pizza"
+Restaurant,Mad Dog & Beans,New York City,"83 Pearl St, New York, NY 10004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Financial District, on Stone Street; Mexican"
+Restaurant,Route 66 Smokehouse,New York City,"79 Pearl St, New York, NY 10004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Financial District; Barbecue; Near Stone Street
+Bar,Clinton Hall FiDi,New York City,"90 Washington St, New York, NY 10006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Financial District; Beer garden with burgers
+Bar,The Growler Bites & Brews,New York City,"55 Stone St, New York, NY 10004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Financial District, on Stone Street; Craft beer bar"
+Bar,Old Mates Pub,New York City,"170 John St, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seaport; Australian pub
+Bar,Fresh Salt,New York City,"146 Beekman St, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seaport; Bar with sidewalk tables
+Restaurant,Cobble Fish,New York City,"89 South St, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Seaport, Pier 16; Seafood; Fenced patio"
+Restaurant,Carne Mare,New York City,"89 South St, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Seaport, Pier 17; Italian chophouse; Weather permitting"
+Restaurant,The Fulton,New York City,"89 South St, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Seaport, Pier 17; Seafood by Jean-Georges"
+Bar,Watermark,New York City,"78 South St, New York, NY 10005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Seaport, Pier 15; Waterfront bar"
+Restaurant,Suteishi,New York City,"24 Peck Slip, New York, NY 10038",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seaport; Sushi
+Restaurant,Cookshop,New York City,"156 10th Ave, New York, NY 10014",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; American brunch and cocktails
+Restaurant,Empire Diner,New York City,"210 10th Ave, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Diner classics
+Restaurant,Shukette,New York City,"230 9th Ave, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Chelsea; Middle Eastern; Busy, so reserve"
+Restaurant,Citizens of Chelsea,New York City,"401 W 25th St, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Australian-style cafe
+Restaurant,Jack's Wife Freda Chelsea,New York City,"116 8th Ave, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Mediterranean-American all day
+Bar,Jungle Bird,New York City,"174 8th Ave, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Tiki-style cocktail bar
+Restaurant,Txikito,New York City,"240 9th Ave, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Basque; Patio in season
+Restaurant,Cafe Chelsea,New York City,"218 W 23rd St, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Chelsea; French, in the Hotel Chelsea"
+Restaurant,The Grey Dog Chelsea,New York City,"242 W 16th St, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Chelsea; Coffee, breakfast and sandwiches"
+Restaurant,Intelligentsia Coffee High Line Hotel,New York City,"180 10th Ave, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chelsea; Coffee in the hotel courtyard; Dogs stay outside
+Bar,Frying Pan,New York City,"207 12th Ave, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Chelsea, Pier 66; Bar on a historic lightship dock; Open in season only"
+Restaurant,The Otter,New York City,"58 Thompson St, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"SoHo; Seafood, in the Manner hotel"
+Restaurant,Balthazar,New York City,"80 Spring St, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,SoHo; French brasserie; Awning over the sidewalk tables
+Restaurant,La Mercerie,New York City,"53 Howard St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,SoHo; French cafe; Dogs at the sidewalk tables only
+Restaurant,Charlie Bird,New York City,"5 King St, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,SoHo; Italian-American; Heated outdoor tables
+Restaurant,Lombardi's Pizza,New York City,"32 Spring St, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Nolita; Coal-oven pizza since 1905
+Restaurant,Gelso & Grand,New York City,"186 Grand St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Little Italy; Italian
+Restaurant,Angelo's of Mulberry Street,New York City,"146 Mulberry St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Little Italy; Italian; Outdoor tables in summer
+Restaurant,The Butcher's Daughter Nolita,New York City,"19 Kenmare St, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Nolita; Vegetarian
+Restaurant,19 Cleveland,New York City,"19 Cleveland Pl, New York, NY 10012",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Nolita; Mediterranean
+Restaurant,Westville Hudson,New York City,"333 Hudson St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hudson Square; Vegetable-heavy American
+Restaurant,Dudley's,New York City,"85 Orchard St, New York, NY 10002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lower East Side; American and Australian brunch
+Restaurant,Ainslie Bowery,New York City,"199 Bowery, New York, NY 10002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lower East Side; Italian and beer
+Restaurant,Novita,New York City,"102 E 22nd St, New York, NY 10010",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gramercy; Northern Italian
+Bar,Pete's Tavern,New York City,"129 E 18th St, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gramercy; Tavern open since 1864
+Restaurant,Posto,New York City,"310 2nd Ave, New York, NY 10003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gramercy; Thin-crust pizza
+Restaurant,Boqueria Flatiron,New York City,"53 W 19th St, New York, NY 10011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Flatiron; Spanish tapas
+Bar,Cornerstone Tavern,New York City,"961 2nd Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Irish-American tavern
+Bar,Hibernia Bar,New York City,"401 W 50th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Irish bar; Outdoor seats in warm months
+Bar,Mickey Spillane's,New York City,"350 W 49th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Irish pub
+Bar,Mercury Bar,New York City,"659 9th Ave, New York, NY 10036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Sports bar
+Bar,Swing 46 Jazz & Supper Club,New York City,"349 W 46th St, New York, NY 10036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Live jazz and dancing
+Bar,The Three Monkeys,New York City,"236 W 54th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Dogs outdoors at lunch only
+Bar,D.J. Reynolds,New York City,"351 W 57th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Irish pub
+Bar,Cassidy's Pub,New York City,"65 W 55th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Pub
+Bar,Bloom's Tavern,New York City,"208 E 58th St, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Irish-American; Patio in season
+Bar,John Doe,New York City,"253 5th Ave, New York, NY 10016",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,NoMad; Pub
+Bar,Ardesia Wine Bar,New York City,"510 W 52nd St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Wine bar; Patio in warm weather
+Bar,Torch & Crown Brewing Company,New York City,"12 Vandam St, New York, NY 10013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,SoHo; Brewery and restaurant
+Bar,The Bronx Brewery Hudson Yards,New York City,"20 Hudson Yards, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hudson Yards; Taproom; Dogs outside only
+Bar,The Bronx Brewery,New York City,"856 E 136th St, Bronx, NY 10454",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Port Morris; Brewery with a big backyard
+Restaurant,La Grande Boucherie,New York City,"145 W 53rd St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; French brasserie
+Restaurant,Marseille,New York City,"630 9th Ave, New York, NY 10036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; French
+Restaurant,Molyvos,New York City,"402 W 43rd St, New York, NY 10036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Greek
+Restaurant,Bryant Park Grill,New York City,"25 W 40th St, New York, NY 10018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown, in Bryant Park; American"
+Bar,The Porch at Bryant Park,New York City,"41 W 40th St, New York, NY 10018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown, in Bryant Park; Open-air bar"
+Restaurant,Serafina Broadway,New York City,"210 W 55th St, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Italian
+Restaurant,Le Rock,New York City,"45 Rockefeller Plaza, New York, NY 10111",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rockefeller Center; French
+Bar,City Winery Rockefeller Center,New York City,"45 Rockefeller Plaza, New York, NY 10111",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rockefeller Center; Wine bar
+Restaurant,Trattoria Dell'Arte,New York City,"900 7th Ave, New York, NY 10106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown, across from Carnegie Hall; Italian"
+Restaurant,Marea,New York City,"240 Central Park S, New York, NY 10019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Italian seafood
+Restaurant,Obao Hell's Kitchen,New York City,"647 9th Ave, New York, NY 10036",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hell's Kitchen; Thai and Vietnamese
+Restaurant,Zou Zou's,New York City,"385 9th Ave, New York, NY 10001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Manhattan West; Eastern Mediterranean
+Restaurant,Crave Fishbar Midtown,New York City,"945 2nd Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Seafood; Partly covered sidewalk seats
+Restaurant,Dos Caminos Midtown East,New York City,"480 Lexington Ave, New York, NY 10017",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Mexican
+Restaurant,Chateau 49,New York City,"924 2nd Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; French
+Restaurant,The Smith Midtown,New York City,"956 2nd Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; American brasserie
+Bar,Kurant Wine Bar,New York City,"1091 2nd Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Wine bar; Covered sidewalk seats
+Bar,Parnell's,New York City,"350 E 53rd St, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Irish pub
+Restaurant,Deux Amis,New York City,"356 E 51st St, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; French bistro
+Restaurant,Copinette,New York City,"891 1st Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown East, Beekman; French-American"
+Restaurant,Bistango at the Kimberly,New York City,"145 E 50th St, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown East; Italian, gluten-free friendly"
+Restaurant,Barolo East,New York City,"214 E 49th St, New York, NY 10017",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Italian
+Restaurant,Black Fox Coffee Madison Avenue,New York City,"550 Madison Ave, New York, NY 10022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Coffee with a public garden outside
+Restaurant,Sea Salt,New York City,"1123 1st Ave, New York, NY 10065",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown East; Seafood
+Restaurant,The Smith Lincoln Square,New York City,"1900 Broadway, New York, NY 10023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Square; American brasserie; Heaters on the patio
+Restaurant,Cafe Fiorello,New York City,"1900 Broadway, New York, NY 10023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lincoln Square; Italian
+Restaurant,Barney Greengrass,New York City,"541 Amsterdam Ave, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Jewish deli open since 1908
+Restaurant,Cafe du Soleil,New York City,"2723 Broadway, New York, NY 10025",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; French; Heated igloos in winter
+Restaurant,Cafe Luxembourg,New York City,"200 W 70th St, New York, NY 10023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; French bistro
+Restaurant,RedFarm Upper West Side,New York City,"2170 Broadway, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Dim sum; Covered tables
+Restaurant,Maison Pickle,New York City,"2315 Broadway, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; French dip and comfort food; Covered outdoor seats
+Restaurant,Elea,New York City,"217 W 85th St, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Greek
+Restaurant,Pig and Khao Upper West Side,New York City,"433 Amsterdam Ave, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Southeast Asian
+Restaurant,Ellington in the Park,New York City,"Riverside Dr & W 105th St, New York, NY 10025",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Riverside Park; Outdoor bar and grill; Open in season only
+Restaurant,Pier i Cafe,New York City,"Riverside Park South at W 70th St, New York, NY 10069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Riverside Park South; Burgers and beer by the river; Open in season, closes in bad weather"
+Restaurant,The Consulate Upper West Side,New York City,"519 Columbus Ave, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; American and French
+Restaurant,Fred's,New York City,"476 Amsterdam Ave, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; American
+Restaurant,Playa Betty's,New York City,"320 Amsterdam Ave, New York, NY 10023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; California-style tacos
+Bar,Dive 75,New York City,"101 W 75th St, New York, NY 10023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Dive bar
+Bar,St. James Gate,New York City,"441 Amsterdam Ave, New York, NY 10024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Irish pub
+Restaurant,Silver Moon Bakery,New York City,"2664 Broadway, New York, NY 10025",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper West Side; Bakery
+Restaurant,Uva,New York City,"1486 2nd Ave, New York, NY 10075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Italian wine bar; Covered sidewalk seats
+Restaurant,The Penrose,New York City,"1590 2nd Ave, New York, NY 10028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Gastropub
+Restaurant,Mission Ceviche,New York City,"1400 2nd Ave, New York, NY 10021",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Peruvian
+Restaurant,Cafe Maud Upper East Side,New York City,"1640 2nd Ave, New York, NY 10028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Cafe and bar
+Restaurant,The Mark Restaurant,New York City,"25 E 77th St, New York, NY 10075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Upper East Side; By Jean-Georges, in The Mark Hotel"
+Restaurant,Chez Nick,New York City,"1737 York Ave, New York, NY 10128",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Yorkville; American
+Restaurant,Cafe d'Alsace,New York City,"1703 2nd Ave, New York, NY 10128",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; French and Alsatian
+Restaurant,Match 65 Brasserie,New York City,"29 E 65th St, New York, NY 10065",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; French
+Restaurant,Luke's Bar & Grill,New York City,"1394 3rd Ave, New York, NY 10075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Burgers
+Restaurant,E.A.T.,New York City,"1064 Madison Ave, New York, NY 10028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Cafe and bakery
+Restaurant,Bluestone Lane Upper East Side,New York City,"1085 5th Ave, New York, NY 10128",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Upper East Side, across from Central Park; Coffee and all-day brunch"
+Restaurant,Bagel Express II,New York City,"1228 2nd Ave, New York, NY 10065",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Bagels
+Restaurant,Padoca Bakery,New York City,"210 E 67th St, New York, NY 10065",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Brazilian bakery
+Restaurant,Bottega,New York City,"1331 2nd Ave, New York, NY 10021",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper East Side; Italian
+Restaurant,Harlem Shake,New York City,"100 W 124th St, New York, NY 10027",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Harlem; Burgers and shakes
+Restaurant,Harlem Public,New York City,"3612 Broadway, New York, NY 10031",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hamilton Heights; Burgers and craft beer
+Bar,Harlem Tavern,New York City,"2153 Frederick Douglass Blvd, New York, NY 10026",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Harlem; Beer garden and sports bar
+Restaurant,Dinosaur Bar-B-Que Harlem,New York City,"700 W 125th St, New York, NY 10027",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Harlem; Barbecue
+Restaurant,The Baylander,New York City,"W 125th St at the Hudson River, New York, NY 10027",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Harlem Piers; Bar on a former Navy ship; Open in season only
+Restaurant,Max Caffe,New York City,"1262 Amsterdam Ave, New York, NY 10027",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Morningside Heights; Cafe
+Restaurant,Juliana's Pizza,New York City,"19 Old Fulton St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dumbo; Coal-fired pizza; Three outdoor tables for dogs
+Restaurant,Brooklyn Ice Cream Factory,New York City,"14 Old Fulton St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dumbo; Ice cream by the bridge
+Restaurant,River Deli,New York City,"32 Joralemon St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brooklyn Heights; Sardinian
+Restaurant,Barbuto Brooklyn,New York City,"60 Furman St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Brooklyn Heights, at 1 Hotel Brooklyn Bridge; Italian"
+Restaurant,Fornino Pier 6,New York City,"Pier 6 at Brooklyn Bridge Park, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brooklyn Bridge Park; Pizza with a rooftop; Open in season only
+Restaurant,Vineapple Cafe,New York City,"71 Pineapple St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brooklyn Heights; Coffee and wine
+Restaurant,Westville Dumbo,New York City,"81 Washington St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dumbo; Vegetable-heavy American
+Restaurant,Cecconi's Dumbo,New York City,"55 Water St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dumbo; Italian on the waterfront
+Bar,TALEA Beer Co. Cobble Hill,New York City,"61 Bergen St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cobble Hill; Brewery taproom; Dogs outside only
+Bar,Mission Dolores,New York City,"249 4th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Beer bar; Leashed dogs in the courtyard only
+Bar,Park Slope Ale House,New York City,"356 6th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Pub food
+Restaurant,Stone Park Cafe,New York City,"324 5th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; American
+Restaurant,Colson Patisserie Park Slope,New York City,"374 9th St, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; French bakery
+Restaurant,Sotto Voce,New York City,"225 7th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Italian
+Restaurant,Fonda Park Slope,New York City,"434 7th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Mexican
+Bar,The Dram Shop,New York City,"339 9th St, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Burgers and a backyard
+Bar,High Dive,New York City,"243 5th Ave, Brooklyn, NY 11215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Slope; Neighborhood bar
+Bar,Threes Brewing Gowanus,New York City,"333 Douglass St, Brooklyn, NY 11217",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gowanus; Brewery; Dogs at the sidewalk seats only
+Restaurant,Buttermilk Channel,New York City,"524 Court St, Brooklyn, NY 11231",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Carroll Gardens; American
+Bar,Abilene,New York City,"442 Court St, Brooklyn, NY 11231",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Carroll Gardens; Bar with sidewalk seats
+Restaurant,Bar Tabac,New York City,"128 Smith St, Brooklyn, NY 11201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Boerum Hill; French bistro
+Bar,Brooklyn Ice House,New York City,"318 Van Brunt St, Brooklyn, NY 11231",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Red Hook; Barbecue, beer and a big backyard"
+Bar,The Good Fork Pub,New York City,"391 Van Brunt St, Brooklyn, NY 11231",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Red Hook; Garden patio
+Restaurant,Habana Outpost,New York City,"757 Fulton St, Brooklyn, NY 11217",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Fort Greene; Cuban and Mexican; Open in season only
+Restaurant,Baba Cool,New York City,"64B Lafayette Ave, Brooklyn, NY 11217",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fort Greene; Cafe
+Bar,Franklin Park,New York City,"618 St Johns Pl, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Crown Heights; Beer garden and burgers
+Bar,Branded Saloon,New York City,"603 Vanderbilt Ave, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Prospect Heights; Western-themed bar
+Restaurant,Sit & Wonder,New York City,"688 Washington Ave, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Prospect Heights; Coffee shop
+Restaurant,Guevara's,New York City,"39 Clifton Pl, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clinton Hill; Vegan cafe
+Restaurant,Cheri's Bedstuy,New York City,"216 Malcolm X Blvd, Brooklyn, NY 11221",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bed-Stuy; Southern food
+Restaurant,Clementine Bakery,New York City,"395 Classon Ave, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clinton Hill; Vegan bakery
+Restaurant,The Good Batch,New York City,"936 Fulton St, Brooklyn, NY 11238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clinton Hill; Cookies and ice cream
+Bar,Putnam's Pub & Cooker,New York City,"419 Myrtle Ave, Brooklyn, NY 11205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clinton Hill; Pub
+Bar,FancyFree,New York City,"71 Lafayette Ave, Brooklyn, NY 11217",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fort Greene; Neighborhood bar
+Bar,Brooklyn Tap House,New York City,"590 Myrtle Ave, Brooklyn, NY 11205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clinton Hill; Beer bar
+Bar,Brooklyn Kura,New York City,"34 34th St, Brooklyn, NY 11232",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Sunset Park, Industry City; Sake brewery; Dogs outside only"
+Bar,Bk Backyard Bar,New York City,"151 Banker St, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greenpoint; Big outdoor bar; Open in season
+Bar,Brooklyn Brewery,New York City,"79 N 11th St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Williamsburg; Brewery; Guides disagree about dogs in the tasting room, so ask first"
+Restaurant,Sauced,New York City,"331 Bedford Ave, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Natural wine bar
+Bar,Pinkerton Wine Bar,New York City,"263 N 6th St, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Wine bar
+Restaurant,Gran Torino,New York City,"131 Berry St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Williamsburg; Italian
+Restaurant,Cafe Colette,New York City,"79 Berry St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; American brunch
+Restaurant,Tacocina,New York City,"25 River St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Williamsburg, in Domino Park; Tacos and margaritas; Near the Domino Park dog run"
+Restaurant,Ammazzacaffe,New York City,"702 Grand St, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,East Williamsburg; Italian
+Restaurant,Recette,New York City,"103 Havemeyer St, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; French; Covered tables
+Restaurant,Sunday in Brooklyn,New York City,"348 Wythe Ave, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Brunch; Heaters on cold nights
+Restaurant,Reunion,New York City,"544 Union Ave, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Israeli-style brunch
+Restaurant,Ten Hope,New York City,"10 Hope St, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Mediterranean
+Restaurant,Little Ruby's Williamsburg,New York City,"98 Berry St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Australian-style cafe
+Restaurant,Terasa North Ninth,New York City,"145 Bedford Ave, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Balkan and Mediterranean
+Bar,Teddy's Bar & Grill,New York City,"96 Berry St, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Historic tavern
+Bar,The Bedford,New York City,"110 Bedford Ave, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; American
+Bar,Kent Ale House,New York City,"51 Kent Ave, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Beer and pub food
+Restaurant,Xolo,New York City,"29 Dunham Pl, Brooklyn, NY 11249",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Mexican
+Restaurant,Motorino Williamsburg,New York City,"139 Broadway, Brooklyn, NY 11211",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Neapolitan pizza
+Bar,Vacations Bar and Rooftop,New York City,"321 Starr St, Brooklyn, NY 11237",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bushwick; Rooftop bar
+Restaurant,Ringolevio,New York City,"490 Humboldt St, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Williamsburg; Italian; Heated patio
+Restaurant,Bakeri Greenpoint,New York City,"105 Freeman St, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greenpoint; Bakery
+Bar,The Springs,New York City,"224 Franklin St, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Greenpoint; Bar with a large, colorful patio"
+Restaurant,Elder Greene,New York City,"160 Franklin St, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greenpoint; American brunch
+Restaurant,Radio Star,New York City,"13 Greenpoint Ave, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greenpoint; Cafe and bar near the waterfront
+Bar,The Richardson,New York City,"451 Graham Ave, Brooklyn, NY 11222",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Williamsburg; Cocktail bar; Partly covered patio
+Bar,Tradesman,New York City,"222 Bushwick Ave, Brooklyn, NY 11206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bushwick; Bar with a patio
+Restaurant,Roberta's,New York City,"261 Moore St, Brooklyn, NY 11206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bushwick; Wood-fired pizza
+Restaurant,The Brooklyn Firefly,New York City,"7003 3rd Ave, Brooklyn, NY 11209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bay Ridge; Pizza and a large patio
+Restaurant,Cebu Bar & Bistro,New York City,"8801 3rd Ave, Brooklyn, NY 11209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bay Ridge; American
+Restaurant,Paneantico Bakery Cafe,New York City,"9124 3rd Ave, Brooklyn, NY 11209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bay Ridge; Italian bakery and cafe
+Bar,Ruby's Bar & Grill,New York City,"1213 Boardwalk W, Brooklyn, NY 11224",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coney Island boardwalk; Beer and fried clams; Open in season
+Restaurant,Paul's Daughter,New York City,"1001 Boardwalk W, Brooklyn, NY 11224",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coney Island boardwalk; Seafood and burgers; Open in season
+Bar,Coney Island Brewery,New York City,"1904 Surf Ave, Brooklyn, NY 11224",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coney Island; Brewery
+Restaurant,Anable Basin Sailing Bar & Grill,New York City,"4-40 44th Dr, Long Island City, NY 11101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Waterfront tables with skyline views
+Bar,LIC Bar,New York City,"45-58 Vernon Blvd, Long Island City, NY 11101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hunters Point; Courtyard and live music
+Restaurant,American Brass,New York City,"2-01 50th Ave, Long Island City, NY 11101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hunters Point; American; Large waterfront patio
+Restaurant,Blend on the Water,New York City,"45-40 Center Blvd, Long Island City, NY 11109",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hunters Point; Latin American; Waterfront tables
+Bar,Gantry Bar & Kitchen,New York City,"47-02 Vernon Blvd, Long Island City, NY 11101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Hunters Point; Craft beer
+Restaurant,Jackson's Eatery Bar,New York City,"10-37 Jackson Ave, Long Island City, NY 11101",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Hunters Point; American
+Bar,Heart of Gold,New York City,"37-14 31st Ave, Astoria, NY 11103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood bar; Dogs in the backyard only
+Bar,The Bonnie,New York City,"29-12 23rd Ave, Astoria, NY 11105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ditmars; Gastropub with a covered garden
+Restaurant,Pig Beach BBQ Astoria,New York City,"35-37 36th St, Astoria, NY 11106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Barbecue; Covered outdoor seating
+Restaurant,Oliver's Astoria,New York City,"37-19 Broadway, Astoria, NY 11103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Burgers and craft beer
+Restaurant,Vesta Trattoria,New York City,"21-02 30th Ave, Astoria, NY 11102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian and wine
+Bar,Mosaic,New York City,"25-19 24th Ave, Astoria, NY 11102",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Cocktail bar
+Bar,Diamond Dogs,New York City,"34-04 31st Ave, Astoria, NY 11106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood bar
+Restaurant,Agnanti,New York City,"19-06 Ditmars Blvd, Astoria, NY 11105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Ditmars, by Astoria Park; Greek"
+Bar,Katch Astoria,New York City,"31-19 Newtown Ave, Astoria, NY 11102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sports bar; Has hosted Pups 'n Pints events
+Bar,SingleCut Beersmiths,New York City,"19-33 37th St, Astoria, NY 11105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery; Dogs outside only
+Restaurant,Queen's Room,New York City,"36-02 Ditmars Blvd, Astoria, NY 11105",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ditmars; Patio in season
+Restaurant,Madame Sou Sou,New York City,"31-05 33rd St, Astoria, NY 11106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,French-style cafe
+Bar,Nowadays,New York City,"56-06 Cooper Ave, Ridgewood, NY 11385",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large backyard with trees and picnic tables; Keep dogs on leash; Outdoor area open in season
+Restaurant,Hangar 11,New York City,"119-11 Metropolitan Ave, Kew Gardens, NY 11415",,,Dogs on the ALL-WEATHER patio: covered and heated,No,N/A,No,N/A,N/A,N/A,Bar and grill
+Bar,Austin's Ale House,New York City,"82-70 Austin St, Kew Gardens, NY 11415",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Patio in warm months
+Restaurant,Nick's Bistro,New York City,"104-20 Metropolitan Ave, Forest Hills, NY 11375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mediterranean
+Bar,Irish Cottage,New York City,"108-07 72nd Ave, Forest Hills, NY 11375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Irish pub
+Bar,Forest Hills Station House,New York City,"106-11 71st Ave, Forest Hills, NY 11375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Craft beer and whiskey
+Restaurant,Agora Taverna,New York City,"70-09 Austin St, Forest Hills, NY 11375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Greek
+Bar,Jack's Fire Dept,New York City,"39-46 Skillman Ave, Sunnyside, NY 11104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,American
+Restaurant,Kunst Coffee Haus,New York City,"212-08 41st Ave, Bayside, NY 11361",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee shop
+Bar,Bronx Alehouse,New York City,"216 W 238th St, Bronx, NY 10463",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kingsbridge; Craft beer and pub food
+Restaurant,An Beal Bocht Cafe,New York City,"445 W 238th St, Bronx, NY 10463",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Riverdale; Irish pub
+Restaurant,City Island Lobster House,New York City,"691 Bridge St, Bronx, NY 10464",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,City Island; Seafood on the water
+Restaurant,The Black Whale,New York City,"279 City Island Ave, Bronx, NY 10464",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,City Island; American; Front tables only
+Restaurant,Tony's Pier Restaurant,New York City,"1 City Island Ave, Bronx, NY 10464",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,City Island; Fried seafood at the end of the island
+Restaurant,Enzo's of Arthur Avenue,New York City,"2339 Arthur Ave, Bronx, NY 10458",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Belmont; Italian
+Restaurant,Mottley Kitchen,New York City,"402 E 140th St, Bronx, NY 10454",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mott Haven; Cafe; Dogs can come in while you order
+Restaurant,Archie's Tap & Table,New York City,"536 City Island Ave, Bronx, NY 10464",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,City Island; Gastropub
+Restaurant,Angelina's Ristorante,New York City,"399 Ellis St, Staten Island, NY 10307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tottenville; Italian on the waterfront
+Bar,Killmeyer's Old Bavaria Inn,New York City,"4254 Arthur Kill Rd, Staten Island, NY 10309",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Charleston; German beer garden; Dogs in spring and summer, call ahead"
+Restaurant,The Stone House at Clove Lakes,New York City,"1150 Clove Rd, Staten Island, NY 10301",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clove Lakes Park; American
+Restaurant,Ho'Brah Taco Joint,New York City,"412 Forest Ave, Staten Island, NY 10301",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tacos
+Restaurant,Ciro,New York City,"862 Huguenot Ave, Staten Island, NY 10312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Huguenot; Italian
+Restaurant,Americano Cafe,New York City,"7 Navy Pier Ct, Staten Island, NY 10304",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,Yes,N/A,Stapleton; Coffee shop that makes pup cups
+Restaurant,Harvest Cafe,New York City,"694 New Dorp Ln, Staten Island, NY 10306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,New Dorp; Breakfast and lunch
+Hotel,Kimpton Hotel Eventi,New York City,"851 Avenue of the Americas, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,Chelsea; Confirm the pet policy when booking
+Hotel,Kimpton Theta New York Times Square,New York City,"790 8th Ave, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,"Hell's Kitchen, near Times Square; Confirm the pet policy when booking"
+Hotel,"The Standard, East Village",New York City,"25 Cooper Sq, New York, NY 10003",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,East Village; Confirm the pet policy when booking
+Hotel,"The Standard, High Line",New York City,"848 Washington St, New York, NY 10014",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Meatpacking District; Confirm the pet policy when booking
+Hotel,The Roxy Hotel New York,New York City,"2 Avenue of the Americas, New York, NY 10013",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Up to 2 pets,Tribeca; Confirm the pet policy when booking
+Hotel,Soho Grand Hotel,New York City,"310 W Broadway, New York, NY 10013",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,SoHo; Has its own small dog park; Confirm the pet policy when booking
+Hotel,The Sherry-Netherland,New York City,"781 5th Ave, New York, NY 10022",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,"Upper East Side, across from Central Park; Confirm the pet policy when booking"
+Hotel,The Greenwich Hotel,New York City,"377 Greenwich St, New York, NY 10013",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Tribeca; Confirm the pet policy when booking
+Hotel,The Maritime Hotel,New York City,"363 W 16th St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Up to 2 dogs,Chelsea; Confirm the pet policy when booking
+Hotel,Nine Orchard,New York City,"9 Orchard St, New York, NY 10002",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Lower East Side; Confirm the pet policy when booking
+Hotel,The Plaza Hotel,New York City,"768 5th Ave, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,Dogs of any size; Ask about fees,"Midtown, at Central Park; Confirm the pet policy when booking"
+Hotel,Hotel Chelsea,New York City,"222 W 23rd St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 1 pet,Chelsea; Confirm the pet policy when booking
+Hotel,The Whitby Hotel,New York City,"18 W 56th St, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Midtown; Confirm the pet policy when booking
+Hotel,Club Quarters World Trade Center,New York City,"140 Washington St, New York, NY 10006",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 50 lb",Financial District; Confirm the pet policy when booking
+Hotel,Club Quarters Midtown Times Square,New York City,"40 W 45th St, New York, NY 10036",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 50 lb",Midtown; Confirm the pet policy when booking
+Hotel,The Ned NoMad,New York City,"1170 Broadway, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Up to 60 lb,NoMad; Confirm the pet policy when booking
+Hotel,The Bowery Hotel,New York City,"335 Bowery, New York, NY 10003",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Under 35 lb,East Village; Confirm the pet policy when booking
+Hotel,The Marlton Hotel,New York City,"5 W 8th St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Small dogs, about 25 to 30 lb",Greenwich Village; Confirm the pet policy when booking
+Hotel,Warren Street Hotel,New York City,"86 Warren St, New York, NY 10007",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Under 30 lb,Tribeca; Confirm the pet policy when booking
+Hotel,The Brooklyn Hotel,New York City,"1199 Atlantic Ave, Brooklyn, NY 11216",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 25 lb",Bed-Stuy; Confirm the pet policy when booking
+Hotel,Penny Williamsburg,New York City,"288 N 8th St, Brooklyn, NY 11215",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 75 lb",Williamsburg; Confirm the pet policy when booking
+Hotel,Aloft Long Island City,New York City,"27-45 Jackson Ave, Long Island City, NY 11101",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 1 dog up to 40 lb,Long Island City; Confirm the pet policy when booking
+Hotel,Red Roof PLUS Brooklyn 3rd Avenue,New York City,"687 3rd Ave, Brooklyn, NY 11232",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 1 dog up to 80 lb,Gowanus; Confirm the pet policy when booking
+Hotel,Loews Regency New York Hotel,New York City,"540 Park Ave, New York, NY 10065",,,Rooms,No,N/A,No,N/A,N/A,About $150 a stay,Upper East Side; Confirm the pet policy when booking
+Hotel,Virgin Hotels New York City,New York City,"1227 Broadway, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,"About $100 a stay; Up to 2 dogs, any size",NoMad; Confirm the pet policy when booking
+Hotel,The Mark Hotel,New York City,"25 E 77th St, New York, NY 10075",,,Rooms,No,N/A,No,N/A,N/A,About $250 a stay,Upper East Side; Confirm the pet policy when booking
+Hotel,The Carlyle,New York City,"35 E 76th St, New York, NY 10021",,,Rooms,No,N/A,No,N/A,N/A,"About $50 per pet per night; Up to 2 dogs, 25 lb",Upper East Side; Confirm the pet policy when booking
+Hotel,The Pierre,New York City,"2 E 61st St, New York, NY 10065",,,Rooms,No,N/A,No,N/A,N/A,About $75 a night; 1 dog up to 15 lb,Upper East Side; Confirm the pet policy when booking
+Hotel,The Gregorian New York,New York City,"42 W 35th St, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,About $50 plus a deposit; 1 dog up to 50 lb,Midtown; Confirm the pet policy when booking
+Hotel,Moxy NYC East Village,New York City,"112 E 11th St, New York, NY 10003",,,Rooms,No,N/A,No,N/A,N/A,"About $50 a day, up to $150; Up to 20 lb",East Village; Confirm the pet policy when booking
+Hotel,Walker Hotel Greenwich Village,New York City,"52 W 13th St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,About $100; Up to 50 lb,Greenwich Village; Confirm the pet policy when booking
+Hotel,The Wall Street Hotel,New York City,"88 Wall St, New York, NY 10005",,,Rooms,No,N/A,No,N/A,N/A,About $150; Any size,Financial District; Confirm the pet policy when booking
+Hotel,33 Seaport Hotel New York,New York City,"33 Peck Slip, New York, NY 10038",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet; Up to 2 pets,Seaport; Confirm the pet policy when booking
+Hotel,Gild Hall,New York City,"15 Gold St, New York, NY 10038",,,Rooms,No,N/A,No,N/A,N/A,"About $75; Up to 2 dogs, 75 lb combined",Financial District; Confirm the pet policy when booking
+Hotel,Hyatt Centric Wall Street New York,New York City,"75 Wall St, New York, NY 10005",,,Rooms,No,N/A,No,N/A,N/A,About $100,Financial District; Confirm the pet policy when booking
+Hotel,Aloft Manhattan Downtown Financial District,New York City,"49 Ann St, New York, NY 10038",,,Rooms,No,N/A,No,N/A,N/A,Up to 15 lb; Ask about fees,Financial District; Confirm the pet policy when booking
+Hotel,Smyth Tribeca,New York City,"85 W Broadway, New York, NY 10007",,,Rooms,No,N/A,No,N/A,N/A,About $150; Up to 60 lb,Tribeca; Confirm the pet policy when booking
+Hotel,The High Line Hotel,New York City,"180 10th Ave, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,About $100 a night,Chelsea; Confirm the pet policy when booking
+Hotel,The Moore,New York City,"300 W 22nd St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,About $50; Up to 30 lb,Chelsea; Confirm the pet policy when booking
+Hotel,Dream Downtown,New York City,"355 W 16th St, New York, NY 10011",,,Rooms,No,N/A,No,N/A,N/A,About $99; Up to 25 lb,Chelsea; Confirm the pet policy when booking
+Hotel,Ace Hotel New York,New York City,"20 W 29th St, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per pet per night; Up to 2 dogs, 25 lb",NoMad; Confirm the pet policy when booking
+Hotel,The Wallace Hotel,New York City,"242 W 76th St, New York, NY 10023",,,Rooms,No,N/A,No,N/A,N/A,"About $95; Up to 2 dogs, 80 lb",Upper West Side; Confirm the pet policy when booking
+Hotel,Arthouse Hotel New York City,New York City,"222 W 77th St, New York, NY 10024",,,Rooms,No,N/A,No,N/A,N/A,About $100; Under 75 lb,Upper West Side; Confirm the pet policy when booking
+Hotel,voco The Franklin New York,New York City,"164 E 87th St, New York, NY 10128",,,Rooms,No,N/A,No,N/A,N/A,Up to 30 lb; Ask about fees,Upper East Side; Confirm the pet policy when booking
+Hotel,NoMo SoHo,New York City,"9 Crosby St, New York, NY 10013",,,Rooms,No,N/A,No,N/A,N/A,About $100 to $200; 1 dog up to 40 lb,SoHo; Confirm the pet policy when booking
+Hotel,Hilton Garden Inn New York Midtown East,New York City,"206 E 52nd St, New York, NY 10022",,,Rooms,No,N/A,No,N/A,N/A,"About $75 to $125; Up to 2 dogs, 75 lb",Midtown East; Confirm the pet policy when booking
+Hotel,Courtyard New York Manhattan Central Park,New York City,"1717 Broadway, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,About $100; Up to 25 lb,Midtown; Confirm the pet policy when booking
+Hotel,Sheraton New York Times Square Hotel,New York City,"811 7th Ave, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,About $75; 1 dog up to 40 lb,Midtown; Confirm the pet policy when booking
+Hotel,Ameritania at Times Square,New York City,"230 W 54th St, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,"About $50 a night; Up to 2 dogs, 50 lb",Midtown; Confirm the pet policy when booking
+Hotel,The William Vale,New York City,"111 N 12th St, Brooklyn, NY 11249",,,Rooms,No,N/A,No,N/A,N/A,"Fee applies; Up to 2 dogs, 50 lb",Williamsburg; Confirm the pet policy when booking
+Hotel,Hampton Inn Brooklyn Downtown,New York City,"125 Flatbush Ave Ext, Brooklyn, NY 11201",,,Rooms,No,N/A,No,N/A,N/A,About $50 to $75; Up to 75 lb,Downtown Brooklyn; Confirm the pet policy when booking
+Hotel,Boro Hotel,New York City,"38-28 27th St, Long Island City, NY 11101",,,Rooms,No,N/A,No,N/A,N/A,About $100 plus a deposit; Up to 50 lb,Long Island City; Confirm the pet policy when booking
+Hotel,Courtyard Long Island City New York Manhattan View,New York City,"29-15 Queens Plaza N, Long Island City, NY 11101",,,Rooms,No,N/A,No,N/A,N/A,"About $100; Up to 2 dogs, any size",Long Island City; Confirm the pet policy when booking
+Hotel,Hilton Garden Inn Long Island City New York,New York City,"29-21 41st Ave, Long Island City, NY 11101",,,Rooms,No,N/A,No,N/A,N/A,About $75 to $125; Up to 25 lb,Long Island City; Confirm the pet policy when booking
+Hotel,Crosby Street Hotel,New York City,"79 Crosby St, New York, NY 10012",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,SoHo; Confirm the pet policy when booking
+Hotel,The Beekman,New York City,"123 Nassau St, New York, NY 10038",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Financial District; Confirm the pet policy when booking
+Hotel,Four Seasons Hotel New York Downtown,New York City,"27 Barclay St, New York, NY 10007",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Tribeca; Confirm the pet policy when booking
+Hotel,Hotel Fouquet's New York,New York City,"456 Greenwich St, New York, NY 10013",,,Rooms,No,N/A,No,N/A,N/A,Small dogs; Ask about fees,Tribeca; Confirm the pet policy when booking
+Hotel,The Empire Hotel,New York City,"44 W 63rd St, New York, NY 10023",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Lincoln Square; Confirm the pet policy when booking
+Hotel,Mandarin Oriental New York,New York City,"80 Columbus Cir, New York, NY 10023",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Columbus Circle; Confirm the pet policy when booking
+Hotel,Wythe Hotel,New York City,"80 Wythe Ave, Brooklyn, NY 11249",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Williamsburg; Confirm the pet policy when booking
+Hotel,1 Hotel Central Park,New York City,"1414 Avenue of the Americas, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,"Midtown, near Central Park; Confirm the pet policy when booking"
+Hotel,Thompson Central Park New York,New York City,"119 W 56th St, New York, NY 10019",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,"Midtown, near Central Park; Confirm the pet policy when booking"
+Hotel,Pendry Manhattan West,New York City,"438 W 33rd St, New York, NY 10001",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Manhattan West; Confirm the pet policy when booking
+Hotel,Arlo Midtown,New York City,"351 W 38th St, New York, NY 10018",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Midtown; Confirm the pet policy when booking
+Hotel,Hotel Indigo NYC Financial District,New York City,"50 Trinity Pl, New York, NY 10006",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Financial District; Confirm the pet policy when booking
+Hotel,Hyatt Grand Central New York,New York City,"109 E 42nd St, New York, NY 10017",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Midtown East; Confirm the pet policy when booking
+Hotel,The New York EDITION,New York City,"5 Madison Ave, New York, NY 10010",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Flatiron; Confirm the pet policy when booking
+Hotel,EVEN Hotel New York Midtown East,New York City,"221 E 44th St, New York, NY 10017",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Midtown East; Confirm the pet policy when booking

@@ -2853,3 +2853,408 @@ Hotel,Residence Inn Glendale-Peoria,Phoenix,"8435 W Paradise Ln, Peoria, AZ 8538
 Hotel,Motel 6 Glendale,Phoenix,"7116 N 59th Ave, Glendale, AZ 85301",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 40 pounds max; Confirm when booking,Near historic downtown Glendale
 Hotel,Comfort Suites Glendale State Farm Stadium,Phoenix,"9824 W Camelback Rd, Glendale, AZ 85305",,,Rooms,No,N/A,No,N/A,N/A,About $25; 50 pounds max; Confirm when booking,Near the stadium
 Hotel,Tru by Hilton Phoenix Glendale Westgate,Phoenix,"6610 N 95th Ave, Glendale, AZ 85305",,,Rooms,No,N/A,No,N/A,N/A,About $75; 75 pounds max; Confirm when booking,Walk to Westgate and Tanger Outlets
+Bar,Community Beer Company,Dallas-Fort Worth,"3110 Commonwealth Dr, Dallas, TX 75247",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Design District; Big brewery taproom and beer garden; Ask at the door, because Texas law only covers dogs on patios"
+Bar,ODD Muse Brewing Company,Dallas-Fort Worth,"4488 Spring Valley Rd, Farmers Branch, TX 75244",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Farmers Branch; Brewery taproom; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Pegasus City Brewery Downtown,Dallas-Fort Worth,"1508 Commerce St, Dallas, TX 75201",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Downtown; Brewpub in an old downtown building; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Pegasus City Brewery Design District,Dallas-Fort Worth,"2222 Vantage St, Dallas, TX 75207",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Design District; Brewery taproom; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Hop & Sting Brewing,Dallas-Fort Worth,"906 Jean St, Grapevine, TX 76051",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Grapevine; Brewery taproom near Main Street; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Rollertown Beerworks,Dallas-Fort Worth,"412 N Oklahoma Dr, Celina, TX 75009",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Celina; Brewery with a big yard; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Second Rodeo Brewing,Dallas-Fort Worth,"122 E Exchange Ave, Fort Worth, TX 76164",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Fort Worth Stockyards; Brewery in Mule Alley with live music; Ask at the door, because Texas law only covers dogs on patios"
+Bar,3 Nations Brewing,Dallas-Fort Worth,"1033 Vandergriff Dr, Carrollton, TX 75006",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Carrollton; Brewery taproom; Patio has coolers, misters and fans; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,"Black Sheep Coffee (Preston Rd, Plano)",Dallas-Fort Worth,"1501 Preston Rd, Plano, TX 75093",,,"Dogs welcome INDOORS and on the patio, on leash",Yes - dog menu with Puppyccinos,N/A,No,N/A,N/A,N/A,"Plano; Coffee shop; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Flying Horse Cafe,Dallas-Fort Worth,"1401 Commerce St, Dallas, TX 75201",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Downtown; Cafe in the Magnolia hotel building; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Hoochies,Dallas-Fort Worth,"214 E Hickory St, Denton, TX 76201",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Denton; Seafood near the square; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Native Coffee Co. (Dallas),Dallas-Fort Worth,"4319 Alpha Rd, Dallas, TX 75244",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"North Dallas; Coffee shop; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Houndstooth Coffee (Henderson),Dallas-Fort Worth,"1900 N Henderson Ave, Dallas, TX 75206",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Knox-Henderson; Coffee shop; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Houndstooth Coffee (Sylvan Thirty),Dallas-Fort Worth,"1878 Sylvan Ave, Dallas, TX 75208",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"West Dallas; Coffee shop; Ask at the door, because Texas law only covers dogs on patios"
+Bar,The Kava Bar Oak Cliff,Dallas-Fort Worth,"337 W Jefferson Blvd, Dallas, TX 75208",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Oak Cliff; Kava and tea bar, no alcohol; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Roots Coffeehouse (Bryan Ave),Dallas-Fort Worth,"400 Bryan Ave, Fort Worth, TX 76104",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Near Southside; Coffee shop; Dogs can come in while you order, then sit on the patio; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Fairgrounds Craft Coffee & Tea (Dallas),Dallas-Fort Worth,"4514 Cole Ave, Dallas, TX 75205",,,"Dogs welcome INDOORS and on the patio, on leash",Yes - pup cups,N/A,No,N/A,N/A,N/A,"Knox; Coffee and tea; Dogs can come in while you order, then sit on the patio; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Goodfriend Beer Garden & Burger House,Dallas-Fort Worth,"1154 Peavy Rd, Dallas, TX 75218",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Burgers and craft beer
+Bar,Lee Harvey's,Dallas-Fort Worth,"1807 Gould St, Dallas, TX 75215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Cedars; Dive bar with a huge yard and fire pits
+Bar,Cold Beer Company,Dallas-Fort Worth,"3600 Main St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Bar with outdoor heaters
+Bar,Truck Yard (Lower Greenville),Dallas-Fort Worth,"5624 Sears St, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lower Greenville; Outdoor beer garden with food trucks and a treehouse bar
+Bar,Truck Yard (The Colony),Dallas-Fort Worth,"5959 Grove Ln, The Colony, TX 75056",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grandscape; Outdoor beer garden with food trucks
+Bar,Truck Yard (Fort Worth Alliance),Dallas-Fort Worth,"3101 Prairie Vista Dr, Fort Worth, TX 76177",,,Dogs on the ALL-WEATHER patio: part covered and heated,No,N/A,No,N/A,N/A,N/A,Alliance; Beer garden with food trucks
+Bar,Katy Trail Ice House,Dallas-Fort Worth,"3127 Routh St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Beer garden right on the Katy Trail
+Bar,Katy Trail Ice House Outpost,Dallas-Fort Worth,"4700 W Park Blvd, Plano, TX 75093",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plano; Beer garden and barbecue
+Bar,Four Corners Brewing Co.,Dallas-Fort Worth,"1311 S Ervay St, Dallas, TX 75215",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,The Cedars; Brewery and taproom
+Bar,Vector Brewing,Dallas-Fort Worth,"9850 Walnut Hill Ln, Dallas, TX 75238",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lake Highlands; Brewery with pizza
+Bar,White Rock Alehouse & Brewery,Dallas-Fort Worth,"7331 Gaston Ave, Dallas, TX 75214",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Brewpub near White Rock Lake
+Bar,Oak Highlands Brewery,Dallas-Fort Worth,"500 Lockwood Dr, Richardson, TX 75080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Richardson; Brewery taproom
+Bar,Celestial Beerworks,Dallas-Fort Worth,"2530 Butler St, Dallas, TX 75235",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Medical District; Space-themed brewery
+Bar,Trinity Cider,Dallas-Fort Worth,"2721 Main St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Cider taproom
+Bar,Peticolas Brewing Company,Dallas-Fort Worth,"1301 Pace St, Dallas, TX 75207",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Design District; Brewery taproom
+Bar,Manhattan Project Beer Company,Dallas-Fort Worth,"2215 Sulphur St, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"West Dallas; Brewery, coffee and food; Patio is heated in winter"
+Bar,On Rotation,Dallas-Fort Worth,"7701 Lemmon Ave, Dallas, TX 75209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Love Field; Brewery and taproom; Patio is heated in winter
+Bar,Deep Ellum Brewing Taproom,Dallas-Fort Worth,"2823 St Louis St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Brewery taproom
+Bar,Armoury D.E.,Dallas-Fort Worth,"2714 Elm St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Cocktail bar and kitchen
+Restaurant,AllGood Cafe,Dallas-Fort Worth,"2934 Main St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Diner breakfast and live music
+Bar,Life's Good Bar & Grill,Dallas-Fort Worth,"3619 Greenville Ave, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lower Greenville; Neighborhood bar
+Bar,Uptown Pub,Dallas-Fort Worth,"3605 McKinney Ave, Dallas, TX 75204",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Neighborhood pub
+Bar,Bowlounge (Dallas),Dallas-Fort Worth,"167 Turtle Creek Blvd, Dallas, TX 75207",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Design District; Bowling, burgers and beer"
+Bar,Barcadia (Dallas),Dallas-Fort Worth,"1917 N Henderson Ave, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Knox-Henderson; Arcade bar and grill
+Restaurant,Roy G's,Dallas-Fort Worth,"4001 Cedar Springs Rd, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Brunch and cocktails
+Restaurant,Cane Rosso (Deep Ellum),Dallas-Fort Worth,"2612 Commerce St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Wood-fired pizza
+Restaurant,Taqueria La Ventana (McKinney Ave),Dallas-Fort Worth,"1611 McKinney Ave, Dallas, TX 75202",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Street tacos
+Restaurant,Hunky's (Cedar Springs),Dallas-Fort Worth,"3930 Cedar Springs Rd, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Burgers and shakes
+Restaurant,Hunky's (Bishop Arts),Dallas-Fort Worth,"321 N Bishop Ave, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bishop Arts; Burgers and shakes
+Restaurant,Rodeo Goat (Dallas),Dallas-Fort Worth,"1926 Market Center Blvd, Dallas, TX 75207",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Design District; Burgers
+Restaurant,Rodeo Goat (Arlington),Dallas-Fort Worth,"333 E Division St, Arlington, TX 76011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Arlington; Burgers
+Restaurant,Chelsea Corner,Dallas-Fort Worth,"4830 McKinney Ave, Dallas, TX 75205",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Knox; Bar food on a big patio
+Restaurant,Las Palmas Tex-Mex,Dallas-Fort Worth,"2708 Routh St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Tex-Mex
+Restaurant,Terry Black's Barbecue (Dallas),Dallas-Fort Worth,"3025 Main St, Dallas, TX 75226",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Texas barbecue
+Restaurant,Bird Bakery (Highland Park),Dallas-Fort Worth,"7A Highland Park Village, Highland Park, TX 75205",,,"Inside + outside, dogs on the patio",Yes - pupcakes,N/A,No,N/A,N/A,N/A,Highland Park Village; Bakery and lunch
+Restaurant,José,Dallas-Fort Worth,"4931 W Lovers Ln, Dallas, TX 75209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Cities; Mexican
+Bar,Jaxon Beer Garden,Dallas-Fort Worth,"311 S Akard St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown; Beer garden in the AT&T Discovery District
+Bar,Backyard Dallas,Dallas-Fort Worth,"505 N Good Latimer Expy, Dallas, TX 75204",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Deep Ellum; Outdoor bar and games
+Restaurant,The Porch,Dallas-Fort Worth,"2912 N Henderson Ave, Dallas, TX 75206",,,"Dogs on the ALL-WEATHER patio: described as all-weather, so it is usable most of the year",No,N/A,No,N/A,N/A,N/A,Knox-Henderson; American comfort food
+Restaurant,Henry's Majestic,Dallas-Fort Worth,"4900 McKinney Ave, Dallas, TX 75205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Knox; American; Patio is heated in winter
+Restaurant,HG Sply Co. (Greenville Ave),Dallas-Fort Worth,"2008 Greenville Ave, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lower Greenville; Healthy bowls and a rooftop
+Bar,Inwood Tavern,Dallas-Fort Worth,"7717 Inwood Rd, Dallas, TX 75209",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Cities; Neighborhood tavern
+Restaurant,Matt's Rancho Martinez (Dallas),Dallas-Fort Worth,"1904 Skillman St, Dallas, TX 75214",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Lakewood; Tex-Mex
+Restaurant,Loro (Addison),Dallas-Fort Worth,"14999 Montfort Dr, Dallas, TX 75254",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Addison area; Asian smokehouse
+Restaurant,Pizzana (Knox),Dallas-Fort Worth,"3219 Knox St, Dallas, TX 75205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Knox; Pizza
+Restaurant,Paradiso,Dallas-Fort Worth,"308 N Bishop Ave, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bishop Arts; Mediterranean with a garden patio
+Restaurant,Smoky Rose,Dallas-Fort Worth,"8602 Garland Rd, Dallas, TX 75218",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Barbecue across from the Arboretum
+Restaurant,Garden Cafe,Dallas-Fort Worth,"5310 Junius St, Dallas, TX 75214",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Breakfast and lunch from its own garden
+Bar,Rebel & Rose,Dallas-Fort Worth,"2916 McKinney Ave, Dallas, TX 75204",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Neighborhood bar
+Restaurant,Birdie's Eastside,Dallas-Fort Worth,"6221 E Mockingbird Ln, Dallas, TX 75214",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Chicken and cocktails with a big yard
+Restaurant,The Chef's Grind,Dallas-Fort Worth,"5804 Windhaven Pkwy, The Colony, TX 75056",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"The Colony; Food and drinks at The Shacks, which has a dog park"
+Restaurant,Nova (Dallas),Dallas-Fort Worth,"1417 W Davis St, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Cliff; Gastropub
+Restaurant,La Reunion,Dallas-Fort Worth,"229 N Bishop Ave, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bishop Arts; Coffee and cocktails
+Restaurant,The Wild Detectives,Dallas-Fort Worth,"314 W Eighth St, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Bishop Arts; Bookstore, coffee and bar with a backyard"
+Restaurant,Davis Street Espresso,Dallas-Fort Worth,"819 W Davis St, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Cliff; Coffee shop
+Restaurant,Opening Bell Coffee,Dallas-Fort Worth,"1409 Botham Jean Blvd, Dallas, TX 75215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Cedars; Coffee and live music
+Restaurant,Union Coffee (Cedar Springs),Dallas-Fort Worth,"3705 Cedar Springs Rd, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Coffee shop
+Restaurant,La La Land Kind Cafe (Lower Greenville),Dallas-Fort Worth,"5626 Bell Ave, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Lower Greenville; Coffee shop
+Restaurant,La La Land Kind Cafe (Oak Lawn),Dallas-Fort Worth,"3330 Oak Lawn Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Oak Lawn; Coffee shop
+Restaurant,Ascension Coffee (White Rock),Dallas-Fort Worth,"9353 Garland Rd, Dallas, TX 75218",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Dallas; Coffee and brunch
+Restaurant,Full City Rooster,Dallas-Fort Worth,"1810 S Akard St, Dallas, TX 75215",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Cedars; Coffee roaster
+Restaurant,Soirée Coffee Bar,Dallas-Fort Worth,"320 Singleton Blvd, Dallas, TX 75212",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Trinity Groves; Coffee and cocktails; Leash hooks outside
+Restaurant,Escondido Tex-Mex (Preston Royal),Dallas-Fort Worth,"5950 Royal Ln, Dallas, TX 75230",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Preston Hollow; Tex-Mex; Patio is heated in winter and cooled in summer
+Restaurant,Rusty Taco (Greenville Ave),Dallas-Fort Worth,"4802 Greenville Ave, Dallas, TX 75206",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper Greenville; Tacos
+Restaurant,Campuzano Mexican Food (Oak Lawn),Dallas-Fort Worth,"2618 Oak Lawn Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Mexican
+Restaurant,Mattito's (Oak Lawn),Dallas-Fort Worth,"3102 Oak Lawn Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Tex-Mex
+Restaurant,Mattito's (Flower Mound),Dallas-Fort Worth,"2945 Long Prairie Rd, Flower Mound, TX 75022",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Flower Mound; Tex-Mex
+Restaurant,Taco y Vino,Dallas-Fort Worth,"213 W Eighth St, Dallas, TX 75208",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bishop Arts; Tacos and wine
+Restaurant,Ojeda's (Maple Ave),Dallas-Fort Worth,"4617 Maple Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Tex-Mex
+Restaurant,Taverna (Dallas),Dallas-Fort Worth,"3312 Knox St, Dallas, TX 75205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Knox; Italian
+Restaurant,Italia Express (Cedar Springs),Dallas-Fort Worth,"4000 Cedar Springs Rd, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Pizza and pasta
+Restaurant,Eatzi's Market & Bakery (Oak Lawn),Dallas-Fort Worth,"3403 Oak Lawn Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Prepared food and bakery with outdoor tables
+Restaurant,Hopdoddy Burger Bar (Uptown Dallas),Dallas-Fort Worth,"3227 McKinney Ave, Dallas, TX 75204",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Uptown; Burgers
+Restaurant,Shake Shack (Uptown Dallas),Dallas-Fort Worth,"2500 N Pearl St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",Yes - dog treats,N/A,No,N/A,N/A,N/A,Uptown; Burgers
+Restaurant,Burger House (Hillcrest),Dallas-Fort Worth,"6913 Hillcrest Ave, Dallas, TX 75205",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Park Cities; Burgers
+Restaurant,Rockfish Seafood Grill (Campbell Rd),Dallas-Fort Worth,"7639 Campbell Rd, Dallas, TX 75248",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Far North Dallas; Seafood
+Restaurant,Two Podners (Fair Park),Dallas-Fort Worth,"1441 Robert B Cullum Blvd, Dallas, TX 75210",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fair Park; Barbecue
+Restaurant,Ida Claire,Dallas-Fort Worth,"5001 Belt Line Rd, Dallas, TX 75254",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Addison area; Southern brunch
+Restaurant,"Snooze, an A.M. Eatery (Oak Lawn)",Dallas-Fort Worth,"3211 Oak Lawn Ave, Dallas, TX 75219",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oak Lawn; Breakfast
+Restaurant,"Snooze, an A.M. Eatery (Fort Worth)",Dallas-Fort Worth,"2150 W 7th St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Breakfast
+Restaurant,Yolk (One Arts Plaza),Dallas-Fort Worth,"1722 Routh St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Arts District; Breakfast
+Restaurant,Maple Landing,Dallas-Fort Worth,"5855 Maple Ave, Dallas, TX 75235",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Medical District; Neighborhood kitchen and bar
+Restaurant,Weekend Coffee,Dallas-Fort Worth,"1511 Commerce St, Dallas, TX 75201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown; Coffee at The Joule hotel
+Restaurant,Funny Library Coffee Shop,Dallas-Fort Worth,"1445 Turtle Creek Blvd, Dallas, TX 75207",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Design District; Coffee at Virgin Hotels Dallas
+Bar,HopFusion Ale Works,Dallas-Fort Worth,"200 E Broadway Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Brewery taproom
+Bar,Fort Brewery & Pizza,Dallas-Fort Worth,"2737 Tillar St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",Yes - dog menu,Covered,No,Yes,N/A,N/A,West 7th; Brewery and pizza
+Bar,Martin House Brewing Company,Dallas-Fort Worth,"220 S Sylvania Ave, Fort Worth, TX 76111",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Riverside; Brewery taproom
+Bar,Old Texas Brewing Company (Burleson),Dallas-Fort Worth,"112 W Ellison St, Burleson, TX 76028",,,"Inside + outside, dogs on the patio",Yes - dog menu,Covered,No,N/A,N/A,N/A,Burleson; Brewpub
+Bar,Wild Acre Restaurant & Beer Garden,Dallas-Fort Worth,"1734 E El Paso St, Fort Worth, TX 76102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Downtown; Brewery restaurant and beer garden
+Bar,Maple Branch Craft Brewery,Dallas-Fort Worth,"2628 Whitmore St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Brewery
+Bar,Flying Saucer (Fort Worth),Dallas-Fort Worth,"111 E 3rd St, Fort Worth, TX 76102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sundance Square; Beer bar
+Bar,BoomerJack's Grill (West 7th),Dallas-Fort Worth,"2600 W 7th St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Sports bar
+Bar,The Bearded Lady,Dallas-Fort Worth,"300 S Main St, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Craft beer and burgers
+Bar,Ye Olde Bull & Bush,Dallas-Fort Worth,"2300 Montgomery St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cultural District; British pub
+Bar,Proper,Dallas-Fort Worth,"409 W Magnolia Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Cocktail bar
+Restaurant,Woodshed Smokehouse,Dallas-Fort Worth,"3201 Riverfront Dr, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,On the Trinity Trails; Smokehouse by the river
+Restaurant,Riscky's BBQ (Stockyards),Dallas-Fort Worth,"140 E Exchange Ave, Fort Worth, TX 76164",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fort Worth Stockyards; Barbecue
+Restaurant,Tia's On The Bluff,Dallas-Fort Worth,"1301 E Bluff St, Fort Worth, TX 76102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Downtown; Tex-Mex
+Bar,Chimy's (Fort Worth),Dallas-Fort Worth,"1053 Foch St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Tex-Mex and margaritas
+Restaurant,Chuy's (Fort Worth),Dallas-Fort Worth,"2401 W 7th St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Tex-Mex
+Restaurant,Urban Egg (Fort Worth),Dallas-Fort Worth,"2828 N Tarrant Pkwy, Fort Worth, TX 76177",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Alliance; Breakfast; Covered patio with fans
+Restaurant,Hash Kitchen (Fort Worth),Dallas-Fort Worth,"3240 Tracewood Way, Fort Worth, TX 76177",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Alliance; Brunch
+Restaurant,First Watch (Camp Bowie),Dallas-Fort Worth,"6333 Camp Bowie Blvd, Fort Worth, TX 76116",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Fort Worth; Breakfast
+Restaurant,Coffee Folk,Dallas-Fort Worth,"4147 Meadowbrook Dr, Fort Worth, TX 76103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Fort Worth; Coffee shop
+Restaurant,MELT Ice Creams (Magnolia),Dallas-Fort Worth,"1201 W Magnolia Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Ice cream
+Bar,Kent & Co. Wines,Dallas-Fort Worth,"1101 W Magnolia Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Wine bar
+Bar,Magnolia Motor Lounge,Dallas-Fort Worth,"3005 Morton St, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Bar with live music
+Restaurant,Maggie's R&R,Dallas-Fort Worth,"1264 W Magnolia Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Bar and kitchen
+Bar,Rogers Roundhouse,Dallas-Fort Worth,"1616 Rogers Rd, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near the Trinity Trails; Bar and food
+Restaurant,Shaw's Patio Bar & Grill,Dallas-Fort Worth,"1051 W Magnolia Ave, Fort Worth, TX 76104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Southside; Burgers
+Restaurant,Press Cafe (Fort Worth),Dallas-Fort Worth,"4801 Edwards Ranch Rd, Fort Worth, TX 76109",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,On the Trinity Trails; Cafe at the Clearfork trailhead
+Bar,Birdie's Social Club,Dallas-Fort Worth,"2735 W 5th St, Fort Worth, TX 76110",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West 7th; Outdoor bar and kitchen
+Bar,T&P Tavern,Dallas-Fort Worth,"221 W Lancaster Ave, Fort Worth, TX 76102",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Downtown; Tavern in the old train station
+Restaurant,Quince Riverside,Dallas-Fort Worth,"1701 River Run, Fort Worth, TX 76107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,On the Trinity River; Restaurant on the river
+Bar,Cowtown Brewing Company,Dallas-Fort Worth,"1301 E Belknap St, Fort Worth, TX 76102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Downtown; Brewery and barbecue
+Restaurant,Mexican Sugar (Plano),Dallas-Fort Worth,"7501 Lone Star Dr, Plano, TX 75024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Legacy West; Latin
+Restaurant,Whiskey Cake (Plano),Dallas-Fort Worth,"3601 Dallas Pkwy, Plano, TX 75093",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plano; Farm-to-table and whiskey
+Restaurant,Saltgrass Steak House (Plano),Dallas-Fort Worth,"3000 Dallas Pkwy, Plano, TX 75093",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plano; Steaks
+Restaurant,Sambuca 360,Dallas-Fort Worth,"7200 Bishop Rd, Plano, TX 75024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Shops at Legacy; Dinner and live music
+Bar,Holy Grail Pub,Dallas-Fort Worth,"8240 Preston Rd, Plano, TX 75024",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plano; Craft beer pub
+Restaurant,Bavarian Grill,Dallas-Fort Worth,"221 W Parker Rd, Plano, TX 75023",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Plano; German with a beer garden
+Restaurant,Handel's Ice Cream (McKinney),Dallas-Fort Worth,"4700 Eldorado Pkwy, McKinney, TX 75070",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,McKinney; Ice cream
+Bar,The Londoner Pub Addison,Dallas-Fort Worth,"14930 Midway Rd, Addison, TX 75001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Addison; British pub
+Bar,Sidecar Social (Frisco),Dallas-Fort Worth,"6770 Winning Dr, Frisco, TX 75034",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,"The Star; Games, food and drinks"
+Restaurant,Newk's Eatery (Frisco),Dallas-Fort Worth,"6750 Gaylord Pkwy, Frisco, TX 75034",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Frisco; Sandwiches and salads
+Restaurant,"Fuzzy's Taco Shop (Preston Rd, Frisco)",Dallas-Fort Worth,"2930 Preston Rd, Frisco, TX 75034",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Frisco; Tacos
+Bar,Frisco Rail Yard,Dallas-Fort Worth,"9040 First St, Frisco, TX 75033",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Frisco; Outdoor food trucks and bar
+Bar,Three Empires Brewing,Dallas-Fort Worth,"6990 Main St, Frisco, TX 75033",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Frisco; Brewery taproom
+Restaurant,Edoko Sushi & Robata (Frisco),Dallas-Fort Worth,"5490 TX-121, Frisco, TX 75034",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Frisco; Sushi
+Restaurant,Lazy Dog Restaurant & Bar (Plano),Dallas-Fort Worth,"8401 Preston Rd, Plano, TX 75024",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Plano; American
+Restaurant,Lazy Dog Restaurant & Bar (Arlington),Dallas-Fort Worth,"241 E Interstate 20, Arlington, TX 76018",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Arlington; American
+Restaurant,Lazy Dog Restaurant & Bar (Garland),Dallas-Fort Worth,"5180 N President George Bush Hwy, Garland, TX 75040",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Garland; American
+Restaurant,Lazy Dog Restaurant & Bar (Euless),Dallas-Fort Worth,"2521 State Highway 121, Euless, TX 76039",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Euless; American
+Bar,The Yard (McKinney),Dallas-Fort Worth,"107 S Church St, McKinney, TX 75069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown McKinney; Bar and kitchen with lawn games
+Bar,TUPPS Brewery,Dallas-Fort Worth,"402 E Louisiana St, McKinney, TX 75069",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown McKinney; Brewery with a big lawn
+Restaurant,Maple Street Biscuit Company (Eldorado Pkwy),Dallas-Fort Worth,"8801 Eldorado Pkwy, McKinney, TX 75070",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,McKinney; Biscuit breakfasts
+Restaurant,Torchy's Tacos (McKinney),Dallas-Fort Worth,"4040 W University Dr, McKinney, TX 75071",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,McKinney; Tacos
+Bar,Armor Brewing Co.,Dallas-Fort Worth,"9 Prestige Cir, Allen, TX 75002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Allen; Brewery taproom
+Bar,Bar Louie (Allen),Dallas-Fort Worth,"190 E Stacy Rd, Allen, TX 75002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Village at Allen; Bar and grill
+Restaurant,The Fifth,Dallas-Fort Worth,"2701 Custer Pkwy, Richardson, TX 75080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Richardson; Patio grill
+Bar,Four Bullets Brewery,Dallas-Fort Worth,"640 N Interurban St, Richardson, TX 75081",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Richardson; Brewery taproom
+Restaurant,Shady's Burgers & Brewhaha (Richardson),Dallas-Fort Worth,"2701 Custer Pkwy, Richardson, TX 75080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Richardson; Burgers
+Restaurant,Bella Flan,Dallas-Fort Worth,"819 W Arapaho Rd, Richardson, TX 75080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Richardson; Cafe and flan
+Restaurant,Chuy's (Addison),Dallas-Fort Worth,"4440 Belt Line Rd, Addison, TX 75001",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Addison; Tex-Mex
+Restaurant,Bacci's Pizza & Pasta (Carrollton),Dallas-Fort Worth,"3220 E Hebron Pkwy, Carrollton, TX 75007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Carrollton; Pizza
+Bar,Lakewood Brewing Company,Dallas-Fort Worth,"2302 Executive Dr, Garland, TX 75041",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Garland; Brewery taproom
+Restaurant,Intrinsic Smokehouse & Brewery,Dallas-Fort Worth,"509 W State St, Garland, TX 75040",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown Garland; Barbecue and beer
+Restaurant,Bin 303,Dallas-Fort Worth,"105 Olive St, Rockwall, TX 75087",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rockwall; American in an old house
+Bar,Siren Rock Brewing Company,Dallas-Fort Worth,"310 S Goliad St, Rockwall, TX 75087",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rockwall; Brewery
+Restaurant,Campisi's (Rockwall),Dallas-Fort Worth,"2115 Summer Lee Dr, Rockwall, TX 75032",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rockwall Harbor; Pizza and Italian
+Restaurant,Farina's Winery & Cafe,Dallas-Fort Worth,"420 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Wine and Italian food
+Bar,Bull Lion Winery,Dallas-Fort Worth,"150 W College St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Winery; Patio is heated in winter
+Bar,Cross Timbers Winery,Dallas-Fort Worth,"805 N Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Winery in an old farmhouse
+Bar,Wine Fusion Winery,Dallas-Fort Worth,"603 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Winery
+Restaurant,Tolbert's Restaurant & Chili Parlor,Dallas-Fort Worth,"423 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Texas chili and live music
+Bar,Flips Patio Grill (Grapevine),Dallas-Fort Worth,"415 W State Hwy 114, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Bar and grill
+Restaurant,AJ's On Main,Dallas-Fort Worth,"651 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Comfort food
+Bar,Willhoite's Restaurant,Dallas-Fort Worth,"432 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Bar and grill
+Bar,3 Barrels Grapevine,Dallas-Fort Worth,"1200 William D Tate Ave, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Beer garden
+Restaurant,Del Frisco's Grille (Southlake),Dallas-Fort Worth,"1200 E Southlake Blvd, Southlake, TX 76092",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Southlake; American
+Restaurant,33 Peaks Cafe,Dallas-Fort Worth,"1901 W Southlake Blvd, Southlake, TX 76092",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Southlake; Cafe
+Bar,The Tipsy Oak,Dallas-Fort Worth,"301 E Front St, Arlington, TX 76011",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown Arlington; Bar and kitchen under big oaks
+Restaurant,Chuy's (Arlington),Dallas-Fort Worth,"4001 Bagpiper Way, Arlington, TX 76018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Arlington; Tex-Mex
+Restaurant,El Gabacho Tex-Mex Grill,Dallas-Fort Worth,"2408 W Abram St, Arlington, TX 76013",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Arlington; Tex-Mex
+Bar,Oak St. Drafthouse,Dallas-Fort Worth,"308 E Oak St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Craft beer in an old house
+Bar,East Side Denton,Dallas-Fort Worth,"117 E Oak St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Bar with food trucks
+Bar,Denton County Brewing Company,Dallas-Fort Worth,"200 E McKinney St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Brewery
+Bar,Harvest House,Dallas-Fort Worth,"331 E Hickory St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Beer garden and coffee
+Bar,Lucky Lou's,Dallas-Fort Worth,"1207 W Hickory St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; College bar near UNT
+Restaurant,Mellow Mushroom (Denton),Dallas-Fort Worth,"217 E Hickory St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Pizza
+Bar,Miss Angeline's,Dallas-Fort Worth,"125 E Oak St, Denton, TX 76201",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Denton; Bar
+Restaurant,Shuck Me Kitchen & Cantina (Denton),Dallas-Fort Worth,"311 N Elm St, Denton, TX 76201",,,Dogs on the ALL-WEATHER patio: enclosed and heated in winter,No,N/A,No,N/A,N/A,N/A,Denton; Seafood
+Restaurant,Baja Rita's,Dallas-Fort Worth,"253 W Church St, Lewisville, TX 75057",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old Town Lewisville; Tacos and margaritas
+Restaurant,Mister O1 Extraordinary Pizza (Flower Mound),Dallas-Fort Worth,"4630 Long Prairie Rd, Flower Mound, TX 75028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Flower Mound; Pizza
+Restaurant,Urbano Enchilada Taco Bar,Dallas-Fort Worth,"1121 Flower Mound Rd, Flower Mound, TX 75028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Flower Mound; Tacos
+Restaurant,Enzo's NY Pizzeria,Dallas-Fort Worth,"900 Parker Square Rd, Flower Mound, TX 75028",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Flower Mound; Pizza
+Restaurant,The Shacks Dining & Dog Park,Dallas-Fort Worth,"5800 Windhaven Pkwy, The Colony, TX 75056",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,The Colony; Group of small kitchens around an off-leash dog park
+Restaurant,Thirsty Lion (Grandscape),Dallas-Fort Worth,"5754 Grandscape Blvd, The Colony, TX 75056",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grandscape; Gastropub
+Restaurant,Parry's Pizzeria & Taphouse (Grandscape),Dallas-Fort Worth,"5752 Grandscape Blvd, The Colony, TX 75056",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grandscape; Pizza and craft beer
+Bar,Kelly's Craft Tavern,Dallas-Fort Worth,"3191 Preston Rd, Frisco, TX 75034",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Frisco; Tavern
+Bar,The Ginger Man (Las Colinas),Dallas-Fort Worth,"5228 N O'Connor Blvd, Irving, TX 75039",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Las Colinas; Beer bar
+Bar,Two Mules Cantina,Dallas-Fort Worth,"501 W Las Colinas Blvd, Irving, TX 75039",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Las Colinas; Tex-Mex and margaritas
+Bar,Longhorn Icehouse,Dallas-Fort Worth,"1901 W Northwest Hwy, Dallas, TX 75220",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northwest Dallas; Sports bar
+Restaurant,The Ranch at Las Colinas,Dallas-Fort Worth,"857 W John Carpenter Fwy, Irving, TX 75039",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Las Colinas; Texas steaks; The patio closes above 85 or below 50 degrees
+Restaurant,Twisted Root Burger Co. (Coppell),Dallas-Fort Worth,"505 Houston St, Coppell, TX 75019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coppell; Burgers
+Restaurant,J. Macklin's Grill,Dallas-Fort Worth,"130 N Denton Tap Rd, Coppell, TX 75019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coppell; American
+Bar,Chill Bar & Grill (Grapevine),Dallas-Fort Worth,"814 S Main St, Grapevine, TX 76051",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grapevine; Bar and grill; Patio is heated in winter
+Bar,Benny Thunders,Houston,"605 Columbia St, Houston, TX 77007",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"The Heights; Pour your own from 60 taps; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Bad Astronaut Brewing Co.,Houston,"1519 Fulton St, Houston, TX 77009",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Near Northside; Brewery and kitchen; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Axelrad Beer Garden,Houston,"1517 Alabama St, Houston, TX 77004",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Midtown; Beer garden with hammocks and live music; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Frost Town Brewing,Houston,"1719 Ruiz St, Houston, TX 77002",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Downtown; Brewery near the ballpark; Ask at the door, because Texas law only covers dogs on patios"
+Bar,SpindleTap Brewery,Houston,"10622 Hirsch Rd, Houston, TX 77016",,,"Dogs welcome INDOORS and on the patio, on leash",No,Covered,No,N/A,N/A,N/A,"North Houston; Brewery with sports courts; Ask at the door, because Texas law only covers dogs on patios"
+Bar,New Magnolia Brewing Co.,Houston,"1616 Bevis St, Houston, TX 77008",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"The Heights; Brewery; Patio is heated in winter; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Craft Culture X,Houston,"7201 Wynnpark Dr, Houston, TX 77008",,,"Dogs welcome INDOORS and on the patio, on leash",No,Covered,No,N/A,N/A,N/A,"Near the Heights; Brewery taproom; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Elder Son Brewing Co.,Houston,"946 N Shepherd Dr, Houston, TX 77008",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"The Heights; Brewery taproom; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Publik Reserve,Houston,"12914 FM 1960, Houston, TX 77065",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Northwest Houston; Bar with live music; Ask at the door, because Texas law only covers dogs on patios"
+Bar,No Label Brewing Co.,Houston,"5351 1st St, Katy, TX 77493",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Old Town Katy; Brewery with a big yard; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Holler Brewing Co.,Houston,"2206 Edwards St, Houston, TX 77007",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Sawyer Yards; Small neighborhood brewery; Ask at the door, because Texas law only covers dogs on patios"
+Restaurant,Segundo Coffee Lab,Houston,"711 Milby St, Houston, TX 77023",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"East End; Coffee at The Ironworks; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Patterson Park Patio Bar,Houston,"2205 Patterson St, Houston, TX 77007",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Washington Ave; Patio bar; Ask at the door, because Texas law only covers dogs on patios"
+Bar,Klaus Brewing Company,Houston,"10142 Jones Rd, Houston, TX 77065",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Northwest Houston; German-style brewery
+Bar,Karbach Brewing Co.,Houston,"2032 Karbach St, Houston, TX 77092",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northwest Houston; Brewery and restaurant
+Bar,8th Wonder Brewery,Houston,"2202 Dallas St, Houston, TX 77003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Downtown; Brewery and distillery
+Bar,Saint Arnold Brewing Company,Houston,"2000 Lyons Ave, Houston, TX 77020",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Near Downtown; Texas's oldest craft brewery, with a beer garden; Patio has heaters"
+Bar,West Alabama Ice House,Houston,"1919 W Alabama St, Houston, TX 77098",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Open-air bar since 1928
+Bar,Kirby Ice House (Upper Kirby),Houston,"3333 Eastside St, Houston, TX 77098",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper Kirby; Huge outdoor bar
+Bar,Kirby Ice House (Memorial),Houston,"1015 Gessner Rd, Houston, TX 77055",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Memorial; Huge outdoor bar
+Bar,Kirby Ice House (The Woodlands),Houston,"1700 Lake Robbins Dr, The Woodlands, TX 77380",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Woodlands; Huge outdoor bar
+Bar,Heights Bier Garten,Houston,"1433 N Shepherd Dr, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Beer garden with fire pits
+Bar,Bayou Heights Bier Garten,Houston,"3905 Washington Ave, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Washington Ave; Beer garden
+Bar,Lazy Oaks Beer Garden,Houston,"10158 Long Point Rd, Houston, TX 77043",,,"Dogs on the ALL-WEATHER patio: covered, with heaters",No,N/A,No,N/A,N/A,N/A,Spring Branch; Beer garden
+Bar,Social Beer Garden HTX,Houston,"3101 San Jacinto St, Houston, TX 77004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Beer garden with heaters
+Bar,Wooster's Garden,Houston,"3315 Milam St, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown; Cocktails and beer; Patio is heated in winter
+Bar,Pitch 25,Houston,"2120 Walker St, Houston, TX 77003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Downtown; Soccer beer garden
+Bar,Underdogs Pub,Houston,"4212 Washington Ave, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Ave; Pub
+Bar,Botanic Beer Garden,Houston,"1920 Houston Ave, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near the Heights; Beer garden
+Bar,The Post Beer & Wine Garden,Houston,"6417 N Main St, Houston, TX 77009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near the Heights; Beer and wine garden
+Bar,McIntyre's Heights,Houston,"1230 W 20th St, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,The Heights; Bar with a big yard
+Bar,Great Heights Brewing Company,Houston,"938 Wakefield Dr, Houston, TX 77018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Garden Oaks; Brewery taproom
+Bar,Walking Stick Brewing Company,Houston,"956 Judiway St, Houston, TX 77018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Garden Oaks; Brewery with a shady yard
+Bar,Equal Parts Brewing,Houston,"3118 Harrisburg Blvd, Houston, TX 77003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East End; Brewery
+Bar,Truck Yard (Houston),Houston,"2118 Lamar St, Houston, TX 77003",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Downtown; Beer garden with food trucks and a Ferris wheel
+Bar,Better Luck Tomorrow,Houston,"544 Yale St, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Cocktail bar and kitchen
+Restaurant,Onion Creek,Houston,"3106 White Oak Dr, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"The Heights; Coffee, beer and sandwiches"
+Bar,Rudyard's,Houston,"2010 Waugh Dr, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Pub and live music
+Bar,Postino Montrose,Houston,"805 Pacific St, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Wine and bruschetta
+Bar,Postino Heights,Houston,"642 Yale St, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Wine and bruschetta
+Restaurant,Kin Dee Thai Cuisine,Houston,"1533 N Shepherd Dr, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,The Heights; Thai
+Bar,Southern Yankee Crafthouse,Houston,"1312 W Alabama St, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Brewpub
+Restaurant,Mi Luna (Rice Village),Houston,"2441 University Blvd, Houston, TX 77005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rice Village; Spanish tapas
+Restaurant,Barnaby's Cafe (S Shepherd),Houston,"1701 S Shepherd Dr, Houston, TX 77019",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,River Oaks; Comfort food in a cafe named for a dog
+Restaurant,Barnaby's Cafe (Heights),Houston,"181 Heights Blvd, Houston, TX 77007",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,The Heights; Comfort food in a cafe named for a dog
+Restaurant,Barnaby's Cafe (Downtown),Houston,"801 Congress St, Houston, TX 77002",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Downtown; Comfort food in a cafe named for a dog
+Restaurant,Brasserie 19,Houston,"1962 W Gray St, Houston, TX 77019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,River Oaks; French
+Restaurant,Empire Cafe,Houston,"1732 Westheimer Rd, Houston, TX 77098",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Montrose; Coffee, brunch and cakes"
+Bar,Padre's Wine,Houston,"3522 White Oak Dr, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Wine bar
+Restaurant,Camaraderie,Houston,"608 W 11th St, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; American
+Bar,Heights & Co.,Houston,"1343 Yale St, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Patio cocktail bar
+Restaurant,Buttermilk Baby,Houston,"600 N Shepherd Dr, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Fried chicken and soft serve
+Restaurant,The Patio at The Pit Room,Houston,"1205 Richmond Ave, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Barbecue and beer garden
+Restaurant,Candente (Montrose),Houston,"4306 Yoakum Blvd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Tex-Mex and smoked meat
+Restaurant,Local Foods (Kirby),Houston,"2555 Kirby Dr, Houston, TX 77019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper Kirby; Sandwiches and salads
+Bar,Monkey's Tail (Houston),Houston,"5802 Fulton St, Houston, TX 77009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Northside; Tex-Mex bar
+Bar,Cottonwood,Houston,"3422 N Shepherd Dr, Houston, TX 77018",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Garden Oaks; Bar and grill with a big yard
+Restaurant,Caracol,Houston,"2200 Post Oak Blvd, Houston, TX 77056",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Galleria and Uptown; Coastal Mexican
+Restaurant,Cyclone Anaya's (Durham),Houston,"1710 Durham Dr, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near River Oaks; Tex-Mex
+Restaurant,Cielito Cafe,Houston,"1915 Dunlavy St, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Mexican cafe
+Restaurant,D'Amico's Italian Market Cafe,Houston,"5510 Morningside Dr, Houston, TX 77005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rice Village; Italian
+Restaurant,Bollo Woodfired Pizza,Houston,"2202 W Alabama St, Houston, TX 77098",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Upper Kirby; Pizza
+Restaurant,Hopdoddy Burger Bar (Rice Village),Houston,"5510 Morningside Dr, Houston, TX 77005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rice Village; Burgers
+Restaurant,Little Matt's,Houston,"6203 Edloe St, Houston, TX 77005",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West University; Burgers and arcade games
+Restaurant,The Burger Joint (Montrose),Houston,"2703 Montrose Blvd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Montrose; Burgers and shakes
+Restaurant,Another Broken Egg Cafe (Vintage Park),Houston,"118A Vintage Park Blvd, Houston, TX 77070",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northwest Houston; Breakfast
+Restaurant,FIX Coffeebar,Houston,"415 Westheimer Rd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Montrose; Coffee beside Avondale Promenade Park
+Restaurant,Agora,Houston,"1712 Westheimer Rd, Houston, TX 77019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Greek coffeehouse
+Restaurant,Tout Suite,Houston,"2001 Commerce St, Houston, TX 77002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Downtown; Coffee and bakery
+Restaurant,Antidote Coffee,Houston,"729 Studewood St, Houston, TX 77007",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Coffee and wine
+Restaurant,Campesino Coffee House,Houston,"2602 Waugh Dr, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Latin American coffee
+Restaurant,Day 6 Coffee Co.,Houston,"910 Prairie St, Houston, TX 77002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown; Coffee shop
+Restaurant,Tenfold Coffee Company,Houston,"101 Aurora St, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Heights; Coffee roaster
+Restaurant,Boomtown Coffee (Heights),Houston,"242 W 19th St, Houston, TX 77008",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,The Heights; Coffee shop
+Restaurant,La La Land Kind Cafe (Montrose),Houston,"888 Westheimer Rd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,Montrose; Coffee shop
+Restaurant,La La Land Kind Cafe (Heights),Houston,"600 N Shepherd Dr, Houston, TX 77007",,,"Inside + outside, dogs on the patio",Yes - pup cups,N/A,No,N/A,N/A,N/A,The Heights; Coffee shop
+Restaurant,Fifth Vessel Coffee Co.,Houston,"104 Main St, Houston, TX 77002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown; Coffee shop
+Restaurant,Pavon Coffee Den,Houston,"1216 W Clay St, Houston, TX 77019",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Coffee shop
+Bar,Double Trouble Caffeine & Cocktails,Houston,"3622 Main St, Houston, TX 77002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Midtown; Coffee by day, tiki drinks by night"
+Bar,Montrose Cheese & Wine,Houston,"1618 Westheimer Rd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Wine and cheese shop
+Restaurant,Brookstreet BBQ (Montrose),Houston,"1009 Missouri St, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Barbecue
+Restaurant,Traveler's Table,Houston,"520 Westheimer Rd, Houston, TX 77006",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Montrose; Food from around the world
+Restaurant,Hudson House (River Oaks),Houston,"1966 W Gray St, Houston, TX 77019",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,"River Oaks; Burgers, oysters and martinis"
+Restaurant,Lazy Dog Restaurant & Bar (Jersey Village),Houston,"20030 Northwest Fwy, Houston, TX 77065",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Jersey Village; American
+Restaurant,Lazy Dog Restaurant & Bar (Stafford),Houston,"12223 Southwest Fwy, Stafford, TX 77477",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Stafford; American
+Restaurant,Lazy Dog Restaurant & Bar (Richmond),Houston,"4810 Waterview Meadow Dr, Richmond, TX 77407",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,Yes,N/A,N/A,Richmond; American
+Bar,Paradigm Brewing Company,Houston,"2130 S Persimmon Ln, Tomball, TX 77375",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Tomball; Brewery
+Bar,District 249 Bar & Grill,Houston,"23238 TX-249, Tomball, TX 77375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tomball; Bar and grill
+Restaurant,Craft Grill,Houston,"25219 Kuykendahl Rd, Tomball, TX 77375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tomball; Burgers and craft beer
+Restaurant,Southern Ice Co.,Houston,"8510 Creekside Forest Dr, Tomball, TX 77375",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Creekside, near The Woodlands; Ice cream and shaved ice"
+Bar,B-52 Brewing Co.,Houston,"12470 Milroy Ln, Conroe, TX 77304",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Conroe; Brewery in the woods
+Restaurant,Pacific Yard House,Houston,"101 Metcalf St, Conroe, TX 77301",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Downtown Conroe; Gastropub
+Restaurant,Citizens Grill,Houston,"315 Enclave Dr, Conroe, TX 77384",,,"Inside + outside, dogs on the enclosed patio",No,N/A,No,Yes,N/A,N/A,"Conroe; Burgers and seafood; Patio with fans, plus dog beds"
+Bar,Woodson's Local Tap + Kitchen,Houston,"2330 FM 1488, Conroe, TX 77384",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near The Woodlands; Craft beer and food
+Bar,Bar Louie (The Woodlands),Houston,"24 Waterway Ave, The Woodlands, TX 77380",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Woodlands Waterway; Bar and grill
+Restaurant,Back Table Kitchen & Bar,Houston,"2301 N Millbend Dr, The Woodlands, TX 77380",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Woodlands Resort; American; Patio is heated in winter
+Bar,Wolfies Restaurant & Sports Bar,Houston,"25550 Interstate 45 N, Spring, TX 77386",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Spring; Sports bar
+Restaurant,Becks Prime (Katy),Houston,"210 W Grand Pkwy S, Katy, TX 77494",,,"Inside + outside, dogs on the patio",No,Covered,No,Yes,N/A,N/A,Katy; Burgers; Covered patio with fans
+Restaurant,Bricco,Houston,"1850 S Mason Rd, Katy, TX 77450",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Katy; Pizza and cocktails; Patio is heated in winter
+Restaurant,Landry's Seafood House (Katy),Houston,"22215 Katy Fwy, Katy, TX 77450",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Katy; Seafood
+Restaurant,Ruthie's Tex-Mex,Houston,"16687 W Airport Blvd, Sugar Land, TX 77498",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Sugar Land; Tex-Mex
+Bar,Flying Saucer (Sugar Land),Houston,"15929 City Walk, Sugar Land, TX 77479",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sugar Land Town Square; Beer bar; Patio is shaded and heated
+Restaurant,Fish City Grill (Pearland),Houston,"11200 Broadway St, Pearland, TX 77584",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pearland Town Center; Seafood
+Restaurant,First Watch (Pearland),Houston,"2560 Pearland Pkwy, Pearland, TX 77581",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pearland; Breakfast
+Restaurant,Texas Mesquite Grill,Houston,"27104 Northwest Fwy, Cypress, TX 77429",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cypress; Texas steaks
+Restaurant,ZunZun Coffee Roaster,Houston,"12716 Telge Rd, Cypress, TX 77429",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cypress; Coffee roaster
+Restaurant,R&R CraftHouse Grill,Houston,"12910 Malcomson Rd, Houston, TX 77429",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cypress; Burgers and craft beer
+Bar,Skallywag Suds N Grub,Houston,"600 6th St, Kemah, TX 77565",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,Kemah; Pub near the Boardwalk
+Bar,Kipp Rose,Houston,"504 Kipp Ave, Kemah, TX 77565",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kemah; Bar
+Bar,Okie's YardHouse,Houston,"1010 Marina Bay Dr, Clear Lake Shores, TX 77565",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clear Lake; Outdoor bar and food
+Restaurant,Fish and Chips Houston,Houston,"609 Bradford Ave, Kemah, TX 77565",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kemah; Fish and chips
+Restaurant,Kemah Steak Company,Houston,"707 Bradford Ave, Kemah, TX 77565",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kemah; Steaks
+Bar,Galveston Island Brewing,Houston,"8423 Stewart Rd, Galveston, TX 77554",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Galveston; Brewery with a yard and playground
+Bar,Brick House Tavern + Tap (Galveston),Houston,"3502 Seawall Blvd, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,On the Seawall; Burgers and beer
+Restaurant,Katie's Seafood House,Houston,"2000 Wharf Rd, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Galveston harbor; Fresh Gulf seafood; See the host first, and use the side entrance to the patio"
+Restaurant,Willie G's Seafood (Galveston),Houston,"2100 Harborside Dr, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Galveston harbor; Seafood
+Restaurant,Brewchachos,Houston,"2110 The Strand, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,The Strand; Tacos and beer
+Bar,Beerfoot,Houston,"2816 Avenue R 1/2, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near the Seawall; Craft beer bar; Dogs until 8 PM
+Restaurant,Sugar & Rye,Houston,"2401 Church St, Galveston, TX 77550",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Downtown Galveston; Bakery and bar
+Restaurant,Cabo Clear Lake,Houston,"2513 NASA Road 1, Seabrook, TX 77586",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clear Lake; Mexican by the water
+Restaurant,Barge 295,Houston,"2613 E NASA Pkwy, Seabrook, TX 77586",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clear Lake; Floating bar and seafood
+Bar,Galveston Bay Brewing,Houston,"902 Marina Bay Dr, Clear Lake Shores, TX 77565",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Clear Lake; Brewery taproom
+Restaurant,La Brisa Mexican Grill,Houston,"501 N Wesley Dr, League City, TX 77573",,,"Inside + outside, dogs on the patio",No,Covered,No,N/A,N/A,N/A,League City; Mexican
+Bar,Good Vibes Coastal Cantina,Houston,"3500 W Main St, League City, TX 77573",,,"Dogs on the ALL-WEATHER patio: part covered, with fans and heaters",No,N/A,No,N/A,N/A,N/A,League City; Tacos and seafood
+Hotel,Kimpton Pittman Hotel,Dallas-Fort Worth,"2551 Elm St, Dallas, TX 75226",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Any size,Deep Ellum; Confirm the pet policy when booking
+Hotel,The Joule,Dallas-Fort Worth,"1530 Main St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; 2 pets, any size",Downtown; Confirm the pet policy when booking
+Hotel,Virgin Hotels Dallas,Dallas-Fort Worth,"1445 Turtle Creek Blvd, Dallas, TX 75207",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 pets,Design District; Confirm the pet policy when booking
+Hotel,Motel 6 Dallas Downtown,Dallas-Fort Worth,"2023 Market Center Blvd, Dallas, TX 75207",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 pets,Design District; Confirm the pet policy when booking
+Hotel,Thompson Dallas,Dallas-Fort Worth,"205 N Akard St, Dallas, TX 75202",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 dogs up to 50 pounds,"Downtown, in The National; Confirm the pet policy when booking"
+Hotel,Magnolia Hotel Dallas Downtown,Dallas-Fort Worth,"1401 Commerce St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,"Downtown, under the red neon Pegasus; Confirm the pet policy when booking"
+Hotel,The Westin Galleria Dallas,Dallas-Fort Worth,"13340 Dallas Pkwy, Dallas, TX 75240",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 dogs up to 40 pounds,North Dallas; Dogs are not allowed in the mall next door; Confirm the pet policy when booking
+Hotel,Residence Inn Dallas Downtown,Dallas-Fort Worth,"1712 Commerce St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay,Downtown; Suites with kitchens; Confirm the pet policy when booking
+Hotel,Dallas Marriott Downtown,Dallas-Fort Worth,"650 N Pearl St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay; 1 dog up to 50 pounds,Arts District; Confirm the pet policy when booking
+Hotel,JW Marriott Dallas Arts District,Dallas-Fort Worth,"800 N Harwood St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay,Arts District; Confirm the pet policy when booking
+Hotel,"The Ritz-Carlton, Dallas",Dallas-Fort Worth,"2121 McKinney Ave, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay; 2 dogs up to 25 pounds,Uptown; Confirm the pet policy when booking
+Hotel,HALL Arts Hotel Dallas,Dallas-Fort Worth,"1717 Leonard St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $50 deposit,Arts District; Confirm the pet policy when booking
+Hotel,Hôtel Swexan,Dallas-Fort Worth,"2575 McKinnon St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,Ask about the pet fee,Uptown; Confirm the pet policy when booking
+Hotel,Hotel Crescent Court,Dallas-Fort Worth,"400 Crescent Ct, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $150 per pet,Uptown; Confirm the pet policy when booking
+Hotel,Hotel ZaZa Dallas,Dallas-Fort Worth,"2332 Leonard St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $100 to $150 per stay,Uptown; Confirm the pet policy when booking
+Hotel,Marriott Dallas Uptown,Dallas-Fort Worth,"3033 Fairmount St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay; 1 pet,Uptown; Confirm the pet policy when booking
+Hotel,Embassy Suites Dallas Near the Galleria,Dallas-Fort Worth,"14021 Noel Rd, Dallas, TX 75254",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",North Dallas; Confirm the pet policy when booking
+Hotel,Dallas Love Field Inn,Dallas-Fort Worth,"1550 Empire Central Dr, Dallas, TX 75235",,,Rooms,No,N/A,No,N/A,N/A,About $10 per pet per night,Near Love Field; Confirm the pet policy when booking
+Hotel,Hampton Inn & Suites Dallas Downtown,Dallas-Fort Worth,"1700 Commerce St, Dallas, TX 75201",,,Rooms,No,N/A,No,N/A,N/A,About $50 to $75 per stay,Downtown; Confirm the pet policy when booking
+Hotel,Omni Dallas Hotel,Dallas-Fort Worth,"555 S Lamar St, Dallas, TX 75202",,,Rooms,No,N/A,No,N/A,N/A,Ask about the pet fee,"Downtown, by the convention center; Confirm the pet policy when booking"
+Hotel,Stockyards Hotel,Dallas-Fort Worth,"109 E Exchange Ave, Fort Worth, TX 76164",,,Rooms,No,N/A,No,N/A,N/A,"About $50 per stay; 2 dogs, any size",Fort Worth Stockyards; Historic hotel from 1907; Confirm the pet policy when booking
+Hotel,Hyatt Place Fort Worth Historic Stockyards,Dallas-Fort Worth,"132 E Exchange Ave, Fort Worth, TX 76164",,,Rooms,No,N/A,No,N/A,N/A,About $100 for up to 6 nights,Fort Worth Stockyards; Confirm the pet policy when booking
+Hotel,Embassy Suites Fort Worth Downtown,Dallas-Fort Worth,"600 Commerce St, Fort Worth, TX 76102",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",Downtown Fort Worth; Confirm the pet policy when booking
+Hotel,Aloft Fort Worth Downtown,Dallas-Fort Worth,"334 W 3rd St, Fort Worth, TX 76102",,,Rooms,No,N/A,No,N/A,N/A,About $25 per stay; 1 dog up to 40 pounds,Sundance Square; Confirm the pet policy when booking
+Hotel,AC Hotel Fort Worth Downtown,Dallas-Fort Worth,"101 W 5th St, Fort Worth, TX 76102",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,Downtown Fort Worth; Confirm the pet policy when booking
+Hotel,Kimpton Harper Hotel,Dallas-Fort Worth,"714 Main St, Fort Worth, TX 76102",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Downtown Fort Worth; Confirm the pet policy when booking
+Hotel,Bowie House,Dallas-Fort Worth,"3700 Camp Bowie Blvd, Fort Worth, TX 76107",,,Rooms,No,N/A,No,N/A,N/A,About $150 per room; 2 dogs up to 70 pounds,Cultural District; Confirm the pet policy when booking
+Hotel,Loews Arlington Hotel,Dallas-Fort Worth,"888 Nolan Ryan Expy, Arlington, TX 76011",,,Rooms,No,N/A,No,N/A,N/A,About $50 per stay; 2 dogs,"Arlington Entertainment District, by the ballpark; Confirm the pet policy when booking"
+Hotel,Aloft Plano,Dallas-Fort Worth,"6853 Dallas Pkwy, Plano, TX 75024",,,Rooms,No,N/A,No,N/A,N/A,About $40 per pet per night; 2 dogs up to 40 pounds,Plano; Confirm the pet policy when booking
+Hotel,Motel 6 Plano Northeast,Dallas-Fort Worth,"2550 N Central Expy, Plano, TX 75074",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Up to 40 pounds,Plano; Confirm the pet policy when booking
+Hotel,Hampton Inn & Suites Plano-East,Dallas-Fort Worth,"2813 E President George Bush Hwy, Plano, TX 75074",,,Rooms,No,N/A,No,N/A,N/A,About $75 per stay; Up to 75 pounds,Plano; Confirm the pet policy when booking
+Hotel,Hotel Indigo Frisco,Dallas-Fort Worth,"2985 Avenue of the Stars, Frisco, TX 75034",,,Rooms,No,N/A,No,N/A,N/A,About $50 to $75 per stay,"Frisco, by The Star; Confirm the pet policy when booking"
+Hotel,Hilton Garden Inn Frisco,Dallas-Fort Worth,"7550 Gaylord Pkwy, Frisco, TX 75034",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",Frisco; Confirm the pet policy when booking
+Hotel,Cambria Hotel Plano Frisco,Dallas-Fort Worth,"7500 Parkwood Blvd, Plano, TX 75024",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet; 2 dogs up to 70 pounds,"Plano, near Legacy West; Confirm the pet policy when booking"
+Hotel,The Addison Hotel,Dallas-Fort Worth,"4505 Beltway Dr, Addison, TX 75001",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet,Addison; Confirm the pet policy when booking
+Hotel,Motel 6 Addison,Dallas-Fort Worth,"4325 Belt Line Rd, Addison, TX 75001",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Addison; Confirm the pet policy when booking
+Hotel,Holiday Inn & Suites Dallas-Addison,Dallas-Fort Worth,"4355 Beltway Dr, Addison, TX 75001",,,Rooms,No,N/A,No,N/A,N/A,About $50 per pet per night plus a $100 deposit,Addison; Confirm the pet policy when booking
+Hotel,NYLO Las Colinas,Dallas-Fort Worth,"1001 W Royal Ln, Irving, TX 75039",,,Rooms,No,N/A,No,N/A,N/A,About $50 per stay,Las Colinas; Confirm the pet policy when booking
+Hotel,Super 8 Grapevine,Dallas-Fort Worth,"250 E State Hwy 114, Grapevine, TX 76051",,,Rooms,No,N/A,No,N/A,N/A,About $10 per pet per night,"Grapevine, near DFW Airport; Confirm the pet policy when booking"
+Hotel,Residence Inn DFW Airport North Grapevine,Dallas-Fort Worth,"2020 State Highway 26, Grapevine, TX 76051",,,Rooms,No,N/A,No,N/A,N/A,About $125 per stay; 2 pets up to 50 pounds,"Grapevine, near DFW Airport; Confirm the pet policy when booking"
+Hotel,Hilton Garden Inn DFW North Grapevine,Dallas-Fort Worth,"205 W State Hwy 114, Grapevine, TX 76051",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer","Grapevine, near DFW Airport; Confirm the pet policy when booking"
+Hotel,Four Seasons Hotel Houston,Houston,"1300 Lamar St, Houston, TX 77010",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; 2 dogs, any size","Downtown, by Discovery Green and its dog runs; Confirm the pet policy when booking"
+Hotel,Magnolia Hotel Houston,Houston,"1100 Texas St, Houston, TX 77002",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 dogs up to 75 pounds,Downtown; Confirm the pet policy when booking
+Hotel,Thompson Houston,Houston,"1717 Allen Pkwy, Houston, TX 77019",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 dogs up to 50 pounds,Across from Buffalo Bayou Park; Confirm the pet policy when booking
+Hotel,Club Quarters Hotel Houston Downtown,Houston,"1085 Rusk St, Houston, TX 77002",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 2 dogs up to 25 pounds,Downtown; Confirm the pet policy when booking
+Hotel,The Westin Oaks Houston at the Galleria,Houston,"5011 Westheimer Rd, Houston, TX 77056",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; 1 dog up to 40 pounds,Galleria; Confirm the pet policy when booking
+Hotel,JW Marriott Houston Downtown,Houston,"806 Main St, Houston, TX 77002",,,Rooms,No,N/A,No,N/A,N/A,About $125 per stay,Downtown; Confirm the pet policy when booking
+Hotel,Hotel Derek,Houston,"2525 West Loop S, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay,Galleria; Confirm the pet policy when booking
+Hotel,Hampton Inn Houston Near the Galleria,Houston,"4500 Post Oak Pkwy, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,About $75 per stay,Galleria; Confirm the pet policy when booking
+Hotel,Hotel ZaZa Houston Museum District,Houston,"5701 Main St, Houston, TX 77004",,,Rooms,No,N/A,No,N/A,N/A,About $100 to $150 per stay,"Museum District, by Hermann Park; Confirm the pet policy when booking"
+Hotel,Hotel ZaZa Houston Memorial City,Houston,"9787 Katy Fwy, Houston, TX 77024",,,Rooms,No,N/A,No,N/A,N/A,"About $150 per stay; 2 dogs, any size",Memorial City; Confirm the pet policy when booking
+Hotel,The Post Oak Hotel at Uptown Houston,Houston,"1600 W Loop S, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,Pet fee applies and includes a bed and treats,Uptown; Confirm the pet policy when booking
+Hotel,La Colombe d'Or Hotel,Houston,"3410 Montrose Blvd, Houston, TX 77006",,,Rooms,No,N/A,No,N/A,N/A,Ask about the pet fee,Montrose; Confirm the pet policy when booking
+Hotel,The Royal Sonesta Houston Galleria,Houston,"2222 W Loop S, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,About $150 per stay,Galleria; Confirm the pet policy when booking
+Hotel,Crowne Plaza Houston Galleria Area,Houston,"7611 Katy Fwy, Houston, TX 77024",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet; Up to 50 pounds,Near Memorial Park; Confirm the pet policy when booking
+Hotel,Holiday Inn Express Houston Galleria Area,Houston,"2351 W Loop S, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,About $75 to $150 per stay,Galleria; Confirm the pet policy when booking
+Hotel,TownePlace Suites Houston Galleria Area,Houston,"5315 S Rice Ave, Houston, TX 77081",,,Rooms,No,N/A,No,N/A,N/A,About $100 per stay; 2 pets up to 80 pounds,Galleria; Suites with kitchens; Confirm the pet policy when booking
+Hotel,La Quinta Houston Galleria Area,Houston,"1625 W Loop S, Houston, TX 77027",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet plus a $50 deposit,Galleria; Confirm the pet policy when booking
+Hotel,Staybridge Suites Houston Medical Center,Houston,"9000 S Main St, Houston, TX 77025",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet for up to 6 nights,Medical Center; Suites with kitchens; Confirm the pet policy when booking
+Hotel,Hilton Garden Inn Houston Energy Corridor,Houston,"12245 Katy Fwy, Houston, TX 77079",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",Energy Corridor; Confirm the pet policy when booking
+Hotel,La Quinta Houston Energy Corridor,Houston,"2451 Shadow View Ln, Houston, TX 77077",,,Rooms,No,N/A,No,N/A,N/A,About $75 per stay,Energy Corridor; Confirm the pet policy when booking
+Hotel,Embassy Suites Houston Energy Corridor,Houston,"11730 Katy Fwy, Houston, TX 77079",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",Energy Corridor; Confirm the pet policy when booking
+Hotel,Best Western Plus Houston Energy Corridor,Houston,"1000 Highway 6 N, Houston, TX 77079",,,Rooms,No,N/A,No,N/A,N/A,About $50 per pet per night plus a $100 deposit,Energy Corridor; Confirm the pet policy when booking
+Hotel,Tru by Hilton Galveston,Houston,"4302 Seawall Blvd, Galveston, TX 77550",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer; Up to 75 pounds",On the Seawall; Confirm the pet policy when booking
+Hotel,DoubleTree by Hilton Galveston Beach,Houston,"1702 Seawall Blvd, Galveston, TX 77550",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer; Up to 75 pounds",On the Seawall; Confirm the pet policy when booking
+Hotel,Homewood Suites by Hilton Galveston,Houston,"110 Seawall Blvd, Galveston, TX 77550",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer; Any size","East end of Galveston, near East Beach; Confirm the pet policy when booking"
+Hotel,Spark by Hilton Galveston,Houston,"6302 Seawall Blvd, Galveston, TX 77551",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet,On the Seawall; Confirm the pet policy when booking
+Hotel,The Woodlands Waterway Marriott,Houston,"1601 Lake Robbins Dr, The Woodlands, TX 77380",,,Rooms,No,N/A,No,N/A,N/A,"About $100 per stay; 2 pets, any size",The Woodlands; Confirm the pet policy when booking
+Hotel,Heritage Inn & Suites The Woodlands,Houston,"28099 Interstate 45 N, Spring, TX 77380",,,Rooms,No,N/A,No,N/A,N/A,About $35 per pet per night,Near The Woodlands; Confirm the pet policy when booking
+Hotel,Super 8 Spring / The Woodlands,Houston,"24903 Interstate 45 N, Spring, TX 77380",,,Rooms,No,N/A,No,N/A,N/A,About $25 per stay,Near The Woodlands; Confirm the pet policy when booking
+Hotel,La Quinta Inn & Suites Katy,Houston,"22455 Katy Fwy, Katy, TX 77450",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet per night; Up to 70 pounds,Katy; Confirm the pet policy when booking
+Hotel,Motel 6 Katy,Houston,"22105 Katy Fwy, Katy, TX 77450",,,Rooms,No,N/A,No,N/A,N/A,No pet fee,Katy; Confirm the pet policy when booking
+Hotel,Studio 6 Katy Energy Corridor,Houston,"1425 Westborough Dr, Katy, TX 77449",,,Rooms,No,N/A,No,N/A,N/A,"About $10 per night, up to $100",Katy; Rooms with kitchens; Confirm the pet policy when booking
+Hotel,Hampton Inn & Suites Houston Sugar Land,Houston,"218 Promenade Way, Sugar Land, TX 77479",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for short stays, $125 for longer",Sugar Land; Confirm the pet policy when booking
+Hotel,Cedar Hill State Park Campground,Dallas-Fort Worth,"1570 W FM 1382, Cedar Hill, TX 75104",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,On Joe Pool Lake; Dogs on a leash of 6 feet or shorter; No dogs in buildings or at the swim beach
+Hotel,Brazos Bend State Park Campground,Houston,"21901 FM 762 Rd, Needville, TX 77461",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,Dogs on a leash of 6 feet or shorter; Alligators live in the lakes
+Hotel,Galveston Island State Park Campground,Houston,"14901 FM 3005, Galveston, TX 77554",,,Campsites,No,N/A,No,N/A,N/A,No pet fee; Park entry and campsite fees apply,Beach and bay camping; Dogs on a leash of 6 feet or shorter; No dogs in buildings

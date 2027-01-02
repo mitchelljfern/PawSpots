@@ -134,7 +134,7 @@ def food_and_lodging():
                 kind = "bar"
 
             seating = r["Seating / Dogs Allowed"]
-            # Health codes here (CA, NV, CO, IL, AZ, TX, DC, MD, NY, GA) keep dogs out of indoor food-service areas, so these
+            # Health codes here (CA, NV, CO, IL, AZ, TX, DC, MD, NY, GA, PA) keep dogs out of indoor food-service areas, so these
             # are patio-only unless the row explicitly says dogs go inside.
             # ALL-WEATHER marks a covered or enclosed patio with heat: not the
             # dining room, but it feels like indoors in winter.

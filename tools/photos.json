@@ -1368,5 +1368,221 @@
     "author": "Bernard Gagnon",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Manchester_Grand_Hyatt_Hotel,_San_Diego.jpg"
+  },
+  "hilton-san-diego-bayfront": {
+    "file": "hilton-san-diego-bayfront.jpg",
+    "place": "Hilton San Diego Bayfront",
+    "alt": "Sunset over the bay from the Hilton San Diego Bayfront, 2016",
+    "author": "Jed Record",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_view_from_the_San_Diego_Bayfront_Hilton.jpg"
+  },
+  "hilton-san-diego-bayfront-2": {
+    "file": "hilton-san-diego-bayfront-2.jpg",
+    "place": "Hilton San Diego Bayfront",
+    "alt": "The Hilton San Diego Bayfront from the street, 2008",
+    "author": "Josh Truelson",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hilton_San_Diego_Bayfront.jpg"
+  },
+  "omni-san-diego-2": {
+    "file": "omni-san-diego-2.jpg",
+    "place": "Omni San Diego Hotel",
+    "alt": "The Omni San Diego tower, 2009",
+    "author": "Nehrams2020",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:OmniHotelSanDiegoApr09.jpg"
+  },
+  "mission-trails-2": {
+    "file": "mission-trails-2.jpg",
+    "place": "Mission Trails Visitor Center Loop",
+    "alt": "A trail through Mission Trails Regional Park, October 2022",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trail_in_Mission_Trails_Regional_Park_3.jpg"
+  },
+  "cowles-mountain-2": {
+    "file": "cowles-mountain-2.jpg",
+    "place": "Cowles Mountain Trail",
+    "alt": "Cowles Mountain above the San Carlos neighborhood",
+    "author": "Pattymooney",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cowles_Mountain_San_Carlos_by_Patty_Mooney.jpg"
+  },
+  "lake-murray": {
+    "file": "lake-murray.jpg",
+    "place": "Lake Murray Trail",
+    "alt": "Cowles Mountain seen across Lake Murray, 2007",
+    "author": "michaelwm25",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cowles_Mtn._from_Lake_Murray_-_panoramio.jpg"
+  },
+  "blue-sky-reserve-2": {
+    "file": "blue-sky-reserve-2.jpg",
+    "place": "Blue Sky Ecological Reserve",
+    "alt": "A shaded trail at Blue Sky Ecological Reserve, 2020",
+    "author": "Ramesh lalwani",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alley_Blue_Sky_Ecological_Reserve.jpg"
+  },
+  "daley-ranch": {
+    "file": "daley-ranch.jpg",
+    "place": "Daley Ranch",
+    "alt": "A pond at Daley Ranch, 2014",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_hole,_Daley_Ranch.jpg"
+  },
+  "elfin-forest-2": {
+    "file": "elfin-forest-2.jpg",
+    "place": "Elfin Forest Recreational Reserve",
+    "alt": "A creek pool at Elfin Forest, 2024",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Creek_Pool_-_Elfin_Forest_1.jpg"
+  },
+  "elfin-forest-3": {
+    "file": "elfin-forest-3.jpg",
+    "place": "Elfin Forest Recreational Reserve",
+    "alt": "A dirt trail in the hills at Elfin Forest, 2024",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirt_Trail_-_Elfin_Forest_10.jpg"
+  },
+  "batiquitos-lagoon": {
+    "file": "batiquitos-lagoon.jpg",
+    "place": "Batiquitos Lagoon Trail",
+    "alt": "The east side of Batiquitos Lagoon, 2021",
+    "author": "Pink Floyd Fan 101",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:East_Side_of_Batiquitos_Lagoon.jpg"
+  },
+  "lake-hemet": {
+    "file": "lake-hemet.jpg",
+    "place": "Lake Hemet Campground",
+    "alt": "Lake Hemet, October 2023",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Hemet_Oct_2023.jpg"
+  },
+  "lake-hemet-2": {
+    "file": "lake-hemet-2.jpg",
+    "place": "Lake Hemet Campground",
+    "alt": "Pines along the shore of Lake Hemet, 2021",
+    "author": "APK",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Hemet_-_1.jpg"
+  },
+  "summerland-beach": {
+    "file": "summerland-beach.jpg",
+    "place": "Summerland Beach",
+    "alt": "Summerland Beach, April 2018",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Summerland_Beach_P4070314.jpg"
+  },
+  "douglas-family-preserve": {
+    "file": "douglas-family-preserve.jpg",
+    "place": "Douglas Family Preserve",
+    "alt": "Sunset through the trees at Douglas Family Preserve, 2015",
+    "author": "CassiniSol",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Douglas_Family_Preserve.JPG"
+  },
+  "pismo-state-beach": {
+    "file": "pismo-state-beach.jpg",
+    "place": "Pismo State Beach",
+    "alt": "The wide sand at Grover Beach, looking toward Pismo Beach, 2011",
+    "author": "ECTran71",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grover_Beach_beach.JPG"
+  },
+  "jalama-beach": {
+    "file": "jalama-beach.jpg",
+    "place": "Jalama Beach County Park",
+    "alt": "Early morning at Jalama Beach, looking south, 2009",
+    "author": "John Murphy",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jalama_Beach_(4045130823)_(2).jpg"
+  },
+  "san-simeon-point": {
+    "file": "san-simeon-point.jpg",
+    "place": "San Simeon Point Trail",
+    "alt": "The cliffs at San Simeon Point, 2015",
+    "author": "NOAA Photo Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Simeon_Point_(19155837394).jpg"
+  },
+  "moonstone-beach": {
+    "file": "moonstone-beach.jpg",
+    "place": "Moonstone Beach",
+    "alt": "Driftwood on Moonstone Beach in Cambria, 2021",
+    "author": "Stilfehler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambria,_CA_16.jpg"
+  },
+  "asilomar-state-beach": {
+    "file": "asilomar-state-beach.jpg",
+    "place": "Asilomar State Beach",
+    "alt": "Rocks on the sand at Asilomar State Beach, 2007",
+    "author": "BrendelSignature",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Asilomar_Beach.jpg"
+  },
+  "garland-ranch": {
+    "file": "garland-ranch.jpg",
+    "place": "Garland Ranch Regional Park",
+    "alt": "The old barn at Garland Ranch, 2022",
+    "author": "Greghenderson2006",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barn_at_Garland_Ranch_Regional_Park.jpg"
+  },
+  "carmel-river-state-beach": {
+    "file": "carmel-river-state-beach.jpg",
+    "place": "Carmel River State Beach",
+    "alt": "The lagoon at Carmel River State Beach, 2023",
+    "author": "Gregory Ford Henderson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carmel_River_State_Beach_facing_west.jpg"
+  },
+  "new-brighton-state-beach": {
+    "file": "new-brighton-state-beach.jpg",
+    "place": "New Brighton State Beach",
+    "alt": "New Brighton State Beach from the bluff, 2012",
+    "author": "Richard Masoner",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Brighton_State_Beach.jpg"
+  },
+  "twin-lakes-state-beach": {
+    "file": "twin-lakes-state-beach.jpg",
+    "place": "Twin Lakes State Beach",
+    "alt": "Walton Lighthouse at the harbor mouth beside Twin Lakes State Beach, 2015",
+    "author": "Shannon McGee",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Harbor_-_Walton_Lighthouse_(17369936420).jpg"
+  },
+  "sand-dollar-beach": {
+    "file": "sand-dollar-beach.jpg",
+    "place": "Sand Dollar Beach",
+    "alt": "A sea rock off Sand Dollar Beach, 2009",
+    "author": "Ed Yourdon",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sand_Dollar_Beach.jpg"
+  },
+  "pfeiffer-beach": {
+    "file": "pfeiffer-beach.jpg",
+    "place": "Pfeiffer Beach",
+    "alt": "Sun through Keyhole Arch at Pfeiffer Beach, 2010",
+    "author": "qwesy qwesy",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pfeiffer_Beach_-_Keyhole_Arch_-_panoramio.jpg"
+  },
+  "san-ysidro-ranch": {
+    "file": "san-ysidro-ranch.jpg",
+    "place": "San Ysidro Ranch",
+    "alt": "The Hacienda at San Ysidro Ranch, 2012",
+    "author": "Mm1105",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Ysidro_Ranch_Hacienda.jpg"
   }
 }

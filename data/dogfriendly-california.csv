@@ -3944,6 +3944,379 @@ Hotel,Hotel Indigo NYC Financial District,New York City,"50 Trinity Pl, New York
 Hotel,Hyatt Grand Central New York,New York City,"109 E 42nd St, New York, NY 10017",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Midtown East; Confirm the pet policy when booking
 Hotel,The New York EDITION,New York City,"5 Madison Ave, New York, NY 10010",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Flatiron; Confirm the pet policy when booking
 Hotel,EVEN Hotel New York Midtown East,New York City,"221 E 44th St, New York, NY 10017",,,Rooms,No,N/A,No,N/A,N/A,Ask about fees and size limits,Midtown East; Confirm the pet policy when booking
+Bar,Pour Taproom (Inman Park),Atlanta,"661 Auburn Ave NE, Atlanta, GA 30312",,,Dogs allowed INDOORS on leash,No,N/A,No,N/A,N/A,N/A,"Self-pour beer and wine wall beside the Eastside BeltLine; Ask the staff first, since indoor dog rules can change"
+Bar,Round Trip Brewing,Atlanta,"1279 Seaboard Industrial Blvd NW, Atlanta, GA 30318",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Only a limited number of dogs inside at once; Beer garden; Ask the staff first, since indoor dog rules can change"
+Bar,Outrun Brewing,Atlanta,"5368 E Mountain St, Stone Mountain, GA 30083",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Taproom in Stone Mountain village; Ask the staff first, since indoor dog rules can change"
+Bar,Cultivation Brewing,Atlanta,"650 Langford Dr, Norcross, GA 30071",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Small craft brewery; Ask the staff first, since indoor dog rules can change"
+Bar,Social Fox Brewing & Distillery,Atlanta,"20 Skin Alley, Norcross, GA 30071",,,"Dogs welcome INDOORS and on the patio, on leash",No,Yes,No,N/A,N/A,N/A,"Umbrella tables outside; Shaded patio; Ask the staff first, since indoor dog rules can change"
+Bar,Skint Chestnut Brewing,Atlanta,"3886 Broad St, Powder Springs, GA 30127",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Downtown Powder Springs; Ask the staff first, since indoor dog rules can change"
+Bar,Monks Meadery,Atlanta,"579 N Highland Ave NE, Atlanta, GA 30307",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Mead tasting room; Ask the staff first, since indoor dog rules can change"
+Bar,Pontoon Brewing,Atlanta,"8601 Dunwoody Pl, Sandy Springs, GA 30350",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Live music most weekends; Ask the staff first, since indoor dog rules can change"
+Bar,Proper Hop Taphouse,Atlanta,"587 Atlanta St, Roswell, GA 30075",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Craft beer bar; Ask the staff first, since indoor dog rules can change"
+Bar,6S Brewing,Atlanta,"3111 Main St, Duluth, GA 30096",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Downtown Duluth; Ask the staff first, since indoor dog rules can change"
+Restaurant,Foxtail Coffee (Buckhead),Atlanta,"3699 Lenox Rd NE, Atlanta, GA 30305",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Coffee shop; Ask the staff first, since indoor dog rules can change"
+Bar,Six Bridges Brewing,Atlanta,"11455 Lakefield Dr, Johns Creek, GA 30097",,,"Dogs welcome INDOORS and on the patio, on leash",No,Yes,No,N/A,N/A,N/A,"Shaded beer garden; Shaded patio; Ask the staff first, since indoor dog rules can change"
+Bar,StillFire Brewing (Suwanee),Atlanta,"343 US-23, Suwanee, GA 30024",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Big brewery by Suwanee Town Center; Ask the staff first, since indoor dog rules can change"
+Bar,Mutation Brewing,Atlanta,"5825 Roswell Rd NE, Sandy Springs, GA 30328",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Busy nights can be loud for nervous dogs; Ask the staff first, since indoor dog rules can change"
+Bar,Fire Maker Brewing,Atlanta,"975 Chattahoochee Ave NW, Atlanta, GA 30318",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,Yes,N/A,"Floor-level dog treat dispenser; Ask the staff first, since indoor dog rules can change"
+Bar,The Drafty Dane,Atlanta,"942 Roswell St NE, Marietta, GA 30060",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Off-leash turf park of about 20,000 square feet with a splash zone; Leashed dogs in the upstairs bar; Ask the staff first, since indoor dog rules can change"
+Bar,Schoolhouse Brewing,Atlanta,"840 Franklin Ct, Marietta, GA 30067",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Sources differ on whether dogs may come inside, so ask first"
+Bar,Scofflaw Brewing,Atlanta,"1738 MacArthur Blvd NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large patio
+Bar,SweetWater Brewing,Atlanta,"195 Ottley Dr NE, Atlanta, GA 30324",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Patio and lawn
+Bar,Three Taverns Imaginarium,Atlanta,"777 Memorial Dr SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,At Atlanta Dairies in Reynoldstown
+Bar,Wrecking Bar Brewpub,Atlanta,"292 Moreland Ave NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewpub in a Victorian house in Little Five Points
+Bar,New Realm Brewing,Atlanta,"820 Ralph McGill Blvd NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Big patio on the Eastside BeltLine; Bring water
+Bar,Wild Heaven Beer (Avondale Estates),Atlanta,"135 Maple St, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Dogs on the patio, not inside"
+Bar,Wild Heaven Beer West End,Atlanta,"1010 White St SW, Atlanta, GA 30310",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beer garden at Lee + White on the Westside BeltLine
+Bar,Glover Park Brewery,Atlanta,"65 Atlanta St SE, Marietta, GA 30060",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Near Marietta Square
+Bar,Slow Pour Brewing,Atlanta,"407 N Clayton St, Lawrenceville, GA 30046",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large patio in downtown Lawrenceville
+Bar,Good Word Brewing,Atlanta,"3085 Main St, Duluth, GA 30096",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown Duluth
+Bar,Truck & Tap (Duluth),Atlanta,"3137 Main St, Duluth, GA 30096",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,A different food truck most days; Shaded patio
+Bar,Truck & Tap (Woodstock),Atlanta,"8640 Main St, Woodstock, GA 30188",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seven dog-friendly tables and rotating food trucks
+Bar,Reformation Brewery (Woodstock),Atlanta,"105 Elm St, Woodstock, GA 30188",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery and coffee shop
+Bar,Reformation Brewery (Canton),Atlanta,"225 Reformation Pkwy, Canton, GA 30114",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,At The Mill on Etowah
+Bar,Bold Monk Brewing,Atlanta,"1737 Ellsworth Industrial Dr NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dogs in the beer garden; Patio heaters
+Bar,Monday Night Brewing (West Midtown),Atlanta,"670 Trabert Ave NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Patio at the original taproom
+Bar,Tucker Brewing,Atlanta,"2003 S Bibb Dr, Tucker, GA 30084",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large beer garden
+Bar,Little Cottage Brewery,Atlanta,"120 Olive St, Avondale Estates, GA 30002",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Heaters in winter; Patio heaters
+Restaurant,Tuza Taco,Atlanta,"1523 Howell Mill Rd NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fire pits on the patio
+Bar,Postino Buckhead,Atlanta,"3655 Roswell Rd NE, Atlanta, GA 30342",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wine bar
+Bar,The EARL,Atlanta,"488 Flat Shoals Ave SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Music venue and burgers in East Atlanta Village
+Restaurant,Six Feet Under (Grant Park),Atlanta,"437 Memorial Dr SE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seafood across from Oakland Cemetery
+Restaurant,Leon's Full Service,Atlanta,"131 E Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Restaurant in an old gas station
+Restaurant,Jack's New Yorker Deli,Atlanta,"4691 S Atlanta Rd SE, Atlanta, GA 30339",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Ten covered tables on an enclosed patio; Covered patio
+Bar,Park Tavern,Atlanta,"500 10th St NE, Atlanta, GA 30309",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",No,Yes,No,Yes,N/A,N/A,Beside Piedmont Park; Patio has covered and enclosed heated areas
+Restaurant,Whiskey Bird,Atlanta,"1409 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",No,Yes,No,Yes,Yes,N/A,"Pup cups; Two patios, one covered and heated"
+Restaurant,Lazy Dog (Dunwoody),Atlanta,"4532 Ashford Dunwoody Rd, Dunwoody, GA 30346",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",Yes,Yes,No,Yes,N/A,N/A,Dog menu with burger patties or chicken
+Restaurant,Lazy Dog (Alpharetta),Atlanta,"10800 Haynes Bridge Rd, Alpharetta, GA 30022",,,"Inside + outside, dogs on the patio",Yes,N/A,No,Yes,N/A,N/A,Dog menu with burger patties or chicken
+Restaurant,Lazy Dog (Peachtree Corners),Atlanta,"5224 Peachtree Pkwy, Peachtree Corners, GA 30092",,,"Inside + outside, dogs on the patio",Yes,N/A,No,Yes,N/A,N/A,Dog menu with burger patties or chicken
+Bar,The Family Dog,Atlanta,"1402 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Small front patio in Morningside
+Bar,Boxcar at Hop City West End,Atlanta,"1000 White St SW, Atlanta, GA 30310",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Patio with a walk-up bar window on the Westside BeltLine
+Bar,Brake Pad,Atlanta,"3403 Main St, College Park, GA 30337",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large patio in an old gas station near the airport
+Bar,Argosy,Atlanta,"470 Flat Shoals Ave SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Street-side patio in East Atlanta Village
+Bar,Ladybird Grove & Mess Hall,Atlanta,"684 John Wesley Dobbs Ave NE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Big yard on the Eastside BeltLine
+Restaurant,Breaker Breaker,Atlanta,"921 Wylie St SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seafood with a BeltLine patio in Reynoldstown
+Restaurant,Parkgrounds,Atlanta,"142 Flat Shoals Ave SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Coffee and brunch around a big oak tree; Shaded patio
+Bar,The Midway Pub,Atlanta,"552 Flat Shoals Ave SE, Atlanta, GA 30316",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Roomy patio in East Atlanta Village; Shaded patio; Patio heaters
+Restaurant,DAS BBQ (Grant Park),Atlanta,"350 Memorial Dr SE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Barbecue
+Restaurant,Star Provisions,Atlanta,"1460 Ellsworth Industrial Blvd NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Cafe and market; Closed Mondays; Covered patio
+Restaurant,Yeppa & Co (BeltLine),Atlanta,"667 Auburn Ave NE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian on the Eastside BeltLine
+Restaurant,Kevin Rathbun Steak,Atlanta,"154 Krog St NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Steakhouse with a BeltLine patio
+Restaurant,Dakota Blue,Atlanta,"454 Cherokee Ave SE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood spot near Grant Park
+Restaurant,Nina & Rafi,Atlanta,"661 Auburn Ave NE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Detroit-style pizza on the BeltLine
+Restaurant,Lucky's Burger and Brew (Brookhaven),Atlanta,"305 Brookhaven Ave NE, Atlanta, GA 30319",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Burgers
+Restaurant,Lucky's Burger and Brew (Roswell),Atlanta,"1144 Alpharetta St, Roswell, GA 30075",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Covered gazebo; Covered patio
+Restaurant,Dos Caminos,Atlanta,"1100 Peachtree St NE, Atlanta, GA 30309",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Mexican in Midtown
+Bar,Cypress Street Pint & Plate,Atlanta,"817 W Peachtree St NW, Atlanta, GA 30308",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Gastropub with a fire pit
+Restaurant,Babs Midtown,Atlanta,"814 Juniper St NE, Atlanta, GA 30308",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cafe with a menu that changes daily
+Restaurant,Aveline,Atlanta,"1340 W Peachtree St NW, Atlanta, GA 30309",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,In the Kimpton Shane Hotel; Covered patio
+Restaurant,Barcelona Wine Bar (Inman Park),Atlanta,"240 N Highland Ave NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tapas with a wraparound patio
+Restaurant,Bangkok Station,Atlanta,"550 Pharr Rd NE, Atlanta, GA 30305",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Thai in Buckhead
+Restaurant,Blue Moon Pizza (Buckhead),Atlanta,"325 E Paces Ferry Rd NE, Atlanta, GA 30305",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Eight dog-friendly tables
+Restaurant,Mellow Mushroom (Vinings),Atlanta,"2950 New Paces Ferry Rd SE, Atlanta, GA 30339",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Twenty dog-friendly tables
+Restaurant,Mellow Mushroom (Sandy Springs),Atlanta,"6100 Roswell Rd, Sandy Springs, GA 30328",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pizza
+Restaurant,Fritti,Atlanta,"309 N Highland Ave NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Wood-fired pizza in Inman Park
+Restaurant,Fox Bros. Bar-B-Q (Westside),Atlanta,"204 Chattahoochee Row NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Barbecue at The Works; Covered patio
+Restaurant,Eight Sushi Lounge,Atlanta,"930 Howell Mill Rd NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Climate-controlled covered patio; Covered patio
+Restaurant,Doc Chey's Noodle House,Atlanta,"1424 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dogs sit just outside the patio railing
+Restaurant,El Azteca (Atlanta),Atlanta,"1784 Peachtree St NE, Atlanta, GA 30309",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Umbrella tables; Shaded patio
+Bar,The Bucket Shop,Atlanta,"3475 Lenox Rd NE, Atlanta, GA 30326",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Large patio near Lenox
+Bar,Buckhead Saloon,Atlanta,"3227 Roswell Rd NE, Atlanta, GA 30305",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Huge patio with live music
+Bar,Atkins Park Restaurant,Atlanta,"794 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Ten outdoor tables at one of the oldest taverns in Atlanta
+Bar,Neighbor's Pub,Atlanta,"752 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Patio in Virginia-Highland
+Bar,Moe's and Joe's,Atlanta,"1033 N Highland Ave NE, Atlanta, GA 30306",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Virginia-Highland tavern
+Bar,Little 5 Corner Tavern,Atlanta,"1174 Euclid Ave NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Little Five Points
+Bar,The Brewhouse Cafe,Atlanta,"401 Moreland Ave NE, Atlanta, GA 30307",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Soccer pub in Little Five Points
+Bar,Red's Beer Garden,Atlanta,"1328 Boulevard SE, Atlanta, GA 30315",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Dogs wait outside while you get a drink
+Restaurant,Egg Harbor Cafe (Atlanta),Atlanta,"1820 Peachtree St NW, Atlanta, GA 30309",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Breakfast and lunch; Umbrella tables; Shaded patio
+Restaurant,Another Broken Egg Cafe (Vinings),Atlanta,"4300 Paces Ferry Rd SE, Atlanta, GA 30339",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brunch with eight outdoor tables
+Restaurant,The Flying Biscuit Cafe (Howell Mill),Atlanta,"857 Collier Rd NW, Atlanta, GA 30318",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Southern breakfast
+Restaurant,The Flying Biscuit Cafe (Toco Hills),Atlanta,"2935 N Druid Hills Rd NE, Atlanta, GA 30329",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Southern breakfast; Covered patio
+Restaurant,Chrome Yellow,Atlanta,"501 Edgewood Ave SE, Atlanta, GA 30312",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee in the Old Fourth Ward
+Restaurant,Rev Coffee (Smyrna),Atlanta,"1680 Spring Rd SE, Smyrna, GA 30080",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee roaster
+Restaurant,Drip Coffee Shop,Atlanta,"601 N Central Ave, Hapeville, GA 30354",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Six outdoor tables near the airport
+Restaurant,Pig-N-Chik BBQ,Atlanta,"1815 Briarcliff Rd NE, Atlanta, GA 30329",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Barbecue
+Restaurant,Dancing Goats (Decatur),Atlanta,"419 W Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Coffee
+Restaurant,Paolino,Atlanta,"350 Mead Rd, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Oakhurst
+Restaurant,Community Q BBQ,Atlanta,"1361 Clairmont Rd, Decatur, GA 30033",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Barbecue
+Restaurant,Chai Pani,Atlanta,"406 W Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Indian street food
+Restaurant,La Chiquiada,Atlanta,"110 W Trinity Pl, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Mexican; Covered patio
+Restaurant,Taziki's (Decatur),Atlanta,"319 W Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mediterranean
+Bar,Wheelhouse Craft Pub,Atlanta,"1479 Scott Blvd, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Craft beer pub
+Bar,The Marlay House,Atlanta,"426 W Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Irish pub
+Bar,Sceptre Brewing Arts,Atlanta,"630 East Lake Dr, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Brewery in Oakhurst
+Bar,The Imperial,Atlanta,"726 W College Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood bar
+Restaurant,Oak Grove Market,Atlanta,"2757 Lavista Rd, Decatur, GA 30033",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Butcher, deli and grill"
+Restaurant,Willy's Mexicana Grill (Decatur),Atlanta,"2074 N Decatur Rd, Decatur, GA 30033",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Order inside at the counter
+Restaurant,Farm Burger (Decatur),Atlanta,"410 W Ponce de Leon Ave, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Grass-fed burgers
+Restaurant,Grindhouse Killer Burgers (Decatur),Atlanta,"433 N McDonough St, Decatur, GA 30030",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Burgers
+Bar,Barleygarden,Atlanta,"900 Avalon Blvd, Alpharetta, GA 30009",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Rooftop patio at Avalon
+Bar,Taco Mac (Alpharetta),Atlanta,"875 N Main St, Alpharetta, GA 30009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sports bar
+Restaurant,Salt Factory (Alpharetta),Atlanta,"102 S Main St, Alpharetta, GA 30009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown gastropub
+Restaurant,Salt Factory (Woodstock),Atlanta,"8690 Main St, Woodstock, GA 30188",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Sixteen outdoor tables; Covered patio
+Restaurant,Coletta,Atlanta,"311 Old Milton Pkwy, Alpharetta, GA 30009",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian at Avalon
+Bar,Crabapple Tavern,Atlanta,"12350 Arnold Mill Rd, Alpharetta, GA 30004",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Tavern in Crabapple
+Bar,Olde Blind Dog Irish Pub,Atlanta,"12650 Crabapple Rd, Milton, GA 30004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Irish pub
+Restaurant,Hugo's Oyster Bar,Atlanta,"10360 Alpharetta St, Roswell, GA 30075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seafood
+Restaurant,Table & Main,Atlanta,"1028 Canton St, Roswell, GA 30075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Southern food; Outdoor fireplace
+Restaurant,Roux on Canton,Atlanta,"946 Canton St, Roswell, GA 30075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Cajun and Creole
+Bar,1920 Tavern,Atlanta,"948 Canton St, Roswell, GA 30075",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Historic downtown Roswell
+Bar,The Brass Tap (Marietta),Atlanta,"1420 Terrell Mill Rd SE, Marietta, GA 30067",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Craft beer bar
+Restaurant,Hidalgo's Bar and Grill,Atlanta,"3600 Dallas Hwy SW, Marietta, GA 30064",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Mexican; Covered patio
+Restaurant,Cielo Blue (Marietta),Atlanta,"3805 Dallas Hwy, Marietta, GA 30064",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Umbrella tables; Shaded patio
+Bar,Keegan's Public House (Kennesaw),Atlanta,"1625 Ridenour Blvd, Kennesaw, GA 30152",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Eleven dog-friendly tables
+Bar,Bar North,Atlanta,"3900 Legacy Park Blvd NW, Kennesaw, GA 30144",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Umbrella tables; Shaded patio
+Restaurant,Chuy's (Kennesaw),Atlanta,"585 Ernest W Barrett Pkwy NW, Kennesaw, GA 30144",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Tex-Mex
+Bar,Taco Mac (Kennesaw),Atlanta,"600 Chastain Rd, Kennesaw, GA 30144",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sports bar
+Bar,Varners Restaurant & Tavern,Atlanta,"725 Concord Rd SE, Smyrna, GA 30082",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood tavern
+Restaurant,Luna Maya,Atlanta,"1575 Crater Lake Dr NW, Kennesaw, GA 30152",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mexican
+Bar,Red Top Brewhouse,Atlanta,"4637 S Main St, Acworth, GA 30101",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Sixteen outdoor tables and its own dog park; Covered patio
+Bar,Center Street Tavern,Atlanta,"4381 Center St, Acworth, GA 30101",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pub in an old hardware store
+Restaurant,Capo's NY Pizza,Atlanta,"3450 Cobb Pkwy NW, Acworth, GA 30101",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Pizza; Shaded patio
+Restaurant,Brooklyn Cafe,Atlanta,"220 Sandy Springs Cir NE, Sandy Springs, GA 30328",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",No,Yes,No,N/A,N/A,N/A,"Italian; Enclosed, heated patio"
+Bar,Thos. O'Reilly's Public House,Atlanta,"227 Sandy Springs Pl NE, Sandy Springs, GA 30328",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Irish pub; Covered patio
+Restaurant,Vintage Pizzeria (Dunwoody),Atlanta,"5510 Chamblee Dunwoody Rd, Dunwoody, GA 30338",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Pizza; Covered patio
+Restaurant,BLUETOP,Atlanta,"5362 Peachtree Rd, Chamblee, GA 30341",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Downtown Chamblee
+Restaurant,Lagarde American Eatery,Atlanta,"5090 Peachtree Blvd, Chamblee, GA 30341",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,New Orleans-style food
+Bar,Universal Joint (Lawrenceville),Atlanta,"181 W Pike St, Lawrenceville, GA 30046",,,"Inside + outside, dogs on the patio",Yes,N/A,No,N/A,N/A,N/A,Dog menu; Burgers and bar food
+Bar,Strange Taco Bar,Atlanta,"225 W Crogan St, Lawrenceville, GA 30046",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Downtown Lawrenceville
+Restaurant,Red Crawfish,Atlanta,"1820 N Brown Rd, Lawrenceville, GA 30043",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Seafood boils
+Bar,Donovan's Irish Cobbler,Atlanta,"1025 Rose Creek Dr, Woodstock, GA 30189",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",No,Yes,No,N/A,N/A,N/A,Irish pub
+Bar,The Daily Draft,Atlanta,"8594 Main St, Woodstock, GA 30188",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Beer bar
+Restaurant,Buffalo's (Woodstock),Atlanta,"12035 GA-92, Woodstock, GA 30188",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Twenty dog-friendly tables
+Bar,The Holler,Atlanta,"301 W Main St, Canton, GA 30114",,,"Inside + outside, dogs on the heated, covered ALL-WEATHER patio",No,Yes,No,N/A,N/A,N/A,Patio is enclosed and heated in winter
+Bar,JD's on the Lake,Atlanta,"6979 Bells Ferry Rd, Canton, GA 30114",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Tables on the sand by Lake Allatoona; Covered patio
+Bar,Taco Mac (Canton),Atlanta,"1810 Cumming Hwy, Canton, GA 30115",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Sports bar
+Bar,Bedoe's Bar and Grille,Atlanta,"6115 Hickory Flat Hwy, Canton, GA 30115",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Neighborhood bar
+Restaurant,Big Easy BBQ,Atlanta,"2864 E Cherokee Dr, Canton, GA 30115",,,"Inside + outside, dogs on the patio",No,Yes,No,N/A,N/A,N/A,Picnic tables; Covered patio
+Restaurant,Antico Pizza (The Battery),Atlanta,"2605 Circle 75 Pkwy SE, Atlanta, GA 30339",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Dogs on the patio, not inside"
+Hotel,Hilton Garden Inn Atlanta Downtown,Atlanta,"275 Baker St NW, Atlanta, GA 30313",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 4 nights; 75 pounds max; Confirm when booking,Near Centennial Park
+Hotel,Hilton Atlanta,Atlanta,"255 Courtland St NE, Atlanta, GA 30303",,,Rooms,No,N/A,No,N/A,N/A,About $75; 75 pounds max; Confirm when booking,Downtown
+Hotel,Motel 6 Atlanta Downtown,Atlanta,"311 Courtland St NE, Atlanta, GA 30303",,,Rooms,No,N/A,No,N/A,N/A,No fee; 70 pounds max; Confirm when booking,Downtown
+Hotel,W Atlanta Downtown,Atlanta,"45 Ivan Allen Jr Blvd NW, Atlanta, GA 30308",,,Rooms,No,N/A,No,N/A,N/A,About $100 plus $25 per night; 40 pounds max; Confirm when booking,Downtown
+Hotel,The Westin Peachtree Plaza,Atlanta,"210 Peachtree St NW, Atlanta, GA 30303",,,Rooms,No,N/A,No,N/A,N/A,"About $50 per night, up to $150; 40 pounds max; Confirm when booking",Downtown
+Hotel,AC Hotel Atlanta Downtown,Atlanta,"101 Andrew Young International Blvd NW, Atlanta, GA 30303",,,Rooms,No,N/A,No,N/A,N/A,About $150 per pet; 35 pounds max; Confirm when booking,Downtown
+Hotel,Hilton Garden Inn Atlanta-Buckhead,Atlanta,"3342 Peachtree Rd NE, Atlanta, GA 30326",,,Rooms,No,N/A,No,N/A,N/A,About $75; 80 pounds max; Confirm when booking,Buckhead
+Hotel,Red Roof PLUS+ Atlanta Buckhead,Atlanta,"1960 N Druid Hills Rd NE, Brookhaven, GA 30329",,,Rooms,No,N/A,No,N/A,N/A,About $15 per pet per night; 80 pounds max; Confirm when booking,By I-85
+Hotel,Embassy Suites Atlanta Buckhead,Atlanta,"3285 Peachtree Rd NE, Atlanta, GA 30305",,,Rooms,No,N/A,No,N/A,N/A,About $75; 75 pounds max; Confirm when booking,Buckhead
+Hotel,Hampton Inn Atlanta-Buckhead,Atlanta,"3398 Piedmont Rd NE, Atlanta, GA 30305",,,Rooms,No,N/A,No,N/A,N/A,About $50; 75 pounds max; Confirm when booking,Buckhead
+Hotel,Hyatt Centric Buckhead,Atlanta,"3301 Lenox Pkwy NE, Atlanta, GA 30326",,,Rooms,No,N/A,No,N/A,N/A,No fee; Confirm when booking,Near Lenox Square
+Hotel,Hotel Indigo Atlanta Midtown,Atlanta,"683 Peachtree St NE, Atlanta, GA 30308",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet per night; Large dogs welcome; Confirm when booking,Across from the Fox Theatre
+Hotel,Canopy by Hilton Atlanta Midtown,Atlanta,"1414 W Peachtree St NW, Atlanta, GA 30309",,,Rooms,No,N/A,No,N/A,N/A,About $75 per pet; 75 pounds max; Confirm when booking,Midtown
+Hotel,Kimpton Shane Hotel,Atlanta,"1340 W Peachtree St NW, Atlanta, GA 30309",,,Rooms,No,N/A,No,N/A,N/A,No fee; Any size; Confirm when booking,Aveline downstairs has a covered dog-friendly patio
+Hotel,Kimpton Sylvan Hotel,Atlanta,"374 E Paces Ferry Rd NE, Atlanta, GA 30305",,,Rooms,No,N/A,No,N/A,N/A,No fee; Any size; Confirm when booking,Buckhead
+Hotel,Four Seasons Hotel Atlanta,Atlanta,"75 14th St NE, Atlanta, GA 30309",,,Rooms,No,N/A,No,N/A,N/A,No fee; 35 pounds max; Confirm when booking,Midtown
+Hotel,Loews Atlanta Hotel,Atlanta,"1065 Peachtree St NE, Atlanta, GA 30309",,,Rooms,No,N/A,No,N/A,N/A,About $100; Ask about the size limit; Confirm when booking,Midtown
+Hotel,Bellyard,Atlanta,"1 Interlock Ave NW, Atlanta, GA 30318",,,Rooms,No,N/A,No,N/A,N/A,About $150; 100 pounds max; Confirm when booking,West Midtown; Ask if the fee is per night
+Hotel,Hotel Clermont,Atlanta,"789 Ponce de Leon Ave NE, Atlanta, GA 30306",,,Rooms,No,N/A,No,N/A,N/A,About $75; Any size; Confirm when booking,Poncey-Highland; Only some rooms take dogs
+Hotel,The St. Regis Atlanta,Atlanta,"88 W Paces Ferry Rd NW, Atlanta, GA 30305",,,Rooms,No,N/A,No,N/A,N/A,About $100 plus $25 per night; 25 pounds max; Confirm when booking,Buckhead
+Hotel,Aloft Atlanta at The Battery,Atlanta,"950 Battery Ave SE, Atlanta, GA 30339",,,Rooms,No,N/A,No,N/A,N/A,About $50 per night; Any size; Confirm when booking,Next to Truist Park
+Hotel,Hampton Inn & Suites Alpharetta,Atlanta,"16785 Old Morris Rd, Alpharetta, GA 30004",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 4 nights; 75 pounds max; Confirm when booking,Windward area
+Hotel,Aloft Alpharetta,Atlanta,"7895 North Point Pkwy, Alpharetta, GA 30022",,,Rooms,No,N/A,No,N/A,N/A,About $50 per night plus a deposit; 50 pounds max; Confirm when booking,Near North Point
+Hotel,Comfort Inn Alpharetta,Atlanta,"5455 Windward Pkwy W, Alpharetta, GA 30004",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet per night; Any size; Confirm when booking,Windward area
+Hotel,The Hotel at Avalon,Atlanta,"9000 Avalon Blvd, Alpharetta, GA 30009",,,Rooms,No,N/A,No,N/A,N/A,About $150; 50 pounds max; Confirm when booking,At the Avalon shopping village
+Hotel,Sonesta ES Suites Alpharetta Avalon,Atlanta,"1325 North Point Dr, Alpharetta, GA 30022",,,Rooms,No,N/A,No,N/A,N/A,About $75 a week; Any size; Confirm when booking,Pet relief area
+Hotel,La Quinta Kennesaw,Atlanta,"560 Greers Chapel Dr NW, Kennesaw, GA 30144",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet per night; 75 pounds max; Confirm when booking,Near Town Center
+Hotel,Best Western Atlanta-Marietta Ballpark,Atlanta,"1940 Leland Dr, Marietta, GA 30067",,,Rooms,No,N/A,No,N/A,N/A,About $30 per pet per night plus a deposit; 80 pounds max; Confirm when booking,Near Truist Park
+Hotel,Drury Inn & Suites Atlanta Marietta,Atlanta,"1170 Powers Ferry Rd, Marietta, GA 30067",,,Rooms,No,N/A,No,N/A,N/A,About $50 per night; 80 pounds combined; Confirm when booking,Near Truist Park
+Hotel,Hampton Inn & Suites Atlanta Marietta,Atlanta,"2136 Kingston Ct, Marietta, GA 30067",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 4 nights; 75 pounds max; Confirm when booking,Off I-75
+Hotel,Clarion Pointe Kennesaw,Atlanta,"520 Roberts Ct NW, Kennesaw, GA 30144",,,Rooms,No,N/A,No,N/A,N/A,About $15 per night; 80 pounds max; Confirm when booking,Near Town Center
+Hotel,Candlewood Suites Kennesaw,Atlanta,"745 Cobb Place Blvd NW, Kennesaw, GA 30144",,,Rooms,No,N/A,No,N/A,N/A,About $75; 50 pounds max; Confirm when booking,Suites with kitchens
+Hotel,Stanley House Inn,Atlanta,"236 Church St NW, Marietta, GA 30060",,,Rooms,No,N/A,No,N/A,N/A,About $15 per pet per night; 50 pounds max; Confirm when booking,Bed and breakfast near Marietta Square
+Hotel,The Westin Atlanta Airport,Atlanta,"4736 Best Rd, Atlanta, GA 30337",,,Rooms,No,N/A,No,N/A,N/A,About $150; 50 pounds max; Confirm when booking,Airport
+Hotel,Hyatt Place Atlanta Airport-South,Atlanta,"1899 Sullivan Rd, College Park, GA 30337",,,Rooms,No,N/A,No,N/A,N/A,About $75; 50 pounds max; Confirm when booking,Airport
+Hotel,Hotel Indigo Atlanta Airport,Atlanta,"1776 Harvard Ave, College Park, GA 30337",,,Rooms,No,N/A,No,N/A,N/A,About $50; Any size; Confirm when booking,Downtown College Park
+Hotel,Sonesta Select Atlanta Airport North,Atlanta,"3399 International Blvd, Hapeville, GA 30354",,,Rooms,No,N/A,No,N/A,N/A,About $75; Any size; Confirm when booking,Pet beds and treats at check-in
+Hotel,Residence Inn Atlanta Airport North,Atlanta,"3401 International Blvd, Hapeville, GA 30354",,,Rooms,No,N/A,No,N/A,N/A,About $125; 50 pounds max; Confirm when booking,Suites with kitchens
+Hotel,Motel 6 Norcross,Atlanta,"5395 Peachtree Industrial Blvd, Norcross, GA 30092",,,Rooms,No,N/A,No,N/A,N/A,No fee; 50 pounds max; Confirm when booking,Off Peachtree Industrial
+Hotel,Red Roof Inn Atlanta Norcross,Atlanta,"5171 Brook Hollow Pkwy, Norcross, GA 30071",,,Rooms,No,N/A,No,N/A,N/A,First pet free; 80 pounds max; Confirm when booking,Off I-85
+Hotel,Hampton Inn Lawrenceville Duluth,Atlanta,"6010 Sugarloaf Pkwy, Lawrenceville, GA 30043",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 4 nights; 75 pounds max; Confirm when booking,Sugarloaf area
+Hotel,Red Roof Inn Suwanee,Atlanta,"3103 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",,,Rooms,No,N/A,No,N/A,N/A,First pet free; 60 pounds max; Confirm when booking,Off I-85
+Hotel,Motel 6 Suwanee,Atlanta,"77 Celebration Dr, Suwanee, GA 30024",,,Rooms,No,N/A,No,N/A,N/A,First pet free; 60 pounds max; Confirm when booking,Off I-85
+Hotel,Quality Inn Suwanee,Atlanta,"2945 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",,,Rooms,No,N/A,No,N/A,N/A,About $25 per pet per night; Any size; Confirm when booking,Off I-85
+Hotel,La Quinta Atlanta Roswell,Atlanta,"575 Old Holcomb Bridge Rd, Roswell, GA 30076",,,Rooms,No,N/A,No,N/A,N/A,"About $25 per night, up to $75; 75 pounds max; Confirm when booking",Off GA-400
+Hotel,DoubleTree Atlanta Roswell,Atlanta,"1075 Holcomb Bridge Rd, Roswell, GA 30076",,,Rooms,No,N/A,No,N/A,N/A,About $100; 75 pounds max; Confirm when booking,Off GA-400
+Hotel,DoubleTree Atlanta Perimeter Dunwoody,Atlanta,"4386 Chamblee Dunwoody Rd, Atlanta, GA 30338",,,Rooms,No,N/A,No,N/A,N/A,"About $50; One dog, 75 pounds max; Confirm when booking",Off I-285
+Hotel,Hyatt Place Atlanta Perimeter Center,Atlanta,"1232 Hammond Dr NE, Dunwoody, GA 30346",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 6 nights; 50 pounds max; Confirm when booking,Perimeter
+Hotel,Sonesta ES Suites Atlanta Perimeter Center,Atlanta,"4601 Ridgeview Rd, Dunwoody, GA 30338",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 7 nights; Any size; Confirm when booking,Suites with kitchens
+Hotel,Embassy Suites Atlanta Perimeter Center,Atlanta,"1030 Crown Pointe Pkwy, Atlanta, GA 30338",,,Rooms,No,N/A,No,N/A,N/A,About $75 for 1 to 4 nights; 75 pounds max; Confirm when booking,Perimeter
+Hotel,Stone Mountain Park Campground,Atlanta,"4003 Stonewall Jackson Dr, Stone Mountain, GA 30083",,,Campsites,No,N/A,No,N/A,N/A,No pet fee listed; Confirm when booking,Tent and RV sites on the lake; 6-foot leash; No dogs inside the campground buildings; Park entry fee applies
+Bar,Philadelphia Distilling,Philadelphia,"25 E Allen St, Philadelphia, PA 19123",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Fishtown; Distillery tasting room and cocktail bar; Pup cups; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Dirty Franks,Philadelphia,"347 S 13th St, Philadelphia, PA 19107",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Washington Square West; Long-running dive bar; Cash only; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,The Dive,Philadelphia,"947 E Passyunk Ave, Philadelphia, PA 19147",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Bella Vista; Dive bar; Cash only; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Druid's Keep,Philadelphia,"149 Brown St, Philadelphia, PA 19123",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Northern Liberties; Neighborhood bar with a backyard; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Doobies,Philadelphia,"2201 Lombard St, Philadelphia, PA 19146",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Fitler Square; Corner bar; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Bonner's Irish Pub,Philadelphia,"120 S 23rd St, Philadelphia, PA 19103",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Rittenhouse; Irish pub; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Wissahickon Brewing Company,Philadelphia,"3705 W School House Ln, Philadelphia, PA 19129",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"East Falls; Brewery taproom; Can get loud; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Love City Brewing,Philadelphia,"1023 Hamilton St, Philadelphia, PA 19123",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Callowhill; Brewery; Guides disagree about dogs in the taproom; Love City Gardens across the street takes dogs outside; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Attic Brewing Company,Philadelphia,"137 Berkley St, Philadelphia, PA 19144",,,"Dogs welcome INDOORS and on the patio, on leash",No,N/A,No,N/A,N/A,N/A,"Germantown; Brewery with a beer garden; Guides disagree about dogs in the taproom; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Chestnut Hill Brewing Company,Philadelphia,"8221 Germantown Ave, Philadelphia, PA 19118",,,Dogs on the ALL-WEATHER patio: heated outdoor seating with fire pits,No,N/A,No,Yes,N/A,N/A,Chestnut Hill; Brewery with wood-fired pizza; One guide also lists dogs in the taproom
+Bar,Char & Stave Chestnut Hill,Philadelphia,"8441 Germantown Ave, Philadelphia, PA 19118",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,Yes,N/A,"Chestnut Hill; Coffee and cocktail bar; Pup cups on request; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Restaurant,Sunday Girl,Philadelphia,"263 N 3rd St, Philadelphia, PA 19106",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Old City; Cafe with dog beds and toys; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Taproom on 19th,Philadelphia,"2400 S 19th St, Philadelphia, PA 19145",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"South Philadelphia; Neighborhood bar; Older listing; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Restaurant,Urban Farmer Philadelphia,Philadelphia,"1850 Benjamin Franklin Pkwy, Philadelphia, PA 19103",,,"Dogs welcome INDOORS in the cocktail lounge and on the patio, on leash",Yes - dog menu with bacon and a puppy patty,N/A,No,Yes,N/A,N/A,"Logan Square, in The Logan hotel; Steakhouse; Partly covered beer garden; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Fat Lady Brewing,Philadelphia,"4323 Main St, Philadelphia, PA 19127",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Manayunk; Brewery taproom; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Restaurant,Benna's Cafe,Philadelphia,"1236 S 8th St, Philadelphia, PA 19147",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Passyunk Square; Coffee shop; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,The Bottle Shop,Philadelphia,"1616 E Passyunk Ave, Philadelphia, PA 19148",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"East Passyunk; Craft beer store with tables; Ask at the door, because Philadelphia food rules keep most pets on patios"
+Bar,Fetch Park Manayunk,Philadelphia,"3720 Main St, Philadelphia, PA 19127",,,Dogs in the fenced off-leash dog park area,No,N/A,No,N/A,N/A,N/A,"Manayunk; Off-leash dog park and bar; About $15 a day, $40 a month or $360 a year; Dogs must be fixed and vaccinated"
+Bar,Craft Hall,Philadelphia,"901 N Delaware Ave, Philadelphia, PA 19123",,,Dogs in the fenced off-leash dog park area,No,N/A,No,N/A,N/A,N/A,"Northern Liberties waterfront; Brewery with a 2,000 square foot fenced dog park called Unleashed Bark & Beer; No dogs in the hall itself"
+Bar,Urban Village Brewing Company,Philadelphia,"1001 N 2nd St, Philadelphia, PA 19123",,,Dogs on the ALL-WEATHER patio: enclosed and heated in the cooler months,No,N/A,No,N/A,N/A,N/A,"Northern Liberties, at The Piazza; Brewpub"
+Restaurant,Harper's Garden,Philadelphia,"31 S 18th St, Philadelphia, PA 19103",,,Dogs on the ALL-WEATHER patio: enclosed and heated,No,N/A,No,N/A,N/A,N/A,Rittenhouse; Garden restaurant
+Restaurant,Sally,Philadelphia,"2229 Spruce St, Philadelphia, PA 19103",,,Dogs on the ALL-WEATHER patio: covered sidewalk tables with heaters,No,N/A,No,N/A,N/A,N/A,Fitler Square; Pizza and natural wine
+Restaurant,Martha,Philadelphia,"2113 E York St, Philadelphia, PA 19125",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Kensington; Bar and restaurant with an enclosed garden
+Restaurant,Parc,Philadelphia,"227 S 18th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Rittenhouse Square; French bistro with a big sidewalk cafe
+Bar,Sunset Social,Philadelphia,"129 S 30th St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,University City; Rooftop beer garden at Cira Green; Hosts Paws and Pints evenings; Open in season
+Bar,Bok Bar,Philadelphia,"1901 S 9th St, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Philadelphia; Rooftop bar with skyline views; Open in season
+Bar,Morgan's Pier,Philadelphia,"221 N Columbus Blvd, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Delaware River waterfront; Beer garden; Dogs on monthly Yappy Hour days, so check the calendar"
+Bar,Evil Genius Beer Company,Philadelphia,"1727 N Front St, Philadelphia, PA 19122",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Brewery beer garden; Hosts yappy hours
+Restaurant,P.J. Clarke's Philadelphia,Philadelphia,"601 Walnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square; Burgers and oysters
+Bar,Walnut Garden,Philadelphia,"1708 Walnut St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Outdoor beer garden; Open in season
+Bar,Philadelphia Brewing Company,Philadelphia,"2440 Frankford Ave, Philadelphia, PA 19125",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kensington; Brewery beer garden with umbrella tables
+Restaurant,Square 1682,Philadelphia,"121 S 17th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",Yes - Pupadelphia menu,N/A,No,N/A,N/A,N/A,"Rittenhouse, at Kimpton Hotel Palomar; American"
+Bar,Frankie's Summer Club,Philadelphia,"355 S 15th St, Philadelphia, PA 19102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Center City; Outdoor summer bar
+Bar,The Wayward,Philadelphia,"1170 Ludlow St, Philadelphia, PA 19107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown Village; French-American brasserie
+Bar,Haas Biergarten,Philadelphia,"140 N Columbus Blvd, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Old City waterfront, at FringeArts; Beer garden; Open in season"
+Restaurant,El Poquito,Philadelphia,"8201 Germantown Ave, Philadelphia, PA 19118",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chestnut Hill; Mexican with a big patio
+Restaurant,White Dog Cafe University City,Philadelphia,"3420 Sansom St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,University City; Farm-to-table with dog-themed rooms
+Restaurant,Valley Green Inn,Philadelphia,"7 Valley Green Rd, Philadelphia, PA 19118",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,"Chestnut Hill, on Forbidden Drive in Wissahickon Valley Park; American"
+Bar,Good Dog Bar,Philadelphia,"224 S 15th St, Philadelphia, PA 19102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Center City; Burgers and beer; Street patio is heated in winter
+Bar,Old City Beer Garden,Philadelphia,"240 Market St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Picnic tables with umbrellas and heaters; Open when the weather allows
+Restaurant,The Dandelion,Philadelphia,"124 S 18th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; British pub
+Bar,Hilltown Tavern,Philadelphia,"326 Roxborough Ave, Philadelphia, PA 19128",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Roxborough; Tavern
+Bar,Con Murphy's Irish Pub,Philadelphia,"1700 Benjamin Franklin Pkwy, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Irish pub
+Bar,Moriarty's,Philadelphia,"1116 Walnut St, Philadelphia, PA 19107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square West; Irish pub with sidewalk tables
+Bar,Sto's Bar,Philadelphia,"236 Market St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Old City; Bar
+Bar,JJ Bootleggers,Philadelphia,"35 S 2nd St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Bar
+Bar,The Good King Tavern,Philadelphia,"614 S 7th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bella Vista; French-inspired tavern with sidewalk tables
+Bar,Stogie Joe's Tavern,Philadelphia,"1801 E Passyunk Ave, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Passyunk; Italian-American tavern
+Bar,Kelliann's Bar & Grill,Philadelphia,"1549 Spring Garden St, Philadelphia, PA 19130",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Spring Garden; Neighborhood bar
+Bar,Yards Brewing Company,Philadelphia,"500 Spring Garden St, Philadelphia, PA 19123",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northern Liberties; Brewery; Patio open in season
+Bar,Fado Irish Pub,Philadelphia,"1500 Locust St, Philadelphia, PA 19102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Center City; Irish pub; Summer
+Restaurant,Bar Jawn,Philadelphia,"4247 Main St, Philadelphia, PA 19127",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Manayunk; Bar and kitchen
+Restaurant,Mission BBQ Northeast Philadelphia,Philadelphia,"11000 Roosevelt Blvd, Philadelphia, PA 19116",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Northeast Philadelphia, on Roosevelt Boulevard; Barbecue"
+Restaurant,Rouge,Philadelphia,"205 S 18th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse Square; American
+Restaurant,Devil's Alley,Philadelphia,"1907 Chestnut St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,Rittenhouse; Barbecue and burgers
+Bar,Tria Cafe Rittenhouse,Philadelphia,"123 S 18th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Rittenhouse; Wine, cheese and beer"
+Restaurant,Pete's Famous Pizza,Philadelphia,"2328 Fairmount Ave, Philadelphia, PA 19130",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fairmount; Pizza
+Restaurant,Fiorino,Philadelphia,"3572 Indian Queen Ln, Philadelphia, PA 19129",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Falls; Italian
+Restaurant,Metropolitan Bakery University City,Philadelphia,"4013 Walnut St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,University City; Bakery; Dogs wait outside while you order
+Restaurant,Cantina Los Caballitos,Philadelphia,"1651 E Passyunk Ave, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,East Passyunk; Mexican with a big sidewalk patio
+Bar,Cherry Street Pier,Philadelphia,"121 N Columbus Blvd, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Delaware River waterfront; Arts pier with an open-air garden bar
+Bar,Fishtown Social,Philadelphia,"1525 Frankford Ave, Philadelphia, PA 19125",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Wine bar with sidewalk tables
+Bar,North Third,Philadelphia,"801 N 3rd St, Philadelphia, PA 19123",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northern Liberties; Gastropub; Dogs in the spring
+Restaurant,Red Hook Coffee & Tea,Philadelphia,"765 S 4th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Queen Village; Coffee shop
+Restaurant,Sutton's Bar,Philadelphia,"1706 N 5th St, Philadelphia, PA 19122",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Olde Kensington; Bar and kitchen
+Bar,Other Half Brewing Philadelphia,Philadelphia,"1002 Canal St, Philadelphia, PA 19123",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Brewery with a large beer garden and heaters
+Restaurant,Mix Brick Oven Pizza,Philadelphia,"2101 Chestnut St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Pizza and Italian; Summer
+Restaurant,Tequilas Restaurant,Philadelphia,"1602 Locust St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Mexican; Spring and summer
+Restaurant,Melograno,Philadelphia,"2012 Sansom St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Italian with sidewalk tables
+Restaurant,Le Virtu,Philadelphia,"1927 E Passyunk Ave, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Passyunk; Italian from Abruzzo with a patio
+Restaurant,Pat's King of Steaks,Philadelphia,"1237 E Passyunk Ave, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"South Philadelphia; Cheesesteaks, walk-up window and outdoor tables"
+Restaurant,In Riva,Philadelphia,"4116 Ridge Ave, Philadelphia, PA 19129",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Falls; Italian and pizza
+Restaurant,Fiorella,Philadelphia,"817 Christian St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bella Vista; Pasta bar; Patio is shaded in summer and heated in winter
+Bar,Billy Murphy's Irish Saloon,Philadelphia,"3333 Conrad St, Philadelphia, PA 19129",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Falls; Irish bar; Leashed dogs at the outdoor tables
+Restaurant,Cedar Point Bar & Kitchen,Philadelphia,"2370 E Norris St, Philadelphia, PA 19125",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Southern-inspired comfort food
+Restaurant,Rybread,Philadelphia,"2319 Fairmount Ave, Philadelphia, PA 19130",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fairmount; Sandwiches and coffee; Dogs wait outside while you order
+Bar,Dock Street Brewery South,Philadelphia,"2118 Washington Ave, Philadelphia, PA 19146",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Point Breeze; Brewpub and beer garden
+Restaurant,Bodhi Coffee,Philadelphia,"410 S 2nd St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Society Hill; Coffee shop
+Restaurant,ReAnimator Coffee Fishtown,Philadelphia,"1523 E Susquehanna Ave, Philadelphia, PA 19125",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Coffee roaster
+Restaurant,Cafe Ole,Philadelphia,"147 N 3rd St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Coffee and Mediterranean food
+Restaurant,Function Coffee Labs,Philadelphia,"1001 S 10th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bella Vista; Coffee shop
+Restaurant,Chestnut Hill Coffee Company,Philadelphia,"8620 Germantown Ave, Philadelphia, PA 19118",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chestnut Hill; Coffee roaster; Dogs wait outside while you order
+Restaurant,Grindcore House,Philadelphia,"1515 S 4th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Philadelphia; Vegan coffee shop; Dogs wait outside while you order
+Restaurant,Spasso Italian Grill,Philadelphia,"34 S Front St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Old City; Italian
+Bar,O'Neals Pub,Philadelphia,"611 S 3rd St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Queen Village; Sports bar
+Bar,Plough & the Stars,Philadelphia,"123 Chestnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Irish pub
+Bar,Paddy Whacks Irish Sports Pub,Philadelphia,"150 South St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Society Hill, by Headhouse Square; Irish sports pub"
+Restaurant,Trattoria Carina,Philadelphia,"2201 Spruce St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fitler Square; Italian
+Restaurant,Pizzata Pizzeria & Birreria,Philadelphia,"1700 E Passyunk Ave, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,East Passyunk; Pizza
+Restaurant,Bridget Foy's,Philadelphia,"200 South St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",Yes - dog menu,N/A,No,N/A,N/A,N/A,Queen Village; American with sidewalk tables
+Restaurant,Sabrina's Cafe University City,Philadelphia,"227 N 34th St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,University City; Brunch; Patio open in season
+Restaurant,Sabrina's Cafe Italian Market,Philadelphia,"910 Christian St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bella Vista; Brunch
+Restaurant,Copabanana University City,Philadelphia,"4000 Spruce St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,University City; Mexican and burgers
+Restaurant,Greek Lady,Philadelphia,"222 S 40th St, Philadelphia, PA 19104",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,University City; Greek
+Restaurant,Alma de Cuba,Philadelphia,"1623 Walnut St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Rittenhouse; Cuban and Latin American
+Restaurant,La Llorona Cantina Mexicana,Philadelphia,"1551 W Passyunk Ave, Philadelphia, PA 19145",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Philadelphia; Mexican
+Bar,Cactus Cantina,Philadelphia,"4243 Main St, Philadelphia, PA 19127",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Manayunk; Mexican
+Restaurant,Pizzeria Vetri,Philadelphia,"1939 Callowhill St, Philadelphia, PA 19130",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fairmount; Pizza
+Restaurant,Talula's Garden,Philadelphia,"210 W Washington Sq, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square; Farm-to-table
+Restaurant,Fork,Philadelphia,"306 Market St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; American
+Restaurant,Southgate,Philadelphia,"1801 Lombard St, Philadelphia, PA 19146",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Graduate Hospital; Korean-American
+Restaurant,Gabriella's Vietnam,Philadelphia,"1837 E Passyunk Ave, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,Yes,N/A,East Passyunk; Vietnamese
+Restaurant,Cantina La Martina,Philadelphia,"2800 D St, Philadelphia, PA 19134",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kensington; Mexican with a fenced backyard
+Restaurant,Victory Brewing Company Philadelphia,Philadelphia,"1776 Benjamin Franklin Pkwy, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Brewpub with a fenced sidewalk patio
+Restaurant,Taqueria Amor,Philadelphia,"4410 Main St, Philadelphia, PA 19127",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Manayunk; Mexican
+Bar,The Sidecar Bar & Grille,Philadelphia,"2201 Christian St, Philadelphia, PA 19146",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Graduate Hospital; Bar and kitchen
+Restaurant,Han Dynasty,Philadelphia,"110 Chestnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Sichuan Chinese
+Restaurant,Hue Boba Cafe,Philadelphia,"4600 Woodland Ave, Philadelphia, PA 19143",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,West Philadelphia; Vietnamese
+Restaurant,Deli @ Dwell,Philadelphia,"1300 N 2nd St, Philadelphia, PA 19122",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northern Liberties; Breakfast and lunch; Umbrella tables
+Restaurant,Front Street Cafe,Philadelphia,"1253 N Front St, Philadelphia, PA 19122",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Fishtown; Cafe with a brick garden patio
+Restaurant,SOMO Manayunk,Philadelphia,"4311 Main St, Philadelphia, PA 19127",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Manayunk; American
+Bar,PHS Pop Up Garden at Manayunk,Philadelphia,"106 Jamestown Ave, Philadelphia, PA 19127",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Manayunk; Outdoor beer garden; Open in season
+Bar,PHS Pop Up Garden on South Street,Philadelphia,"1438 South St, Philadelphia, PA 19146",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Graduate Hospital; Outdoor beer garden; Open in season
+Bar,City Tap House Logan Square,Philadelphia,"100 N 18th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Logan Square; Beer and pub food
+Bar,Human Robot,Philadelphia,"1710 N 5th St, Philadelphia, PA 19122",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Kensington; Brewery
+Bar,Triple Bottom Brewing,Philadelphia,"915 Spring Garden St, Philadelphia, PA 19123",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Spring Garden; Brewery with outdoor seating
+Bar,Brewery ARS,Philadelphia,"1927 W Passyunk Ave, Philadelphia, PA 19145",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Philadelphia; Brewery; Policy is not posted
+Bar,Future Days Beer Co,Philadelphia,"433 Fairmount Ave, Philadelphia, PA 19123",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Northern Liberties; Brewery
+Restaurant,Good Karma Cafe Pine Street,Philadelphia,"928 Pine St, Philadelphia, PA 19107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square West; Coffee shop with a courtyard
+Restaurant,Good Karma Cafe 22nd Street,Philadelphia,"331 S 22nd St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,Yes,N/A,Fitler Square; Coffee shop
+Restaurant,K'Far Cafe,Philadelphia,"110 S 19th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Israeli bakery and cafe; Pup cups
+Restaurant,Caribou Cafe,Philadelphia,"1126 Walnut St, Philadelphia, PA 19107",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square West; French bistro
+Bar,Vintage Wine Bar,Philadelphia,"129 S 13th St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Midtown Village; French bistro and wine bar; Summer
+Restaurant,Anastasi Seafood,Philadelphia,"1039 S 9th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Italian Market; Seafood with a covered patio
+Restaurant,Seafood Unlimited,Philadelphia,"270 S 20th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Seafood with a covered patio
+Restaurant,Bistro La Viola,Philadelphia,"253 S 16th St, Philadelphia, PA 19102",,,"Inside + outside, dogs on the patio",No,N/A,No,Yes,N/A,N/A,Rittenhouse; Italian
+Restaurant,Night Kitchen Bakery,Philadelphia,"7725 Germantown Ave, Philadelphia, PA 19118",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chestnut Hill; Bakery and cafe; Dogs wait outside while you order
+Restaurant,Baker Street Bread Company,Philadelphia,"8009 Germantown Ave, Philadelphia, PA 19118",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Chestnut Hill; Bakery and cafe
+Restaurant,Federal Donuts South Philadelphia,Philadelphia,"1219 S 2nd St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Pennsport; Donuts and fried chicken
+Restaurant,Knead Bagels,Philadelphia,"725 Walnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Washington Square; Bagels
+Restaurant,Varallo Brothers Bakery,Philadelphia,"1639 S 10th St, Philadelphia, PA 19148",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,South Philadelphia; Italian bakery
+Restaurant,High Point Cafe Mount Airy,Philadelphia,"602 Carpenter Ln, Philadelphia, PA 19119",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Mount Airy; Bakery and cafe
+Restaurant,Frieda,Philadelphia,"320 Walnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Society Hill; Cafe
+Restaurant,Chapterhouse Cafe & Gallery,Philadelphia,"620 S 9th St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Bella Vista; Coffee shop
+Restaurant,Le Pain Quotidien Walnut Street,Philadelphia,"1425 Walnut St, Philadelphia, PA 19102",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Center City; Bakery cafe
+Bar,The Garden at Jet Wine Bar,Philadelphia,"1525 South St, Philadelphia, PA 19146",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Graduate Hospital; Wine garden; Open in season
+Bar,Pentridge Station,Philadelphia,"5116 Pentridge St, Philadelphia, PA 19143",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Southwest Philadelphia; Beer garden; Open in season
+Bar,Spruce Street Harbor Park,Philadelphia,"301 S Columbus Blvd, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Penn's Landing; Waterfront park with food and beer; Leashed dogs in the park, not on the barge or in hammocks; Open in season"
+Bar,Liberty Point,Philadelphia,"211 S Columbus Blvd, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Penn's Landing; Waterfront bar; Dogs on the first level; Open in season
+Restaurant,Patchwork,Philadelphia,"1620 Chancellor St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Rittenhouse, at Hyatt Centric; American; Second-floor patio"
+Restaurant,Lucky's Last Chance Queen Village,Philadelphia,"848 S 2nd St, Philadelphia, PA 19147",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Queen Village; Burgers and hot dogs
+Restaurant,Red Owl Tavern,Philadelphia,"433 Chestnut St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,"Old City, at Kimpton Hotel Monaco; American"
+Restaurant,Salty Paws Rittenhouse Square,Philadelphia,"211 S 17th St, Philadelphia, PA 19103",,,"Dogs welcome INDOORS, on leash",Yes - ice cream and cookies for dogs,N/A,No,N/A,Yes,N/A,Rittenhouse; Dog ice cream bar
+Restaurant,Almaz Cafe,Philadelphia,"140 S 20th St, Philadelphia, PA 19103",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Rittenhouse; Ethiopian and coffee
+Restaurant,The Landing Kitchen,Philadelphia,"617 Righters Ferry Rd, Bala Cynwyd, PA 19004",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,By the Schuylkill River; American
+Bar,Liberty Garden,Philadelphia,"50 N Independence Mall E, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Leashed dogs at the outdoor beer garden
+Restaurant,Coffee Zeit,Philadelphia,"246 Race St, Philadelphia, PA 19106",,,"Inside + outside, dogs on the patio",No,N/A,No,N/A,N/A,N/A,Old City; Coffee shop; Dogs at the outdoor tables
+Hotel,Kimpton Hotel Monaco Philadelphia,Philadelphia,"433 Chestnut St, Philadelphia, PA 19106",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,Old City; Confirm the pet policy when booking
+Hotel,Kimpton Hotel Palomar Philadelphia,Philadelphia,"117 S 17th St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; No size limit,Rittenhouse; Confirm the pet policy when booking
+Hotel,Alexander Inn,Philadelphia,"301 S 12th St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 pets, any size",Washington Square West; Confirm the pet policy when booking
+Hotel,Club Quarters Hotel Rittenhouse Square,Philadelphia,"1628 Chestnut St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,No pet fee; Dogs up to about 50 lb,Rittenhouse; Confirm the pet policy when booking
+Hotel,Four Seasons Hotel Philadelphia,Philadelphia,"1 N 19th St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,Dogs up to 25 lb; Guides disagree about a fee,"Logan Square, in the Comcast Center tower; Confirm the pet policy when booking"
+Hotel,The Westin Philadelphia,Philadelphia,"99 S 17th St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,"Guides disagree: no fee up to 50 lb, or about $100",Rittenhouse; Confirm the pet policy when booking
+Hotel,W Philadelphia,Philadelphia,"1439 Chestnut St, Philadelphia, PA 19102",,,Rooms,No,N/A,No,N/A,N/A,Guides disagree: about $100 to $250 a stay,Center City; Confirm the pet policy when booking
+Hotel,Element Philadelphia Downtown,Philadelphia,"1441 Chestnut St, Philadelphia, PA 19102",,,Rooms,No,N/A,No,N/A,N/A,"About $50 a night, up to $150; 1 pet, about 40 lb",Center City; Confirm the pet policy when booking
+Hotel,The Logan Philadelphia,Philadelphia,"1 Logan Sq, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,About $75 a stay,Logan Square; Urban Farmer is in the hotel; Confirm the pet policy when booking
+Hotel,Sheraton Philadelphia University City,Philadelphia,"3549 Chestnut St, Philadelphia, PA 19104",,,Rooms,No,N/A,No,N/A,N/A,Dogs up to about 80 lb; Ask about fees,University City; Confirm the pet policy when booking
+Hotel,Sheraton Philadelphia Downtown,Philadelphia,"201 N 17th St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,About $25; Under 50 lb,Logan Square; Confirm the pet policy when booking
+Hotel,Chestnut Hill Hotel,Philadelphia,"8229 Germantown Ave, Philadelphia, PA 19118",,,Rooms,No,N/A,No,N/A,N/A,About $25,Chestnut Hill; Confirm the pet policy when booking
+Hotel,Loews Philadelphia Hotel,Philadelphia,"1200 Market St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,"About $75 a stay; Up to 2 pets, 40 lb",Midtown Village; Confirm the pet policy when booking
+Hotel,The Bellevue Hotel,Philadelphia,"200 S Broad St, Philadelphia, PA 19102",,,Rooms,No,N/A,No,N/A,N/A,"About $100 for up to 6 nights; Up to 2 dogs, 75 lb combined",Center City; Confirm the pet policy when booking
+Hotel,Hyatt Centric Center City Philadelphia,Philadelphia,"1620 Chancellor St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,About $100 for up to 6 nights; 1 dog to 50 lb or 2 to 75 lb combined,Rittenhouse; Confirm the pet policy when booking
+Hotel,DoubleTree by Hilton Philadelphia Center City,Philadelphia,"237 S Broad St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,"About $75 to $125; Up to 2 pets, 50 lb",Center City; Confirm the pet policy when booking
+Hotel,Residence Inn Philadelphia Center City,Philadelphia,"1 E Penn Sq, Philadelphia, PA 19106",,,Rooms,No,N/A,No,N/A,N/A,"About $25 a night, up to $150; 2 pets, any size","Center City, by City Hall; Confirm the pet policy when booking"
+Hotel,Hilton Garden Inn Philadelphia Center City,Philadelphia,"1100 Arch St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,"About $75 per pet; Up to 2 pets, 25 lb",Chinatown; Confirm the pet policy when booking
+Hotel,"The Ritz-Carlton, Philadelphia",Philadelphia,"10 Ave of the Arts, Philadelphia, PA 19102",,,Rooms,No,N/A,No,N/A,N/A,"About $150; Up to 2 dogs, any size",Center City; Confirm the pet policy when booking
+Hotel,Canopy by Hilton Philadelphia Center City,Philadelphia,"1180 Ludlow St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,"About $75 a stay; Up to 2 dogs, 75 lb",Midtown Village; Confirm the pet policy when booking
+Hotel,Aloft Philadelphia Downtown,Philadelphia,"101 N Broad St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,Under 40 lb; Guides disagree about a fee,Center City; Confirm the pet policy when booking
+Hotel,Aloft Philadelphia Airport,Philadelphia,"4301 Island Ave, Philadelphia, PA 19153",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 40 lb",By the airport; Confirm the pet policy when booking
+Hotel,Four Points by Sheraton Philadelphia Airport,Philadelphia,"4101 Island Ave, Philadelphia, PA 19153",,,Rooms,No,N/A,No,N/A,N/A,"No pet fee; Up to 2 dogs, 60 lb",By the airport; Confirm the pet policy when booking
+Hotel,Sonesta Philadelphia Rittenhouse Square,Philadelphia,"1800 Market St, Philadelphia, PA 19103",,,Rooms,No,N/A,No,N/A,N/A,"About $75 a stay; Up to 2 pets, 50 lb",Rittenhouse; Confirm the pet policy when booking
+Hotel,Homewood Suites Philadelphia University City,Philadelphia,"4109 Walnut St, Philadelphia, PA 19104",,,Rooms,No,N/A,No,N/A,N/A,"About $75 for 1 to 4 nights, $125 for longer",University City; Confirm the pet policy when booking
+Hotel,Residence Inn Philadelphia Airport,Philadelphia,"3701 Island Ave, Philadelphia, PA 19153",,,Rooms,No,N/A,No,N/A,N/A,"About $75 a stay; Up to 2 pets, 40 lb",By the airport; Confirm the pet policy when booking
+Hotel,Courtyard Philadelphia Downtown,Philadelphia,"1421 Arch St, Philadelphia, PA 19102",,,Rooms,No,N/A,No,N/A,N/A,"About $50 a stay; Up to 2 dogs, 75 lb","Center City, by City Hall; Confirm the pet policy when booking"
+Hotel,Philadelphia Marriott Old City,Philadelphia,"1 Dock St, Philadelphia, PA 19106",,,Rooms,No,N/A,No,N/A,N/A,"About $50 a stay; Up to 2 dogs, about 25 to 30 lb",Old City; Confirm the pet policy when booking
+Hotel,The Notary Hotel,Philadelphia,"21 N Juniper St, Philadelphia, PA 19107",,,Rooms,No,N/A,No,N/A,N/A,About $100 a stay; 1 pet up to 40 lb,"Center City, by City Hall; Confirm the pet policy when booking"
 Restaurant,Smoothie Spot Tamiami,Miami,"13810 SW 8th St, Miami, FL 33184",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Tamiami; Smoothies and wraps; Policy is second-hand, so ask the staff before going in"
 Restaurant,Smoothie Spot North Miami,Miami,"1807 NE 123rd St, North Miami, FL 33181",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"North Miami; Smoothies and wraps; Policy is second-hand, so ask the staff before going in"
 Restaurant,Smoothie Spot Cutler Bay,Miami,"20714 S Dixie Hwy, Miami, FL 33189",,,"Dogs welcome INDOORS, on leash",No,N/A,No,N/A,N/A,N/A,"Cutler Bay; Smoothies and wraps; Policy is second-hand, so ask the staff before going in"

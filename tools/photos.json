@@ -1584,5 +1584,237 @@
     "author": "Mm1105",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:San_Ysidro_Ranch_Hacienda.jpg"
+  },
+  "beverly-wilshire-2": {
+    "file": "beverly-wilshire-2.jpg",
+    "place": "Beverly Wilshire",
+    "alt": "The front of the Beverly Wilshire, 2014",
+    "author": "Tony Hisgett",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_Hotel_(15676919512).jpg"
+  },
+  "chateau-marmont-3": {
+    "file": "chateau-marmont-3.jpg",
+    "place": "Chateau Marmont",
+    "alt": "Chateau Marmont, 2020",
+    "author": "Tony Mariotti",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chateau_Marmont_West_Hollywood_(51017770156).jpg"
+  },
+  "hotel-figueroa": {
+    "file": "hotel-figueroa.jpg",
+    "place": "Hotel Figueroa",
+    "alt": "Hotel Figueroa and its pool in 2006",
+    "author": "Steven Miller",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Figueroa_and_Pool,_2006.jpg"
+  },
+  "hotel-figueroa-2": {
+    "file": "hotel-figueroa-2.jpg",
+    "place": "Hotel Figueroa",
+    "alt": "The rooftop sign at Hotel Figueroa, 2011",
+    "author": "The Erica Chang",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sign_of_Hotel_Figueroa,_downtown_LA_USA_-_panoramio.jpg"
+  },
+  "waldorf-astoria-beverly-hills-2": {
+    "file": "waldorf-astoria-beverly-hills-2.jpg",
+    "place": "Waldorf Astoria Beverly Hills",
+    "alt": "The Waldorf Astoria Beverly Hills, 2017",
+    "author": "Lmaslauski",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WABH_Exterior_1.jpg"
+  },
+  "burbank-peak-2": {
+    "file": "burbank-peak-2.jpg",
+    "place": "Burbank Peak and Wisdom Tree",
+    "alt": "The view from the top of Burbank Peak, 2024",
+    "author": "The Fun Chronicles",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burbank_Peak_Summit_Views.jpg"
+  },
+  "hotel-casa-del-mar-2": {
+    "file": "hotel-casa-del-mar-2.jpg",
+    "place": "Hotel Casa del Mar",
+    "alt": "Hotel Casa del Mar in Santa Monica, 2008",
+    "author": "Cbl62",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Del_Mar_Hotel,_Santa_Monica,_California.JPG"
+  },
+  "beverly-hilton": {
+    "file": "beverly-hilton.jpg",
+    "place": "The Beverly Hilton",
+    "alt": "The entrance to The Beverly Hilton, 2007",
+    "author": "Minnaert",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BeverlyHilton01.jpg"
+  },
+  "fairmont-century-plaza-2": {
+    "file": "fairmont-century-plaza-2.jpg",
+    "place": "Fairmont Century Plaza",
+    "alt": "The curved front of the Fairmont Century Plaza, 2023",
+    "author": "Busition",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Century_Plaza_Hotel.jpg"
+  },
+  "leo-carrillo-state-beach-3": {
+    "file": "leo-carrillo-state-beach-3.jpg",
+    "place": "Leo Carrillo State Beach, North Beach",
+    "alt": "Looking out of a sea cave at Leo Carrillo, 2011",
+    "author": "Traveler100",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LeoCarrilloBeachCave-01.jpg"
+  },
+  "franklin-canyon-park-2": {
+    "file": "franklin-canyon-park-2.jpg",
+    "place": "Franklin Canyon Park",
+    "alt": "The Hastain Trail in Franklin Canyon Park, 2012",
+    "author": "Zigzig20s",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hastain_Trail_in_Franklin_Canyon_Park,_Los_Angeles,_California.JPG"
+  },
+  "old-zoo-loop-3": {
+    "file": "old-zoo-loop-3.jpg",
+    "place": "Old Zoo Loop",
+    "alt": "Stone animal grottos at the old Griffith Park Zoo, 2013",
+    "author": "Junkyardsparkle",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Structures_at_griffith_park_zoo.jpg"
+  },
+  "rocky-oaks-2": {
+    "file": "rocky-oaks-2.jpg",
+    "place": "Rocky Oaks",
+    "alt": "Oaks at Rocky Oaks in February 2018, before that year's fire",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocky_Oaks_(41853191552).jpg"
+  },
+  "zuma-canyon": {
+    "file": "zuma-canyon.jpg",
+    "place": "Zuma Canyon Loop",
+    "alt": "Zuma Canyon from the Bonsall Drive parking lot, 2012",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuma_Canyon_(7940935704).jpg"
+  },
+  "zuma-canyon-2": {
+    "file": "zuma-canyon-2.jpg",
+    "place": "Zuma Canyon Loop",
+    "alt": "The trail in Zuma Canyon, 2022",
+    "author": "Santa Monica Mountains National Recreation Area",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuma_Canyon_(51999367167).jpg"
+  },
+  "puddingstone-reservoir-2": {
+    "file": "puddingstone-reservoir-2.jpg",
+    "place": "Puddingstone Reservoir",
+    "alt": "The lakeshore at Bonelli Park, 2015",
+    "author": "Robotics",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frank-Bonelli-Regional-Park-1.jpg"
+  },
+  "towsley-canyon-3": {
+    "file": "towsley-canyon-3.jpg",
+    "place": "Towsley Canyon",
+    "alt": "The wide trail through Towsley Canyon, 2014",
+    "author": "Jeff Turner",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Towsley_Canyon_(15462115460).jpg"
+  },
+  "hahamongna-2": {
+    "file": "hahamongna-2.jpg",
+    "place": "Hahamongna Watershed Park",
+    "alt": "A tree-lined path at Hahamongna Watershed Park, 2012",
+    "author": "Levi Clancy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hahamongna_Watershed_Park,_Altadena,_Pasadena_area,_Los_Angeles,_California_02.jpg"
+  },
+  "plummer-park": {
+    "file": "plummer-park.jpg",
+    "place": "Plummer Park Dog Park",
+    "alt": "The Plummer Park entrance in 2007, before the dog park opened",
+    "author": "Gary Minnaert",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PlummerPark01.jpg"
+  },
+  "hilton-san-diego-bayfront-3": {
+    "file": "hilton-san-diego-bayfront-3.jpg",
+    "place": "Hilton San Diego Bayfront",
+    "alt": "The Hilton San Diego Bayfront from the bay, 2013",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hilton_San_Diego_Bayfront_Hotel.jpg"
+  },
+  "paradise-point": {
+    "file": "paradise-point.jpg",
+    "place": "Paradise Point Resort",
+    "alt": "The beach at Paradise Point on Mission Bay, 2005",
+    "author": "joefrogger",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Diego,CA_-_Beach_at_Mission_Bay,_Paradise_Point_-_panoramio.jpg"
+  },
+  "la-valencia": {
+    "file": "la-valencia.jpg",
+    "place": "La Valencia Hotel",
+    "alt": "The pink La Valencia Hotel in La Jolla, 2013",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Valencia_Hotel,_La_Jolla.jpg"
+  },
+  "ocean-palms": {
+    "file": "ocean-palms.jpg",
+    "place": "Ocean Palms Beach Resort",
+    "alt": "The sign at Ocean Palms Beach Resort, 2013",
+    "author": "Chris Hunkeler",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocean_Palms_Beach_Resort_(8426601882).jpg"
+  },
+  "douglas-family-preserve-2": {
+    "file": "douglas-family-preserve-2.jpg",
+    "place": "Douglas Family Preserve",
+    "alt": "The path near the main entrance at Douglas Family Preserve, 2009",
+    "author": "John Wiley",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DouglasPreserve.jpg"
+  },
+  "moonstone-beach-2": {
+    "file": "moonstone-beach-2.jpg",
+    "place": "Moonstone Beach",
+    "alt": "Moonstone Beach from the bluff, 2021",
+    "author": "Stilfehler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambria,_CA_19.jpg"
+  },
+  "convict-lake": {
+    "file": "convict-lake.jpg",
+    "place": "Convict Lake Loop",
+    "alt": "Convict Lake with Mount Morrison behind it, June 2019",
+    "author": "Gwillhickers",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Convict_Lake_%26_Mt_Morrison,_2019.jpg"
+  },
+  "convict-lake-2": {
+    "file": "convict-lake-2.jpg",
+    "place": "Convict Lake Loop",
+    "alt": "Clear water along the shore of Convict Lake, 2022",
+    "author": "claralieu",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Convict_Lake_05.jpg"
+  },
+  "lodge-at-pebble-beach": {
+    "file": "lodge-at-pebble-beach.jpg",
+    "place": "The Lodge at Pebble Beach",
+    "alt": "The reception area at The Lodge at Pebble Beach, 2011",
+    "author": "PhilGrpEvent3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lodge_at_Pebble_Beach_Interior.jpg"
+  },
+  "san-ysidro-ranch-2": {
+    "file": "san-ysidro-ranch-2.jpg",
+    "place": "San Ysidro Ranch",
+    "alt": "The lily pond and gardens at San Ysidro Ranch, 2012",
+    "author": "Mm1105",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Ysidro_Ranch_Lily_Pond_%26_Gardens.jpg"
   }
 }

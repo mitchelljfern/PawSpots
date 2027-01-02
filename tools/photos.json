@@ -2040,5 +2040,557 @@
     "author": "Tori Sloane",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Embassy_Suites_at_Sunset,_Oxnard,_CA,_USA,_May_2009_-_panoramio.jpg"
+  },
+  "blair-house-inn": {
+    "file": "blair-house-inn.jpg",
+    "place": "Blair House Inn",
+    "alt": "Blair House in Mendocino, 2013",
+    "author": "Daderot",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blair_House_-_Mendocino,_California_-_DSC01692.JPG"
+  },
+  "maccallum-house-inn": {
+    "file": "maccallum-house-inn.jpg",
+    "place": "MacCallum House Inn",
+    "alt": "The front steps of the MacCallum House Inn, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MacCallum_House_Inn_-_October_2022_-_Sarah_Stierch.jpg"
+  },
+  "mendocino-hotel": {
+    "file": "mendocino-hotel.jpg",
+    "place": "Mendocino Hotel & Garden Suites",
+    "alt": "Seating by the bar at the Mendocino Hotel, 2018",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Hotel_-_August_2018_-_Stierch.jpg"
+  },
+  "trillium-cafe": {
+    "file": "trillium-cafe.jpg",
+    "place": "Trillium Cafe",
+    "alt": "Trillium Cafe on Kasten Street in Mendocino, 2012",
+    "author": "Allie_Caulfield",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-05-26_05-28_Mendocino_County_188_Mendocino.jpg"
+  },
+  "fog-eater-cafe": {
+    "file": "fog-eater-cafe.jpg",
+    "place": "Fog Eater Cafe",
+    "alt": "The counter at Fog Eater Cafe, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fog_Eater_Cafe_-_August_2022_-_Sarah_Stierch_01.jpg"
+  },
+  "goodlife-cafe": {
+    "file": "goodlife-cafe.jpg",
+    "place": "GoodLife Cafe & Bakery",
+    "alt": "Fresh bread at GoodLife Cafe & Bakery, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GoodLife_Cafe_%26_Bakery_-_October_2022_-_Sarah_Stierch_01.jpg"
+  },
+  "pattersons-pub": {
+    "file": "pattersons-pub.jpg",
+    "place": "Patterson's Pub",
+    "alt": "A mimosa on the bar at Patterson's Pub, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patterson%27s_Pub_-_April_2024_-_Sarah_Stierch.jpg"
+  },
+  "the-brickery": {
+    "file": "the-brickery.jpg",
+    "place": "The Brickery",
+    "alt": "A glass of wine outside at The Brickery, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brickery_-_October_2022_-_Sarah_Stierch_02.jpg"
+  },
+  "mendocino-cafe": {
+    "file": "mendocino-cafe.jpg",
+    "place": "Mendocino Cafe",
+    "alt": "The sign at Mendocino Cafe, 2016",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Cafe_-_November_2016_-_Sarah_Stierch.jpg"
+  },
+  "mendocino-headlands": {
+    "file": "mendocino-headlands.jpg",
+    "place": "Mendocino Headlands",
+    "alt": "A path through the grass on the Mendocino Headlands, 2013",
+    "author": "Daderot",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headlands_-_Mendocino,_California_-_DSC01732.JPG"
+  },
+  "doran-beach": {
+    "file": "doran-beach.jpg",
+    "place": "Doran Beach",
+    "alt": "Surfers walking along Doran Beach, 2008",
+    "author": "Stepheng3",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:DoranBeach3189.jpg"
+  },
+  "crawford-hotel": {
+    "file": "crawford-hotel.jpg",
+    "place": "The Crawford Hotel",
+    "alt": "Crawford Hotel rooms above the Great Hall at Union Station, 2014",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Crawford_Hotel_rooms_from_the_Great_Hall,_Union_Station_Denver.JPG"
+  },
+  "argonaut-hotel": {
+    "file": "argonaut-hotel.jpg",
+    "place": "Argonaut Hotel",
+    "alt": "The brick Argonaut Hotel near Fisherman's Wharf, 2024",
+    "author": "Clyde Charles Brown",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Argonaut_Hotel,_San_Francisco,_California,_US.jpg"
+  },
+  "galleria-park": {
+    "file": "galleria-park.jpg",
+    "place": "Galleria Park",
+    "alt": "The Galleria Park Hotel on Sutter Street, 2020",
+    "author": "Stilfehler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galleria_Park_Hotel_San_Francisco.jpg"
+  },
+  "hotel-valley-ho": {
+    "file": "hotel-valley-ho.jpg",
+    "place": "Hotel Valley Ho",
+    "alt": "Hotel Valley Ho in Scottsdale, 2016",
+    "author": "Marine 69-71",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scottsdale-Hotel_Valley_Ho-1956-1.JPG"
+  },
+  "berkeley-lake-park": {
+    "file": "berkeley-lake-park.jpg",
+    "place": "Berkeley Dog Park",
+    "alt": "Berkeley Lake Park, home of the dog park, 2009",
+    "author": "Jeffrey Beall",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berkeley_Lake_Park.JPG"
+  },
+  "mclaren-park": {
+    "file": "mclaren-park.jpg",
+    "place": "McLaren Park - Shelley Drive Dog Play Area",
+    "alt": "The city skyline from McLaren Park, 2008",
+    "author": "Orin Zebest",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beyond_the_Park,_the_City_(2766278099).jpg"
+  },
+  "presidio-tunnel-tops": {
+    "file": "presidio-tunnel-tops.jpg",
+    "place": "Presidio Tunnel Tops",
+    "alt": "Presidio Tunnel Tops with Alcatraz behind, 2022",
+    "author": "Dicklyon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunnel_Tops_Park_with_Alcatraz.jpg"
+  },
+  "chaparral-park": {
+    "file": "chaparral-park.jpg",
+    "place": "Chaparral Dog Park",
+    "alt": "The lake at Chaparral Park, home of the dog park, 2020",
+    "author": "Richard N Horne",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaparral_Park_in_Scottsdale_Arizona_-_covered_picnic_tables_by_the_lake.jpg"
+  },
+  "fort-worth-stockyards": {
+    "file": "fort-worth-stockyards.jpg",
+    "place": "Fort Worth Stockyards",
+    "alt": "Cattlemen's Steak House in the Fort Worth Stockyards, 2016",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Worth_Stockyards_June_2016_64_(Cattlemen%27s_Steak_House).jpg"
+  },
+  "hotel-normandie": {
+    "file": "hotel-normandie.jpg",
+    "place": "Hotel Normandie",
+    "alt": "Looking along 6th Street to the brick Hotel Normandie, 2022",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_east_on_6th_Street_to_Hotel_Normandie,_Los_Angeles.jpg"
+  },
+  "eden-roc-miami-beach": {
+    "file": "eden-roc-miami-beach.jpg",
+    "place": "Eden Roc Miami Beach",
+    "alt": "The Eden Roc sign at night, 2011",
+    "author": "JD Lasica",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eden_Roc_(5604283189).jpg"
+  },
+  "westminster-dog-park": {
+    "file": "westminster-dog-park.jpg",
+    "place": "Westminster Dog Park",
+    "alt": "Westminster Park in Venice, 2024",
+    "author": "Clyde Charles Brown",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Westminster_Park,_Los_Angeles,_California,_US.jpg"
+  },
+  "shaws-patio": {
+    "file": "shaws-patio.jpg",
+    "place": "Shaw's Patio Bar & Grill",
+    "alt": "The storefront of Shaw's Patio Bar & Grill, 2023",
+    "author": "Aspensmonster",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaw%27s_Patio_Bar_and_Grill_in_Fort_Worth_Storefront.jpg"
+  },
+  "pine-and-crane-dtla": {
+    "file": "pine-and-crane-dtla.jpg",
+    "place": "Pine & Crane DTLA",
+    "alt": "The door at Pine & Crane DTLA in its opening month, July 2022",
+    "author": "Benoît Prieur",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pine_and_Crane_DTLA_Opened_(July_2022).jpg"
+  },
+  "hotel-santa-barbara": {
+    "file": "hotel-santa-barbara.jpg",
+    "place": "Hotel Santa Barbara",
+    "alt": "Hotel Santa Barbara on State Street, 2023",
+    "author": "Warren LeMay",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Santa_Barbara,_State_Street_and_Cota_Street,_Santa_Barbara,_CA_(53927067228).jpg"
+  },
+  "ritz-carlton-fort-lauderdale": {
+    "file": "ritz-carlton-fort-lauderdale.jpg",
+    "place": "The Ritz-Carlton Fort Lauderdale",
+    "alt": "The Ritz-Carlton Fort Lauderdale, 2016",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton_-_Fort_Lauderdale.jpg"
+  },
+  "w-fort-lauderdale": {
+    "file": "w-fort-lauderdale.jpg",
+    "place": "W Fort Lauderdale",
+    "alt": "The W Fort Lauderdale, 2016",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:W_Fort_Lauderdale.jpg"
+  },
+  "westin-fort-lauderdale-beach": {
+    "file": "westin-fort-lauderdale-beach.jpg",
+    "place": "The Westin Fort Lauderdale Beach Resort",
+    "alt": "The Westin Fort Lauderdale Beach Resort, 2016",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Westin_Fort_Lauderdale_Beach_Resort.jpg"
+  },
+  "hugh-taylor-birch": {
+    "file": "hugh-taylor-birch.jpg",
+    "place": "Hugh Taylor Birch State Park",
+    "alt": "The entrance sign at Hugh Taylor Birch State Park, 2009",
+    "author": "Gknor",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hugh_Taylor_Birch_State_Park.jpg"
+  },
+  "pedal-haus-tempe": {
+    "file": "pedal-haus-tempe.jpg",
+    "place": "Pedal Haus Brewery (Tempe)",
+    "alt": "The bar at Pedal Haus Brewery in Tempe, 2016",
+    "author": "Lauren Topor",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedal_Haus_Brewery_1.jpg"
+  },
+  "residence-inn-tempe": {
+    "file": "residence-inn-tempe.jpg",
+    "place": "Residence Inn Tempe Downtown/University",
+    "alt": "The Residence Inn Tempe Downtown from above, 2013",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Residence_Inn_Tempe_Downtown_University.jpg"
+  },
+  "harborview-bistro": {
+    "file": "harborview-bistro.jpg",
+    "place": "HarborView Bistro & Bar",
+    "alt": "A glass of wine over the harbor at HarborView Bistro, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harborview_Bistro_%26_Bar_-_October_2022_-_Sarah_Stierch_01.jpg"
+  },
+  "noyo-river-grill": {
+    "file": "noyo-river-grill.jpg",
+    "place": "Noyo River Grill",
+    "alt": "The bar at Noyo River Grill, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_River_Grill_-_March_2024_-_Sarah_Stierch_02.jpg"
+  },
+  "seaside-beach": {
+    "file": "seaside-beach.jpg",
+    "place": "Seaside Beach",
+    "alt": "Sun over Seaside Beach north of Fort Bragg, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seaside_Beach_-_November_2022_-_Sarah_Stierch.jpg"
+  },
+  "north-coast-brewing": {
+    "file": "north-coast-brewing.jpg",
+    "place": "North Coast Brewing Company",
+    "alt": "The North Coast Brewing building in Fort Bragg, 2026",
+    "author": "Blervis",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:North_Coast_Brewery_Building.jpg"
+  },
+  "overtime-brewing": {
+    "file": "overtime-brewing.jpg",
+    "place": "Overtime Brewing",
+    "alt": "Overtime Brewing in Fort Bragg, 2018",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Overtime_Brewing_Company_-_Aug_2018_-_Stierch_02.jpg"
+  },
+  "tall-guy-brewing": {
+    "file": "tall-guy-brewing.jpg",
+    "place": "Tall Guy Brewing",
+    "alt": "Tall Guy Brewing at night, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tall_Guy_Brewing_-_January_2024_-_Sarah_Stierch_01.jpg"
+  },
+  "holiday-inn-express-fort-bragg": {
+    "file": "holiday-inn-express-fort-bragg.jpg",
+    "place": "Holiday Inn Express Fort Bragg",
+    "alt": "The coffee station at the Holiday Inn Express, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Express_Fort_Bragg_-_August_2022_-_Sarah_Stierch.jpg"
+  },
+  "noyo-harbor-inn": {
+    "file": "noyo-harbor-inn.jpg",
+    "place": "Noyo Harbor Inn",
+    "alt": "The lobby at Noyo Harbor Inn, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_Harbor_Inn_-_August_2022_-_Sarah_Stierch_01.jpg"
+  },
+  "la-playa-fort-bragg": {
+    "file": "la-playa-fort-bragg.jpg",
+    "place": "La Playa",
+    "alt": "Chips and salsa at La Playa, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Playa_-_November_2022_-_Sarah_Stierch_02.jpg"
+  },
+  "mayan-fusion": {
+    "file": "mayan-fusion.jpg",
+    "place": "Mayan Fusion",
+    "alt": "The dining room at Mayan Fusion, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayan_Fusion_-_October_2022_-_Sarah_Stierch_02.jpg"
+  },
+  "noyo-fish-company": {
+    "file": "noyo-fish-company.jpg",
+    "place": "Noyo Fish Company",
+    "alt": "Fried fish and shrimp at Noyo Fish Company, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_Fish_Company_-_November_2022_-_Sarah_Stierch.jpg"
+  },
+  "princess-seafood": {
+    "file": "princess-seafood.jpg",
+    "place": "Princess Seafood",
+    "alt": "The menu board at Princess Seafood, 2021",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Princess_Seafood_Restaurant_-_2021-08-22_-_Sarah_Stierch_03.jpg"
+  },
+  "dc-brau": {
+    "file": "dc-brau.jpg",
+    "place": "DC Brau Brewing",
+    "alt": "The brewing floor at DC Brau, 2020",
+    "author": "Kurt Kaiser",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brewery,_DC_Brau_US_beer.jpg"
+  },
+  "caesars-palace": {
+    "file": "caesars-palace.jpg",
+    "place": "Caesars Palace",
+    "alt": "An indoor restaurant at Caesars Palace, 2011",
+    "author": "Dorian Wallender",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caesar%27s_Palace_(5972742989).jpg"
+  },
+  "chestnut-hill-hotel": {
+    "file": "chestnut-hill-hotel.jpg",
+    "place": "Chestnut Hill Hotel",
+    "alt": "The Chestnut Hill Hotel, 2026",
+    "author": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chestnut_Hill_Hotel_2026_jeh.jpg"
+  },
+  "hotel-hive": {
+    "file": "hotel-hive.jpg",
+    "place": "Hotel Hive",
+    "alt": "Hotel Hive on F Street, 2026",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Hive.jpg"
+  },
+  "hotel-madera": {
+    "file": "hotel-madera.jpg",
+    "place": "Hotel Madera",
+    "alt": "Hotel Madera in Dupont Circle, 2008",
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Madera_-_Washington,_D.C..jpg"
+  },
+  "kimpton-banneker": {
+    "file": "kimpton-banneker.jpg",
+    "place": "Kimpton Banneker Hotel",
+    "alt": "The entrance to the Kimpton Banneker Hotel, 2023",
+    "author": "Bookworm-ce",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kimpton_Banneker_Hotel.jpg"
+  },
+  "dupont-circle-hotel": {
+    "file": "dupont-circle-hotel.jpg",
+    "place": "The Dupont Circle Hotel",
+    "alt": "The Dupont Circle Hotel, 2024",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dupont_Circle_Hotel_(53822972035).jpg"
+  },
+  "eaton-dc": {
+    "file": "eaton-dc.jpg",
+    "place": "Eaton DC",
+    "alt": "The entrance to Eaton DC on K Street, 2019",
+    "author": "Ted Eytan",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eaton_DC_entrance.jpg"
+  },
+  "hyatt-house-dc-wharf": {
+    "file": "hyatt-house-dc-wharf.jpg",
+    "place": "Hyatt House Washington DC The Wharf",
+    "alt": "The Hyatt House at The Wharf from behind, 2019",
+    "author": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyatt_House_Washington_DC_-_The_Wharf_(rear).jpg"
+  },
+  "ritz-carlton-georgetown": {
+    "file": "ritz-carlton-georgetown.jpg",
+    "place": "The Ritz-Carlton Georgetown",
+    "alt": "The Ritz-Carlton Georgetown and its old smokestack, 2022",
+    "author": "APK",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton_Georgetown.jpg"
+  },
+  "graham-georgetown": {
+    "file": "graham-georgetown.jpg",
+    "place": "The Graham Georgetown",
+    "alt": "The Graham Georgetown, 2022",
+    "author": "APK",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Graham_Georgetown.jpg"
+  },
+  "westin-georgetown": {
+    "file": "westin-georgetown.jpg",
+    "place": "The Westin Georgetown",
+    "alt": "The Westin Georgetown, 2026",
+    "author": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Westin_Georgetown_(55264812199).jpg"
+  },
+  "floyd-lamb-park": {
+    "file": "floyd-lamb-park.jpg",
+    "place": "Floyd Lamb Park",
+    "alt": "One of the peacocks at Floyd Lamb Park, 2018",
+    "author": "Renee Grayson",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peacock_-_Floyd_Lamb_Park.jpg"
+  },
+  "sunset-park-las-vegas": {
+    "file": "sunset-park-las-vegas.jpg",
+    "place": "Sunset Park Dog Park (Las Vegas)",
+    "alt": "Sunset Park from the air, 2015",
+    "author": "Ken Lund",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_Park,_Las_Vegas,_Nevada_(18008631238).jpg"
+  },
+  "penn-treaty-park": {
+    "file": "penn-treaty-park.jpg",
+    "place": "Penn Treaty Park",
+    "alt": "The historical marker at Penn Treaty Park, 2026",
+    "author": "Genevieveishungry",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penn_Treaty_Park_sign.jpg"
+  },
+  "pennypack-park": {
+    "file": "pennypack-park.jpg",
+    "place": "Pennypack Park",
+    "alt": "Pennypack Creek in Pennypack Park, 2025",
+    "author": "Dough4872",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pennypack_Creek_in_Pennypack_Park_from_rock_in_creek.jpeg"
+  },
+  "race-street-pier": {
+    "file": "race-street-pier.jpg",
+    "place": "Race Street Pier",
+    "alt": "Race Street Pier below the Ben Franklin Bridge, 2012",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2012_Ben_Franklin_Bridge_and_Race_Street_Pier.jpg"
+  },
+  "mario-lanza-park": {
+    "file": "mario-lanza-park.jpg",
+    "place": "Mario Lanza Dog Park",
+    "alt": "Mario Lanza Park in Queen Village, 2023",
+    "author": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mario_Lanza_Park_Phila_2023_jeh.jpg"
+  },
+  "s-street-dog-park": {
+    "file": "s-street-dog-park.jpg",
+    "place": "S Street Dog Park",
+    "alt": "The sign at S Street Park, 2024",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington,_D.C.,_September_21,_2024_-_023.jpg"
+  },
+  "park-at-ledroit": {
+    "file": "park-at-ledroit.jpg",
+    "place": "Park at LeDroit Dog Park",
+    "alt": "The sign at The Park at LeDroit, 2024",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington,_D.C.,_September_21,_2024_-_085.jpg"
+  },
+  "swampoodle-park": {
+    "file": "swampoodle-park.jpg",
+    "place": "Swampoodle Dog Park",
+    "alt": "The park at Swampoodle in NoMa, 2022",
+    "author": "Gnupratchett",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Swampoodle_Terrace_Park.jpg"
+  },
+  "viva-las-arepas": {
+    "file": "viva-las-arepas.jpg",
+    "place": "Viva Las Arepas",
+    "alt": "The front of Viva Las Arepas, 2020",
+    "author": "Ron Mader",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Viva_Las_Arepas_-_Las_Vegas.jpg"
+  },
+  "pats-king-of-steaks": {
+    "file": "pats-king-of-steaks.jpg",
+    "place": "Pat's King of Steaks",
+    "alt": "Pat's King of Steaks on Passyunk Avenue, 2011",
+    "author": "Leonard J. DeFrancisci",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pat%27s_King_of_Steaks_(Philadelphia,_Pennsylvania)_001.jpg"
+  },
+  "martins-tavern": {
+    "file": "martins-tavern.jpg",
+    "place": "Martin's Tavern",
+    "alt": "Martin's Tavern and its sidewalk tables, 2024",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin%27s_Tavern_(53820915738).jpg"
+  },
+  "kirwans-on-the-wharf": {
+    "file": "kirwans-on-the-wharf.jpg",
+    "place": "Kirwan's on the Wharf",
+    "alt": "Diners outside Kirwan's on the Wharf, March 2025",
+    "author": "Elvert Barnes",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirwan%27s_on_the_Wharf,_Washington_DC_1_March_2025.jpg"
   }
 }

@@ -2114,12 +2114,12 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Cafe_-_November_2016_-_Sarah_Stierch.jpg"
   },
   "mendocino-headlands": {
-    "file": "mendocino-headlands.jpg",
+    "file": "mendocino-headlands-2.jpg",
     "place": "Mendocino Headlands",
-    "alt": "A path through the grass on the Mendocino Headlands, 2013",
-    "author": "Daderot",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Headlands_-_Mendocino,_California_-_DSC01732.JPG"
+    "alt": "Mendocino village from the headlands, 2013",
+    "author": "David McSpadden",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_from_Mendocino_Headlands_SP.jpg"
   },
   "doran-beach": {
     "file": "doran-beach.jpg",
@@ -2592,5 +2592,1037 @@
     "author": "Elvert Barnes",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kirwan%27s_on_the_Wharf,_Washington_DC_1_March_2025.jpg"
+  },
+  "las-vegas-north-outlets": {
+    "file": "las-vegas-north-outlets.jpg",
+    "place": "Las Vegas North Premium Outlets",
+    "alt": "Las Vegas North Premium Outlets, 2012",
+    "author": "Sean MacEntee",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Premium_Outlets_North_Vegas_(7980195460).jpg"
+  },
+  "las-vegas-south-outlets": {
+    "file": "las-vegas-south-outlets.jpg",
+    "place": "Las Vegas South Premium Outlets",
+    "alt": "The outlets in 2009, when they were the Las Vegas Outlet Center",
+    "author": "ZooFari",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Outlet_Center.jpg"
+  },
+  "tivoli-village": {
+    "file": "tivoli-village.jpg",
+    "place": "Tivoli Village",
+    "alt": "The roundabout at Tivoli Village, 2013",
+    "author": "kennejima",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tivoli_Village_(April_2013).jpg"
+  },
+  "town-square-las-vegas": {
+    "file": "town-square-las-vegas.jpg",
+    "place": "Town Square Las Vegas",
+    "alt": "Lucy the golden retriever on The Green at Town Square, 2020",
+    "author": "TnT20052013",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucy_the_Dog_at_The_Green,_Town_Square_Las_Vegas.jpg"
+  },
+  "majerles-downtown": {
+    "file": "majerles-downtown.jpg",
+    "place": "Majerle's Sports Grill (Downtown)",
+    "alt": "Majerle's Sports Grill in downtown Phoenix, 2021",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Majerle%27s_Sports_Grill,_24_North_2nd_Street,_Washington_Street_facade.jpg"
+  },
+  "wren-house-brewing": {
+    "file": "wren-house-brewing.jpg",
+    "place": "Wren House Brewing",
+    "alt": "Wren House Brewing in Phoenix, 2017",
+    "author": "Scottb211",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wren_House_Brewing_Company_(32903943956).jpg"
+  },
+  "arizona-biltmore": {
+    "file": "arizona-biltmore.jpg",
+    "place": "Arizona Biltmore",
+    "alt": "The lawn and palms at the Arizona Biltmore",
+    "author": "Daderot",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Arizona_Biltmore_-_interior_lawn.JPG"
+  },
+  "camden-park-houston": {
+    "file": "camden-park-houston.jpg",
+    "place": "Camden Dog Park",
+    "alt": "Camden Park in Houston, 2025",
+    "author": "EvanCarroll",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camden_Park_(23952).jpg"
+  },
+  "papago-park": {
+    "file": "papago-park.jpg",
+    "place": "Papago Park Dog Park (Tempe)",
+    "alt": "Sunset over Papago Park from Hole in the Rock, 2010",
+    "author": "John Fowler",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Papago_Park_(4298117486).jpg"
+  },
+  "steele-indian-school-park": {
+    "file": "steele-indian-school-park.jpg",
+    "place": "Steele Indian School Dog Park",
+    "alt": "Steele Indian School Park in Phoenix, 2002",
+    "author": "Mark S. Süever",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steele_Indian_School_Park_-_panoramio.jpg"
+  },
+  "two-podners": {
+    "file": "two-podners.jpg",
+    "place": "Two Podners (Fair Park)",
+    "alt": "Two Podners near Fair Park, 2016",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Dallas_August_2016_1_(Two_Podners_Bar-B-Que_%26_Seafood).jpg"
+  },
+  "empire-cafe": {
+    "file": "empire-cafe.jpg",
+    "place": "Empire Cafe",
+    "alt": "Empire Cafe and its shaded patio on Westheimer, 2022",
+    "author": "WhisperToMe",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_Cafe_A.jpg"
+  },
+  "postino-montrose": {
+    "file": "postino-montrose.jpg",
+    "place": "Postino Montrose",
+    "alt": "Postino Montrose, 2022",
+    "author": "WhisperToMe",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Postino_Montrose.jpg"
+  },
+  "citycentre-houston": {
+    "file": "citycentre-houston.jpg",
+    "place": "CityCentre Houston",
+    "alt": "The plaza at CityCentre Houston, 2012",
+    "author": "Michael Martin",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_at_City_Center_-_Flickr_-_pinemikey.jpg"
+  },
+  "brighton-beach": {
+    "file": "brighton-beach.jpg",
+    "place": "Brighton Beach",
+    "alt": "Brighton Beach and the boardwalk in winter mist, 2014",
+    "author": "Андрей Бобровский",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brighton_Beach,_Brooklyn,_NY,_USA_-_panoramio.jpg"
+  },
+  "mcgolrick-park": {
+    "file": "mcgolrick-park.jpg",
+    "place": "McGolrick Park Dog Run",
+    "alt": "The shelter pavilion at McGolrick Park, 2008",
+    "author": "Jim.henderson",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Winthrop_Shelter_Pavilion_jeh.JPG"
+  },
+  "prospect-park": {
+    "file": "prospect-park.jpg",
+    "place": "Prospect Park Dog Beach",
+    "alt": "The Camperdown elm in Prospect Park, 2006",
+    "author": "Garry R. Osgood",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Prospect_Park_Camperdown_elm_and_Envrions.jpg"
+  },
+  "cobble-hill-park": {
+    "file": "cobble-hill-park.jpg",
+    "place": "Cobble Hill Dog Run",
+    "alt": "Cobble Hill Park after snow, 2009",
+    "author": "Jim.henderson",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cobble_Hill_Pk_snow_jeh.jpg"
+  },
+  "white-rock-lake": {
+    "file": "white-rock-lake.jpg",
+    "place": "White Rock Lake Dog Park",
+    "alt": "A bradford pear in bloom at White Rock Lake, 2010",
+    "author": "Sam Wilson",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradford_Pear_%26_Live_Oak_-_White_Rock_Lake.jpg"
+  },
+  "civita-park": {
+    "file": "civita-park.jpg",
+    "place": "Civita Dog Park",
+    "alt": "Civita Park from above, 2022",
+    "author": "Msafi311",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Civita_Park.jpg"
+  },
+  "rancho-bernardo-park": {
+    "file": "rancho-bernardo-park.jpg",
+    "place": "Rancho Bernardo Dog Park",
+    "alt": "Rancho Bernardo Community Park, home of the dog park, 2022",
+    "author": "Lonnez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rancho_Bernardo_Community_Park.jpg"
+  },
+  "hotel-clermont": {
+    "file": "hotel-clermont.jpg",
+    "place": "Hotel Clermont",
+    "alt": "Hotel Clermont and its radio tower, 2020",
+    "author": "JJonahJackalope",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Clermont_2.jpg"
+  },
+  "four-seasons-miami": {
+    "file": "four-seasons-miami.jpg",
+    "place": "Four Seasons Hotel Miami",
+    "alt": "The entrance hall at the Four Seasons Hotel Miami, 2008",
+    "author": "Marc Averette",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Miami_entrance.jpg"
+  },
+  "yotel-miami": {
+    "file": "yotel-miami.jpg",
+    "place": "YOTEL Miami",
+    "alt": "The lobby bar at YOTEL Miami, 2022",
+    "author": "Phillip Pessar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lobby_Bar_Yotel_Hotel,_Miami_FL_2022.jpg"
+  },
+  "piedmont-park-dog-park": {
+    "file": "piedmont-park-dog-park.jpg",
+    "place": "Piedmont Park Dog Park",
+    "alt": "The dog park in Piedmont Park, 2006",
+    "author": "Daniel Mayer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_park_in_Piedmont_Park.JPG"
+  },
+  "morningside-nature-preserve": {
+    "file": "morningside-nature-preserve.jpg",
+    "place": "Morningside Nature Preserve",
+    "alt": "The sign at Morningside Nature Preserve, 2020",
+    "author": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Morningside_Nature_Preserve.jpg"
+  },
+  "margaret-pace-park": {
+    "file": "margaret-pace-park.jpg",
+    "place": "Margaret Pace Dog Park",
+    "alt": "An event in Margaret Pace Park, 2013",
+    "author": "Phillip Pessar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Public_escape_to_Miami_Margaret_Pace_Park.jpg"
+  },
+  "the-homestead-sf": {
+    "file": "the-homestead-sf.jpg",
+    "place": "The Homestead",
+    "alt": "Behind the bar at The Homestead, 2009",
+    "author": "Jaredzimmerman (WMF)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homestead_Bar_San_Francisco_September_2,_2009.jpg"
+  },
+  "twin-peaks-tavern": {
+    "file": "twin-peaks-tavern.jpg",
+    "place": "Twin Peaks Tavern",
+    "alt": "The neon sign at Twin Peaks Tavern in the Castro, 2017",
+    "author": "Ted Eytan",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017.04.27_SF_People_and_Places,_Twin_Peaks_Tavern,_San_Francisco,_CA,_USA_4087.jpg"
+  },
+  "wipeout-bar-grill": {
+    "file": "wipeout-bar-grill.jpg",
+    "place": "Wipeout Bar & Grill",
+    "alt": "Wipeout Bar & Grill at Pier 39, 2016",
+    "author": "Pierre André Leclercq",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wipeout_Bar_%26_Grill_exterior_at_San_Francisco_Pier_39,_October_2016.jpg"
+  },
+  "crissy-field": {
+    "file": "crissy-field.jpg",
+    "place": "Crissy Field",
+    "alt": "A dedication stone at Crissy Field, 2010",
+    "author": "Guillaume Paumier",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crissy_Field,_San_Francisco_11.jpg"
+  },
+  "fort-funston": {
+    "file": "fort-funston.jpg",
+    "place": "Fort Funston",
+    "alt": "A hang glider over the bluffs at Fort Funston, 2008",
+    "author": "Viriditas",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Funston_overlook_1.jpg"
+  },
+  "ocean-beach-sf": {
+    "file": "ocean-beach-sf.jpg",
+    "place": "Ocean Beach",
+    "alt": "Looking south along Ocean Beach, 2013",
+    "author": "Noah_Loverbear",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_South_On_Ocean_Beach_San_Francisco_-_panoramio.jpg"
+  },
+  "murphys-bleachers": {
+    "file": "murphys-bleachers.jpg",
+    "place": "Murphy's Bleachers",
+    "alt": "A crowd outside Murphy's Bleachers on New Year's Day 2009",
+    "author": "Jay Clark",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Murphys%27_Bleachers_(3158048084).jpg"
+  },
+  "lotties-pub": {
+    "file": "lotties-pub.jpg",
+    "place": "Lottie's Pub",
+    "alt": "Lottie's Pub, 2025",
+    "author": "Stephen Hogan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lottie%27s_Pub_%26_Grill_Speakeasy.jpg"
+  },
+  "brooklyn-brewery": {
+    "file": "brooklyn-brewery.jpg",
+    "place": "Brooklyn Brewery",
+    "alt": "Brooklyn Brewery on North 11th Street, 2017",
+    "author": "FaceMePLS",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brooklyn_Brewery_-_N_11th_St._Williamsburg_NYC_(40005953335).jpg"
+  },
+  "bronx-brewery": {
+    "file": "bronx-brewery.jpg",
+    "place": "The Bronx Brewery",
+    "alt": "The entrance to The Bronx Brewery, 2015",
+    "author": "Paulo JC Nogueira",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronx_Brewery_-_New_York_-_USA_-_panoramio.jpg"
+  },
+  "bronx-brewery-hudson-yards": {
+    "file": "bronx-brewery-hudson-yards.jpg",
+    "place": "The Bronx Brewery Hudson Yards",
+    "alt": "Inside The Bronx Brewery at Hudson Yards, 2024",
+    "author": "Kidfly182",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronx_Brewery_Hudson_Yards_001.jpg"
+  },
+  "sixpoint-brewery": {
+    "file": "sixpoint-brewery.jpg",
+    "place": "Sixpoint Brewery",
+    "alt": "Sixpoint Brewery at Brookfield Place, 2024",
+    "author": "Kidfly182",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sixpoint_Brewery_Brookfield_Place.jpg"
+  },
+  "brooklyn-bridge-park": {
+    "file": "brooklyn-bridge-park.jpg",
+    "place": "Brooklyn Bridge Park",
+    "alt": "The Brooklyn Bridge in fog from Brooklyn Bridge Park, 2017",
+    "author": "Emanuel Hahn",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Sunrise_Fog_(Unsplash).jpg"
+  },
+  "the-drake": {
+    "file": "the-drake.jpg",
+    "place": "The Drake",
+    "alt": "A dinner inside The Drake, 2018",
+    "author": "Ken Lund",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Drake,_Chicago,_Illinois_(41626193620).jpg"
+  },
+  "walker-hotel-greenwich-village": {
+    "file": "walker-hotel-greenwich-village.jpg",
+    "place": "Walker Hotel Greenwich Village",
+    "alt": "The Walker Hotel Greenwich Village, 2025",
+    "author": "Jim.henderson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Walker_Hotel_Greenwich_Village_2025_jeh.jpg"
+  },
+  "central-park": {
+    "file": "central-park.jpg",
+    "place": "Central Park",
+    "alt": "Bethesda Fountain and the lake in Central Park, 2015",
+    "author": "Vintage Fan 5678",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bethesda_Fountain_and_Boating_Lake_in_Central_Park_in_New_York_City_in_August_2015.jpg"
+  },
+  "coliseum-park": {
+    "file": "coliseum-park.jpg",
+    "place": "Coliseum Park Dog Park",
+    "alt": "The round shelter at Coliseum Park, 2026",
+    "author": "AlphaBeta135",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coliseum_Park_round_structure_-_Chicago,_IL_-_March_2026.jpg"
+  },
+  "mary-bartelme-park": {
+    "file": "mary-bartelme-park.jpg",
+    "place": "Mary Bartelme Park Dog Park",
+    "alt": "The sign at Mary Bartelme Park, 2026",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicago,_Illinois_(2026)_-_236.jpg"
+  },
+  "palmisano-park": {
+    "file": "palmisano-park.jpg",
+    "place": "Palmisano Park",
+    "alt": "Paths along the hillside at Palmisano Park, 2023",
+    "author": "Warren LeMay",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palmisano_Nature_Park,_Halsted_Street_and_29th_Street,_Bridgeport,_Chicago,_IL_(54832907373).jpg"
+  },
+  "ping-tom-park": {
+    "file": "ping-tom-park.jpg",
+    "place": "Ping Tom Memorial Park",
+    "alt": "Ping Tom Memorial Park and the skyline, 2022",
+    "author": "Chris Rycroft",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pathway_in_Ping_Tom_Park_with_the_Chicago_skyline_in_the_background_(52037133473).jpg"
+  },
+  "walsh-park": {
+    "file": "walsh-park.jpg",
+    "place": "Walsh Park Dog Park",
+    "alt": "Walsh Park beside The 606, 2023",
+    "author": "AlphaBeta135",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Walsh_Park_1_-_Chicago,_IL_-_April_2023.jpg"
+  },
+  "wicker-park": {
+    "file": "wicker-park.jpg",
+    "place": "Wicker Park Dog Park",
+    "alt": "The fountain in Wicker Park, 2015",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wicker_Park_fountain_1.jpg"
+  },
+  "fulton-river-park": {
+    "file": "fulton-river-park.jpg",
+    "place": "Fulton River Dog Park",
+    "alt": "Fulton River Park, 2012",
+    "author": "David Wilson",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20121012_01_Fulton_River_Park_(9390262478).jpg"
+  },
+  "churchill-field-park": {
+    "file": "churchill-field-park.jpg",
+    "place": "Churchill Field Dog Park",
+    "alt": "The path at Churchill Field Park, 2023",
+    "author": "AlphaBeta135",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Churchill_Field_Park_-_Chicago,_IL_-_April_2023.jpg"
+  },
+  "the-baylander": {
+    "file": "the-baylander.jpg",
+    "place": "The Baylander",
+    "alt": "The Baylander, a former Navy ship, 2026",
+    "author": "GaoKyle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baylander_(IX-514)_Aug_19_2026.jpg"
+  },
+  "riverside-park-nyc": {
+    "file": "riverside-park-nyc.jpg",
+    "place": "Riverside Park",
+    "alt": "Spring flowers in Riverside Park, 2019",
+    "author": "Sapphire099",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flowers_at_Riverside_Park.jpg"
+  },
+  "lou-mitchells": {
+    "file": "lou-mitchells.jpg",
+    "place": "Lou Mitchell's",
+    "alt": "Lou Mitchell's on Jackson Boulevard, 2010",
+    "author": "Teemu008",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lou_Mitchells_Restaurant_(6039059446).jpg"
+  },
+  "uncommon-ground": {
+    "file": "uncommon-ground.jpg",
+    "place": "Uncommon Ground",
+    "alt": "Uncommon Ground at Clark and Grace, 2011",
+    "author": "Keith Cooper",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncommon_Ground_on_clark,_Chicago,_IL,_2011.jpg"
+  },
+  "pizzeria-due": {
+    "file": "pizzeria-due.jpg",
+    "place": "Pizzeria Due",
+    "alt": "Pizzeria Due in its old mansion, 2007",
+    "author": "TonyTheTiger",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20070509_Pizzeria_Due.JPG"
+  },
+  "baker-beach": {
+    "file": "baker-beach.jpg",
+    "place": "Baker Beach",
+    "alt": "Baker Beach with the Golden Gate Bridge behind, 2010",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baker_Beach_2.jpg"
+  },
+  "lands-end": {
+    "file": "lands-end.jpg",
+    "place": "Lands End",
+    "alt": "Fog over the rocks at Lands End",
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fog_at_Land%27s_End_in_San_Francisco.jpg"
+  },
+  "levy-park": {
+    "file": "levy-park.jpg",
+    "place": "Levy Park Dog Park",
+    "alt": "The climbing net at Levy Park, 2026",
+    "author": "EvanCarroll",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Levy_Park.jpg"
+  },
+  "mckinley-park": {
+    "file": "mckinley-park.jpg",
+    "place": "McKinley Park Dog Park",
+    "alt": "The lagoon at McKinley Park, 2012",
+    "author": "MrHarman",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McKinley_Park_lagoon,_Chicago-feeding_ducks.JPG"
+  },
+  "the-publican": {
+    "file": "the-publican.jpg",
+    "place": "The Publican",
+    "alt": "A Bloody Mary and a beer at The Publican, 2012",
+    "author": "Kent Wang",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Publican_(7705694004).jpg"
+  },
+  "kasama": {
+    "file": "kasama.jpg",
+    "place": "Kasama",
+    "alt": "The dark brick front of Kasama, 2023",
+    "author": "Luiysia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasama_Restaurant.jpg"
+  },
+  "lula-cafe": {
+    "file": "lula-cafe.jpg",
+    "place": "Lula Cafe",
+    "alt": "The counter at Lula Cafe, 2012",
+    "author": "Incase",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lula_Cafe_interior,_Chicago,_2012.jpg"
+  },
+  "wieners-circle": {
+    "file": "wieners-circle.jpg",
+    "place": "The Wiener's Circle",
+    "alt": "The picnic tables at The Wiener's Circle at night, 2013",
+    "author": "ashstar01",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wieners_circle_restaurant.jpg"
+  },
+  "cafe-fiorello": {
+    "file": "cafe-fiorello.jpg",
+    "place": "Cafe Fiorello",
+    "alt": "Scallops with risotto at Cafe Fiorello, 2013",
+    "author": "Ralph Daily",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Fiorello_(11937552815).jpg"
+  },
+  "corner-bookstore": {
+    "file": "corner-bookstore.jpg",
+    "place": "The Corner Bookstore",
+    "alt": "The Corner Bookstore at 93rd and Madison, 2023",
+    "author": "Deans Charbal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Corner_Bookstore,_93rd_Street_and_Madison,_Carnegie_Hill,_Upper_East_Side,_Manhattan.jpg"
+  },
+  "crown-and-anchor": {
+    "file": "crown-and-anchor.jpg",
+    "place": "Crown & Anchor British Pub",
+    "alt": "The Crown & Anchor British Pub, about 2008",
+    "author": "pony rojo",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Around_Las_Vegas_June_2008_028.jpg"
+  },
+  "hennesseys-tavern": {
+    "file": "hennesseys-tavern.jpg",
+    "place": "Hennessey's Tavern",
+    "alt": "The giant pint sign at Hennessey's Tavern, 2011",
+    "author": "time anchor",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hennessy_tavern_marquis.jpg"
+  },
+  "aria-resort": {
+    "file": "aria-resort.jpg",
+    "place": "ARIA Resort & Casino",
+    "alt": "An entrance inside ARIA, 2010",
+    "author": "Jim G",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC33327,_Aria_Resort_and_Casino,_Las_Vegas,_Nevada,_USA_(6012862365).jpg"
+  },
+  "able-baker-brewing": {
+    "file": "able-baker-brewing.jpg",
+    "place": "Able Baker Brewing",
+    "alt": "The sign at Able Baker Brewing, 2023",
+    "author": "Cornellrockey",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Able_Baker_Brewing,_Las_Vegas_NV_USA.jpg"
+  },
+  "nevada-brew-works": {
+    "file": "nevada-brew-works.jpg",
+    "place": "Nevada Brew Works",
+    "alt": "The taproom at Nevada Brew Works, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nevada_Brew_Works_-_Las_Vegas_-_March_2022_-_Sarah_Stierch.jpg"
+  },
+  "sea-pal-cove": {
+    "file": "sea-pal-cove.jpg",
+    "place": "Sea Pal Cove",
+    "alt": "A beer by the water at Sea Pal Cove, 2021",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Pal_Cove_-_August_2021_-_Sarah_Stierch_01.jpg"
+  },
+  "mendocino-botanical-gardens": {
+    "file": "mendocino-botanical-gardens.jpg",
+    "place": "Mendocino Coast Botanical Gardens",
+    "alt": "Covered seating at the Mendocino Coast Botanical Gardens",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Coast_Botanical_Gardens_-_2021-04-08_-_Sarah_Stierch_01.jpg"
+  },
+  "recreation-park-long-beach": {
+    "file": "recreation-park-long-beach.jpg",
+    "place": "Recreation Park Dog Park",
+    "alt": "Recreation Park in Long Beach from the air, 2007",
+    "author": "Darkest tree",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Recreation_Park_Tennis_Courts_Long_Beach_California.jpg"
+  },
+  "joaquin-miller-park": {
+    "file": "joaquin-miller-park.jpg",
+    "place": "Joaquin Miller Dog Park",
+    "alt": "The view over Joaquin Miller Park, 2013",
+    "author": "Jordankraemer",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joaquin_Miller_Park,_Oakland,_CA_May_2013.JPG"
+  },
+  "mosswood-park": {
+    "file": "mosswood-park.jpg",
+    "place": "Mosswood Dog Park",
+    "alt": "Trees and lawn at Mosswood Park, 2023",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosswood_Park_1.jpg"
+  },
+  "montrio": {
+    "file": "montrio.jpg",
+    "place": "Montrio",
+    "alt": "Montrio on Calle Principal in Monterey, 2023",
+    "author": "Sesamehoneytart",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montrio_Bistro_Monterey_California.jpg"
+  },
+  "arbor-hills": {
+    "file": "arbor-hills.jpg",
+    "place": "Arbor Hills Nature Preserve",
+    "alt": "A trail view at Arbor Hills Nature Preserve, 2008",
+    "author": "Robert Nunnally",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arbor_Hills_Nature_Preserve.jpg"
+  },
+  "alabama-hills": {
+    "file": "alabama-hills.jpg",
+    "place": "Alabama Hills",
+    "alt": "Rounded boulders in the Alabama Hills, 2021",
+    "author": "Person-with-No Name",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alabama_Hills_(51636328079).jpg"
+  },
+  "arizona-center": {
+    "file": "arizona-center.jpg",
+    "place": "Arizona Center",
+    "alt": "Arizona Center at night, before 2009",
+    "author": "Jimmybeverage",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AZCenterNight.jpg"
+  },
+  "astoria-park": {
+    "file": "astoria-park.jpg",
+    "place": "Astoria Park",
+    "alt": "Astoria Park from the Triborough Bridge, 2008",
+    "author": "Jim.henderson",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Astoria_Park_jeh.JPG"
+  },
+  "aventura-mall": {
+    "file": "aventura-mall.jpg",
+    "place": "Aventura Mall",
+    "alt": "An entrance to Aventura Mall, 2020",
+    "author": "Chris6d",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aventura_Mall_exterior_2020.jpg"
+  },
+  "bachman-lake": {
+    "file": "bachman-lake.jpg",
+    "place": "Bachman Lake Trail",
+    "alt": "Bachman Lake, 2020",
+    "author": "Tfm1",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bachman_Lake_Island.jpg"
+  },
+  "bean-hollow": {
+    "file": "bean-hollow.jpg",
+    "place": "Bean Hollow State Beach",
+    "alt": "Bean Hollow State Beach from the parking lot, 2019",
+    "author": "FAHansson",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bean_Hollow_Beach.jpg"
+  },
+  "belmar-park": {
+    "file": "belmar-park.jpg",
+    "place": "Belmar Park",
+    "alt": "Kountze Lake at Belmar Park, 2010",
+    "author": "Bradley Gordon",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kountze_Lake_at_Belmar_Park.jpg"
+  },
+  "belmont-harbor": {
+    "file": "belmont-harbor.jpg",
+    "place": "Belmont Harbor Dog Beach",
+    "alt": "The skyline from Belmont Harbor, 2023",
+    "author": "TheWxResearcher",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicago_Skyline_viewed_from_Belmont_Harbor.jpg"
+  },
+  "big-creek-greenway": {
+    "file": "big-creek-greenway.jpg",
+    "place": "Big Creek Greenway (Alpharetta)",
+    "alt": "The boardwalk on Big Creek Greenway, 2025",
+    "author": "John Phelan",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Creek_Greenway_Mile_3,_Alpharetta_GA.jpg"
+  },
+  "bill-baggs": {
+    "file": "bill-baggs.jpg",
+    "place": "Bill Baggs Cape Florida State Park",
+    "alt": "The path to the beach at Bill Baggs, 2011",
+    "author": "Ebyabe",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Baggs_SP_beach01.jpg"
+  },
+  "biltmore-fashion-park": {
+    "file": "biltmore-fashion-park.jpg",
+    "place": "Biltmore Fashion Park",
+    "alt": "A fountain at Biltmore Fashion Park, 2007",
+    "author": "Wars",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Fountain_Phoenix_AZ_310136.JPG"
+  },
+  "bishop-pass": {
+    "file": "bishop-pass.jpg",
+    "place": "Bishop Pass Trail",
+    "alt": "Dusy Basin seen from Bishop Pass, 2007",
+    "author": "Hugaholic",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DusyBasin.JPG"
+  },
+  "bodega-dunes": {
+    "file": "bodega-dunes.jpg",
+    "place": "Bodega Dunes Campground",
+    "alt": "The beach at Bodega Dunes, 2016",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodega_Dunes_kz3.jpg"
+  },
+  "boulder-falls": {
+    "file": "boulder-falls.jpg",
+    "place": "Boulder Falls",
+    "alt": "Water running through the rocks at Boulder Falls, 2017",
+    "author": "SOTMUS",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulder_Falls_01.jpg"
+  },
+  "bowery-hotel": {
+    "file": "bowery-hotel.jpg",
+    "place": "The Bowery Hotel",
+    "alt": "The Bowery Hotel, 2010",
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bowery_Hotel_full.jpg"
+  },
+  "brazos-bend": {
+    "file": "brazos-bend.jpg",
+    "place": "Brazos Bend State Park",
+    "alt": "Wetlands at Brazos Bend State Park, 2021",
+    "author": "euthman",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brazos_Bend_State_Park_2_Feb_2021_NZ7_1052.jpg"
+  },
+  "brickell-key": {
+    "file": "brickell-key.jpg",
+    "place": "Brickell Key Loop",
+    "alt": "Brickell Key from across the water, 2024",
+    "author": "Periodismodepaz",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brickell_Key_2.jpg"
+  },
+  "brushy-peak": {
+    "file": "brushy-peak.jpg",
+    "place": "Brushy Peak Regional Preserve",
+    "alt": "Golden hills at Brushy Peak, 2024",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brushy_Peak_Regional_Preserve_01.jpg"
+  },
+  "pennypack-park-2": {
+    "file": "pennypack-park-2.jpg",
+    "place": "Pennypack Park",
+    "alt": "Pennypack Creek from the Pennypack Trail, 2020",
+    "author": "Dough4872",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pennypack_Creek_from_Pennypack_Trail_in_Pennypack_Park.jpeg"
+  },
+  "royal-palms": {
+    "file": "royal-palms.jpg",
+    "place": "Royal Palms Resort and Spa",
+    "alt": "A dining room at the Royal Palms, 2018",
+    "author": "Dale Cruse",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Palms_(32516893188).jpg"
+  },
+  "crawford-hotel-2": {
+    "file": "crawford-hotel-2.jpg",
+    "place": "The Crawford Hotel",
+    "alt": "The Crawford Hotel sign outside Union Station, 2014",
+    "author": "Xnatedawgx",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crawford_Hotel_sign_outside_Union_Station.jpg"
+  },
+  "axiom-hotel": {
+    "file": "axiom-hotel.jpg",
+    "place": "Axiom Hotel",
+    "alt": "The Axiom Hotel, 2020",
+    "author": "Stilfehler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Axiom_Hotel_San_Francisco.jpg"
+  },
+  "mclaren-park-geneva": {
+    "file": "mclaren-park-geneva.jpg",
+    "place": "McLaren Park - Geneva Dog Play Area",
+    "alt": "The Philosopher's Way trail in McLaren Park, 2013",
+    "author": "Drpaluga",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Bench_at_Philosopher%27s_Way,_San_Francisco.jpg"
+  },
+  "presidio-tunnel-tops-2": {
+    "file": "presidio-tunnel-tops-2.jpg",
+    "place": "Presidio Tunnel Tops",
+    "alt": "Presidio Tunnel Tops from the air a week after opening, 2022",
+    "author": "Dicklyon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Presidio_Tunnel_Tops_aerial.jpg"
+  },
+  "fort-worth-stockyards-2": {
+    "file": "fort-worth-stockyards-2.jpg",
+    "place": "Fort Worth Stockyards",
+    "alt": "Horseshoe Hill Cafe in the Fort Worth Stockyards, 2016",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Worth_Stockyards_June_2016_03_(Horseshoe_Hill_Cafe).jpg"
+  },
+  "hotel-normandie-2": {
+    "file": "hotel-normandie-2.jpg",
+    "place": "Hotel Normandie",
+    "alt": "The restored lobby at Hotel Normandie, 2016",
+    "author": "Jayanormandie",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HotelNormandie_Lobby96.jpg"
+  },
+  "shaws-patio-2": {
+    "file": "shaws-patio-2.jpg",
+    "place": "Shaw's Patio Bar & Grill",
+    "alt": "A cheeseburger and fries at Shaw's, 2023",
+    "author": "Aspensmonster",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaw%27s_Patio_Bar_and_Grill_in_Fort_Worth_Cheeseburger_and_Fries.jpg"
+  },
+  "pine-and-crane-dtla-2": {
+    "file": "pine-and-crane-dtla-2.jpg",
+    "place": "Pine & Crane DTLA",
+    "alt": "Inside Pine & Crane DTLA, 2022",
+    "author": "Benoît Prieur",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pine_and_Crane_DTLA_(interior)_July_2022.JPG"
+  },
+  "haulover-beach": {
+    "file": "haulover-beach.jpg",
+    "place": "Haulover Dog Beach",
+    "alt": "The long view down Haulover Beach, 2010",
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haulover_Beach_Long_View.jpg"
+  },
+  "hotel-santa-barbara-2": {
+    "file": "hotel-santa-barbara-2.jpg",
+    "place": "Hotel Santa Barbara",
+    "alt": "Hotel Santa Barbara at State and Cota, 2023",
+    "author": "Warren LeMay",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotel_Santa_Barbara,_State_Street_and_Cota_Street,_Santa_Barbara,_CA_(53927277215).jpg"
+  },
+  "pedal-haus-tempe-2": {
+    "file": "pedal-haus-tempe-2.jpg",
+    "place": "Pedal Haus Brewery (Tempe)",
+    "alt": "Pouring a beer at Pedal Haus Brewery in Tempe, 2016",
+    "author": "Lauren Topor",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedal_Haus_Brewery_2.jpg"
+  },
+  "kiwanis-park": {
+    "file": "kiwanis-park.jpg",
+    "place": "Kiwanis Park Dog Park",
+    "alt": "The lake at Kiwanis Park, 2011",
+    "author": "davidpinter",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiwanis_Park_Lake_Picnic_Area_-_panoramio.jpg"
+  },
+  "kiwanis-park-2": {
+    "file": "kiwanis-park-2.jpg",
+    "place": "Kiwanis Park Dog Park",
+    "alt": "The lake path at Kiwanis Park, 2011",
+    "author": "davidpinter",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiwanis_Park_Lake_Walk_Path_-_panoramio.jpg"
+  },
+  "noyo-river-grill-2": {
+    "file": "noyo-river-grill-2.jpg",
+    "place": "Noyo River Grill",
+    "alt": "Clam chowder at Noyo River Grill, 2021",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_River_Grill_-_2021-08-23_-_Sarah_Stierch_02.jpg"
+  },
+  "seaside-beach-2": {
+    "file": "seaside-beach-2.jpg",
+    "place": "Seaside Beach",
+    "alt": "Low sun at Seaside Beach, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seaside_Beach_-_October_2022_-_Sarah_Stierch_03.jpg"
+  },
+  "tall-guy-brewing-2": {
+    "file": "tall-guy-brewing-2.jpg",
+    "place": "Tall Guy Brewing",
+    "alt": "The brewing tanks at Tall Guy Brewing, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tall_Guy_Brewing_-_January_2024_-_Sarah_Stierch_04.jpg"
+  },
+  "holiday-inn-express-fort-bragg-2": {
+    "file": "holiday-inn-express-fort-bragg-2.jpg",
+    "place": "Holiday Inn Express Fort Bragg",
+    "alt": "A room at the Holiday Inn Express, 2023",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Express_Fort_Bragg_-_August_2023_-_Sarah_Stierch_02.jpg"
+  },
+  "noyo-harbor-inn-2": {
+    "file": "noyo-harbor-inn-2.jpg",
+    "place": "Noyo Harbor Inn",
+    "alt": "The lawn at Noyo Harbor Inn, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_Harbor_Inn_-_August_2022_-_Sarah_Stierch_03.jpg"
+  },
+  "cucina-verona": {
+    "file": "cucina-verona.jpg",
+    "place": "Cucina Verona",
+    "alt": "Scallops with butternut squash risotto at Cucina Verona, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucina_Verona_-_January_2024_-_Sarah_Stierch_02.jpg"
+  },
+  "la-playa-fort-bragg-2": {
+    "file": "la-playa-fort-bragg-2.jpg",
+    "place": "La Playa",
+    "alt": "The dining room at La Playa, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Playa_-_November_2022_-_Sarah_Stierch_01.jpg"
+  },
+  "mayan-fusion-2": {
+    "file": "mayan-fusion-2.jpg",
+    "place": "Mayan Fusion",
+    "alt": "The bar at Mayan Fusion, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayan_Fusion_-_October_2022_-_Sarah_Stierch_04.jpg"
+  },
+  "noyo-fish-company-2": {
+    "file": "noyo-fish-company-2.jpg",
+    "place": "Noyo Fish Company",
+    "alt": "The harbor at Noyo Fish Company, 2024",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyo_Fish_Company_-_March_2024_-_Sarah_Stierch_02.jpg"
+  },
+  "princess-seafood-2": {
+    "file": "princess-seafood-2.jpg",
+    "place": "Princess Seafood",
+    "alt": "The fish counter at Princess Seafood Market, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Princess_Seafood_Market_-_August_2022_-_Sarah_Stierch_02.jpg"
+  },
+  "blair-house-inn-2": {
+    "file": "blair-house-inn-2.jpg",
+    "place": "Blair House Inn",
+    "alt": "Blair House Inn and its garden, 2018",
+    "author": "Jeff Hitchcock",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blair_House_Inn_-_29723657708.jpg"
+  },
+  "maccallum-house-inn-2": {
+    "file": "maccallum-house-inn-2.jpg",
+    "place": "MacCallum House Inn",
+    "alt": "The MacCallum House at the gate, 2011",
+    "author": "Prayitno",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MacCallum_House.jpg"
+  },
+  "mendocino-hotel-2": {
+    "file": "mendocino-hotel-2.jpg",
+    "place": "Mendocino Hotel & Garden Suites",
+    "alt": "The fireplace lounge at the Mendocino Hotel, 2018",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendocino_Hotel,_Interior.jpg"
+  },
+  "fog-eater-cafe-2": {
+    "file": "fog-eater-cafe-2.jpg",
+    "place": "Fog Eater Cafe",
+    "alt": "Fried cauliflower and waffles at Fog Eater Cafe, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fog_Eater_Cafe_-_August_2022_-_Sarah_Stierch_05.jpg"
+  },
+  "luna-trattoria": {
+    "file": "luna-trattoria.jpg",
+    "place": "Luna Trattoria",
+    "alt": "Spaghetti bolognese at Luna Trattoria, 2018",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luna_Trattoria_-_2018_-_Stierch_02.jpg"
+  },
+  "pattersons-pub-2": {
+    "file": "pattersons-pub-2.jpg",
+    "place": "Patterson's Pub",
+    "alt": "The bar at Patterson's Pub, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patterson%27s_Pub_-_October_2022_-_Sarah_Stierch_02.jpg"
+  },
+  "the-brickery-2": {
+    "file": "the-brickery-2.jpg",
+    "place": "The Brickery",
+    "alt": "Garden seating at The Brickery, 2022",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brickery_-_October_2022_-_Sarah_Stierch_03.jpg"
+  },
+  "mendocino-headlands-2": {
+    "file": "mendocino-headlands.jpg",
+    "place": "Mendocino Headlands",
+    "alt": "A path through the grass on the Mendocino Headlands, 2013",
+    "author": "Daderot",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headlands_-_Mendocino,_California_-_DSC01732.JPG"
   }
 }
